@@ -1,0 +1,340 @@
+{
+  "checkedAt": "2026-11-30T21:06:38.728571+00:00",
+  "reviewCompletedAt": "2026-11-30T21:11:19.727136+00:00",
+  "publishedRevision": 1434,
+  "sourceCommit": "0b75f27400c2149b99c51c2e9a1218ad8b3bfe16",
+  "status": "PUBLIC_SOURCE_AND_REPORTED_BROWSER_EVIDENCE_VERIFIED",
+  "independentServerAudit": {
+    "method": "Read-only HTTPS GET of seven actual public pages; decode each current component seoMarkup JSON string and current Cyber/pathway attributes. Compare four static page headings, link sets and FAQ counts with exact native candidates.",
+    "allSevenVerified": true,
+    "pages": [
+      {
+        "name": "cyber",
+        "url": "https://www.matrixmassage.net/cyber-monday-spa-deals-salem-wi",
+        "checkedAt": "2026-11-30T21:06:32.932536+00:00",
+        "status": 200,
+        "title": "Cyber Monday Spa Deals in Salem, WI | Matrix Massage & Bodywork",
+        "canonical": "https://www.matrixmassage.net/cyber-monday-spa-deals-salem-wi",
+        "canonicalExact": true,
+        "htmlSha256": "429c7a55273e08f0be1229930e524ad374c7d9c630dcf5a19d29d3dca9b1b24d",
+        "publicSiteRevision": 1434,
+        "titleExact": true,
+        "seoMarkupCount": 1,
+        "replacementImageCount": 1,
+        "imageCount": 4,
+        "knownRejectedImageAttributes": [],
+        "publicOfferCount": 2,
+        "publicOfferImages": [
+          {
+            "name": "Massage + Head Spa",
+            "image": {
+              "src": "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@6707c3cadc068d9c4bd20d34fb83a23dfb1c288a/pages/home/performance-2026-11-09/massage-720.webp",
+              "alt": "Hands working across the shoulder during a Matrix massage"
+            }
+          },
+          {
+            "name": "Facial + Head Spa",
+            "image": {
+              "src": "https://static.wixstatic.com/media/e4cc43_f112c91dabaf413ea182eda711c97cb8~mv2.jpg",
+              "alt": "Facial skincare with a white headband at Matrix Massage & Bodywork"
+            }
+          }
+        ],
+        "publicPageImages": {
+          "hero": {
+            "src": "https://static.wixstatic.com/media/11062b_2413040bb0e142369d76f3878b966792~mv2.jpeg",
+            "alt": ""
+          },
+          "logo": {
+            "src": "https://static.wixstatic.com/media/e4cc43_c35a32fb07bc4445bb822ed185350e25~mv2.jpg",
+            "alt": "Matrix Massage & Bodywork"
+          }
+        },
+        "offerAndPageImagePayloadFreeOfRejectedAliases": true,
+        "verified": true
+      },
+      {
+        "name": "home",
+        "url": "https://www.matrixmassage.net/",
+        "checkedAt": "2026-11-30T21:06:32.933236+00:00",
+        "status": 200,
+        "title": "Japanese Head Spa, Facials & Massage in Salem, WI | Matrix",
+        "canonical": "https://www.matrixmassage.net/",
+        "canonicalExact": true,
+        "htmlSha256": "41005a0e4061903e348c85a6f2e091b7935a21fdf32ba82457d0aca9b8066bc0",
+        "publicSiteRevision": 1434,
+        "titleExact": true,
+        "seoMarkupCount": 1,
+        "replacementImageCount": 1,
+        "imageCount": 9,
+        "knownRejectedImageAttributes": [],
+        "protectedHeadingsExact": true,
+        "protectedLinksExact": true,
+        "protectedDetailsCountExact": true,
+        "detailsCount": 11,
+        "linkCount": 30,
+        "replacementImages": [
+          {
+            "src": "https://static.wixstatic.com/media/e4cc43_f112c91dabaf413ea182eda711c97cb8~mv2.jpg",
+            "srcset": "https://static.wixstatic.com/media/e4cc43_f112c91dabaf413ea182eda711c97cb8~mv2.jpg 1319w",
+            "alt": "Facial skincare treatment at Matrix Massage & Bodywork",
+            "width": "720",
+            "height": "540"
+          }
+        ],
+        "verified": true
+      },
+      {
+        "name": "gift-cards",
+        "url": "https://www.matrixmassage.net/massage-spa-gift-cards-salem-wi",
+        "checkedAt": "2026-11-30T21:06:32.933725+00:00",
+        "status": 200,
+        "title": "Massage & Spa Gift Cards in Salem, WI | Matrix",
+        "canonical": "https://www.matrixmassage.net/massage-spa-gift-cards-salem-wi",
+        "canonicalExact": true,
+        "htmlSha256": "8094b20b8541d5f7063b83a2b1e4dbb0fb7b6d0c2081f1f421de314d39035ac3",
+        "publicSiteRevision": 1434,
+        "titleExact": true,
+        "seoMarkupCount": 1,
+        "replacementImageCount": 1,
+        "imageCount": 4,
+        "knownRejectedImageAttributes": [],
+        "protectedHeadingsExact": true,
+        "protectedLinksExact": true,
+        "protectedDetailsCountExact": true,
+        "detailsCount": 11,
+        "linkCount": 12,
+        "replacementImages": [
+          {
+            "src": "https://static.wixstatic.com/media/e4cc43_f112c91dabaf413ea182eda711c97cb8~mv2.jpg",
+            "alt": "Facial skincare treatment at Matrix Massage & Bodywork",
+            "width": "640",
+            "height": "560"
+          }
+        ],
+        "verified": true
+      },
+      {
+        "name": "facials",
+        "url": "https://www.matrixmassage.net/spa-and-beauty-services-salem-wi/facials-salem-wi",
+        "checkedAt": "2026-11-30T21:06:32.934200+00:00",
+        "status": 200,
+        "title": "Custom Facials in Salem, WI | Matrix Massage & Bodywork",
+        "canonical": "https://www.matrixmassage.net/spa-and-beauty-services-salem-wi/facials-salem-wi",
+        "canonicalExact": true,
+        "htmlSha256": "22ba6b9a822c279ef8d903b3f2706c5d324d048ae0df559c9985abb251c1f559",
+        "publicSiteRevision": 1434,
+        "titleExact": true,
+        "seoMarkupCount": 1,
+        "replacementImageCount": 1,
+        "imageCount": 5,
+        "knownRejectedImageAttributes": [],
+        "protectedHeadingsExact": true,
+        "protectedLinksExact": true,
+        "protectedDetailsCountExact": true,
+        "detailsCount": 7,
+        "linkCount": 28,
+        "replacementImages": [
+          {
+            "src": "https://static.wixstatic.com/media/e4cc43_f112c91dabaf413ea182eda711c97cb8~mv2.jpg",
+            "alt": "Facial skincare treatment at Matrix Massage & Bodywork",
+            "width": "1536",
+            "height": "1024"
+          }
+        ],
+        "verified": true
+      },
+      {
+        "name": "twin-lakes",
+        "url": "https://www.matrixmassage.net/spa-services-near-twin-lakes-genoa-city-wi",
+        "checkedAt": "2026-11-30T21:06:32.935397+00:00",
+        "status": 200,
+        "title": "Spa Near Twin Lakes & Genoa City, WI | Matrix",
+        "canonical": "https://www.matrixmassage.net/spa-services-near-twin-lakes-genoa-city-wi",
+        "canonicalExact": true,
+        "htmlSha256": "7c877644912d84ed2d274be2185f53b7700e19cb952207125b00362793aeef70",
+        "publicSiteRevision": 1434,
+        "titleExact": true,
+        "seoMarkupCount": 1,
+        "replacementImageCount": 1,
+        "imageCount": 7,
+        "knownRejectedImageAttributes": [],
+        "protectedHeadingsExact": true,
+        "protectedLinksExact": true,
+        "protectedDetailsCountExact": true,
+        "detailsCount": 10,
+        "linkCount": 21,
+        "replacementImages": [
+          {
+            "src": "https://static.wixstatic.com/media/e4cc43_f112c91dabaf413ea182eda711c97cb8~mv2.jpg",
+            "alt": "Facial skincare treatment at Matrix Massage & Bodywork",
+            "width": "1200",
+            "height": "1000"
+          }
+        ],
+        "verified": true
+      },
+      {
+        "name": "brighten-smooth",
+        "url": "https://www.matrixmassage.net/facial-goals/brighten-smooth",
+        "checkedAt": "2026-11-30T21:06:32.936819+00:00",
+        "status": 200,
+        "title": "Brightening Facials & Dermaplaning in Salem, WI | Matrix",
+        "canonical": "https://www.matrixmassage.net/facial-goals/brighten-smooth",
+        "canonicalExact": true,
+        "htmlSha256": "685b8d2cefb4b8eb26b9d5479904e70dbcd03160c5adecfc7758380b7b5a5404",
+        "currentPublicPathwayPayload": {
+          "active": true,
+          "canonicalUrl": "https://www.matrixmassage.net/facial-goals/brighten-smooth",
+          "socialImageUrl": "https://static.wixstatic.com/media/e4cc43_f112c91dabaf413ea182eda711c97cb8~mv2.jpg",
+          "heroBackgroundUrl": "https://static.wixstatic.com/media/e4cc43_d692c993666c4158bd8f8078b5eeef6f~mv2.jpg",
+          "imageAlt": "Editorial water and skincare texture",
+          "structuredPrimaryImages": [
+            "https://static.wixstatic.com/media/e4cc43_f112c91dabaf413ea182eda711c97cb8~mv2.jpg"
+          ],
+          "rejectedFields": [],
+          "socialAndStructuredReplacementExact": true
+        },
+        "verified": true
+      },
+      {
+        "name": "age-defying-firm",
+        "url": "https://www.matrixmassage.net/facial-goals/age-defying-firm",
+        "checkedAt": "2026-11-30T21:06:32.938304+00:00",
+        "status": 200,
+        "title": "Anti-Aging & Firming Facials in Salem, WI | Matrix",
+        "canonical": "https://www.matrixmassage.net/facial-goals/age-defying-firm",
+        "canonicalExact": true,
+        "htmlSha256": "6edb5a2d3a67d3ffffcebb0b381f17628961b730906dfc13d434a6826e64766f",
+        "currentPublicPathwayPayload": {
+          "active": true,
+          "canonicalUrl": "https://www.matrixmassage.net/facial-goals/age-defying-firm",
+          "socialImageUrl": "https://static.wixstatic.com/media/e4cc43_f112c91dabaf413ea182eda711c97cb8~mv2.jpg",
+          "heroBackgroundUrl": "https://static.wixstatic.com/media/e4cc43_343ad64fbe8f4f4482f9f897dcb561a5~mv2.jpg",
+          "imageAlt": "Editorial dermaplaning tools and skincare detail",
+          "structuredPrimaryImages": [
+            "https://static.wixstatic.com/media/e4cc43_f112c91dabaf413ea182eda711c97cb8~mv2.jpg"
+          ],
+          "rejectedFields": [],
+          "socialAndStructuredReplacementExact": true
+        },
+        "verified": true
+      }
+    ]
+  },
+  "rootBrowserEvidenceReview": {
+    "evidenceSource": "Root actual public CUA observations and supplied sorted-link JSON digests; independently compared with native-source expectations.",
+    "allFourStaticPageLinksExact": true,
+    "pages": [
+      {
+        "page": "home",
+        "repoPath": "pages/home/image-update-2026-11-30/WIX_PAGE_CODE.js",
+        "expectedLinkCount": 30,
+        "reportedLiveLinkCount": 30,
+        "expectedSortedJsonSha256": "ecb9ee8660a6f8c53f14b6b1a413e0b1aa816afbf7da794787887becd2f59289",
+        "reportedLiveSortedJsonSha256": "ecb9ee8660a6f8c53f14b6b1a413e0b1aa816afbf7da794787887becd2f59289",
+        "linksExact": true,
+        "detailsCountExact": true,
+        "reportedLoadedImage": {
+          "srcAndCurrentSrc": "https://static.wixstatic.com/media/e4cc43_f112c91dabaf413ea182eda711c97cb8~mv2.jpg",
+          "alt": "Facial skincare treatment at Matrix Massage & Bodywork",
+          "naturalWidth": 379,
+          "frameWidth": 379.328,
+          "frameHeight": 252.875
+        },
+        "reportedNoRejectedSrcCurrentSrcOrSrcset": true,
+        "reportedCorrectTitleCanonicalH1AndNewRendererPin": true,
+        "reportedFirstFAQOpenedWithAnswerThenClosed": true
+      },
+      {
+        "page": "gift-cards",
+        "repoPath": "pages/gift-cards/image-update-2026-11-30/WIX_PAGE_CODE.js",
+        "expectedLinkCount": 12,
+        "reportedLiveLinkCount": 12,
+        "expectedSortedJsonSha256": "8740e517e2fd3dbcdebc73a59d279803a31cdd0f5120c52f361b45c3d3f5c64f",
+        "reportedLiveSortedJsonSha256": "8740e517e2fd3dbcdebc73a59d279803a31cdd0f5120c52f361b45c3d3f5c64f",
+        "linksExact": true,
+        "detailsCountExact": true,
+        "reportedLoadedImage": {
+          "srcAndCurrentSrc": "https://static.wixstatic.com/media/e4cc43_f112c91dabaf413ea182eda711c97cb8~mv2.jpg",
+          "alt": "Facial skincare treatment at Matrix Massage & Bodywork",
+          "naturalWidth": 1319,
+          "frameWidth": 368.672,
+          "frameHeight": 295
+        },
+        "reportedNoRejectedSrcCurrentSrcOrSrcset": true,
+        "reportedCorrectTitleCanonicalH1AndNewRendererPin": true,
+        "reportedFirstFAQOpenedWithAnswerThenClosed": true
+      },
+      {
+        "page": "facials",
+        "repoPath": "pages/spa-beauty/facials/image-update-2026-11-30/WIX_PAGE_CODE.js",
+        "expectedLinkCount": 28,
+        "reportedLiveLinkCount": 28,
+        "expectedSortedJsonSha256": "f1b3e9f6a7ed57cab1e8ad543c3f50db3eb2dbb148e685a002522bd8349266f5",
+        "reportedLiveSortedJsonSha256": "f1b3e9f6a7ed57cab1e8ad543c3f50db3eb2dbb148e685a002522bd8349266f5",
+        "linksExact": true,
+        "detailsCountExact": true,
+        "reportedLoadedImage": {
+          "srcAndCurrentSrc": "https://static.wixstatic.com/media/e4cc43_f112c91dabaf413ea182eda711c97cb8~mv2.jpg",
+          "alt": "Facial skincare treatment at Matrix Massage & Bodywork",
+          "naturalWidth": 1319,
+          "frameWidth": 538,
+          "frameHeight": 480.344
+        },
+        "reportedNoRejectedSrcCurrentSrcOrSrcset": true,
+        "reportedCorrectTitleCanonicalH1AndNewRendererPin": true,
+        "reportedFirstFAQOpenedWithAnswerThenClosed": true
+      },
+      {
+        "page": "twin-lakes",
+        "repoPath": "pages/regional/twin-lakes-genoa-city/image-update-2026-11-30/WIX_PAGE_CODE.js",
+        "expectedLinkCount": 21,
+        "reportedLiveLinkCount": 21,
+        "expectedSortedJsonSha256": "cccca779ade3ecb4d3f084ce07bb7be65dc7954ce90f9178a6ced82f89caa0d1",
+        "reportedLiveSortedJsonSha256": "cccca779ade3ecb4d3f084ce07bb7be65dc7954ce90f9178a6ced82f89caa0d1",
+        "linksExact": true,
+        "detailsCountExact": true,
+        "reportedLoadedImage": {
+          "srcAndCurrentSrc": "https://static.wixstatic.com/media/e4cc43_f112c91dabaf413ea182eda711c97cb8~mv2.jpg",
+          "alt": "Facial skincare treatment at Matrix Massage & Bodywork",
+          "naturalWidth": 1319,
+          "frameWidth": 543,
+          "frameHeight": 570.141
+        },
+        "reportedNoRejectedSrcCurrentSrcOrSrcset": true,
+        "reportedCorrectTitleCanonicalH1AndNewRendererPin": true,
+        "reportedFirstFAQOpenedWithAnswerThenClosed": true
+      }
+    ],
+    "pathways": {
+      "reportedBothCurrentPublicDataJsonNoRejectedFields": true,
+      "reportedBothSocialAndStructuredPrimaryImagesApproved": true,
+      "reportedBothCanonicalExact": true,
+      "reportedAllActualImageAttributesFreeOfRejectedAliases": true,
+      "renderedHeroAndAltOverridesPreserved": [
+        "brighten-smooth: d692c993666c4158bd8f8078b5eeef6f; Editorial water and skincare texture",
+        "age-defying-firm:343ad64fbe8f4f4482f9f897dcb561a5; Editorial dermaplaning tools and skincare detail"
+      ],
+      "cmsImageAltVerification": "Separate exact CMS receipt verifies the approved stored factual alt. Existing page-code overrides for the actual displayed hero/alt remain preserved."
+    },
+    "cyberImages": "Root separately observed all4 Cyber images load with naturalWidth>0 at the new immutable0b75 renderer; ordinary Sheet automation proof is recorded in operations/promotions-images/qa/BROWSER-IMAGE-AUTOMATION-1434.json."
+  },
+  "rendererBindingEvidence": {
+    "rootObservedActualNewImmutableBindings": 5,
+    "immutableRendererHashEvidence": [
+      "CDN-RENDERER-READBACK.json",
+      "REGIONAL-CDN-RETRY.json"
+    ],
+    "initialHtmlDoesNotExposeRendererUrls": true,
+    "publicPageConfigurationJsonHttpGet": "Five read-only page-asset requests returned403. No retry or alternate access was attempted. This is not used to assert bindings; root actual public browser observations establish them."
+  },
+  "pathwayAltClarification": "Stored CMS factual replacement alt is verified separately. Current page-code overrides retain the actual editorial hero and its corresponding descriptive alt; both are deliberately preserved.",
+  "browserAccessByThisAgent": false,
+  "sheetReadOrModified": false,
+  "mutations": 0,
+  "limitations": [
+    "This receipt does not independently measure browser image loads or click FAQ controls; those observations are explicitly attributed to root and their semantic digests were independently checked.",
+    "The separate genuine390-device proof remains outside this read-only source audit."
+  ]
+}

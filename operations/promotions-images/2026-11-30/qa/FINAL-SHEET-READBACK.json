@@ -1,0 +1,294 @@
+{
+  "spreadsheetId": "1-DYTaszxSVyB5q4cCQxQaDNeEVuVkEa3bmxyhpVzoUg",
+  "timezone": "America/Chicago",
+  "sheets": [
+    {
+      "title": "Control",
+      "data": [
+        {
+          "startRow": 0,
+          "startColumn": 0,
+          "rows": [
+            [
+              {
+                "stringValue": "MATRIX | Website Promotions Manager"
+              }
+            ],
+            [
+              {
+                "stringValue": "Retry (optional)"
+              },
+              {
+                "boolValue": false
+              }
+            ],
+            [
+              {
+                "stringValue": "Show promotions"
+              },
+              {
+                "boolValue": false
+              }
+            ],
+            [
+              {
+                "stringValue": "Last sync status"
+              },
+              {
+                "stringValue": "ALL BANNERS OFF / VERIFIED"
+              }
+            ],
+            [
+              {
+                "stringValue": "Last verified sync (CT)"
+              },
+              {
+                "numberValue": 46356.49862268518
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Cyber Monday Offers",
+      "data": [
+        {
+          "startRow": 2,
+          "startColumn": 0,
+          "rows": [
+            [
+              {
+                "stringValue": "Connection"
+              },
+              {
+                "stringValue": "LIVE VERIFIED \u00b7 2 included \u00b7 Nov 30, 3:07:13 PM"
+              }
+            ],
+            [
+              {
+                "stringValue": "Include"
+              },
+              {
+                "stringValue": "Offer name"
+              },
+              {
+                "stringValue": "Price or deal"
+              },
+              {
+                "stringValue": "Duration"
+              },
+              {
+                "stringValue": "Description"
+              },
+              {
+                "stringValue": "Terms"
+              },
+              {
+                "stringValue": "Photo"
+              },
+              {
+                "stringValue": "Start date (CT)"
+              },
+              {
+                "stringValue": "Last day (CT)"
+              },
+              {
+                "stringValue": "Button label"
+              },
+              {
+                "stringValue": "Booking destination"
+              },
+              {
+                "stringValue": "Photo alt text"
+              }
+            ],
+            [
+              {
+                "boolValue": true
+              },
+              {
+                "stringValue": "Massage + Head Spa"
+              },
+              {
+                "stringValue": "$175"
+              },
+              {
+                "stringValue": "90 minutes"
+              },
+              {
+                "stringValue": "Sink into 45 minutes of massage for tight shoulders and tired muscles, then settle back for 45 minutes of warm water and slow scalp massage."
+              },
+              {
+                "stringValue": "Evening appointments on November 30. Text to confirm a time."
+              },
+              {
+                "stringValue": "Massage"
+              },
+              {
+                "numberValue": 46356
+              },
+              {
+                "numberValue": 46356
+              },
+              {
+                "stringValue": "Text for this pairing"
+              },
+              {
+                "stringValue": "sms:+12629399325"
+              }
+            ],
+            [
+              {
+                "boolValue": true
+              },
+              {
+                "stringValue": "Facial + Head Spa"
+              },
+              {
+                "stringValue": "$135"
+              },
+              {
+                "stringValue": "90 minutes"
+              },
+              {
+                "stringValue": "Settle in for 45 minutes of facial care tailored to your skin, followed by a 45-minute Head Spa with a warm rinse and unhurried scalp massage."
+              },
+              {
+                "stringValue": "Evening appointments on November 30. Text to confirm a time."
+              },
+              {
+                "stringValue": "Facial"
+              },
+              {
+                "numberValue": 46356
+              },
+              {
+                "numberValue": 46356
+              },
+              {
+                "stringValue": "Text for this pairing"
+              },
+              {
+                "stringValue": "sms:+12629399325"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Photo Library",
+      "data": [
+        {
+          "startRow": 1,
+          "startColumn": 0,
+          "rows": [
+            [
+              {
+                "stringValue": "Massage"
+              },
+              {
+                "stringValue": "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@6707c3cadc068d9c4bd20d34fb83a23dfb1c288a/pages/home/performance-2026-11-09/massage-720.webp"
+              },
+              {
+                "stringValue": "Hands working across the shoulder during a Matrix massage"
+              }
+            ],
+            [
+              {
+                "stringValue": "Facial"
+              },
+              {
+                "stringValue": "https://static.wixstatic.com/media/e4cc43_f112c91dabaf413ea182eda711c97cb8~mv2.jpg"
+              },
+              {
+                "stringValue": "Facial treatment at Matrix Massage & Bodywork"
+              }
+            ],
+            [
+              {
+                "stringValue": "Head Spa"
+              },
+              {
+                "stringValue": "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@f9c063da3d7970ff13667252772af99c2874585e/pages/spa-beauty/head-spa/assets/review-2/matrix-waterfall.webp"
+              },
+              {
+                "stringValue": "Waterfall rinse during a Japanese Head Spa treatment"
+              }
+            ],
+            [
+              {
+                "stringValue": "Lashes"
+              },
+              {
+                "stringValue": "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@e949d41c1b782c57d5002c4d514ce0d4f3675c6e/pages/spa-beauty/lash-extensions/assets/hybrid.webp"
+              },
+              {
+                "stringValue": "Hybrid lash extensions from the Matrix portfolio"
+              }
+            ],
+            [
+              {
+                "stringValue": "Brand water"
+              },
+              {
+                "stringValue": "https://static.wixstatic.com/media/11062b_2413040bb0e142369d76f3878b966792~mv2.jpeg"
+              }
+            ],
+            [
+              {
+                "stringValue": "Matrix logo"
+              },
+              {
+                "stringValue": "https://static.wixstatic.com/media/e4cc43_c35a32fb07bc4445bb822ed185350e25~mv2.jpg"
+              },
+              {
+                "stringValue": "Matrix Massage & Bodywork"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Image Settings",
+      "data": [
+        {
+          "startRow": 0,
+          "startColumn": 0,
+          "rows": [
+            [
+              {
+                "stringValue": "Setting"
+              },
+              {
+                "stringValue": "Image reference"
+              },
+              {
+                "stringValue": "Alt override"
+              }
+            ],
+            [
+              {
+                "stringValue": "Cyber Monday hero/background"
+              },
+              {
+                "stringValue": "Brand water"
+              }
+            ],
+            [
+              {
+                "stringValue": "Cyber Monday logo"
+              },
+              {
+                "stringValue": "Matrix logo"
+              }
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "verificationBasis": "Final connector read in this release after public restoration; saved dynamic status is the authoritative sync timestamp."
+}

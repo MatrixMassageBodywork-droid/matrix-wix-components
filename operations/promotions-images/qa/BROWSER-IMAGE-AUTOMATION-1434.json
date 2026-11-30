@@ -1,0 +1,211 @@
+{
+  "schemaVersion": 1,
+  "status": "PUBLISHED / LIVE IMAGE AUTOMATION VERIFIED",
+  "sourceCommit": "0b75f27400c2149b99c51c2e9a1218ad8b3bfe16",
+  "publishedWixRevision": 1434,
+  "evidenceOrigin": "Actual native browser/Wix/Google Sheets observations reported by root; this receipt records those observations without replaying live actions.",
+  "privatePreview": {
+    "status": "PASSED",
+    "checks": {
+      "libraryKeyResolves": true,
+      "directApprovedCropResolves": true,
+      "offerAltOnlyChangeResolves": true,
+      "rejectedOldPhotoPreservesEntirePreviousPayload": true,
+      "heroAndLogoSettingsResolve": true,
+      "testValuesRestored": true,
+      "native320FourImagesLoaded": true
+    },
+    "source": "Root report after controlled private Preview tests",
+    "doesNotEstablishPublic390DevicePass": true,
+    "observedChecks": [
+      {
+        "check": "Library key Head Spa",
+        "statusPrefix": "PRIVATE PREVIEW VERIFIED",
+        "displayedCentralTime": "2026-11-30 14:55:37 America/Chicago"
+      },
+      {
+        "check": "Direct approved facial crop and optional alt text",
+        "statusPrefix": "PRIVATE PREVIEW VERIFIED",
+        "displayedCentralTime": "2026-11-30 14:57:12 America/Chicago"
+      },
+      {
+        "check": "Rejected old facial photo",
+        "statusPrefix": "NOT UPDATED · Row 6:",
+        "entirePreviousOfferAndPageImagePayloadPreserved": true,
+        "rejectedImageNotApplied": true
+      },
+      {
+        "check": "Head Spa hero and approved logo settings",
+        "statusPrefix": "PRIVATE PREVIEW VERIFIED",
+        "displayedCentralTime": "2026-11-30 14:58:32 America/Chicago"
+      },
+      {
+        "check": "Final default restoration in native320Preview",
+        "allFourOriginalImagesLoaded": true
+      }
+    ]
+  },
+  "publicEvents": [
+    {
+      "id": "ordinary-offer-photo",
+      "status": "PASSED",
+      "tab": "Cyber Monday Offers",
+      "cell": "G6",
+      "newReference": "https://static.wixstatic.com/media/e4cc43_db2ed2a5c37a46af95e61c5735dd360f~mv2.jpg",
+      "uiEditAtUtc": "2026-11-30T21:04:45.755Z",
+      "observedDynamicStatus": "LIVE VERIFIED",
+      "statusClockLocal": "2026-11-30 15:04:51 America/Chicago",
+      "statusTimePrecision": "second",
+      "alreadyOpenPageObservedAtUtc": "2026-11-30T21:05:10.858Z",
+      "editToObservedLoadedImageSeconds": 25.103,
+      "renderedExactImageSourceMatched": true,
+      "naturalWidth": 1200,
+      "pageReloadBetweenEditAndObservation": false,
+      "macroRun": false,
+      "republishBetweenEditAndObservation": false,
+      "restoration": {
+        "uiEditAtUtc": "2026-11-30T21:05:13.391Z",
+        "referenceRestored": "Facial",
+        "approvedImageObservedAtUtc": "2026-11-30T21:05:41.605Z",
+        "recapturedAtUtc": "2026-11-30T21:05:58.409Z",
+        "editToFirstApprovedImageObservationSeconds": 28.214,
+        "naturalWidth": 1319,
+        "guardInterpretation": "Initial check examined the legacy photo alias; resolved image already matched. Legacy photo=Brand water is intentional; image.src is authoritative. No code correction or republish was needed."
+      }
+    },
+    {
+      "id": "ordinary-photo-library",
+      "status": "PASSED",
+      "tab": "Photo Library",
+      "cell": "B3",
+      "referenceStillUsedByOffer": "Facial",
+      "newImageUrl": "https://static.wixstatic.com/media/e4cc43_db2ed2a5c37a46af95e61c5735dd360f~mv2.jpg",
+      "uiEditAtUtc": "2026-11-30T21:05:58.412Z",
+      "alreadyOpenPageObservedAtUtc": "2026-11-30T21:06:10.367Z",
+      "editToObservedLoadedImageSeconds": 11.955,
+      "renderedExactImageSourceMatched": true,
+      "naturalWidth": 1200,
+      "pageReloadBetweenEditAndObservation": false,
+      "macroRun": false,
+      "republishBetweenEditAndObservation": false,
+      "approvedOriginalRestoredAndObservedAtUtc": "2026-11-30T21:06:47.537Z",
+      "restoredNaturalWidth": 1319,
+      "restorationEditAtUtc": "2026-11-30T21:06:25.125Z",
+      "restorationEditToObservedImageSeconds": 22.412
+    },
+    {
+      "id": "ordinary-hero-and-logo-settings",
+      "status": "PASSED",
+      "tab": "Image Settings",
+      "range": "B2:C3",
+      "uiEditAtUtc": "2026-11-30T21:06:53.038Z",
+      "alreadyOpenPageObservedAtUtc": "2026-11-30T21:07:09.370Z",
+      "editToObservedLoadedImagesSeconds": 16.332,
+      "hero": {
+        "src": "https://static.wixstatic.com/media/11062b_2413040bb0e142369d76f3878b966792~mv2.jpeg#matrix-hero",
+        "naturalWidth": 3462,
+        "exactSourceMatched": true,
+        "artworkUnchanged": true
+      },
+      "logo": {
+        "src": "https://static.wixstatic.com/media/e4cc43_c35a32fb07bc4445bb822ed185350e25~mv2.jpg#matrix-logo",
+        "naturalWidth": 2048,
+        "alt": "Matrix Massage & Bodywork logo",
+        "exactSourceAndAltMatched": true,
+        "artworkUnchanged": true
+      },
+      "pageReloadBetweenEditAndObservation": false,
+      "macroRun": false,
+      "republishBetweenEditAndObservation": false,
+      "restoredDefaultsAndObservedAtUtc": "2026-11-30T21:07:34.003Z",
+      "restorationEditAtUtc": "2026-11-30T21:07:09.374Z",
+      "restorationEditToObservedImagesSeconds": 24.629
+    }
+  ],
+  "finalRestoration": {
+    "status": "VERIFIED BY ROOT NATIVE READBACK",
+    "observedAtUtc": "2026-11-30T21:07:34.003Z",
+    "correctOriginalImagesLoaded": 4,
+    "FacialPhoto": "https://static.wixstatic.com/media/e4cc43_f112c91dabaf413ea182eda711c97cb8~mv2.jpg",
+    "FacialNaturalWidth": 1319,
+    "settingsReferences": [
+      "Brand water",
+      "Matrix logo"
+    ],
+    "settingsAltOverridesBlank": true,
+    "offers": {
+      "approvedCount": 2,
+      "prices": [
+        "$175",
+        "$135"
+      ],
+      "startAndLastDay": "November 30, 2026",
+      "bookingDestination": "sms:+12629399325",
+      "unchanged": true
+    },
+    "connectionStatus": "LIVE VERIFIED · 2 included · Nov 30, 3:07:13 PM",
+    "bothExistingRoutesLiveReadbackGuard": true,
+    "allOtherScriptPropertiesUnchangedGuard": true,
+    "existingSingleTriggerRetained": true,
+    "legacyFacialDomPhotoAlias": "Brand water is intentional legacySafeOffers compatibility; resolved image is the approved woman photograph.",
+    "loadedNaturalWidthsInOrder": {
+      "hero": 3462,
+      "logo": 2048,
+      "massageOffer": 720,
+      "facialOffer": 1319
+    }
+  },
+  "mobileAcceptance": {
+    "nativePrivate320": "PASSED — all four images loaded after restoration",
+    "genuinePublic390": "NOT TESTED; carry forward until actual evidence exists"
+  },
+  "excludedFromThisReceipt": [
+    "Complete spreadsheet cell snapshots",
+    "Raw Script Properties",
+    "Credentials",
+    "Raw CMS records or page HTML",
+    "Unverified image/latency claims"
+  ],
+  "triggerReadback": {
+    "observedNativeTableLabel": "Showing 1 trigger",
+    "count": 1,
+    "owner": "Me",
+    "deployment": "Head",
+    "event": "From spreadsheet - On edit",
+    "function": "matrixPromoApplyEdit",
+    "lastRunCentralTime": "2026-11-30 15:07:10 America/Chicago",
+    "displayedErrorRate": "0%",
+    "noNewTriggerCreated": true
+  },
+  "publicProofMethod": {
+    "initialPostPublicationPageLoad": true,
+    "pageReloadsAfterInitialPostPublicationLoad": 0,
+    "macrosDuringOrdinaryEditProof": 0,
+    "additionalPublicationsDuringOrdinaryEditProof": 0,
+    "allEditsPerformedInNativeSheetsUi": true
+  },
+  "overallProjectAcceptance": "PUBLIC QA IN PROGRESS — genuine 390 CSS-pixel mobile-device/surface evidence remains outstanding.",
+  "independentPublicAudit": {
+    "status": "PASSED",
+    "receipt": "POSTPUBLISH-IMAGE-AUDIT-1434.json",
+    "allSevenUrlsAndCanonicalsVerified": true,
+    "fiveCurrentPageTitlesAndRevisionVerified": true,
+    "fourPublicDomLinkDigestsVerified": true,
+    "twoCurrentPathwayPayloadsVerified": true,
+    "fourCmsAndThreeEmbedObjectsPreservedExactly": true,
+    "knownRejectedAliasesInScopedCurrentImageAttributes": 0
+  },
+  "ownerGuide": {
+    "status": "SAVED AND VERIFIED",
+    "receipt": "FINAL-SHEET-IMAGE-GUIDE-VERIFIED.json",
+    "intendedTextChanges": 11,
+    "unexpectedCellDifferences": 0
+  },
+  "documentation": {
+    "status": "SAVED / VERIFIED",
+    "guideReceipt": "FINAL-SHEET-IMAGE-GUIDE-VERIFIED.json",
+    "canonicalDocsReceipt": "FINAL-CANONICAL-DOCS-1434.json",
+    "checkpointUrl": "https://docs.google.com/document/d/1LQh0QL2H9SCqOR9mQRKca1KphTNit5ce90Rmm8VUD0c",
+    "controlUrl": "https://docs.google.com/document/d/1khWf1gV0ifX5yTUDV_B-Lbi33U9IoyiKsw-h--kehxs"
+  }
+}

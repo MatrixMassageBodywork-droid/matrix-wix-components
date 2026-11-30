@@ -1,0 +1,32 @@
+{
+  "url": "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@0b75f27400c2149b99c51c2e9a1218ad8b3bfe16/pages/regional/twin-lakes-genoa-city/image-update-2026-11-30/renderer.js",
+  "status": 200,
+  "headers": {
+    "access-control-allow-origin": "*",
+    "access-control-expose-headers": "*",
+    "timing-allow-origin": "*",
+    "cache-control": "public, max-age=31536000, s-maxage=31536000, immutable",
+    "cross-origin-resource-policy": "cross-origin",
+    "x-content-type-options": "nosniff",
+    "strict-transport-security": "max-age=31536000; includeSubDomains; preload",
+    "content-type": "application/javascript; charset=utf-8",
+    "x-jsd-version": "0b75f27400c2149b99c51c2e9a1218ad8b3bfe16",
+    "x-jsd-version-type": "commit",
+    "etag": "W/\"7bf5-05b0904c0d5f2cce\"",
+    "accept-ranges": "bytes",
+    "date": "Mon, 30 Nov 2026 20:45:46 GMT",
+    "age": "0",
+    "x-served-by": "cache-fra-eddf8230148-FRA, cache-chi-klot8100114-CHI",
+    "x-cache": "MISS, MISS",
+    "vary": "Accept-Encoding",
+    "alt-svc": "h3=\":443\";ma=86400,h3-29=\":443\";ma=86400,h3-27=\":443\";ma=86400",
+    "content-length": "31733",
+    "x-envoy-upstream-service-time": "509",
+    "server": "envoy",
+    "connection": "close"
+  },
+  "bytes": 31733,
+  "sha256": "c369fc4df71fb5f8aa24aa16cdbf717e291b08483e88ffbfd19c702dc86a4018",
+  "matches": true,
+  "at": "2026-11-30T20:45:46.851899+00:00"
+}

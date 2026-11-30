@@ -1,0 +1,30 @@
+{
+  "status": "CANONICAL CHECKPOINT AND CONTROL DOCUMENT SAVED / VERIFIED",
+  "checkpoint": {
+    "documentId": "1LQh0QL2H9SCqOR9mQRKca1KphTNit5ce90Rmm8VUD0c",
+    "url": "https://docs.google.com/document/d/1LQh0QL2H9SCqOR9mQRKca1KphTNit5ce90Rmm8VUD0c",
+    "revision": "AHj4eMTwgU_W5d_EJC4_gWsdNHnq4LyjaecXjc-UiAH7ELYsNnv4auN0Xv99vdi-f5TxsS-K82MFbdwVKoFNrjmvwYdl29Hrsy2Sripmx6E",
+    "paragraphs": 28,
+    "textExact": true,
+    "linksVerified": 6
+  },
+  "control": {
+    "documentId": "1khWf1gV0ifX5yTUDV_B-Lbi33U9IoyiKsw-h--kehxs",
+    "url": "https://docs.google.com/document/d/1khWf1gV0ifX5yTUDV_B-Lbi33U9IoyiKsw-h--kehxs",
+    "title": "CURRENT — Matrix Promotions Manager — Live Spreadsheet Controls — 2026-11-30",
+    "newParagraphs": 8,
+    "priorParagraphsPreserved": 66,
+    "totalParagraphs": 74,
+    "priorTextExact": true,
+    "priorParagraphStylesExact": true,
+    "checkpointLinkVerified": true
+  },
+  "canonicalFolder": "1jthRMAHOoockNm8hAVBK6mz4iaHbhNK8",
+  "requiredRevisionGuardsUsed": true,
+  "controlRename": "Same file ID and parent folder; removed obsolete Prepared, Not Installed filename wording.",
+  "sourceCommit": "0b75f27400c2149b99c51c2e9a1218ad8b3bfe16",
+  "publishedRevision": 1434,
+  "completedAt": "2026-11-30 21:17:11 UTC",
+  "noScopePermissionOrOperationalDataChanges": true,
+  "mobileAcceptance": "Carried-forward genuine public390 device/viewing-surface check remains NOT TESTED; live image automation is VERIFIED."
+}

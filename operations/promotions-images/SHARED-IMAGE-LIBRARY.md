@@ -4,7 +4,7 @@
 
 This continues the live automation published in Wix revision 1416, with repository baseline ab3490ce9d3c9044ea9f3790899731e078c7a960. The same private master spreadsheet now contains the image library and settings for every existing Cyber Monday picture. The seven existing website banners remain text only; their native sections, typography, colors, heights, source, selection rules, and scheduling do not change.
 
-The connected Sheet setup is saved and its preservation readback is verified. All 2,289 existing cell values are identical to the captured baseline. Exactly 51 existing CellData changes were authorized and observed: 50 warning dropdowns in Cyber Photo G5:G54 and one Photo-header note. No operational checkbox, date, offer copy, URL, status, timestamp, or revision was overwritten. The final image Guide text remains a separate step after public proof.
+The connected Sheet setup is saved and its preservation readback is verified. All 2,289 existing cell values are identical to the captured baseline. Exactly 51 existing CellData changes were authorized and observed: 50 warning dropdowns in Cyber Photo G5:G54 and one Photo-header note. No operational checkbox, date, offer copy, URL, status, timestamp, or revision was overwritten. The final image Guide text was applied after the published revision 1434 ordinary public-edit proof. All 11 intended text changes and 10 new-cell format changes were verified, with all other inspected values, formatting, validation and notes preserved; see qa/FINAL-SHEET-IMAGE-GUIDE-VERIFIED.json.
 
 The first IMAGE calculation was blocked by Sheets' workbook external-image permission. Root observed the native banner, chose Allow access for these public photo formulas, and visually verified all six correct thumbnails. This did not add an Apps Script OAuth scope or trigger. The later API readback retains the exact formulas and no longer returns the error text. Rendered pixels are established by root's native observation, not by CellData.
 
@@ -43,9 +43,9 @@ The shared image library suite has 20 passing cases. The existing 34 banner/coor
 
 The source manifest lists the Google source and two test files that change. Copies of unchanged native banner UI/core/HTTP files in the local test directory are execution dependencies only; do not deploy or list them as changed code.
 
-Root owns the Wix/source rollout and ordinary native Sheets event proofs. After those proofs, apply only the separate finalGuideOnlyAfterPublicImageProof requests from SHEET-IMAGE-CONTROLS-PREPARED.json, then read back the 11 exact guide strings and operational state. API setup writes do not fire the installed edit trigger.
+The source rollout was published in Wix revision 1434 from commit 0b75f27400c2149b99c51c2e9a1218ad8b3bfe16. Ordinary native Sheets edits to an offer photo, Photo Library and hero/logo settings were observed on an already-open public page without a macro, reload or further publication. The 11 final Guide text changes were then saved and read back exactly. The canonical checkpoint and control document are verified in qa/FINAL-CANONICAL-DOCS-1434.json. API setup writes do not fire the installed edit trigger; the original SHEET-SETUP-PLAN.json is historical execution guidance, not an instruction to repeat completed work.
 
-Current evidence is in audit/SHEET-IMAGE-SETUP-VERIFIED.json and the smaller audit/SHEET-IMAGE-PREVIEWS-VERIFIED.json. The plan records exact requests, preconditions, allowed differences and stop conditions. A timeout requires a readback before any retry.
+Public setup evidence is in qa/SHEET-IMAGE-SETUP-SUMMARY.json and qa/SHEET-IMAGE-PREVIEWS-VERIFIED.json. The compact summary records preservation totals and hashes; complete Sheet snapshots are retained separately for private recovery and are not included in the public source package. The plan records exact requests, preconditions, allowed differences and stop conditions. A timeout requires a readback before any retry.
 
 ## Primary API references
 

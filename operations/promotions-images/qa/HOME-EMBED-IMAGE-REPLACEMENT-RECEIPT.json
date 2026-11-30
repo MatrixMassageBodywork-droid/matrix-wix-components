@@ -1,0 +1,49 @@
+{
+  "siteId": "cdec8df6-d518-4859-9f1e-f06bf5346d41",
+  "targetId": "efc38ff7-bf28-4170-8685-b2bff22bbe79",
+  "startedAt": "2026-11-30T20:49:58.191Z",
+  "status": "APPLIED_AND_THREE_EMBED_READBACK_VERIFIED",
+  "freshThreeEmbedBaselinesEqual": true,
+  "approvedReplacementCount": 3,
+  "sourceBeforeSha256": "247cc0d4dcf7ffe04f64133442d4706e60bfe5fc1c6c0fd6b4ec3202b474f1df",
+  "candidateSha256": "4c7de70428c6d9139ca6352b4fd7289ee70019b50c1ca0edef19ce11f54624bd",
+  "priorRevision": "1",
+  "onlyOneEmbedPatchAttempted": true,
+  "cmsMutated": false,
+  "patchStatus": 200,
+  "responseRevision": "2",
+  "readback": [
+    {
+      "id": "34f066d2-340b-4755-b4b3-3b537b1db21c",
+      "revision": "8",
+      "untouchedWholeObjectEqual": true,
+      "verified": true
+    },
+    {
+      "id": "efc38ff7-bf28-4170-8685-b2bff22bbe79",
+      "revision": "2",
+      "expectedRevision": "2",
+      "candidateHtmlExact": true,
+      "allSettingsPreserved": true,
+      "completeExpectedObjectEqual": true,
+      "pageFilter": {
+        "pageIds": [
+          "ghmgt"
+        ]
+      },
+      "enabled": true,
+      "loadOnce": false,
+      "position": "HEAD",
+      "category": "ESSENTIAL",
+      "knownRejectedHomeAliasesAbsent": true,
+      "verified": true
+    },
+    {
+      "id": "f222d34c-8cac-4b08-af23-5b47c7451c20",
+      "revision": "3",
+      "untouchedWholeObjectEqual": true,
+      "verified": true
+    }
+  ],
+  "finishedAt": "2026-11-30T20:49:58.434Z"
+}
