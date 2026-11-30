@@ -2,6 +2,10 @@
 
 Current source continuation prepared November 30, 2026 for FACIAL WEB SEO PW. This commit stores source, deterministic native placement instructions, historical baselines and local QA. A source commit does not establish installation, publication or successful live automation; the latest verified release receipt in the canonical project folder establishes those states.
 
+## Latest installation and release evidence
+
+See [qa/RELEASE-CHECKPOINT.md](qa/RELEASE-CHECKPOINT.md) for the current verified phase and outstanding public checks. The canonical [Release 1416 checkpoint](https://docs.google.com/document/d/1vs-FDZH6aLiqIuvitJohONfwFzTqZ7vG7GF3YcVIxNo) records live automation and the remaining genuine 390 mobile-device check. The historical [private QA receipt](qa/PRIVATE-INSTALL-QA.md) records private tests only. The [native source-preservation manifest](native-page-code/2026-11-30/PATCH-MANIFEST.json) records the exact installed page-code delta and its baseline guards. Do not repeat completed native installation from the earlier execution instructions.
+
 ## Owner workflow
 
 The existing **Matrix Website Promotions Manager** workbook has two editable tabs: **Promotions** for website banners and **Cyber Monday Offers** for the reusable deals page. Ordinary edits and Include/Enabled checkboxes synchronize through the existing single owner-installed edit trigger. New rows can remain disabled while being completed. No routine edit requires a Wix login, a new website publish, an Apply checkbox or a macro.

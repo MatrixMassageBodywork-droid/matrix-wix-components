@@ -1,0 +1,1458 @@
+{
+  "schema_version": 1,
+  "title": "MATRIX-PROMO-04 Release Checkpoint",
+  "prepared_at_chicago": "2026-11-30T11:45:09.059760-06:00",
+  "status": "PUBLISHED / PUBLIC QA IN PROGRESS",
+  "scope": "Automatic spreadsheet-to-public-website behavior, exact 1280/1440 desktop layout and final sheet instructions are verified. Genuine 390 CSS-pixel mobile-device/surface rendering remains the sole outstanding public QA item.",
+  "evidence_provenance": "Private UI observations and release UI restoration were reported by the root execution agent; source artifacts and hashes were independently checked locally. No browser was used to prepare this document.",
+  "project": "FACIAL WEB SEO PW",
+  "repository": "MatrixMassageBodywork-droid/matrix-wix-components",
+  "runtime_source_commit": "ac5d7bb63396bda014d4ad6a2984d9a819192875",
+  "expected_evidence_commit_parent": "ac5d7bb63396bda014d4ad6a2984d9a819192875",
+  "expected_evidence_commit_base_tree": "9c2b57cacadbdb02c643718e19cedf35f26640a5",
+  "site_id": "cdec8df6-d518-4859-9f1e-f06bf5346d41",
+  "editor_document_id": "a276c9bf-bc17-4680-959b-a24ebe7370f6",
+  "spreadsheet_id": "1-DYTaszxSVyB5q4cCQxQaDNeEVuVkEa3bmxyhpVzoUg",
+  "controlling_document": "https://docs.google.com/document/d/1khWf1gV0ifX5yTUDV_B-Lbi33U9IoyiKsw-h--kehxs",
+  "private_installation": {
+    "status": "VERIFIED",
+    "receipt_json": "qa/PRIVATE-INSTALL-QA.json",
+    "receipt_markdown": "qa/PRIVATE-INSTALL-QA.md",
+    "source_checks_passed": 66,
+    "native_new_placements": 6,
+    "native_page_code_readback_count": 6,
+    "mobile_maximum_text_fit": {
+      "status": "PASS",
+      "placements": 7,
+      "actual_css_width_px": 320,
+      "section_height_px": 343
+    },
+    "ordinary_sheet_edits_both_streams": "PASS IN PRIVATE PREVIEW ONLY",
+    "already_open_banner_off": "PASS IN PRIVATE PREVIEW; observed 34 seconds; section height 0",
+    "historical_private_ui_QA_MODE": true
+  },
+  "release_ui_restoration": {
+    "status": "SOURCE READBACK VERIFIED BY ROOT",
+    "repository_path": "operations/promotions-automation/banner/wix/public/matrixPromoUi.js",
+    "QA_MODE": false,
+    "expected_sha256": "e27fa908ebc14f27459ffa67239ed1e433607028aa006bddef596a0a5919c073",
+    "root_reported_installed_sha256": "e27fa908ebc14f27459ffa67239ed1e433607028aa006bddef596a0a5919c073",
+    "source_readback_exact": true,
+    "observation_time_chicago": "2026-11-30T11:38-06:00",
+    "note": "Latest root handoff verified the installed false variant. The earlier private receipt deliberately retains its true-variant history.",
+    "saved_revision": 1415,
+    "timestamp_precision": "minute"
+  },
+  "last_reported_current_configuration": {
+    "banner_script_mode": "live",
+    "cyber_script_mode": "live",
+    "banner_master_checkbox": "OFF",
+    "cyber_private_preview_cards": 2,
+    "banner_UI_QA_MODE": false,
+    "public_release_performed": true,
+    "public_ordinary_edit_proof_completed": true,
+    "live_snapshot_state": "All banners OFF. Promotions!B4=false; C4:D4 restored to November 30, 2026. Approved Cyber rows 5 and 6 remain included and live at $175/$135.",
+    "cyber_public_offers": 2,
+    "banner_enabled_rows": "Promotions row 4 disabled after controlled QA",
+    "recorded_at_chicago": "2026-11-30T12:00:20-06:00",
+    "banner_retry_checkbox": "OFF",
+    "disabled_banner_rows": [
+      2,
+      3,
+      4
+    ],
+    "preserved_blank_row": 3,
+    "banner_dates_serial": [
+      46356,
+      46356
+    ],
+    "cyber_included_rows": [
+      5,
+      6
+    ]
+  },
+  "prepublication_readback": {
+    "status": "PARTIAL PREPUBLICATION DETAILS RECORDED; PUBLICATION COMPLETED",
+    "saved_revision": 1415,
+    "live_banner_master_off": null,
+    "live_cyber_offers_empty_or_inactive": true,
+    "example_and_synthetic_content_excluded": null,
+    "pending_site_wide_changes_reconciled": true,
+    "evidence_refs": [
+      "qa/PENDING-DRAFT-RECONCILIATION.json",
+      "Root deployment-modal and new public Cyber URL observations"
+    ],
+    "unfilled_fields_note": "Null fields mean the exact observation was not included in this handoff; do not infer them from private records."
+  },
+  "publication": {
+    "status": "PUBLISHED / PUBLIC QA IN PROGRESS",
+    "performed": true,
+    "timestamp_chicago": "2026-11-30T11:45-06:00",
+    "saved_revision_before_publish": 1415,
+    "published_revision": 1416,
+    "public_origin": "https://www.matrixmassage.net",
+    "production_routes_and_expected_code_verified": true,
+    "publication_count_for_this_completion": 1,
+    "evidence_refs": [
+      "Root Wix deployment modal, saved/published history and new public Cyber URL observations"
+    ],
+    "timestamp_precision": "minute",
+    "deployment_modal_verified_by_root": true,
+    "new_public_cyber_url": "https://www.matrixmassage.net/cyber-monday-spa-deals-salem-wi",
+    "new_public_cyber_page_empty_before_live_activation": true
+  },
+  "live_activation": {
+    "status": "BOTH LIVE MODE PROPERTIES READ BACK; EXISTING SECRET UNCHANGED",
+    "banner_script_mode_observed": "live",
+    "cyber_script_mode_observed": "live",
+    "single_owner_installed_trigger": {
+      "expected_handler": "matrixPromoApplyEdit",
+      "expected_count": 1,
+      "observed_handler": "matrixPromoApplyEdit",
+      "observed_count": 1,
+      "evidence_scope": "Existing verified owner trigger retained; no trigger or scope change was made during live activation."
+    },
+    "scope_or_permission_changes": false,
+    "evidence_refs": [
+      "Root Apps Script property readback and ordinary Sheets UI/public-page observations"
+    ],
+    "script_property_names": [
+      "MATRIX_PROMOTION_MODE",
+      "MATRIX_CYBER_OFFERS_MODE"
+    ],
+    "existing_secret_unchanged_exact_readback": true,
+    "secret_property_name": "MATRIX_PROMOTION_SYNC_V1",
+    "secret_value_included_in_receipt": false
+  },
+  "public_ordinary_edit_proof": {
+    "banners": {
+      "status": "PASS — ORDINARY ROW ENABLE AND MASTER ON OBSERVED PUBLICLY",
+      "page_url": "https://www.matrixmassage.net/",
+      "spreadsheet_tab": "Promotions / Control",
+      "edited_cells": [
+        "Promotions!row 4 Enabled checkbox",
+        "Control!B3"
+      ],
+      "before_values": "Row 4 not enabled / master OFF",
+      "after_values": "Approved row 4 enabled / master ON",
+      "edit_timestamp_chicago": null,
+      "spreadsheet_verified_status": "AUTOMATIC UPDATES ON / VERIFIED",
+      "public_readback_timestamp_chicago": null,
+      "observed_delay_seconds": 19.347,
+      "expected_public_content": "Approved real Cyber Monday campaign content from row 4 with the Cyber Monday URL",
+      "observed_public_content": "Cyber Monday Spa Deals in Salem, WI — Give your shoulders some attention, your skin a fresh start, or yourself an evening with nowhere else to be. — Explore the offers",
+      "booking_destination": "https://www.matrixmassage.net/cyber-monday-spa-deals-salem-wi",
+      "page_reload_required": false,
+      "macro_used": false,
+      "additional_wix_publish_used": false,
+      "evidence_refs": [
+        "Root ordinary Google Sheets row/master edit and already-open Home public observation",
+        "Root all-seven public placement readbacks at actual CSS1363"
+      ],
+      "already_open_home_page": true,
+      "exact_copy_provenance": "Root verified public content against the approved row; exact row values independently retained in the final guide fullAfterReadback."
+    },
+    "cyber": {
+      "status": "PASS — TWO ORDINARY UI CHANGES OBSERVED ON ALREADY-OPEN PUBLIC PAGE",
+      "page_url": "https://www.matrixmassage.net/cyber-monday-spa-deals-salem-wi",
+      "spreadsheet_tab": "Cyber Monday Offers",
+      "edited_cells": [
+        "Cyber Monday Offers!A6"
+      ],
+      "before_values": true,
+      "after_values": true,
+      "edit_timestamp_chicago": null,
+      "spreadsheet_verified_status": "LIVE VERIFIED — 1 after uncheck; restoration verified by two public cards",
+      "public_readback_timestamp_chicago": null,
+      "observed_delay_seconds": [
+        8.839,
+        34.629
+      ],
+      "expected_public_content": "Uncheck A6: one Massage offer at $175. Restore A6: both $175 and $135 offers.",
+      "observed_public_content": "Expected one-card then two-card states verified by root. Correct 90-minute 45+45 details and SMS destination verified.",
+      "booking_destination": "sms:+12629399325",
+      "page_reload_required": false,
+      "macro_used": false,
+      "additional_wix_publish_used": false,
+      "evidence_refs": [
+        "Root ordinary Google Sheets UI and already-open public Cyber page readback"
+      ],
+      "actions": [
+        {
+          "cell": "Cyber Monday Offers!A6",
+          "before": true,
+          "after": false,
+          "sheet_status": "LIVE VERIFIED — 1",
+          "public_cards": 1,
+          "public_prices": [
+            "$175"
+          ],
+          "public_offer": "Massage",
+          "observed_delay_seconds": 8.839,
+          "already_open_page": true
+        },
+        {
+          "cell": "Cyber Monday Offers!A6",
+          "before": false,
+          "after": true,
+          "public_cards": 2,
+          "public_prices": [
+            "$175",
+            "$135"
+          ],
+          "observed_delay_seconds": 34.629,
+          "already_open_page": true,
+          "duration_details_verified": "90 minutes: 45 + 45",
+          "SMS_destination_verified": "sms:+12629399325"
+        }
+      ]
+    }
+  },
+  "public_viewport_acceptance": [
+    {
+      "page_key": "home",
+      "page_name": "Home",
+      "page_id": null,
+      "page_url": null,
+      "checks": [
+        {
+          "target_css_width_px": 390,
+          "actual_css_width_px": null,
+          "status": "NOT TESTED — GENUINE MOBILE DEVICE/SURFACE REQUIRED",
+          "off_section_height_px": null,
+          "empty_space_remaining": null,
+          "on_text_and_cta_fit": null,
+          "horizontal_overflow": null,
+          "protected_layout_seo_booking_regression": null,
+          "evidence_refs": [],
+          "measurement_kind": "mobile device/viewing surface width, with actual document layout viewport recorded separately",
+          "target_mobile_surface_css_width_px": 390,
+          "actual_mobile_surface_css_width_px": null,
+          "actual_document_layout_css_width_px": null,
+          "native_private_layout_width_px": 320,
+          "native_private_result": "PASS",
+          "unaccepted_attempt": "390px desktop iframe retained desktop minimum width 980; not mobile proof",
+          "native_view_site_on_mobile_result": "QR-only entry observed; no 390px desktop mobile preview was supplied"
+        },
+        {
+          "target_css_width_px": 1280,
+          "actual_css_width_px": 1280,
+          "status": "PASS — ON AND OFF",
+          "off_section_height_px": 0,
+          "empty_space_remaining": false,
+          "on_text_and_cta_fit": true,
+          "horizontal_overflow": false,
+          "protected_layout_seo_booking_regression": null,
+          "evidence_refs": [
+            "Root exact-public-width iframe/clientWidth/ownerDocument and native-component ON/OFF observations"
+          ],
+          "iframe_client_width_px": 1280,
+          "owner_document_inner_width_px": 1280,
+          "transform": "none",
+          "document_scroll_width_px": 1265,
+          "on_geometry": {
+            "section": {
+              "width_px": 1265,
+              "height_px": 190,
+              "x_px": 0,
+              "y_px": 134
+            },
+            "headline": {
+              "width_px": 880,
+              "height_px": 39.203125,
+              "x_px": 192.5,
+              "y_within_section_px": 12
+            },
+            "body": {
+              "width_px": 880,
+              "height_px": 23.796875,
+              "y_within_section_px": 61.203125
+            },
+            "cta": {
+              "width_px": 230,
+              "height_px": 48,
+              "x_px": 517.5,
+              "y_within_section_px": 123,
+              "destination": "https://www.matrixmassage.net/cyber-monday-spa-deals-salem-wi"
+            }
+          }
+        },
+        {
+          "target_css_width_px": 1440,
+          "actual_css_width_px": 1440,
+          "status": "PASS — ON AND OFF",
+          "off_section_height_px": 0,
+          "empty_space_remaining": false,
+          "on_text_and_cta_fit": true,
+          "horizontal_overflow": false,
+          "protected_layout_seo_booking_regression": null,
+          "evidence_refs": [
+            "Root exact-public-width iframe/clientWidth/ownerDocument and native-component ON/OFF observations"
+          ],
+          "iframe_client_width_px": 1440,
+          "owner_document_inner_width_px": 1440,
+          "transform": "none",
+          "document_scroll_width_px": 1425,
+          "on_geometry": {
+            "section": {
+              "width_px": 1425,
+              "height_px": 190,
+              "x_px": 0,
+              "y_px": 134
+            },
+            "headline": {
+              "width_px": 880,
+              "height_px": 39.203125,
+              "x_px": 272.5,
+              "y_within_section_px": 12
+            },
+            "body": {
+              "width_px": 880,
+              "height_px": 23.796875,
+              "y_within_section_px": 61.203125
+            },
+            "cta": {
+              "width_px": 230,
+              "height_px": 48,
+              "x_px": 597.5,
+              "y_within_section_px": 123,
+              "destination": "https://www.matrixmassage.net/cyber-monday-spa-deals-salem-wi"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "page_key": "massage",
+      "page_name": "Massage",
+      "page_id": "anvbe",
+      "page_url": null,
+      "checks": [
+        {
+          "target_css_width_px": 390,
+          "actual_css_width_px": null,
+          "status": "NOT TESTED — GENUINE MOBILE DEVICE/SURFACE REQUIRED",
+          "off_section_height_px": null,
+          "empty_space_remaining": null,
+          "on_text_and_cta_fit": null,
+          "horizontal_overflow": null,
+          "protected_layout_seo_booking_regression": null,
+          "evidence_refs": [],
+          "measurement_kind": "mobile device/viewing surface width, with actual document layout viewport recorded separately",
+          "target_mobile_surface_css_width_px": 390,
+          "actual_mobile_surface_css_width_px": null,
+          "actual_document_layout_css_width_px": null,
+          "native_private_layout_width_px": 320,
+          "native_private_result": "PASS",
+          "unaccepted_attempt": "390px desktop iframe retained desktop minimum width 980; not mobile proof",
+          "native_view_site_on_mobile_result": "QR-only entry observed; no 390px desktop mobile preview was supplied"
+        },
+        {
+          "target_css_width_px": 1280,
+          "actual_css_width_px": 1280,
+          "status": "PASS — ON AND OFF",
+          "off_section_height_px": 0,
+          "empty_space_remaining": false,
+          "on_text_and_cta_fit": true,
+          "horizontal_overflow": false,
+          "protected_layout_seo_booking_regression": null,
+          "evidence_refs": [
+            "Root exact-public-width iframe/clientWidth/ownerDocument and native-component ON/OFF observations"
+          ],
+          "iframe_client_width_px": 1280,
+          "owner_document_inner_width_px": 1280,
+          "transform": "none",
+          "document_scroll_width_px": 1265,
+          "on_geometry": {
+            "section": {
+              "width_px": 1265,
+              "height_px": 190,
+              "x_px": 0,
+              "y_px": 134
+            },
+            "headline": {
+              "width_px": 880,
+              "height_px": 39.203125,
+              "x_px": 192.5,
+              "y_within_section_px": 12
+            },
+            "body": {
+              "width_px": 880,
+              "height_px": 23.796875,
+              "y_within_section_px": 61.203125
+            },
+            "cta": {
+              "width_px": 230,
+              "height_px": 48,
+              "x_px": 517.5,
+              "y_within_section_px": 123,
+              "destination": "https://www.matrixmassage.net/cyber-monday-spa-deals-salem-wi"
+            }
+          }
+        },
+        {
+          "target_css_width_px": 1440,
+          "actual_css_width_px": 1440,
+          "status": "PASS — ON AND OFF",
+          "off_section_height_px": 0,
+          "empty_space_remaining": false,
+          "on_text_and_cta_fit": true,
+          "horizontal_overflow": false,
+          "protected_layout_seo_booking_regression": null,
+          "evidence_refs": [
+            "Root exact-public-width iframe/clientWidth/ownerDocument and native-component ON/OFF observations"
+          ],
+          "iframe_client_width_px": 1440,
+          "owner_document_inner_width_px": 1440,
+          "transform": "none",
+          "document_scroll_width_px": 1425,
+          "on_geometry": {
+            "section": {
+              "width_px": 1425,
+              "height_px": 190,
+              "x_px": 0,
+              "y_px": 134
+            },
+            "headline": {
+              "width_px": 880,
+              "height_px": 39.203125,
+              "x_px": 272.5,
+              "y_within_section_px": 12
+            },
+            "body": {
+              "width_px": 880,
+              "height_px": 23.796875,
+              "y_within_section_px": 61.203125
+            },
+            "cta": {
+              "width_px": 230,
+              "height_px": 48,
+              "x_px": 597.5,
+              "y_within_section_px": 123,
+              "destination": "https://www.matrixmassage.net/cyber-monday-spa-deals-salem-wi"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "page_key": "headspa",
+      "page_name": "Head Spa",
+      "page_id": "l21lg",
+      "page_url": null,
+      "checks": [
+        {
+          "target_css_width_px": 390,
+          "actual_css_width_px": null,
+          "status": "NOT TESTED — GENUINE MOBILE DEVICE/SURFACE REQUIRED",
+          "off_section_height_px": null,
+          "empty_space_remaining": null,
+          "on_text_and_cta_fit": null,
+          "horizontal_overflow": null,
+          "protected_layout_seo_booking_regression": null,
+          "evidence_refs": [],
+          "measurement_kind": "mobile device/viewing surface width, with actual document layout viewport recorded separately",
+          "target_mobile_surface_css_width_px": 390,
+          "actual_mobile_surface_css_width_px": null,
+          "actual_document_layout_css_width_px": null,
+          "native_private_layout_width_px": 320,
+          "native_private_result": "PASS",
+          "unaccepted_attempt": "390px desktop iframe retained desktop minimum width 980; not mobile proof",
+          "native_view_site_on_mobile_result": "QR-only entry observed; no 390px desktop mobile preview was supplied"
+        },
+        {
+          "target_css_width_px": 1280,
+          "actual_css_width_px": 1280,
+          "status": "PASS — ON AND OFF",
+          "off_section_height_px": 0,
+          "empty_space_remaining": false,
+          "on_text_and_cta_fit": true,
+          "horizontal_overflow": false,
+          "protected_layout_seo_booking_regression": null,
+          "evidence_refs": [
+            "Root exact-public-width iframe/clientWidth/ownerDocument and native-component ON/OFF observations"
+          ],
+          "iframe_client_width_px": 1280,
+          "owner_document_inner_width_px": 1280,
+          "transform": "none",
+          "document_scroll_width_px": 1265,
+          "on_geometry": {
+            "section": {
+              "width_px": 1265,
+              "height_px": 190,
+              "x_px": 0,
+              "y_px": 134
+            },
+            "headline": {
+              "width_px": 880,
+              "height_px": 39.203125,
+              "x_px": 192.5,
+              "y_within_section_px": 12
+            },
+            "body": {
+              "width_px": 880,
+              "height_px": 23.796875,
+              "y_within_section_px": 61.203125
+            },
+            "cta": {
+              "width_px": 230,
+              "height_px": 48,
+              "x_px": 517.5,
+              "y_within_section_px": 123,
+              "destination": "https://www.matrixmassage.net/cyber-monday-spa-deals-salem-wi"
+            }
+          }
+        },
+        {
+          "target_css_width_px": 1440,
+          "actual_css_width_px": 1440,
+          "status": "PASS — ON AND OFF",
+          "off_section_height_px": 0,
+          "empty_space_remaining": false,
+          "on_text_and_cta_fit": true,
+          "horizontal_overflow": false,
+          "protected_layout_seo_booking_regression": null,
+          "evidence_refs": [
+            "Root exact-public-width iframe/clientWidth/ownerDocument and native-component ON/OFF observations"
+          ],
+          "iframe_client_width_px": 1440,
+          "owner_document_inner_width_px": 1440,
+          "transform": "none",
+          "document_scroll_width_px": 1425,
+          "on_geometry": {
+            "section": {
+              "width_px": 1425,
+              "height_px": 190,
+              "x_px": 0,
+              "y_px": 134
+            },
+            "headline": {
+              "width_px": 880,
+              "height_px": 39.203125,
+              "x_px": 272.5,
+              "y_within_section_px": 12
+            },
+            "body": {
+              "width_px": 880,
+              "height_px": 23.796875,
+              "y_within_section_px": 61.203125
+            },
+            "cta": {
+              "width_px": 230,
+              "height_px": 48,
+              "x_px": 597.5,
+              "y_within_section_px": 123,
+              "destination": "https://www.matrixmassage.net/cyber-monday-spa-deals-salem-wi"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "page_key": "facials",
+      "page_name": "Facials",
+      "page_id": "rrxx1",
+      "page_url": null,
+      "checks": [
+        {
+          "target_css_width_px": 390,
+          "actual_css_width_px": null,
+          "status": "NOT TESTED — GENUINE MOBILE DEVICE/SURFACE REQUIRED",
+          "off_section_height_px": null,
+          "empty_space_remaining": null,
+          "on_text_and_cta_fit": null,
+          "horizontal_overflow": null,
+          "protected_layout_seo_booking_regression": null,
+          "evidence_refs": [],
+          "measurement_kind": "mobile device/viewing surface width, with actual document layout viewport recorded separately",
+          "target_mobile_surface_css_width_px": 390,
+          "actual_mobile_surface_css_width_px": null,
+          "actual_document_layout_css_width_px": null,
+          "native_private_layout_width_px": 320,
+          "native_private_result": "PASS",
+          "unaccepted_attempt": "390px desktop iframe retained desktop minimum width 980; not mobile proof",
+          "native_view_site_on_mobile_result": "QR-only entry observed; no 390px desktop mobile preview was supplied"
+        },
+        {
+          "target_css_width_px": 1280,
+          "actual_css_width_px": 1280,
+          "status": "PASS — ON AND OFF",
+          "off_section_height_px": 0,
+          "empty_space_remaining": false,
+          "on_text_and_cta_fit": true,
+          "horizontal_overflow": false,
+          "protected_layout_seo_booking_regression": null,
+          "evidence_refs": [
+            "Root exact-public-width iframe/clientWidth/ownerDocument and native-component ON/OFF observations"
+          ],
+          "iframe_client_width_px": 1280,
+          "owner_document_inner_width_px": 1280,
+          "transform": "none",
+          "document_scroll_width_px": 1265,
+          "on_geometry": {
+            "section": {
+              "width_px": 1265,
+              "height_px": 190,
+              "x_px": 0,
+              "y_px": 134
+            },
+            "headline": {
+              "width_px": 880,
+              "height_px": 39.203125,
+              "x_px": 192.5,
+              "y_within_section_px": 12
+            },
+            "body": {
+              "width_px": 880,
+              "height_px": 23.796875,
+              "y_within_section_px": 61.203125
+            },
+            "cta": {
+              "width_px": 230,
+              "height_px": 48,
+              "x_px": 517.5,
+              "y_within_section_px": 123,
+              "destination": "https://www.matrixmassage.net/cyber-monday-spa-deals-salem-wi"
+            }
+          }
+        },
+        {
+          "target_css_width_px": 1440,
+          "actual_css_width_px": 1440,
+          "status": "PASS — ON AND OFF",
+          "off_section_height_px": 0,
+          "empty_space_remaining": false,
+          "on_text_and_cta_fit": true,
+          "horizontal_overflow": false,
+          "protected_layout_seo_booking_regression": null,
+          "evidence_refs": [
+            "Root exact-public-width iframe/clientWidth/ownerDocument and native-component ON/OFF observations"
+          ],
+          "iframe_client_width_px": 1440,
+          "owner_document_inner_width_px": 1440,
+          "transform": "none",
+          "document_scroll_width_px": 1425,
+          "on_geometry": {
+            "section": {
+              "width_px": 1425,
+              "height_px": 190,
+              "x_px": 0,
+              "y_px": 134
+            },
+            "headline": {
+              "width_px": 880,
+              "height_px": 39.203125,
+              "x_px": 272.5,
+              "y_within_section_px": 12
+            },
+            "body": {
+              "width_px": 880,
+              "height_px": 23.796875,
+              "y_within_section_px": 61.203125
+            },
+            "cta": {
+              "width_px": 230,
+              "height_px": 48,
+              "x_px": 597.5,
+              "y_within_section_px": 123,
+              "destination": "https://www.matrixmassage.net/cyber-monday-spa-deals-salem-wi"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "page_key": "beauty",
+      "page_name": "Spa & Beauty",
+      "page_id": "ualp6",
+      "page_url": null,
+      "checks": [
+        {
+          "target_css_width_px": 390,
+          "actual_css_width_px": null,
+          "status": "NOT TESTED — GENUINE MOBILE DEVICE/SURFACE REQUIRED",
+          "off_section_height_px": null,
+          "empty_space_remaining": null,
+          "on_text_and_cta_fit": null,
+          "horizontal_overflow": null,
+          "protected_layout_seo_booking_regression": null,
+          "evidence_refs": [],
+          "measurement_kind": "mobile device/viewing surface width, with actual document layout viewport recorded separately",
+          "target_mobile_surface_css_width_px": 390,
+          "actual_mobile_surface_css_width_px": null,
+          "actual_document_layout_css_width_px": null,
+          "native_private_layout_width_px": 320,
+          "native_private_result": "PASS",
+          "unaccepted_attempt": "390px desktop iframe retained desktop minimum width 980; not mobile proof",
+          "native_view_site_on_mobile_result": "QR-only entry observed; no 390px desktop mobile preview was supplied"
+        },
+        {
+          "target_css_width_px": 1280,
+          "actual_css_width_px": 1280,
+          "status": "PASS — ON AND OFF",
+          "off_section_height_px": 0,
+          "empty_space_remaining": false,
+          "on_text_and_cta_fit": true,
+          "horizontal_overflow": false,
+          "protected_layout_seo_booking_regression": null,
+          "evidence_refs": [
+            "Root exact-public-width iframe/clientWidth/ownerDocument and native-component ON/OFF observations"
+          ],
+          "iframe_client_width_px": 1280,
+          "owner_document_inner_width_px": 1280,
+          "transform": "none",
+          "document_scroll_width_px": 1265,
+          "on_geometry": {
+            "section": {
+              "width_px": 1265,
+              "height_px": 190,
+              "x_px": 0,
+              "y_px": 134
+            },
+            "headline": {
+              "width_px": 880,
+              "height_px": 39.203125,
+              "x_px": 192.5,
+              "y_within_section_px": 12
+            },
+            "body": {
+              "width_px": 880,
+              "height_px": 23.796875,
+              "y_within_section_px": 61.203125
+            },
+            "cta": {
+              "width_px": 230,
+              "height_px": 48,
+              "x_px": 517.5,
+              "y_within_section_px": 123,
+              "destination": "https://www.matrixmassage.net/cyber-monday-spa-deals-salem-wi"
+            }
+          }
+        },
+        {
+          "target_css_width_px": 1440,
+          "actual_css_width_px": 1440,
+          "status": "PASS — ON AND OFF",
+          "off_section_height_px": 0,
+          "empty_space_remaining": false,
+          "on_text_and_cta_fit": true,
+          "horizontal_overflow": false,
+          "protected_layout_seo_booking_regression": null,
+          "evidence_refs": [
+            "Root exact-public-width iframe/clientWidth/ownerDocument and native-component ON/OFF observations"
+          ],
+          "iframe_client_width_px": 1440,
+          "owner_document_inner_width_px": 1440,
+          "transform": "none",
+          "document_scroll_width_px": 1425,
+          "on_geometry": {
+            "section": {
+              "width_px": 1425,
+              "height_px": 190,
+              "x_px": 0,
+              "y_px": 134
+            },
+            "headline": {
+              "width_px": 880,
+              "height_px": 39.203125,
+              "x_px": 272.5,
+              "y_within_section_px": 12
+            },
+            "body": {
+              "width_px": 880,
+              "height_px": 23.796875,
+              "y_within_section_px": 61.203125
+            },
+            "cta": {
+              "width_px": 230,
+              "height_px": 48,
+              "x_px": 597.5,
+              "y_within_section_px": 123,
+              "destination": "https://www.matrixmassage.net/cyber-monday-spa-deals-salem-wi"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "page_key": "lashes",
+      "page_name": "Lashes",
+      "page_id": "xkw6l",
+      "page_url": null,
+      "checks": [
+        {
+          "target_css_width_px": 390,
+          "actual_css_width_px": null,
+          "status": "NOT TESTED — GENUINE MOBILE DEVICE/SURFACE REQUIRED",
+          "off_section_height_px": null,
+          "empty_space_remaining": null,
+          "on_text_and_cta_fit": null,
+          "horizontal_overflow": null,
+          "protected_layout_seo_booking_regression": null,
+          "evidence_refs": [],
+          "measurement_kind": "mobile device/viewing surface width, with actual document layout viewport recorded separately",
+          "target_mobile_surface_css_width_px": 390,
+          "actual_mobile_surface_css_width_px": null,
+          "actual_document_layout_css_width_px": null,
+          "native_private_layout_width_px": 320,
+          "native_private_result": "PASS",
+          "unaccepted_attempt": "390px desktop iframe retained desktop minimum width 980; not mobile proof",
+          "native_view_site_on_mobile_result": "QR-only entry observed; no 390px desktop mobile preview was supplied"
+        },
+        {
+          "target_css_width_px": 1280,
+          "actual_css_width_px": 1280,
+          "status": "PASS — ON AND OFF",
+          "off_section_height_px": 0,
+          "empty_space_remaining": false,
+          "on_text_and_cta_fit": true,
+          "horizontal_overflow": false,
+          "protected_layout_seo_booking_regression": null,
+          "evidence_refs": [
+            "Root exact-public-width iframe/clientWidth/ownerDocument and native-component ON/OFF observations"
+          ],
+          "iframe_client_width_px": 1280,
+          "owner_document_inner_width_px": 1280,
+          "transform": "none",
+          "document_scroll_width_px": 1265,
+          "on_geometry": {
+            "section": {
+              "width_px": 1265,
+              "height_px": 190,
+              "x_px": 0,
+              "y_px": 134
+            },
+            "headline": {
+              "width_px": 880,
+              "height_px": 39.203125,
+              "x_px": 192.5,
+              "y_within_section_px": 12
+            },
+            "body": {
+              "width_px": 880,
+              "height_px": 23.796875,
+              "y_within_section_px": 61.203125
+            },
+            "cta": {
+              "width_px": 230,
+              "height_px": 48,
+              "x_px": 517.5,
+              "y_within_section_px": 123,
+              "destination": "https://www.matrixmassage.net/cyber-monday-spa-deals-salem-wi"
+            }
+          }
+        },
+        {
+          "target_css_width_px": 1440,
+          "actual_css_width_px": 1440,
+          "status": "PASS — ON AND OFF",
+          "off_section_height_px": 0,
+          "empty_space_remaining": false,
+          "on_text_and_cta_fit": true,
+          "horizontal_overflow": false,
+          "protected_layout_seo_booking_regression": null,
+          "evidence_refs": [
+            "Root exact-public-width iframe/clientWidth/ownerDocument and native-component ON/OFF observations"
+          ],
+          "iframe_client_width_px": 1440,
+          "owner_document_inner_width_px": 1440,
+          "transform": "none",
+          "document_scroll_width_px": 1425,
+          "on_geometry": {
+            "section": {
+              "width_px": 1425,
+              "height_px": 190,
+              "x_px": 0,
+              "y_px": 134
+            },
+            "headline": {
+              "width_px": 880,
+              "height_px": 39.203125,
+              "x_px": 272.5,
+              "y_within_section_px": 12
+            },
+            "body": {
+              "width_px": 880,
+              "height_px": 23.796875,
+              "y_within_section_px": 61.203125
+            },
+            "cta": {
+              "width_px": 230,
+              "height_px": 48,
+              "x_px": 597.5,
+              "y_within_section_px": 123,
+              "destination": "https://www.matrixmassage.net/cyber-monday-spa-deals-salem-wi"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "page_key": "giftcards",
+      "page_name": "Gift Cards",
+      "page_id": "t538a",
+      "page_url": null,
+      "checks": [
+        {
+          "target_css_width_px": 390,
+          "actual_css_width_px": null,
+          "status": "NOT TESTED — GENUINE MOBILE DEVICE/SURFACE REQUIRED",
+          "off_section_height_px": null,
+          "empty_space_remaining": null,
+          "on_text_and_cta_fit": null,
+          "horizontal_overflow": null,
+          "protected_layout_seo_booking_regression": null,
+          "evidence_refs": [],
+          "measurement_kind": "mobile device/viewing surface width, with actual document layout viewport recorded separately",
+          "target_mobile_surface_css_width_px": 390,
+          "actual_mobile_surface_css_width_px": null,
+          "actual_document_layout_css_width_px": null,
+          "native_private_layout_width_px": 320,
+          "native_private_result": "PASS",
+          "unaccepted_attempt": "390px desktop iframe retained desktop minimum width 980; not mobile proof",
+          "native_view_site_on_mobile_result": "QR-only entry observed; no 390px desktop mobile preview was supplied"
+        },
+        {
+          "target_css_width_px": 1280,
+          "actual_css_width_px": 1280,
+          "status": "PASS — ON AND OFF",
+          "off_section_height_px": 0,
+          "empty_space_remaining": false,
+          "on_text_and_cta_fit": true,
+          "horizontal_overflow": false,
+          "protected_layout_seo_booking_regression": null,
+          "evidence_refs": [
+            "Root exact-public-width iframe/clientWidth/ownerDocument and native-component ON/OFF observations"
+          ],
+          "iframe_client_width_px": 1280,
+          "owner_document_inner_width_px": 1280,
+          "transform": "none",
+          "document_scroll_width_px": 1265,
+          "on_geometry": {
+            "section": {
+              "width_px": 1265,
+              "height_px": 190,
+              "x_px": 0,
+              "y_px": 134
+            },
+            "headline": {
+              "width_px": 880,
+              "height_px": 39.203125,
+              "x_px": 192.5,
+              "y_within_section_px": 12
+            },
+            "body": {
+              "width_px": 880,
+              "height_px": 23.796875,
+              "y_within_section_px": 61.203125
+            },
+            "cta": {
+              "width_px": 230,
+              "height_px": 48,
+              "x_px": 517.5,
+              "y_within_section_px": 123,
+              "destination": "https://www.matrixmassage.net/cyber-monday-spa-deals-salem-wi"
+            }
+          }
+        },
+        {
+          "target_css_width_px": 1440,
+          "actual_css_width_px": 1440,
+          "status": "PASS — ON AND OFF",
+          "off_section_height_px": 0,
+          "empty_space_remaining": false,
+          "on_text_and_cta_fit": true,
+          "horizontal_overflow": false,
+          "protected_layout_seo_booking_regression": null,
+          "evidence_refs": [
+            "Root exact-public-width iframe/clientWidth/ownerDocument and native-component ON/OFF observations"
+          ],
+          "iframe_client_width_px": 1440,
+          "owner_document_inner_width_px": 1440,
+          "transform": "none",
+          "document_scroll_width_px": 1425,
+          "on_geometry": {
+            "section": {
+              "width_px": 1425,
+              "height_px": 190,
+              "x_px": 0,
+              "y_px": 134
+            },
+            "headline": {
+              "width_px": 880,
+              "height_px": 39.203125,
+              "x_px": 272.5,
+              "y_within_section_px": 12
+            },
+            "body": {
+              "width_px": 880,
+              "height_px": 23.796875,
+              "y_within_section_px": 61.203125
+            },
+            "cta": {
+              "width_px": 230,
+              "height_px": 48,
+              "x_px": 597.5,
+              "y_within_section_px": 123,
+              "destination": "https://www.matrixmassage.net/cyber-monday-spa-deals-salem-wi"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "remaining_public_behavior": [
+    {
+      "check": "All seven banner placements select the expected approved content",
+      "status": "PASS",
+      "observations": "All seven at actual1280/1440 and earlier1363; approved copy and Cyber destination.",
+      "evidence_refs": [
+        "public_viewport_acceptance",
+        "additional_public_viewport_observations"
+      ]
+    },
+    {
+      "check": "Master OFF collapses every banner without empty space",
+      "status": "PASS",
+      "observations": "All seven at both exact desktop widths:14 OFF checks, section height0, document scrollwidth1265/1425. Already-open Facials responded in22.211s without reload.",
+      "evidence_refs": [
+        "public_viewport_acceptance",
+        "public_date_and_off_proofs"
+      ]
+    },
+    {
+      "check": "Already-open public page receives an ordinary sheet update",
+      "status": "PASS",
+      "observations": "Cyber8.839s/34.629s; Home ON19.347s; Gift past-date hide40.029s; Facials masterOFF22.211s. No macro, reload or additional publish.",
+      "evidence_refs": [
+        "public_ordinary_edit_proof",
+        "public_date_and_off_proofs"
+      ]
+    },
+    {
+      "check": "Future start and inclusive America/Chicago last-day behavior",
+      "status": "LOCAL SOURCE TESTS PASSED; PUBLIC PAST/CURRENT DATE PROOF RECORDED",
+      "observations": "Local tests cover future scheduling, inclusive last-day conversion and Central DST dates. Public row4 past datesNov29 hid the already-open Gift banner; restoringNov30 made it visible. No separate public future-start clock transition was observed in this handoff.",
+      "evidence_refs": [
+        "banner/tests/automation.test.cjs",
+        "tests/cyber/cyber-automation.test.cjs",
+        "public_date_and_off_proofs"
+      ]
+    },
+    {
+      "check": "Already-open banner and Cyber offers expire at their end boundary",
+      "status": "SOURCE-LEVEL EXPIRY AND PUBLIC EXPIRED-DATE EXCLUSION EVIDENCE",
+      "observations": "Banner exact-boundary behavior passed local tests; public past-date edit hid the already-open Gift banner in40.029s. This handoff does not claim a separately observed natural midnight transition for either stream.",
+      "evidence_refs": [
+        "banner/tests/automation.test.cjs",
+        "public_date_and_off_proofs"
+      ]
+    },
+    {
+      "check": "Invalid enabled input retains the last valid public snapshot with a clear sheet status",
+      "status": "LOCAL AND PRIVATE END-TO-END PASS; NOT REPEATED ON PUBLIC CONTENT",
+      "observations": "Local validation tests and private invalidPromotionsH3 UI test retained the previous valid destination and reported rejection. This avoids labeling the private test as a separate public observation.",
+      "evidence_refs": [
+        "qa/PRIVATE-INSTALL-QA.json",
+        "banner/tests/automation.test.cjs",
+        "tests/cyber/cyber-automation.test.cjs",
+        "tests/cyber/cyber-backend.test.cjs"
+      ]
+    },
+    {
+      "check": "Cyber Include toggles, prices, descriptions, dates and booking links agree with the sheet",
+      "status": "LIVE INCLUDE/PRICE/DURATION/SMS VERIFIED; OTHER FIELD HANDLING COVERED BY SOURCE/PRIVATE QA",
+      "observations": "One Massage$175 card after A6 uncheck; both$175/$135 cards after restore.90minutes/45+45 and SMS correct. Two cards fit both exact desktop widths.",
+      "evidence_refs": [
+        "public_ordinary_edit_proof.cyber",
+        "cyber_desktop_acceptance",
+        "tests/cyber/cyber-automation.test.cjs"
+      ]
+    },
+    {
+      "check": "Original protected layout, SEO, renderer and booking destinations remain intact",
+      "status": "SOURCE PRESERVATION VERIFIED; THREE PROTECTED PUBLIC PAGES CHECKED",
+      "observations": "All six native source patches preserve every original byte outside the two additions. Root verified Home/Gift/Facials title and canonical, existing headings and unchanged Square link source; visibleBlackFriday0 on Home/Gift.",
+      "evidence_refs": [
+        "native-page-code/2026-11-30/PATCH-MANIFEST.json",
+        "protected_public_observations"
+      ]
+    }
+  ],
+  "final_intended_state": {
+    "status": "VERIFIED BY ROOT PUBLIC READBACK AND CONNECTED SHEET GUIDE READBACK",
+    "recorded_at_chicago": "2026-11-30T12:00:20-06:00",
+    "banner_master_switch": false,
+    "banner_enabled_rows": [],
+    "cyber_included_rows": [
+      5,
+      6
+    ],
+    "banner_sheet_status": "ALL BANNERS OFF / VERIFIED",
+    "cyber_sheet_status": "LIVE VERIFIED · 2 included · Nov 30, 11:47:22 AM",
+    "banner_live_revision": "a2467840-3de9-451c-9823-b95097afe498",
+    "cyber_live_revision": "Not exposed by the displayed Cyber status; no revision value is inferred.",
+    "public_banner_visibility": "OFF on all seven; sectionheight0 at both required desktop widths",
+    "public_cyber_offers": [
+      {
+        "name": "Massage + Head Spa",
+        "display_price": "$175",
+        "duration": "90 minutes",
+        "included": true,
+        "booking_destination": "sms:+12629399325"
+      },
+      {
+        "name": "Facial + Head Spa",
+        "display_price": "$135",
+        "duration": "90 minutes",
+        "included": true,
+        "booking_destination": "sms:+12629399325"
+      }
+    ],
+    "test_content_absent_from_public": true,
+    "routine_workflow_needs_only_sheet_edits": true,
+    "evidence_refs": [
+      "Root public-page final-state observations",
+      "qa/FINAL-SHEET-GUIDE-LIVE-VERIFIED-2026-11-30.json",
+      "public_viewport_acceptance",
+      "public_date_and_off_proofs"
+    ],
+    "disabled_approved_banner_row": 4,
+    "banner_row4_dates": [
+      "2026-11-30",
+      "2026-11-30"
+    ],
+    "banner_retry_switch": false,
+    "banner_disabled_rows": [
+      2,
+      3,
+      4
+    ],
+    "row3_original_values_preserved": true,
+    "banner_row4_date_serials": [
+      46356,
+      46356
+    ],
+    "banner_verified_at_chicago": "2026-11-30T11:58:01-06:00",
+    "cyber_verified_at_chicago": "2026-11-30T11:47:22-06:00"
+  },
+  "completion": {
+    "ready_for_final_evidence_commit": true,
+    "all_required_acceptance_checks_passed": false,
+    "public_live_automation_claim_permitted": true,
+    "remaining_items": [
+      "Published rendering on a genuine 390 CSS-pixel mobile device/viewing surface; record actual document layout viewport separately."
+    ],
+    "canonical_project_receipt_url": "https://docs.google.com/document/d/1vs-FDZH6aLiqIuvitJohONfwFzTqZ7vG7GF3YcVIxNo",
+    "claim_scope": "Automatic live updates for both streams and desktop1280/1440 ON/OFF acceptance are verified. The genuine390 mobile-device/surface check remains untested.",
+    "overall_task_completion_claim_permitted": false,
+    "functional_automation_live_verified": true,
+    "final_evidence_commit_may_record_mobile_pending": true,
+    "guide_receipt_received": true,
+    "public_qa_status": "IN PROGRESS — SOLE REMAINING ITEM IS GENUINE390 MOBILE-DEVICE/SURFACE EVIDENCE",
+    "evidence_commit_record": "The resulting commit SHA and changed-file remote readback belong in the separate postcommit receipt; they cannot be self-embedded in this snapshot."
+  },
+  "updated_at_chicago": "2026-11-30T12:05:52.320430-06:00",
+  "phase_history": [
+    {
+      "phase": "Release UI saved",
+      "saved_revision": 1415,
+      "timestamp_chicago": "2026-11-30T11:38-06:00",
+      "timestamp_precision": "minute",
+      "QA_MODE": false
+    },
+    {
+      "phase": "Controlled publication",
+      "published_revision": 1416,
+      "timestamp_chicago": "2026-11-30T11:45-06:00",
+      "timestamp_precision": "minute",
+      "status": "PUBLISHED / PUBLIC QA IN PROGRESS"
+    }
+  ],
+  "additional_public_viewport_observations": {
+    "actual_css_width_px": 1363,
+    "status": "PASS FOR THE REPORTED 1363PX CHECK; DOES NOT SUBSTITUTE FOR REQUIRED EXACT WIDTHS",
+    "pages": [
+      {
+        "page_key": "home",
+        "page_name": "Home",
+        "native_ids": [
+          "mpHomeSection",
+          "mpHomeHeadline",
+          "mpHomeMessage",
+          "mpHomeButton"
+        ],
+        "root_reported_exact_native_component_ids_verified": true,
+        "component_instance_ids_not_transcribed": true,
+        "section_height_px": 190,
+        "cta_width_px": 230,
+        "cta_height_px": 48,
+        "approved_real_copy_verified": true,
+        "destination": "https://www.matrixmassage.net/cyber-monday-spa-deals-salem-wi"
+      },
+      {
+        "page_key": "massage",
+        "page_name": "Massage",
+        "native_ids": [
+          "mpMassageSection",
+          "mpMassageHeadline",
+          "mpMassageMessage",
+          "mpMassageButton"
+        ],
+        "root_reported_exact_native_component_ids_verified": true,
+        "component_instance_ids_not_transcribed": true,
+        "section_height_px": 190,
+        "cta_width_px": 230,
+        "cta_height_px": 48,
+        "approved_real_copy_verified": true,
+        "destination": "https://www.matrixmassage.net/cyber-monday-spa-deals-salem-wi"
+      },
+      {
+        "page_key": "headspa",
+        "page_name": "Head Spa",
+        "native_ids": [
+          "mpHeadSpaSection",
+          "mpHeadSpaHeadline",
+          "mpHeadSpaMessage",
+          "mpHeadSpaButton"
+        ],
+        "root_reported_exact_native_component_ids_verified": true,
+        "component_instance_ids_not_transcribed": true,
+        "section_height_px": 190,
+        "cta_width_px": 230,
+        "cta_height_px": 48,
+        "approved_real_copy_verified": true,
+        "destination": "https://www.matrixmassage.net/cyber-monday-spa-deals-salem-wi"
+      },
+      {
+        "page_key": "facials",
+        "page_name": "Facials",
+        "native_ids": [
+          "mpFacialsSection",
+          "mpFacialsHeadline",
+          "mpFacialsMessage",
+          "mpFacialsButton"
+        ],
+        "root_reported_exact_native_component_ids_verified": true,
+        "component_instance_ids_not_transcribed": true,
+        "section_height_px": 190,
+        "cta_width_px": 230,
+        "cta_height_px": 48,
+        "approved_real_copy_verified": true,
+        "destination": "https://www.matrixmassage.net/cyber-monday-spa-deals-salem-wi"
+      },
+      {
+        "page_key": "beauty",
+        "page_name": "Spa & Beauty",
+        "native_ids": [
+          "mpBeautySection",
+          "mpBeautyHeadline",
+          "mpBeautyMessage",
+          "mpBeautyButton"
+        ],
+        "root_reported_exact_native_component_ids_verified": true,
+        "component_instance_ids_not_transcribed": true,
+        "section_height_px": 190,
+        "cta_width_px": 230,
+        "cta_height_px": 48,
+        "approved_real_copy_verified": true,
+        "destination": "https://www.matrixmassage.net/cyber-monday-spa-deals-salem-wi"
+      },
+      {
+        "page_key": "lashes",
+        "page_name": "Lashes",
+        "native_ids": [
+          "mpLashesSection",
+          "mpLashesHeadline",
+          "mpLashesMessage",
+          "mpLashesButton"
+        ],
+        "root_reported_exact_native_component_ids_verified": true,
+        "component_instance_ids_not_transcribed": true,
+        "section_height_px": 190,
+        "cta_width_px": 230,
+        "cta_height_px": 48,
+        "approved_real_copy_verified": true,
+        "destination": "https://www.matrixmassage.net/cyber-monday-spa-deals-salem-wi"
+      },
+      {
+        "page_key": "giftcards",
+        "page_name": "Gift Cards",
+        "native_ids": [
+          "mpGiftCardsSection",
+          "mpGiftCardsHeadline",
+          "mpGiftCardsMessage",
+          "mpGiftCardsButton"
+        ],
+        "root_reported_exact_native_component_ids_verified": true,
+        "component_instance_ids_not_transcribed": true,
+        "section_height_px": 190,
+        "cta_width_px": 230,
+        "cta_height_px": 48,
+        "approved_real_copy_verified": true,
+        "destination": "https://www.matrixmassage.net/cyber-monday-spa-deals-salem-wi"
+      }
+    ],
+    "evidence_refs": [
+      "Root public-page DOM/native component observations at actual CSS1363"
+    ]
+  },
+  "public_mobile_evidence_limit": {
+    "status": "GENUINE PUBLIC 390 MOBILE-DEVICE/SURFACE RENDERING NOT TESTED",
+    "attempted_iframe_width_px": 390,
+    "observed_behavior": "Iframe retained the desktop branch with minimum width 980; setting the iframe to 390 did not establish a mobile viewport.",
+    "accepted_as_public_mobile_proof": false,
+    "private_native_mobile_proof": {
+      "actual_css_width_px": 320,
+      "placements": 7,
+      "maximum_text_fit": "PASS",
+      "receipt": "qa/PRIVATE-INSTALL-QA.json"
+    },
+    "remaining": "Verify published rendering on a genuine390 CSS-pixel mobile device/viewing surface; record surface width and actual document layout width. Preserve the native mobile configuration. The already-passed320 private mobile test remains separate evidence.",
+    "native_view_site_on_mobile_observation": "QR-only route confirmed"
+  },
+  "functional_automation_status": "LIVE VERIFIED",
+  "exact_desktop_acceptance_summary": {
+    "pages": 7,
+    "actual_css_widths_px": [
+      1280,
+      1440
+    ],
+    "on_checks_passed": 14,
+    "off_checks_passed": 14,
+    "transform": "none",
+    "off_height_px": 0,
+    "horizontal_overflow": false
+  },
+  "cyber_desktop_acceptance": {
+    "status": "PASS AT BOTH EXACT DESKTOP WIDTHS",
+    "actual_css_widths_px": [
+      1280,
+      1440
+    ],
+    "card_count": 2,
+    "card_width_px": 485,
+    "reported_card_heights_px": [
+      581.953125,
+      583.484375
+    ],
+    "cta_width_px": 186.90625,
+    "cta_height_px": 46,
+    "cta_destination": "sms:+12629399325",
+    "document_scroll_width_px": {
+      "1280": 1265,
+      "1440": 1425
+    },
+    "horizontal_overflow": false,
+    "evidence_refs": [
+      "Root public Cyber native geometry observations at actual1280/1440"
+    ]
+  },
+  "public_date_and_off_proofs": [
+    {
+      "check": "Past-date exclusion on already-open public Gift Cards page",
+      "sheet_cells": "Promotions!C4:D4",
+      "ordinary_UI_values": [
+        "2026-11-29",
+        "2026-11-29"
+      ],
+      "sheet_status": "VERIFIED",
+      "result": "Banner hidden; section height0",
+      "observed_delay_seconds": 40.029,
+      "page_reload_required": false,
+      "evidence_refs": [
+        "Root ordinary Sheets date edit and already-open Gift Cards public page"
+      ]
+    },
+    {
+      "check": "Current dates restored",
+      "sheet_cells": "Promotions!C4:D4",
+      "ordinary_UI_values": [
+        "2026-11-30",
+        "2026-11-30"
+      ],
+      "result": "Banner visible again",
+      "observed_delay_seconds": null,
+      "evidence_refs": [
+        "Root restoration and public page readback"
+      ]
+    },
+    {
+      "check": "Master OFF on already-open public Facials page",
+      "sheet_cell": "Control!B3",
+      "ordinary_UI_value": false,
+      "result": "Banner visibility false; section height0",
+      "observed_delay_seconds": 22.211,
+      "page_reload_required": false,
+      "evidence_refs": [
+        "Root ordinary Sheets master edit and already-open Facials public page"
+      ]
+    },
+    {
+      "check": "QA campaign row disabled",
+      "sheet_cell": "Promotions!B4",
+      "ordinary_UI_value": false,
+      "result": "Row4 disabled; dates remain restored November30",
+      "evidence_refs": [
+        "Root ordinary Sheets UI edit"
+      ]
+    }
+  ],
+  "protected_public_observations": {
+    "Home": {
+      "title_exact_match": true,
+      "canonical_exact_match": true,
+      "proper_existing_headings": true,
+      "Square_links_preserved_by_unchanged_source": true,
+      "visible_Black_Friday_occurrences": 0
+    },
+    "Gift Cards": {
+      "title_exact_match": true,
+      "canonical_exact_match": true,
+      "proper_existing_headings": true,
+      "Square_links_preserved_by_unchanged_source": true,
+      "visible_Black_Friday_occurrences": 0
+    },
+    "Facials": {
+      "title_exact_match": true,
+      "canonical_exact_match": true,
+      "proper_existing_headings": true,
+      "Square_links_preserved_by_unchanged_source": true
+    },
+    "evidence_source": "Root public title/canonical/heading observations and exact preserved source comparison; exact text strings were not transcribed in this handoff."
+  },
+  "guide_receipt": {
+    "status": "FINAL GUIDE TEXT SAVED / READBACK VERIFIED",
+    "repository_path": "qa/FINAL-SHEET-GUIDE-LIVE-VERIFIED-2026-11-30.json",
+    "observed_after_UTC": "2026-11-30 18:00:20 UTC",
+    "observed_after_Central": "2026-11-30 12:00:20 CST",
+    "text_cells_exact": 19,
+    "new_style_range": "Guide!A17:B20",
+    "auto_resized_rows": "Guide rows17–20 only",
+    "existing_instruction_formats_preserved": true,
+    "all_other_read_cells_preserved": true,
+    "operational_data_not_written": true,
+    "dynamic_statuses_not_written": true,
+    "sha256": "737a3fccd70e776f498e53e9d250d2db2d151f4d1523ca8b4309bed451a4354d"
+  },
+  "approved_banner_row4": {
+    "name": "Cyber Monday 2026 — website banner",
+    "enabled": false,
+    "start_date": "2026-11-30",
+    "last_day": "2026-11-30",
+    "headline": "Cyber Monday Spa Deals in Salem, WI",
+    "message": "Give your shoulders some attention, your skin a fresh start, or yourself an evening with nowhere else to be.",
+    "button_label": "Explore the offers",
+    "destination": "https://www.matrixmassage.net/cyber-monday-spa-deals-salem-wi",
+    "selected_pages": [
+      "Home",
+      "Massage",
+      "Head Spa",
+      "Facials",
+      "Spa & Beauty",
+      "Lashes",
+      "Gift Cards"
+    ],
+    "source": "Final guide receipt fullAfterReadback; public copy agreement verified by root."
+  }
+}

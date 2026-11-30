@@ -1,0 +1,30 @@
+{
+  "status": "LOCAL SOURCE PRESERVATION VERIFIED FOR TWO COMPLETE BASELINES",
+  "pages": [
+    {
+      "page_key": "facials",
+      "page_id": "rrxx1",
+      "updated_sha256": "46916e8745bc5a69cdf711c551c45a9d799dc74ca66770df37328d173532de18",
+      "updated_utf16_characters": 18481,
+      "restored_baseline_sha256": "e130c91159fb5ecf191717f50be509ea2645b2312d99ae8b50a6b76486ac3942",
+      "exact_two_additions_only": true,
+      "changed_baseline_rejected": true,
+      "unrelated_source_change_rejected": true,
+      "syntax_check": "PASS"
+    },
+    {
+      "page_key": "giftcards",
+      "page_id": "t538a",
+      "updated_sha256": "acc6960d0b556328e5a56211ac40ae3dd5c6c33a90e04a2a3e317e537ab636c0",
+      "updated_utf16_characters": 14826,
+      "restored_baseline_sha256": "6c1d958035251661102ace0971691895bd037e2f3b648cbe94d966b6b41cd652",
+      "exact_two_additions_only": true,
+      "changed_baseline_rejected": true,
+      "unrelated_source_change_rejected": true,
+      "syntax_check": "PASS"
+    }
+  ],
+  "remaining_four": "Exact guarded recipes and root-observed baseline hashes only; no locally reconstructed full source.",
+  "remote_commit_performed": false,
+  "wix_publication_performed": false
+}
