@@ -1,11 +1,11 @@
-import { activeCyberOffers, previewCyberOffers } from 'backend/cyberOffers.web';
-import { page } from 'public/matrixCyberOfferView';
+import { activeCyberContent, previewCyberContent } from 'backend/cyberOffers.web';
+import { page, pageImages, legacySafeOffers } from 'public/matrixCyberOfferView';
 import wixWindowFrontend from 'wix-window-frontend';
 $w.onReady(async function () {
   const element=$w('#matrixCyberMonday');
   const browser=wixWindowFrontend.rendering.env==='browser';
-  const read=wixWindowFrontend.viewMode==='Preview'?previewCyberOffers:activeCyberOffers;
-  let last=null;
+  const read=wixWindowFrontend.viewMode==='Preview'?previewCyberContent:activeCyberContent;
+  let last=null,lastImages=pageImages();
   async function readRows(){
     if(!browser)return read();
     let timeout;
@@ -17,10 +17,19 @@ $w.onReady(async function () {
     } finally {clearTimeout(timeout);}
   }
   async function refresh(){
-    let rows=[];
-    try {rows=await readRows();} catch { /* Clear stale offers and continue polling. */ }
-    const value=JSON.stringify(rows);
-    if(value!==last){element.seoMarkup=page(rows);element.setAttribute('offer-data',value);last=value;}
+    let offers=[];
+    try {
+      const content=await readRows();
+      if(!content||!Array.isArray(content.offers))throw new Error('Invalid offer response.');
+      offers=content.offers;lastImages=pageImages(content.images);
+    } catch { /* Clear stale offers, retain the last safe page images and continue polling. */ }
+    const value=JSON.stringify({offers,images:lastImages});
+    if(value!==last){
+      element.seoMarkup=page(offers,lastImages);
+      element.setAttribute('page-images',JSON.stringify(lastImages));
+      element.setAttribute('offer-data',JSON.stringify(legacySafeOffers(offers)));
+      last=value;
+    }
     if(browser){setTimeout(refresh,30000);}
   }
   await refresh();

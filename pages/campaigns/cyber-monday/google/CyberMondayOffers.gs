@@ -17,13 +17,13 @@ function matrixCyberOfferEdit_(e) {
   if (!e || !e.source || !e.range || e.source.getId() !== MATRIX_PROMO_SHEET) return false;
   const range = e.range;
   if (range.getSheet().getName() !== 'Cyber Monday Offers' || range.getLastRow() < 4 ||
-      range.getColumn() > 11 || range.getLastColumn() < 1) return false;
+      range.getColumn() > 12 || range.getLastColumn() < 1) return false;
   matrixCyberOfferUpdate_(false, e.source);
   return true;
 }
 
 function matrixCyberOfferValidate_(offer, rowNumber) {
-  const fields = {name:80,price:34,duration:50,description:460,terms:260,photo:20,label:40,href:600,startAt:24,endAt:24};
+  const fields = {name:80,price:34,duration:50,description:460,terms:260,photo:2048,label:40,href:600,startAt:24,endAt:24};
   const labels = {name:'offer name',price:'price or deal',duration:'duration',description:'description',terms:'terms',photo:'photo',label:'button label',href:'booking destination',startAt:'start date',endAt:'last day'};
   for (const field of Object.keys(fields)) {
     const value = offer[field];
@@ -32,8 +32,9 @@ function matrixCyberOfferValidate_(offer, rowNumber) {
       throw Error('Row ' + rowNumber + ': check ' + labels[field] + ' (maximum ' + fields[field] + ' characters).');
     }
   }
-  if (!['Massage','Facial','Head Spa','Lashes','Brand water'].includes(offer.photo)) {
-    throw Error('Row ' + rowNumber + ': choose a photo from the dropdown.');
+  if (!offer.image || !matrixWebsiteSafeImageUrl_(offer.image.src) || typeof offer.image.alt!=='string' ||
+      [...offer.image.alt].length>160 || /[<>\u0000-\u001f\u007f]/.test(offer.image.alt)) {
+    throw Error('Row ' + rowNumber + ': check Photo and Photo alt text.');
   }
   const destination = /^(?:https:\/\/)(?:www\.matrixmassage\.net|matrixmassage\.net|book\.squareup\.com|checkout\.square\.site|square\.link)(?:[/?#][^\s\\<>"]*)?$/i;
   if (offer.href !== 'sms:+12629399325' && !destination.test(offer.href)) {
@@ -78,7 +79,11 @@ function matrixCyberOfferUpdateLocked_(preview, workbook) {
       throw Error('Keep the original header and use offer rows 5–54.');
     }
     // Read the latest cells only after acquiring the shared lock; queued edits never replay stale event values.
-    const range = tab.getRange('A5:K54');
+    const altHeader=tab.getMaxColumns()>=12?String(tab.getRange('L4').getValues()[0][0]||''):'';
+    if (altHeader && altHeader!=='Photo alt text') throw Error('Keep Photo alt text in L4.');
+    const imageCatalog=matrixWebsiteImages_(ss);
+    const images=imageCatalog.settings;
+    const range = tab.getRange(altHeader?'A5:L54':'A5:K54');
     const rows = range.getValues();
     const display = range.getDisplayValues();
     const offers = [];
@@ -93,13 +98,17 @@ function matrixCyberOfferUpdateLocked_(preview, workbook) {
         offer = {name,price,duration,description,terms,photo,label,href,
           startAt:matrixPromoDate_(row[7],false),endAt:matrixPromoDate_(row[8],true)};
       } catch (_) { throw Error('Row ' + (i + 5) + ': use valid start and last-day date cells.'); }
+      try {
+        offer.image=imageCatalog.resolve(photo,altHeader?String(display[i][11]||'').trim():'',true);
+        if (!offer.image.alt) offer.image.alt=name;
+      } catch (error) {throw Error('Row '+(i+5)+': '+error.message);}
       offers.push(matrixCyberOfferValidate_(offer, i + 5));
     });
     const revision = String(Date.now()) + '-' + Utilities.getUuid();
     const endpoint = privatePreview ? 'https://www.matrixmassage.net/_functions-dev/matrixCyberOffers' :
       'https://www.matrixmassage.net/_functions/matrixCyberOffers' + (mode === 'test' ? '?rc=test-site' : '');
     function send(action) {
-      const body = action === 'apply' ? {action,mode,revision,offers} : {action,mode};
+      const body = action === 'apply' ? {action,mode,revision,offers,images} : {action,mode};
       const response = UrlFetchApp.fetch(endpoint, {
         method:'post',contentType:'application/json',headers:{'X-Matrix-Promotion-Key':key},
         payload:JSON.stringify(body),muteHttpExceptions:true,followRedirects:false,validateHttpsCertificates:true
@@ -112,7 +121,7 @@ function matrixCyberOfferUpdateLocked_(preview, workbook) {
     attempted = true;
     try { send('apply'); } catch (_) { /* Read before any additional write. */ }
     const saved = send('read');
-    if (saved.revision !== revision || JSON.stringify(saved.offers) !== JSON.stringify(offers)) {
+    if (saved.revision !== revision || JSON.stringify(saved.offers) !== JSON.stringify(offers) || JSON.stringify(saved.images) !== JSON.stringify(images)) {
       throw Error('Saved offers could not be confirmed. Check the connection before retrying.');
     }
     status.setValue((privatePreview ? 'PRIVATE PREVIEW VERIFIED' : mode === 'test' ? 'TEST ONLY VERIFIED' : 'LIVE VERIFIED') +

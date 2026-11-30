@@ -1,0 +1,51 @@
+{
+  "baselineCommit": "ab3490ce9d3c9044ea9f3790899731e078c7a960",
+  "baselineWixRevision": 1416,
+  "scope": "Existing Cyber promotional image controls; seven native banners stay text-only.",
+  "files": [
+    {
+      "local": "/workspace/scratch/b9769b764eb5/banner-work/images/updated/google/MatrixPromotions.gs",
+      "repositoryPath": "operations/promotions-automation/banner/google/MatrixPromotions.gs",
+      "purpose": "deploy",
+      "sha256": "8e8eac7e6da0334f418f0a9718de78ec65b6deefd174bebbde57e7a46cbaf800",
+      "bytes": 20697
+    },
+    {
+      "local": "/workspace/scratch/b9769b764eb5/banner-work/images/updated/tests/automation.test.cjs",
+      "repositoryPath": "operations/promotions-automation/banner/tests/automation.test.cjs",
+      "purpose": "test",
+      "sha256": "86b167223fda0a4fd2d2ce6a32d59c91c7fc00986066ae047ac644af9937de8e",
+      "bytes": 20170
+    },
+    {
+      "local": "/workspace/scratch/b9769b764eb5/banner-work/images/updated/tests/image-library.test.cjs",
+      "repositoryPath": "operations/promotions-automation/banner/tests/image-library.test.cjs",
+      "purpose": "test",
+      "sha256": "238fc559c0306fb45524cadc6b1f37d190ca3aabb7b30280eefb14dd870fb0d3",
+      "bytes": 11254
+    }
+  ],
+  "unchangedBannerRuntime": [
+    "wix/public/matrixPromoUi.js",
+    "wix/backend/matrixPromoCore.js",
+    "wix/backend/matrixPromoHttp.js",
+    "all seven native layouts/page initializers"
+  ],
+  "tests": {
+    "sharedImageLibrary": {
+      "passed": 20,
+      "command": "node operations/promotions-automation/banner/tests/image-library.test.cjs"
+    },
+    "establishedBannerAutomation": {
+      "passed": 34,
+      "note": "Only two mock schema updates; exercised actual new CyberMondayOffers.gs worker."
+    }
+  },
+  "sheetSetup": "Applied via connected tool; 2289 existing cell values preserved, 100 IMAGE formulas and 52 warning dropdowns verified. Root native six-thumbnail proof recorded.",
+  "finalGuide": "Prepared separately, awaiting root public-image proof.",
+  "receipts": [
+    "audit/SHEET-IMAGE-SETUP-BEFORE.json",
+    "audit/SHEET-IMAGE-SETUP-VERIFIED.json",
+    "audit/SHEET-IMAGE-PREVIEWS-VERIFIED.json"
+  ]
+}

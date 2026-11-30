@@ -1,0 +1,1660 @@
+{
+  "head": "ab3490ce9d3c9044ea9f3790899731e078c7a960",
+  "scannedFiles": 883,
+  "scannedUniqueTextBlobs": 801,
+  "errorCount": 0,
+  "knownRejectedAsset": {
+    "url": "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@f9c063da3d7970ff13667252772af99c2874585e/pages/spa-beauty/facials/assets/review-2/facial-treatment.webp",
+    "sha256": "9d11494c9d64509d457ef08f8ea86715344ac810ac25751efae86dc141489d3a",
+    "git_blob": "e48f6733f0e5ba0704e89f387a44879da51192a8",
+    "source_drive_id": "1YLL2SxXPpyzFAEYSWMdEtFmFGjVpzxR_"
+  },
+  "matches": [
+    {
+      "sha": "accb5916fef64f50532b0755518e2d91fb92c7f8",
+      "files": [
+        "operations/promotions-automation/native-page-code/2026-11-30/t538a/WIX_PAGE_CODE.before.js"
+      ],
+      "needles": [
+        "facial-treatment.webp"
+      ],
+      "contexts": [
+        {
+          "needle": "facial-treatment.webp",
+          "line": 6,
+          "context": "ervice\\\"><img src=\\\"https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@f9c063da3d7970ff13667252772af99c2874585e/pages/spa-beauty/facials/assets/review-2/facial-treatment.webp\\\" alt=\\\"Facial treatment with steam at Matrix Massage &amp; Bodywork\\\" loading=\\\"lazy\\\" width=\\\"640\\\" height=\\\"560\\\"><div class=\\\"gc-card-copy\\\"><p class=\\\"gc-eyebrow\\\">FACIAL GIF"
+        }
+      ]
+    },
+    {
+      "sha": "402b013984886855bb244c3b1c7a7c03786c2a0f",
+      "files": [
+        "operations/promotions-automation/native-page-code/2026-11-30/t538a/WIX_PAGE_CODE.updated.js"
+      ],
+      "needles": [
+        "facial-treatment.webp"
+      ],
+      "contexts": [
+        {
+          "needle": "facial-treatment.webp",
+          "line": 8,
+          "context": "ervice\\\"><img src=\\\"https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@f9c063da3d7970ff13667252772af99c2874585e/pages/spa-beauty/facials/assets/review-2/facial-treatment.webp\\\" alt=\\\"Facial treatment with steam at Matrix Massage &amp; Bodywork\\\" loading=\\\"lazy\\\" width=\\\"640\\\" height=\\\"560\\\"><div class=\\\"gc-card-copy\\\"><p class=\\\"gc-eyebrow\\\">FACIAL GIF"
+        }
+      ]
+    },
+    {
+      "sha": "f27e8df32cd4ac1073389b15f36091e020613243",
+      "files": [
+        "operations/promotions-automation/native-page-code/2026-11-30/rrxx1/WIX_PAGE_CODE.updated.js"
+      ],
+      "needles": [
+        "facial-treatment.webp"
+      ],
+      "contexts": [
+        {
+          "needle": "facial-treatment.webp",
+          "line": 5,
+          "context": " split\\\"><img src=\\\"https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@f9c063da3d7970ff13667252772af99c2874585e/pages/spa-beauty/facials/assets/review-2/facial-treatment.webp\\\" alt=\\\"A facial treatment in progress from the Matrix treatment photo collection.\\\" width=\\\"1536\\\" height=\\\"1024\\\" loading=\\\"lazy\\\"><div class=\\\"split-copy\\\"><p class=\\\"eyebrow\\\""
+        }
+      ]
+    },
+    {
+      "sha": "d2762bb17f6e6854d687b730d49951a21d59946f",
+      "files": [
+        "operations/promotions-automation/native-page-code/2026-11-30/rrxx1/WIX_PAGE_CODE.before.js"
+      ],
+      "needles": [
+        "facial-treatment.webp"
+      ],
+      "contexts": [
+        {
+          "needle": "facial-treatment.webp",
+          "line": 3,
+          "context": " split\\\"><img src=\\\"https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@f9c063da3d7970ff13667252772af99c2874585e/pages/spa-beauty/facials/assets/review-2/facial-treatment.webp\\\" alt=\\\"A facial treatment in progress from the Matrix treatment photo collection.\\\" width=\\\"1536\\\" height=\\\"1024\\\" loading=\\\"lazy\\\"><div class=\\\"split-copy\\\"><p class=\\\"eyebrow\\\""
+        }
+      ]
+    },
+    {
+      "sha": "fdf6b3fd544ec8324b3f8e3b145ca43600affae9",
+      "files": [
+        "pages/campaigns/cyber-monday/wix/matrixCyberMonday.js"
+      ],
+      "needles": [
+        "facial-treatment.webp"
+      ],
+      "contexts": [
+        {
+          "needle": "facial-treatment.webp",
+          "line": 8,
+          "context": "massage-720.webp','Hands working across the shoulder during a Matrix massage'],\n  Facial: [cdn + 'f9c063da3d7970ff13667252772af99c2874585e/pages/spa-beauty/facials/assets/review-2/facial-treatment.webp','Facial treatment at Matrix Massage & Bodywork'],\n  'Head Spa': [cdn + 'f9c063da3d7970ff13667252772af99c2874585e/pages/spa-beauty/head-spa/assets/review-2/matrix-waterfall.webp',"
+        }
+      ]
+    },
+    {
+      "sha": "bd766fbe142720a1026eefbbcfdef71ff721857f",
+      "files": [
+        "pages/campaigns/cyber-monday/wix/matrixCyberOfferView.js"
+      ],
+      "needles": [
+        "facial-treatment.webp"
+      ],
+      "contexts": [
+        {
+          "needle": "facial-treatment.webp",
+          "line": 7,
+          "context": "massage-720.webp','Hands working across the shoulder during a Matrix massage'],\n  Facial: [cdn + 'f9c063da3d7970ff13667252772af99c2874585e/pages/spa-beauty/facials/assets/review-2/facial-treatment.webp','Facial treatment at Matrix Massage & Bodywork'],\n  'Head Spa': [cdn + 'f9c063da3d7970ff13667252772af99c2874585e/pages/spa-beauty/head-spa/assets/review-2/matrix-waterfall.webp',"
+        }
+      ]
+    },
+    {
+      "sha": "bbe0dd884eef4f1fc378d62fd82db60116a45cef",
+      "files": [
+        "pages/gift-cards/WIX_PAGE_CODE.js",
+        "pages/gift-cards/WIX_PAGE_CODE.readback.js"
+      ],
+      "needles": [
+        "facial-treatment.webp"
+      ],
+      "contexts": [
+        {
+          "needle": "facial-treatment.webp",
+          "line": 6,
+          "context": "ervice\\\"><img src=\\\"https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@f9c063da3d7970ff13667252772af99c2874585e/pages/spa-beauty/facials/assets/review-2/facial-treatment.webp\\\" alt=\\\"Facial treatment with steam at Matrix Massage &amp; Bodywork\\\" loading=\\\"lazy\\\" width=\\\"640\\\" height=\\\"560\\\"><div class=\\\"gc-card-copy\\\"><p class=\\\"gc-eyebrow\\\">FACIAL GIF"
+        }
+      ]
+    },
+    {
+      "sha": "e75239e845b2fb0a435ebf3d33db70e89f00e0df",
+      "files": [
+        "pages/gift-cards/body.html",
+        "pages/gift-cards/review-4/body.html"
+      ],
+      "needles": [
+        "facial-treatment.webp"
+      ],
+      "contexts": [
+        {
+          "needle": "facial-treatment.webp",
+          "line": 15,
+          "context": "-service\"><img src=\"https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@f9c063da3d7970ff13667252772af99c2874585e/pages/spa-beauty/facials/assets/review-2/facial-treatment.webp\" alt=\"Facial treatment with steam at Matrix Massage &amp; Bodywork\" loading=\"lazy\" width=\"640\" height=\"560\"><div class=\"gc-card-copy\"><p class=\"gc-eyebrow\">FACIAL GIFTS</p><h3>Fac"
+        }
+      ]
+    },
+    {
+      "sha": "6ea2b69bb1c9f8d307c433f7e7f68f4fe7b91e7a",
+      "files": [
+        "pages/gift-cards/review-1/build-manifest.json"
+      ],
+      "needles": [
+        "facial-treatment.webp"
+      ],
+      "contexts": [
+        {
+          "needle": "facial-treatment.webp",
+          "line": 55,
+          "context": "    {\n      \"src\": \"https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@657e1bdb061e09531b7a5ffa9fcbac58896ec3c6/pages/spa-beauty/facials/assets/review-2/facial-treatment.webp\",\n      \"alt\": \"Facial treatment with steam at Matrix Massage & Bodywork\"\n    },\n    {\n      \"src\": \"https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@"
+        }
+      ]
+    },
+    {
+      "sha": "82a2087fb600793e84fca8dc624c0071bb85fa74",
+      "files": [
+        "pages/gift-cards/review-1/body.html"
+      ],
+      "needles": [
+        "facial-treatment.webp"
+      ],
+      "contexts": [
+        {
+          "needle": "facial-treatment.webp",
+          "line": 15,
+          "context": "-service\"><img src=\"https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@657e1bdb061e09531b7a5ffa9fcbac58896ec3c6/pages/spa-beauty/facials/assets/review-2/facial-treatment.webp\" alt=\"Facial treatment with steam at Matrix Massage &amp; Bodywork\" loading=\"lazy\" width=\"640\" height=\"560\"><div class=\"gc-card-copy\"><p class=\"gc-eyebrow\">FACIAL GIFTS</p><h3>Fac"
+        }
+      ]
+    },
+    {
+      "sha": "ca264a2ca31d9b4d7e3f21e3f886900bfd2a53f8",
+      "files": [
+        "pages/gift-cards/review-1/qa-1280.html"
+      ],
+      "needles": [
+        "facial-treatment.webp"
+      ],
+      "contexts": [
+        {
+          "needle": "facial-treatment.webp",
+          "line": 101,
+          "context": "t;&lt;img src=&quot;https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@657e1bdb061e09531b7a5ffa9fcbac58896ec3c6/pages/spa-beauty/facials/assets/review-2/facial-treatment.webp&quot; alt=&quot;Facial treatment with steam at Matrix Massage &amp;amp; Bodywork&quot; loading=&quot;lazy&quot; width=&quot;640&quot; height=&quot;560&quot;&gt;&lt;div class=&quot"
+        }
+      ]
+    },
+    {
+      "sha": "1b2540cd60ce93df8b9b4033c7abe499291f55a7",
+      "files": [
+        "pages/gift-cards/review-1/WIX_SEO_SNIPPET_CANDIDATE.js"
+      ],
+      "needles": [
+        "facial-treatment.webp"
+      ],
+      "contexts": [
+        {
+          "needle": "facial-treatment.webp",
+          "line": 3,
+          "context": "ervice\\\"><img src=\\\"https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@657e1bdb061e09531b7a5ffa9fcbac58896ec3c6/pages/spa-beauty/facials/assets/review-2/facial-treatment.webp\\\" alt=\\\"Facial treatment with steam at Matrix Massage &amp; Bodywork\\\" loading=\\\"lazy\\\" width=\\\"640\\\" height=\\\"560\\\"><div class=\\\"gc-card-copy\\\"><p class=\\\"gc-eyebrow\\\">FACIAL GIF"
+        }
+      ]
+    },
+    {
+      "sha": "d652adabecdc13e2fcb9f2a6df835ed3fd781279",
+      "files": [
+        "pages/gift-cards/review-1/preview.html"
+      ],
+      "needles": [
+        "facial-treatment.webp"
+      ],
+      "contexts": [
+        {
+          "needle": "facial-treatment.webp",
+          "line": 101,
+          "context": "-service\"><img src=\"https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@657e1bdb061e09531b7a5ffa9fcbac58896ec3c6/pages/spa-beauty/facials/assets/review-2/facial-treatment.webp\" alt=\"Facial treatment with steam at Matrix Massage &amp; Bodywork\" loading=\"lazy\" width=\"640\" height=\"560\"><div class=\"gc-card-copy\"><p class=\"gc-eyebrow\">FACIAL GIFTS</p><h3>Fac"
+        }
+      ]
+    },
+    {
+      "sha": "aad417a260017d3dda7b2905f61ad698fe8a60c2",
+      "files": [
+        "pages/gift-cards/review-1/qa-1440.html"
+      ],
+      "needles": [
+        "facial-treatment.webp"
+      ],
+      "contexts": [
+        {
+          "needle": "facial-treatment.webp",
+          "line": 101,
+          "context": "t;&lt;img src=&quot;https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@657e1bdb061e09531b7a5ffa9fcbac58896ec3c6/pages/spa-beauty/facials/assets/review-2/facial-treatment.webp&quot; alt=&quot;Facial treatment with steam at Matrix Massage &amp;amp; Bodywork&quot; loading=&quot;lazy&quot; width=&quot;640&quot; height=&quot;560&quot;&gt;&lt;div class=&quot"
+        }
+      ]
+    },
+    {
+      "sha": "573328c7ff661d5a6c9fde9a81b9a51bd068c984",
+      "files": [
+        "pages/gift-cards/review-1/qa-1920.html"
+      ],
+      "needles": [
+        "facial-treatment.webp"
+      ],
+      "contexts": [
+        {
+          "needle": "facial-treatment.webp",
+          "line": 101,
+          "context": "t;&lt;img src=&quot;https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@657e1bdb061e09531b7a5ffa9fcbac58896ec3c6/pages/spa-beauty/facials/assets/review-2/facial-treatment.webp&quot; alt=&quot;Facial treatment with steam at Matrix Massage &amp;amp; Bodywork&quot; loading=&quot;lazy&quot; width=&quot;640&quot; height=&quot;560&quot;&gt;&lt;div class=&quot"
+        }
+      ]
+    },
+    {
+      "sha": "4e365c49434dc12dfaffd31220ba096c4f51d2ff",
+      "files": [
+        "pages/gift-cards/review-1/qa-320.html"
+      ],
+      "needles": [
+        "facial-treatment.webp"
+      ],
+      "contexts": [
+        {
+          "needle": "facial-treatment.webp",
+          "line": 101,
+          "context": "t;&lt;img src=&quot;https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@657e1bdb061e09531b7a5ffa9fcbac58896ec3c6/pages/spa-beauty/facials/assets/review-2/facial-treatment.webp&quot; alt=&quot;Facial treatment with steam at Matrix Massage &amp;amp; Bodywork&quot; loading=&quot;lazy&quot; width=&quot;640&quot; height=&quot;560&quot;&gt;&lt;div class=&quot"
+        }
+      ]
+    },
+    {
+      "sha": "11e826e761758e9e6900dab73166f39485ecfad5",
+      "files": [
+        "pages/gift-cards/review-1/qa-390.html"
+      ],
+      "needles": [
+        "facial-treatment.webp"
+      ],
+      "contexts": [
+        {
+          "needle": "facial-treatment.webp",
+          "line": 101,
+          "context": "t;&lt;img src=&quot;https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@657e1bdb061e09531b7a5ffa9fcbac58896ec3c6/pages/spa-beauty/facials/assets/review-2/facial-treatment.webp&quot; alt=&quot;Facial treatment with steam at Matrix Massage &amp;amp; Bodywork&quot; loading=&quot;lazy&quot; width=&quot;640&quot; height=&quot;560&quot;&gt;&lt;div class=&quot"
+        }
+      ]
+    },
+    {
+      "sha": "28ce27026ed8bd5b2dfe13fe92b60eb787b1f004",
+      "files": [
+        "pages/gift-cards/review-1/qa-768.html"
+      ],
+      "needles": [
+        "facial-treatment.webp"
+      ],
+      "contexts": [
+        {
+          "needle": "facial-treatment.webp",
+          "line": 101,
+          "context": "t;&lt;img src=&quot;https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@657e1bdb061e09531b7a5ffa9fcbac58896ec3c6/pages/spa-beauty/facials/assets/review-2/facial-treatment.webp&quot; alt=&quot;Facial treatment with steam at Matrix Massage &amp;amp; Bodywork&quot; loading=&quot;lazy&quot; width=&quot;640&quot; height=&quot;560&quot;&gt;&lt;div class=&quot"
+        }
+      ]
+    },
+    {
+      "sha": "44ca103047a3ed755a6e5a291f09c93ff2474337",
+      "files": [
+        "pages/gift-cards/review-2/body.html"
+      ],
+      "needles": [
+        "facial-treatment.webp"
+      ],
+      "contexts": [
+        {
+          "needle": "facial-treatment.webp",
+          "line": 15,
+          "context": "-service\"><img src=\"https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@f9c063da3d7970ff13667252772af99c2874585e/pages/spa-beauty/facials/assets/review-2/facial-treatment.webp\" alt=\"Facial treatment with steam at Matrix Massage &amp; Bodywork\" loading=\"lazy\" width=\"640\" height=\"560\"><div class=\"gc-card-copy\"><p class=\"gc-eyebrow\">FACIAL GIFTS</p><h3>Fac"
+        }
+      ]
+    },
+    {
+      "sha": "345f6f1e43434027f54975a24d9d2307de4f137c",
+      "files": [
+        "pages/gift-cards/review-2/build-manifest.json"
+      ],
+      "needles": [
+        "facial-treatment.webp"
+      ],
+      "contexts": [
+        {
+          "needle": "facial-treatment.webp",
+          "line": 55,
+          "context": "    {\n      \"src\": \"https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@f9c063da3d7970ff13667252772af99c2874585e/pages/spa-beauty/facials/assets/review-2/facial-treatment.webp\",\n      \"alt\": \"Facial treatment with steam at Matrix Massage & Bodywork\"\n    },\n    {\n      \"src\": \"https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@"
+        }
+      ]
+    },
+    {
+      "sha": "ba2ddf5ac4f1ae236d23ee420026aaccad40da08",
+      "files": [
+        "pages/gift-cards/review-1/renderer.js"
+      ],
+      "needles": [
+        "facial-treatment.webp"
+      ],
+      "contexts": [
+        {
+          "needle": "facial-treatment.webp",
+          "line": 3,
+          "context": "ervice\\\"><img src=\\\"https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@657e1bdb061e09531b7a5ffa9fcbac58896ec3c6/pages/spa-beauty/facials/assets/review-2/facial-treatment.webp\\\" alt=\\\"Facial treatment with steam at Matrix Massage &amp; Bodywork\\\" loading=\\\"lazy\\\" width=\\\"640\\\" height=\\\"560\\\"><div class=\\\"gc-card-copy\\\"><p class=\\\"gc-eyebrow\\\">FACIAL GIF"
+        }
+      ]
+    },
+    {
+      "sha": "b0b92493affa9b050f4d3b220865ab5f9cc6a3f7",
+      "files": [
+        "pages/gift-cards/review-2/WIX_SEO_SNIPPET_CANDIDATE.js"
+      ],
+      "needles": [
+        "facial-treatment.webp"
+      ],
+      "contexts": [
+        {
+          "needle": "facial-treatment.webp",
+          "line": 3,
+          "context": "ervice\\\"><img src=\\\"https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@f9c063da3d7970ff13667252772af99c2874585e/pages/spa-beauty/facials/assets/review-2/facial-treatment.webp\\\" alt=\\\"Facial treatment with steam at Matrix Massage &amp; Bodywork\\\" loading=\\\"lazy\\\" width=\\\"640\\\" height=\\\"560\\\"><div class=\\\"gc-card-copy\\\"><p class=\\\"gc-eyebrow\\\">FACIAL GIF"
+        }
+      ]
+    },
+    {
+      "sha": "88a0300a03baba6a53d357d8fa8982ffc2567265",
+      "files": [
+        "pages/gift-cards/review-2/preview.html"
+      ],
+      "needles": [
+        "facial-treatment.webp"
+      ],
+      "contexts": [
+        {
+          "needle": "facial-treatment.webp",
+          "line": 101,
+          "context": "-service\"><img src=\"https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@f9c063da3d7970ff13667252772af99c2874585e/pages/spa-beauty/facials/assets/review-2/facial-treatment.webp\" alt=\"Facial treatment with steam at Matrix Massage &amp; Bodywork\" loading=\"lazy\" width=\"640\" height=\"560\"><div class=\"gc-card-copy\"><p class=\"gc-eyebrow\">FACIAL GIFTS</p><h3>Fac"
+        }
+      ]
+    },
+    {
+      "sha": "a06069a89184de227ad3b7ba15a3a73153446cb5",
+      "files": [
+        "pages/gift-cards/review-2/qa-1280.html"
+      ],
+      "needles": [
+        "facial-treatment.webp"
+      ],
+      "contexts": [
+        {
+          "needle": "facial-treatment.webp",
+          "line": 101,
+          "context": "t;&lt;img src=&quot;https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@f9c063da3d7970ff13667252772af99c2874585e/pages/spa-beauty/facials/assets/review-2/facial-treatment.webp&quot; alt=&quot;Facial treatment with steam at Matrix Massage &amp;amp; Bodywork&quot; loading=&quot;lazy&quot; width=&quot;640&quot; height=&quot;560&quot;&gt;&lt;div class=&quot"
+        }
+      ]
+    },
+    {
+      "sha": "12596d46659e4a14784bee8ea97af71fe0d347c7",
+      "files": [
+        "pages/gift-cards/review-2/qa-1440.html"
+      ],
+      "needles": [
+        "facial-treatment.webp"
+      ],
+      "contexts": [
+        {
+          "needle": "facial-treatment.webp",
+          "line": 101,
+          "context": "t;&lt;img src=&quot;https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@f9c063da3d7970ff13667252772af99c2874585e/pages/spa-beauty/facials/assets/review-2/facial-treatment.webp&quot; alt=&quot;Facial treatment with steam at Matrix Massage &amp;amp; Bodywork&quot; loading=&quot;lazy&quot; width=&quot;640&quot; height=&quot;560&quot;&gt;&lt;div class=&quot"
+        }
+      ]
+    },
+    {
+      "sha": "3fa08f2fee4c252edaf913097a2edabfb8068671",
+      "files": [
+        "pages/gift-cards/review-2/qa-1920.html"
+      ],
+      "needles": [
+        "facial-treatment.webp"
+      ],
+      "contexts": [
+        {
+          "needle": "facial-treatment.webp",
+          "line": 101,
+          "context": "t;&lt;img src=&quot;https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@f9c063da3d7970ff13667252772af99c2874585e/pages/spa-beauty/facials/assets/review-2/facial-treatment.webp&quot; alt=&quot;Facial treatment with steam at Matrix Massage &amp;amp; Bodywork&quot; loading=&quot;lazy&quot; width=&quot;640&quot; height=&quot;560&quot;&gt;&lt;div class=&quot"
+        }
+      ]
+    },
+    {
+      "sha": "9f758561488c9797e27f9f43c85a9c30c26f48b1",
+      "files": [
+        "pages/gift-cards/review-2/qa-320.html"
+      ],
+      "needles": [
+        "facial-treatment.webp"
+      ],
+      "contexts": [
+        {
+          "needle": "facial-treatment.webp",
+          "line": 101,
+          "context": "t;&lt;img src=&quot;https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@f9c063da3d7970ff13667252772af99c2874585e/pages/spa-beauty/facials/assets/review-2/facial-treatment.webp&quot; alt=&quot;Facial treatment with steam at Matrix Massage &amp;amp; Bodywork&quot; loading=&quot;lazy&quot; width=&quot;640&quot; height=&quot;560&quot;&gt;&lt;div class=&quot"
+        }
+      ]
+    },
+    {
+      "sha": "771de93f8e53a2185f764ba482311fff45e44de0",
+      "files": [
+        "pages/gift-cards/review-2/qa-768.html"
+      ],
+      "needles": [
+        "facial-treatment.webp"
+      ],
+      "contexts": [
+        {
+          "needle": "facial-treatment.webp",
+          "line": 101,
+          "context": "t;&lt;img src=&quot;https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@f9c063da3d7970ff13667252772af99c2874585e/pages/spa-beauty/facials/assets/review-2/facial-treatment.webp&quot; alt=&quot;Facial treatment with steam at Matrix Massage &amp;amp; Bodywork&quot; loading=&quot;lazy&quot; width=&quot;640&quot; height=&quot;560&quot;&gt;&lt;div class=&quot"
+        }
+      ]
+    },
+    {
+      "sha": "664f9771cec1764c97895a14b0b529df413fad1d",
+      "files": [
+        "pages/gift-cards/review-2/qa-390.html"
+      ],
+      "needles": [
+        "facial-treatment.webp"
+      ],
+      "contexts": [
+        {
+          "needle": "facial-treatment.webp",
+          "line": 101,
+          "context": "t;&lt;img src=&quot;https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@f9c063da3d7970ff13667252772af99c2874585e/pages/spa-beauty/facials/assets/review-2/facial-treatment.webp&quot; alt=&quot;Facial treatment with steam at Matrix Massage &amp;amp; Bodywork&quot; loading=&quot;lazy&quot; width=&quot;640&quot; height=&quot;560&quot;&gt;&lt;div class=&quot"
+        }
+      ]
+    },
+    {
+      "sha": "b2dbf8b562003414e9d7e881aa9e34bf23d0b3ff",
+      "files": [
+        "pages/gift-cards/review-2/renderer.js"
+      ],
+      "needles": [
+        "facial-treatment.webp"
+      ],
+      "contexts": [
+        {
+          "needle": "facial-treatment.webp",
+          "line": 3,
+          "context": "ervice\\\"><img src=\\\"https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@f9c063da3d7970ff13667252772af99c2874585e/pages/spa-beauty/facials/assets/review-2/facial-treatment.webp\\\" alt=\\\"Facial treatment with steam at Matrix Massage &amp; Bodywork\\\" loading=\\\"lazy\\\" width=\\\"640\\\" height=\\\"560\\\"><div class=\\\"gc-card-copy\\\"><p class=\\\"gc-eyebrow\\\">FACIAL GIF"
+        }
+      ]
+    },
+    {
+      "sha": "3873a2d18297a0db62b43074b9edb406489d4044",
+      "files": [
+        "pages/gift-cards/review-3/WIX_SEO_SNIPPET_CANDIDATE.js"
+      ],
+      "needles": [
+        "facial-treatment.webp"
+      ],
+      "contexts": [
+        {
+          "needle": "facial-treatment.webp",
+          "line": 3,
+          "context": "ervice\\\"><img src=\\\"https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@f9c063da3d7970ff13667252772af99c2874585e/pages/spa-beauty/facials/assets/review-2/facial-treatment.webp\\\" alt=\\\"Facial treatment with steam at Matrix Massage &amp; Bodywork\\\" loading=\\\"lazy\\\" width=\\\"640\\\" height=\\\"560\\\"><div class=\\\"gc-card-copy\\\"><p class=\\\"gc-eyebrow\\\">FACIAL GIF"
+        }
+      ]
+    },
+    {
+      "sha": "06ece5e11736dac5570bf51e108a7ca284fb5fb7",
+      "files": [
+        "pages/gift-cards/review-3/body.html"
+      ],
+      "needles": [
+        "facial-treatment.webp"
+      ],
+      "contexts": [
+        {
+          "needle": "facial-treatment.webp",
+          "line": 15,
+          "context": "-service\"><img src=\"https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@f9c063da3d7970ff13667252772af99c2874585e/pages/spa-beauty/facials/assets/review-2/facial-treatment.webp\" alt=\"Facial treatment with steam at Matrix Massage &amp; Bodywork\" loading=\"lazy\" width=\"640\" height=\"560\"><div class=\"gc-card-copy\"><p class=\"gc-eyebrow\">FACIAL GIFTS</p><h3>Fac"
+        }
+      ]
+    },
+    {
+      "sha": "a8d7d439564470672b6a2ce36b0a06877829dcad",
+      "files": [
+        "pages/gift-cards/review-3/build-manifest.json"
+      ],
+      "needles": [
+        "facial-treatment.webp"
+      ],
+      "contexts": [
+        {
+          "needle": "facial-treatment.webp",
+          "line": 55,
+          "context": "    {\n      \"src\": \"https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@f9c063da3d7970ff13667252772af99c2874585e/pages/spa-beauty/facials/assets/review-2/facial-treatment.webp\",\n      \"alt\": \"Facial treatment with steam at Matrix Massage & Bodywork\"\n    },\n    {\n      \"src\": \"https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@"
+        }
+      ]
+    },
+    {
+      "sha": "c0ea254fc3c217b50773371637a7b01882e7f579",
+      "files": [
+        "pages/gift-cards/review-3/preview.html"
+      ],
+      "needles": [
+        "facial-treatment.webp"
+      ],
+      "contexts": [
+        {
+          "needle": "facial-treatment.webp",
+          "line": 101,
+          "context": "-service\"><img src=\"https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@f9c063da3d7970ff13667252772af99c2874585e/pages/spa-beauty/facials/assets/review-2/facial-treatment.webp\" alt=\"Facial treatment with steam at Matrix Massage &amp; Bodywork\" loading=\"lazy\" width=\"640\" height=\"560\"><div class=\"gc-card-copy\"><p class=\"gc-eyebrow\">FACIAL GIFTS</p><h3>Fac"
+        }
+      ]
+    },
+    {
+      "sha": "fa66ca436d0f45aa1c78a3cdcc6890fd1d378156",
+      "files": [
+        "pages/gift-cards/review-3/qa-1920.html"
+      ],
+      "needles": [
+        "facial-treatment.webp"
+      ],
+      "contexts": [
+        {
+          "needle": "facial-treatment.webp",
+          "line": 101,
+          "context": "t;&lt;img src=&quot;https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@f9c063da3d7970ff13667252772af99c2874585e/pages/spa-beauty/facials/assets/review-2/facial-treatment.webp&quot; alt=&quot;Facial treatment with steam at Matrix Massage &amp;amp; Bodywork&quot; loading=&quot;lazy&quot; width=&quot;640&quot; height=&quot;560&quot;&gt;&lt;div class=&quot"
+        }
+      ]
+    },
+    {
+      "sha": "8a56c3ce7fdb45a9c7b257615b3ae891d001bd9e",
+      "files": [
+        "pages/gift-cards/review-3/qa-320.html"
+      ],
+      "needles": [
+        "facial-treatment.webp"
+      ],
+      "contexts": [
+        {
+          "needle": "facial-treatment.webp",
+          "line": 101,
+          "context": "t;&lt;img src=&quot;https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@f9c063da3d7970ff13667252772af99c2874585e/pages/spa-beauty/facials/assets/review-2/facial-treatment.webp&quot; alt=&quot;Facial treatment with steam at Matrix Massage &amp;amp; Bodywork&quot; loading=&quot;lazy&quot; width=&quot;640&quot; height=&quot;560&quot;&gt;&lt;div class=&quot"
+        }
+      ]
+    },
+    {
+      "sha": "c323cdaaed7495bfa0efa8fccfa4ceadc48b1f32",
+      "files": [
+        "pages/gift-cards/review-3/qa-1440.html"
+      ],
+      "needles": [
+        "facial-treatment.webp"
+      ],
+      "contexts": [
+        {
+          "needle": "facial-treatment.webp",
+          "line": 101,
+          "context": "t;&lt;img src=&quot;https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@f9c063da3d7970ff13667252772af99c2874585e/pages/spa-beauty/facials/assets/review-2/facial-treatment.webp&quot; alt=&quot;Facial treatment with steam at Matrix Massage &amp;amp; Bodywork&quot; loading=&quot;lazy&quot; width=&quot;640&quot; height=&quot;560&quot;&gt;&lt;div class=&quot"
+        }
+      ]
+    },
+    {
+      "sha": "18806f396dfc989dfc879e98b5fa418f816934f7",
+      "files": [
+        "pages/gift-cards/review-3/qa-390.html"
+      ],
+      "needles": [
+        "facial-treatment.webp"
+      ],
+      "contexts": [
+        {
+          "needle": "facial-treatment.webp",
+          "line": 101,
+          "context": "t;&lt;img src=&quot;https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@f9c063da3d7970ff13667252772af99c2874585e/pages/spa-beauty/facials/assets/review-2/facial-treatment.webp&quot; alt=&quot;Facial treatment with steam at Matrix Massage &amp;amp; Bodywork&quot; loading=&quot;lazy&quot; width=&quot;640&quot; height=&quot;560&quot;&gt;&lt;div class=&quot"
+        }
+      ]
+    },
+    {
+      "sha": "2cba764eb26444a629f0f3510e0db7a5406ca54f",
+      "files": [
+        "pages/gift-cards/review-3/qa-1280.html"
+      ],
+      "needles": [
+        "facial-treatment.webp"
+      ],
+      "contexts": [
+        {
+          "needle": "facial-treatment.webp",
+          "line": 101,
+          "context": "t;&lt;img src=&quot;https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@f9c063da3d7970ff13667252772af99c2874585e/pages/spa-beauty/facials/assets/review-2/facial-treatment.webp&quot; alt=&quot;Facial treatment with steam at Matrix Massage &amp;amp; Bodywork&quot; loading=&quot;lazy&quot; width=&quot;640&quot; height=&quot;560&quot;&gt;&lt;div class=&quot"
+        }
+      ]
+    },
+    {
+      "sha": "fdf30591a23feb3a682d35915df3c6dc35ef95e6",
+      "files": [
+        "pages/gift-cards/review-3/qa-768.html"
+      ],
+      "needles": [
+        "facial-treatment.webp"
+      ],
+      "contexts": [
+        {
+          "needle": "facial-treatment.webp",
+          "line": 101,
+          "context": "t;&lt;img src=&quot;https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@f9c063da3d7970ff13667252772af99c2874585e/pages/spa-beauty/facials/assets/review-2/facial-treatment.webp&quot; alt=&quot;Facial treatment with steam at Matrix Massage &amp;amp; Bodywork&quot; loading=&quot;lazy&quot; width=&quot;640&quot; height=&quot;560&quot;&gt;&lt;div class=&quot"
+        }
+      ]
+    },
+    {
+      "sha": "c3e1716a20c6bd53a28bcca5f44b1f3ec76e032f",
+      "files": [
+        "pages/gift-cards/review-3/renderer.js"
+      ],
+      "needles": [
+        "facial-treatment.webp"
+      ],
+      "contexts": [
+        {
+          "needle": "facial-treatment.webp",
+          "line": 3,
+          "context": "ervice\\\"><img src=\\\"https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@f9c063da3d7970ff13667252772af99c2874585e/pages/spa-beauty/facials/assets/review-2/facial-treatment.webp\\\" alt=\\\"Facial treatment with steam at Matrix Massage &amp; Bodywork\\\" loading=\\\"lazy\\\" width=\\\"640\\\" height=\\\"560\\\"><div class=\\\"gc-card-copy\\\"><p class=\\\"gc-eyebrow\\\">FACIAL GIF"
+        }
+      ]
+    },
+    {
+      "sha": "b29fdac69fbe3a981d57b5e1729746cfb8d181c9",
+      "files": [
+        "pages/gift-cards/review-4/preview.html"
+      ],
+      "needles": [
+        "facial-treatment.webp"
+      ],
+      "contexts": [
+        {
+          "needle": "facial-treatment.webp",
+          "line": 103,
+          "context": "-service\"><img src=\"https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@f9c063da3d7970ff13667252772af99c2874585e/pages/spa-beauty/facials/assets/review-2/facial-treatment.webp\" alt=\"Facial treatment with steam at Matrix Massage &amp; Bodywork\" loading=\"lazy\" width=\"640\" height=\"560\"><div class=\"gc-card-copy\"><p class=\"gc-eyebrow\">FACIAL GIFTS</p><h3>Fac"
+        }
+      ]
+    },
+    {
+      "sha": "5ac6936f461a321ebd71619e028fdeb0400b9469",
+      "files": [
+        "pages/gift-cards/review-4/qa-1280.html"
+      ],
+      "needles": [
+        "facial-treatment.webp"
+      ],
+      "contexts": [
+        {
+          "needle": "facial-treatment.webp",
+          "line": 103,
+          "context": "t;&lt;img src=&quot;https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@f9c063da3d7970ff13667252772af99c2874585e/pages/spa-beauty/facials/assets/review-2/facial-treatment.webp&quot; alt=&quot;Facial treatment with steam at Matrix Massage &amp;amp; Bodywork&quot; loading=&quot;lazy&quot; width=&quot;640&quot; height=&quot;560&quot;&gt;&lt;div class=&quot"
+        }
+      ]
+    },
+    {
+      "sha": "3d05928a66cfb3a4ef7f7d8fc03fb5aa3fcea85a",
+      "files": [
+        "pages/gift-cards/review-4/qa-1440.html"
+      ],
+      "needles": [
+        "facial-treatment.webp"
+      ],
+      "contexts": [
+        {
+          "needle": "facial-treatment.webp",
+          "line": 103,
+          "context": "t;&lt;img src=&quot;https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@f9c063da3d7970ff13667252772af99c2874585e/pages/spa-beauty/facials/assets/review-2/facial-treatment.webp&quot; alt=&quot;Facial treatment with steam at Matrix Massage &amp;amp; Bodywork&quot; loading=&quot;lazy&quot; width=&quot;640&quot; height=&quot;560&quot;&gt;&lt;div class=&quot"
+        }
+      ]
+    },
+    {
+      "sha": "fb65065c46617874d5a69c17d945b809d385bd44",
+      "files": [
+        "pages/gift-cards/review-4/WIX_SEO_SNIPPET_CANDIDATE.js"
+      ],
+      "needles": [
+        "facial-treatment.webp"
+      ],
+      "contexts": [
+        {
+          "needle": "facial-treatment.webp",
+          "line": 3,
+          "context": "ervice\\\"><img src=\\\"https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@f9c063da3d7970ff13667252772af99c2874585e/pages/spa-beauty/facials/assets/review-2/facial-treatment.webp\\\" alt=\\\"Facial treatment with steam at Matrix Massage &amp; Bodywork\\\" loading=\\\"lazy\\\" width=\\\"640\\\" height=\\\"560\\\"><div class=\\\"gc-card-copy\\\"><p class=\\\"gc-eyebrow\\\">FACIAL GIF"
+        }
+      ]
+    },
+    {
+      "sha": "d2c5c5ad1677a6a8d6c875bb1af1ed8029de2954",
+      "files": [
+        "pages/gift-cards/review-4/qa-320.html"
+      ],
+      "needles": [
+        "facial-treatment.webp"
+      ],
+      "contexts": [
+        {
+          "needle": "facial-treatment.webp",
+          "line": 103,
+          "context": "t;&lt;img src=&quot;https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@f9c063da3d7970ff13667252772af99c2874585e/pages/spa-beauty/facials/assets/review-2/facial-treatment.webp&quot; alt=&quot;Facial treatment with steam at Matrix Massage &amp;amp; Bodywork&quot; loading=&quot;lazy&quot; width=&quot;640&quot; height=&quot;560&quot;&gt;&lt;div class=&quot"
+        }
+      ]
+    },
+    {
+      "sha": "74dc57213692a476f031e7f6b9fd81a3f3b501dd",
+      "files": [
+        "pages/gift-cards/review-4/renderer.js"
+      ],
+      "needles": [
+        "facial-treatment.webp"
+      ],
+      "contexts": [
+        {
+          "needle": "facial-treatment.webp",
+          "line": 3,
+          "context": "ervice\\\"><img src=\\\"https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@f9c063da3d7970ff13667252772af99c2874585e/pages/spa-beauty/facials/assets/review-2/facial-treatment.webp\\\" alt=\\\"Facial treatment with steam at Matrix Massage &amp; Bodywork\\\" loading=\\\"lazy\\\" width=\\\"640\\\" height=\\\"560\\\"><div class=\\\"gc-card-copy\\\"><p class=\\\"gc-eyebrow\\\">FACIAL GIF"
+        }
+      ]
+    },
+    {
+      "sha": "431eeb3c78309fff04526072aea4200fd9c1f19c",
+      "files": [
+        "pages/gift-cards/review-4/qa-768.html"
+      ],
+      "needles": [
+        "facial-treatment.webp"
+      ],
+      "contexts": [
+        {
+          "needle": "facial-treatment.webp",
+          "line": 103,
+          "context": "t;&lt;img src=&quot;https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@f9c063da3d7970ff13667252772af99c2874585e/pages/spa-beauty/facials/assets/review-2/facial-treatment.webp&quot; alt=&quot;Facial treatment with steam at Matrix Massage &amp;amp; Bodywork&quot; loading=&quot;lazy&quot; width=&quot;640&quot; height=&quot;560&quot;&gt;&lt;div class=&quot"
+        }
+      ]
+    },
+    {
+      "sha": "cc5e82bc0409a099a279cb4d03ea5c81a390285a",
+      "files": [
+        "pages/gift-cards/review-4/qa-390.html"
+      ],
+      "needles": [
+        "facial-treatment.webp"
+      ],
+      "contexts": [
+        {
+          "needle": "facial-treatment.webp",
+          "line": 103,
+          "context": "t;&lt;img src=&quot;https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@f9c063da3d7970ff13667252772af99c2874585e/pages/spa-beauty/facials/assets/review-2/facial-treatment.webp&quot; alt=&quot;Facial treatment with steam at Matrix Massage &amp;amp; Bodywork&quot; loading=&quot;lazy&quot; width=&quot;640&quot; height=&quot;560&quot;&gt;&lt;div class=&quot"
+        }
+      ]
+    },
+    {
+      "sha": "6cd2cdc58ceafacabd91e3a60892b12ff46f0dd0",
+      "files": [
+        "pages/gift-cards/review-4/build-manifest.json"
+      ],
+      "needles": [
+        "facial-treatment.webp"
+      ],
+      "contexts": [
+        {
+          "needle": "facial-treatment.webp",
+          "line": 55,
+          "context": "    {\n      \"src\": \"https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@f9c063da3d7970ff13667252772af99c2874585e/pages/spa-beauty/facials/assets/review-2/facial-treatment.webp\",\n      \"alt\": \"Facial treatment with steam at Matrix Massage & Bodywork\"\n    },\n    {\n      \"src\": \"https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@"
+        }
+      ]
+    },
+    {
+      "sha": "b4248af610eb3e895c1123ccbe1db82b8cde1e65",
+      "files": [
+        "pages/home/native-test-2026-11-07/WIX_PAGE_CODE_DRAFT.js"
+      ],
+      "needles": [
+        "facial-treatment.webp"
+      ],
+      "contexts": [
+        {
+          "needle": "facial-treatment.webp",
+          "line": 31,
+          "context": "mg class=\\\"\\\" src=\\\"https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@afd0cbdfd74bbe8f6328089127af35417d688494/pages/spa-beauty/facials/assets/review-2/facial-treatment.webp\\\" alt=\\\"A facial treatment with steam at Matrix\\\" width=\\\"720\\\" height=\\\"540\\\" loading=\\\"lazy\\\"><div class=\\\"hm-card-copy\\\"><p class=\\\"hm-eyebrow\\\">SKINCARE \\u00b7 YOUR GOALS</p><"
+        }
+      ]
+    },
+    {
+      "sha": "3a86a19dbce19f6ca37e06c4790642476152f59d",
+      "files": [
+        "pages/home/review-1/asset-map.json",
+        "pages/home/review-3/asset-map.json"
+      ],
+      "needles": [
+        "facial-treatment.webp"
+      ],
+      "contexts": [
+        {
+          "needle": "facial-treatment.webp",
+          "line": 14,
+          "context": ".webp\",\n    \"url\": \"https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@afd0cbdfd74bbe8f6328089127af35417d688494/pages/spa-beauty/facials/assets/review-2/facial-treatment.webp\",\n    \"bytes\": 77890\n  },\n  {\n    \"name\": \"headspa.webp\",\n    \"url\": \"https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@afd0cbdfd74bbe8f6328089127af354"
+        }
+      ]
+    },
+    {
+      "sha": "e0553fc78318e9522c3bcef4390010449c95d91f",
+      "files": [
+        "pages/home/review-1/WIX_SEO_SNIPPET_CANDIDATE.js"
+      ],
+      "needles": [
+        "facial-treatment.webp"
+      ],
+      "contexts": [
+        {
+          "needle": "facial-treatment.webp",
+          "line": 3,
+          "context": "mg class=\\\"\\\" src=\\\"https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@afd0cbdfd74bbe8f6328089127af35417d688494/pages/spa-beauty/facials/assets/review-2/facial-treatment.webp\\\" alt=\\\"A facial treatment with steam at Matrix\\\" width=\\\"720\\\" height=\\\"540\\\" loading=\\\"lazy\\\"><div class=\\\"hm-card-copy\\\"><p class=\\\"hm-eyebrow\\\">SKINCARE \\u00b7 YOUR GOALS</p><"
+        }
+      ]
+    },
+    {
+      "sha": "54bdd564379c5e3594837d5bd1b7aed9bd11e7cf",
+      "files": [
+        "pages/home/review-1/body.html"
+      ],
+      "needles": [
+        "facial-treatment.webp"
+      ],
+      "contexts": [
+        {
+          "needle": "facial-treatment.webp",
+          "line": 12,
+          "context": "><img class=\"\" src=\"https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@afd0cbdfd74bbe8f6328089127af35417d688494/pages/spa-beauty/facials/assets/review-2/facial-treatment.webp\" alt=\"A facial treatment with steam at Matrix\" width=\"720\" height=\"540\" loading=\"lazy\"><div class=\"hm-card-copy\"><p class=\"hm-eyebrow\">SKINCARE · YOUR GOALS</p><h3>Custom Facials<"
+        }
+      ]
+    },
+    {
+      "sha": "0b891235450eeda167d6506ce86dc7b7664f87bc",
+      "files": [
+        "pages/home/review-1/build-manifest.json"
+      ],
+      "needles": [
+        "facial-treatment.webp"
+      ],
+      "contexts": [
+        {
+          "needle": "facial-treatment.webp",
+          "line": 74,
+          "context": "    {\n      \"src\": \"https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@afd0cbdfd74bbe8f6328089127af35417d688494/pages/spa-beauty/facials/assets/review-2/facial-treatment.webp\",\n      \"alt\": \"A facial treatment with steam at Matrix\"\n    },\n    {\n      \"src\": \"https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@afd0cbdfd74bbe8f6"
+        }
+      ]
+    },
+    {
+      "sha": "8c4977798fc13380ae6f0ac041e9c30116fae6a8",
+      "files": [
+        "pages/home/review-1/renderer.js"
+      ],
+      "needles": [
+        "facial-treatment.webp"
+      ],
+      "contexts": [
+        {
+          "needle": "facial-treatment.webp",
+          "line": 3,
+          "context": "mg class=\\\"\\\" src=\\\"https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@afd0cbdfd74bbe8f6328089127af35417d688494/pages/spa-beauty/facials/assets/review-2/facial-treatment.webp\\\" alt=\\\"A facial treatment with steam at Matrix\\\" width=\\\"720\\\" height=\\\"540\\\" loading=\\\"lazy\\\"><div class=\\\"hm-card-copy\\\"><p class=\\\"hm-eyebrow\\\">SKINCARE \\u00b7 YOUR GOALS</p><"
+        }
+      ]
+    },
+    {
+      "sha": "25ca0553040bf8e605cab43ea6c8b9df7a1ed374",
+      "files": [
+        "pages/home/review-2/WIX_SEO_SNIPPET_CANDIDATE.js"
+      ],
+      "needles": [
+        "facial-treatment.webp"
+      ],
+      "contexts": [
+        {
+          "needle": "facial-treatment.webp",
+          "line": 3,
+          "context": "mg class=\\\"\\\" src=\\\"https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@afd0cbdfd74bbe8f6328089127af35417d688494/pages/spa-beauty/facials/assets/review-2/facial-treatment.webp\\\" alt=\\\"A facial treatment with steam at Matrix\\\" width=\\\"720\\\" height=\\\"540\\\" loading=\\\"lazy\\\"><div class=\\\"hm-card-copy\\\"><p class=\\\"hm-eyebrow\\\">SKINCARE \\u00b7 YOUR GOALS</p><"
+        }
+      ]
+    },
+    {
+      "sha": "a521c93371a14dd58972e7b2d8e4139137969469",
+      "files": [
+        "pages/home/review-2/WIX_PAGE_CODE_MERGED_CANDIDATE.js"
+      ],
+      "needles": [
+        "facial-treatment.webp"
+      ],
+      "contexts": [
+        {
+          "needle": "facial-treatment.webp",
+          "line": 31,
+          "context": "mg class=\\\"\\\" src=\\\"https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@afd0cbdfd74bbe8f6328089127af35417d688494/pages/spa-beauty/facials/assets/review-2/facial-treatment.webp\\\" alt=\\\"A facial treatment with steam at Matrix\\\" width=\\\"720\\\" height=\\\"540\\\" loading=\\\"lazy\\\"><div class=\\\"hm-card-copy\\\"><p class=\\\"hm-eyebrow\\\">SKINCARE \\u00b7 YOUR GOALS</p><"
+        }
+      ]
+    },
+    {
+      "sha": "5690307ebbf01cef231b70cb484f8f10fc0519cf",
+      "files": [
+        "pages/home/review-2/body.html"
+      ],
+      "needles": [
+        "facial-treatment.webp"
+      ],
+      "contexts": [
+        {
+          "needle": "facial-treatment.webp",
+          "line": 12,
+          "context": "><img class=\"\" src=\"https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@afd0cbdfd74bbe8f6328089127af35417d688494/pages/spa-beauty/facials/assets/review-2/facial-treatment.webp\" alt=\"A facial treatment with steam at Matrix\" width=\"720\" height=\"540\" loading=\"lazy\"><div class=\"hm-card-copy\"><p class=\"hm-eyebrow\">SKINCARE · YOUR GOALS</p><h3>Custom Facials<"
+        }
+      ]
+    },
+    {
+      "sha": "c2cabf9046754bf4668290c8161346a3a67755f4",
+      "files": [
+        "pages/home/review-1/preview.html"
+      ],
+      "needles": [
+        "facial-treatment.webp"
+      ],
+      "contexts": [
+        {
+          "needle": "facial-treatment.webp",
+          "line": 122,
+          "context": "><img class=\"\" src=\"https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@afd0cbdfd74bbe8f6328089127af35417d688494/pages/spa-beauty/facials/assets/review-2/facial-treatment.webp\" alt=\"A facial treatment with steam at Matrix\" width=\"720\" height=\"540\" loading=\"lazy\"><div class=\"hm-card-copy\"><p class=\"hm-eyebrow\">SKINCARE · YOUR GOALS</p><h3>Custom Facials<"
+        }
+      ]
+    },
+    {
+      "sha": "acd7dc4164c44091f1232b1ebc91c9451c904c1a",
+      "files": [
+        "pages/gift-cards/review-4/qa-1920.html"
+      ],
+      "needles": [
+        "facial-treatment.webp"
+      ],
+      "contexts": [
+        {
+          "needle": "facial-treatment.webp",
+          "line": 103,
+          "context": "t;&lt;img src=&quot;https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@f9c063da3d7970ff13667252772af99c2874585e/pages/spa-beauty/facials/assets/review-2/facial-treatment.webp&quot; alt=&quot;Facial treatment with steam at Matrix Massage &amp;amp; Bodywork&quot; loading=&quot;lazy&quot; width=&quot;640&quot; height=&quot;560&quot;&gt;&lt;div class=&quot"
+        }
+      ]
+    },
+    {
+      "sha": "f4b886723d60d00d1aa6f553a36c66106db101a3",
+      "files": [
+        "pages/home/review-2/build-manifest.json"
+      ],
+      "needles": [
+        "facial-treatment.webp"
+      ],
+      "contexts": [
+        {
+          "needle": "facial-treatment.webp",
+          "line": 74,
+          "context": "    {\n      \"src\": \"https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@afd0cbdfd74bbe8f6328089127af35417d688494/pages/spa-beauty/facials/assets/review-2/facial-treatment.webp\",\n      \"alt\": \"A facial treatment with steam at Matrix\"\n    },\n    {\n      \"src\": \"https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@afd0cbdfd74bbe8f6"
+        }
+      ]
+    },
+    {
+      "sha": "5bb1c94f8d8827c7e792aafb48234183fde60637",
+      "files": [
+        "pages/home/review-3/WIX_PAGE_CODE_MERGED_CANDIDATE.js"
+      ],
+      "needles": [
+        "facial-treatment.webp"
+      ],
+      "contexts": [
+        {
+          "needle": "facial-treatment.webp",
+          "line": 31,
+          "context": "mg class=\\\"\\\" src=\\\"https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@afd0cbdfd74bbe8f6328089127af35417d688494/pages/spa-beauty/facials/assets/review-2/facial-treatment.webp\\\" alt=\\\"A facial treatment with steam at Matrix\\\" width=\\\"720\\\" height=\\\"540\\\" loading=\\\"lazy\\\"><div class=\\\"hm-card-copy\\\"><p class=\\\"hm-eyebrow\\\">SKINCARE \\u00b7 YOUR GOALS</p><"
+        }
+      ]
+    },
+    {
+      "sha": "65e8887f266f88776df2e7f6c7bd6a5db4c44721",
+      "files": [
+        "pages/home/review-3/body.html"
+      ],
+      "needles": [
+        "facial-treatment.webp"
+      ],
+      "contexts": [
+        {
+          "needle": "facial-treatment.webp",
+          "line": 12,
+          "context": "><img class=\"\" src=\"https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@afd0cbdfd74bbe8f6328089127af35417d688494/pages/spa-beauty/facials/assets/review-2/facial-treatment.webp\" alt=\"A facial treatment with steam at Matrix\" width=\"720\" height=\"540\" loading=\"lazy\"><div class=\"hm-card-copy\"><p class=\"hm-eyebrow\">SKINCARE · YOUR GOALS</p><h3>Custom Facials<"
+        }
+      ]
+    },
+    {
+      "sha": "f42e4fc80b25ec6681534265fbf072f0154917de",
+      "files": [
+        "pages/home/review-3/WIX_SEO_SNIPPET_CANDIDATE.js"
+      ],
+      "needles": [
+        "facial-treatment.webp"
+      ],
+      "contexts": [
+        {
+          "needle": "facial-treatment.webp",
+          "line": 3,
+          "context": "mg class=\\\"\\\" src=\\\"https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@afd0cbdfd74bbe8f6328089127af35417d688494/pages/spa-beauty/facials/assets/review-2/facial-treatment.webp\\\" alt=\\\"A facial treatment with steam at Matrix\\\" width=\\\"720\\\" height=\\\"540\\\" loading=\\\"lazy\\\"><div class=\\\"hm-card-copy\\\"><p class=\\\"hm-eyebrow\\\">SKINCARE \\u00b7 YOUR GOALS</p><"
+        }
+      ]
+    },
+    {
+      "sha": "b713c4c3dffacfcd5d7dc6309c40a354461cff6f",
+      "files": [
+        "pages/home/review-2/preview.html"
+      ],
+      "needles": [
+        "facial-treatment.webp"
+      ],
+      "contexts": [
+        {
+          "needle": "facial-treatment.webp",
+          "line": 122,
+          "context": "><img class=\"\" src=\"https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@afd0cbdfd74bbe8f6328089127af35417d688494/pages/spa-beauty/facials/assets/review-2/facial-treatment.webp\" alt=\"A facial treatment with steam at Matrix\" width=\"720\" height=\"540\" loading=\"lazy\"><div class=\"hm-card-copy\"><p class=\"hm-eyebrow\">SKINCARE · YOUR GOALS</p><h3>Custom Facials<"
+        }
+      ]
+    },
+    {
+      "sha": "5abed8f7e945e59df4c428b61379e4a0b3a848d9",
+      "files": [
+        "pages/home/review-2/renderer.js"
+      ],
+      "needles": [
+        "facial-treatment.webp"
+      ],
+      "contexts": [
+        {
+          "needle": "facial-treatment.webp",
+          "line": 3,
+          "context": "mg class=\\\"\\\" src=\\\"https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@afd0cbdfd74bbe8f6328089127af35417d688494/pages/spa-beauty/facials/assets/review-2/facial-treatment.webp\\\" alt=\\\"A facial treatment with steam at Matrix\\\" width=\\\"720\\\" height=\\\"540\\\" loading=\\\"lazy\\\"><div class=\\\"hm-card-copy\\\"><p class=\\\"hm-eyebrow\\\">SKINCARE \\u00b7 YOUR GOALS</p><"
+        }
+      ]
+    },
+    {
+      "sha": "499f62e543ddae687dab4d2288e974d7330ba32d",
+      "files": [
+        "pages/home/review-3/build-manifest.json"
+      ],
+      "needles": [
+        "facial-treatment.webp"
+      ],
+      "contexts": [
+        {
+          "needle": "facial-treatment.webp",
+          "line": 74,
+          "context": "    {\n      \"src\": \"https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@afd0cbdfd74bbe8f6328089127af35417d688494/pages/spa-beauty/facials/assets/review-2/facial-treatment.webp\",\n      \"alt\": \"A facial treatment with steam at Matrix\"\n    },\n    {\n      \"src\": \"https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@afd0cbdfd74bbe8f6"
+        }
+      ]
+    },
+    {
+      "sha": "ca50fee84a2f773807d61fc8b0424bcfc5819225",
+      "files": [
+        "pages/home/review-3/renderer.js"
+      ],
+      "needles": [
+        "facial-treatment.webp"
+      ],
+      "contexts": [
+        {
+          "needle": "facial-treatment.webp",
+          "line": 3,
+          "context": "mg class=\\\"\\\" src=\\\"https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@afd0cbdfd74bbe8f6328089127af35417d688494/pages/spa-beauty/facials/assets/review-2/facial-treatment.webp\\\" alt=\\\"A facial treatment with steam at Matrix\\\" width=\\\"720\\\" height=\\\"540\\\" loading=\\\"lazy\\\"><div class=\\\"hm-card-copy\\\"><p class=\\\"hm-eyebrow\\\">SKINCARE \\u00b7 YOUR GOALS</p><"
+        }
+      ]
+    },
+    {
+      "sha": "a82122756495865169b8ea51b011c5f9dbe20ff1",
+      "files": [
+        "pages/home/review-3/preview.html"
+      ],
+      "needles": [
+        "facial-treatment.webp"
+      ],
+      "contexts": [
+        {
+          "needle": "facial-treatment.webp",
+          "line": 122,
+          "context": "><img class=\"\" src=\"https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@afd0cbdfd74bbe8f6328089127af35417d688494/pages/spa-beauty/facials/assets/review-2/facial-treatment.webp\" alt=\"A facial treatment with steam at Matrix\" width=\"720\" height=\"540\" loading=\"lazy\"><div class=\"hm-card-copy\"><p class=\"hm-eyebrow\">SKINCARE · YOUR GOALS</p><h3>Custom Facials<"
+        }
+      ]
+    },
+    {
+      "sha": "f4232ac48e1c9ef5ed2bc2e282e00106cf10f199",
+      "files": [
+        "pages/regional/review-2026-11-06/asset-map.json"
+      ],
+      "needles": [
+        "facial-treatment.webp"
+      ],
+      "contexts": [
+        {
+          "needle": "facial-treatment.webp",
+          "line": 11,
+          "context": "ia-serums.webp\",\n  \"https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@3410ffbe4854f403f588526a1c113f0610d757f8/pages/spa-beauty/facials/assets/review-2/facial-treatment.webp\": \"pages/spa-beauty/facials/assets/review-2/facial-treatment.webp\",\n  \"https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@3410ffbe4854f403f588526a1c113f"
+        },
+        {
+          "needle": "facial-treatment.webp",
+          "line": 11,
+          "context": "ork-droid/matrix-wix-components@3410ffbe4854f403f588526a1c113f0610d757f8/pages/spa-beauty/facials/assets/review-2/facial-treatment.webp\": \"pages/spa-beauty/facials/assets/review-2/facial-treatment.webp\",\n  \"https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@3410ffbe4854f403f588526a1c113f0610d757f8/pages/spa-beauty/head-spa/assets/review-2/matrix-waterf"
+        }
+      ]
+    },
+    {
+      "sha": "d3b44262069a5521f4675dfc402de69050b5e7c9",
+      "files": [
+        "pages/regional/review-2026-11-06/link-and-asset-qa.json"
+      ],
+      "needles": [
+        "facial-treatment.webp"
+      ],
+      "contexts": [
+        {
+          "needle": "facial-treatment.webp",
+          "line": 69,
+          "context": " },\n  {\n    \"url\": \"https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@3410ffbe4854f403f588526a1c113f0610d757f8/pages/spa-beauty/facials/assets/review-2/facial-treatment.webp\",\n    \"status\": 200,\n    \"resolved\": \"https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@3410ffbe4854f403f588526a1c113f0610d757f8/pages/spa-beauty/facia"
+        },
+        {
+          "needle": "facial-treatment.webp",
+          "line": 71,
+          "context": "0,\n    \"resolved\": \"https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@3410ffbe4854f403f588526a1c113f0610d757f8/pages/spa-beauty/facials/assets/review-2/facial-treatment.webp\",\n    \"type\": \"image/webp\"\n  },\n  {\n    \"url\": \"https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@3410ffbe4854f403f588526a1c113f0610d757f8/pages/spa-be"
+        }
+      ]
+    },
+    {
+      "sha": "05ea93bcf1b1ff614c5becd731bacd77324704c2",
+      "files": [
+        "pages/regional/review-2026-11-06/qa/twin-wix-desktop.json"
+      ],
+      "needles": [
+        "facial-treatment.webp"
+      ],
+      "contexts": [
+        {
+          "needle": "facial-treatment.webp",
+          "line": 13,
+          "context": "se,\n        \"src\": \"https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@3410ffbe4854f403f588526a1c113f0610d757f8/pages/spa-beauty/facials/assets/review-2/facial-treatment.webp\"\n      },\n      {\n        \"loaded\": false,\n        \"src\": \"https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@3410ffbe4854f403f588526a1c113f0610d757f8/p"
+        }
+      ]
+    },
+    {
+      "sha": "62a5e4b478826072b30b1133ba5946108627c557",
+      "files": [
+        "pages/regional/twin-lakes-genoa-city/WIX_PAGE_CODE_CANDIDATE.js"
+      ],
+      "needles": [
+        "facial-treatment.webp"
+      ],
+      "contexts": [
+        {
+          "needle": "facial-treatment.webp",
+          "line": 4,
+          "context": "rvice-photo\\\" src=\\\"https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@3410ffbe4854f403f588526a1c113f0610d757f8/pages/spa-beauty/facials/assets/review-2/facial-treatment.webp\\\" alt=\\\"Facial treatment from the Matrix skincare photo collection\\\" width=\\\"1200\\\" height=\\\"1000\\\" loading=\\\"lazy\\\"></figure><div class=\\\"copy\\\"><p class=\\\"eyebrow\\\">01 / PERSONA"
+        }
+      ]
+    },
+    {
+      "sha": "c7d0f39594f6e8176d11115d5ccc40a8db67be8f",
+      "files": [
+        "pages/regional/twin-lakes-genoa-city/body.html",
+        "pages/regional/twin-lakes-genoa-city/review-2/body.html"
+      ],
+      "needles": [
+        "facial-treatment.webp"
+      ],
+      "contexts": [
+        {
+          "needle": "facial-treatment.webp",
+          "line": 5,
+          "context": "service-photo\" src=\"https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@3410ffbe4854f403f588526a1c113f0610d757f8/pages/spa-beauty/facials/assets/review-2/facial-treatment.webp\" alt=\"Facial treatment from the Matrix skincare photo collection\" width=\"1200\" height=\"1000\" loading=\"lazy\"></figure><div class=\"copy\"><p class=\"eyebrow\">01 / PERSONAL SKINCARE, P"
+        }
+      ]
+    },
+    {
+      "sha": "7a501b77d6408315fabb95baa3e7c3de28074235",
+      "files": [
+        "pages/regional/twin-lakes-genoa-city/asset-map.json"
+      ],
+      "needles": [
+        "facial-treatment.webp"
+      ],
+      "contexts": [
+        {
+          "needle": "facial-treatment.webp",
+          "line": 7,
+          "context": "e46554fc8.woff\",\n  \"https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@3410ffbe4854f403f588526a1c113f0610d757f8/pages/spa-beauty/facials/assets/review-2/facial-treatment.webp\": \"pages/spa-beauty/facials/assets/review-2/facial-treatment.webp\",\n  \"https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@3410ffbe4854f403f588526a1c113f"
+        },
+        {
+          "needle": "facial-treatment.webp",
+          "line": 7,
+          "context": "ork-droid/matrix-wix-components@3410ffbe4854f403f588526a1c113f0610d757f8/pages/spa-beauty/facials/assets/review-2/facial-treatment.webp\": \"pages/spa-beauty/facials/assets/review-2/facial-treatment.webp\",\n  \"https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@3410ffbe4854f403f588526a1c113f0610d757f8/pages/spa-beauty/head-spa/assets/review-2/matrix-waterf"
+        }
+      ]
+    },
+    {
+      "sha": "df00fce21d1310ed059e189298a7ee71fba67277",
+      "files": [
+        "pages/regional/twin-lakes-genoa-city/WIX_PAGE_CODE_INSTALL.js"
+      ],
+      "needles": [
+        "facial-treatment.webp"
+      ],
+      "contexts": [
+        {
+          "needle": "facial-treatment.webp",
+          "line": 16,
+          "context": "rvice-photo\\\" src=\\\"https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@3410ffbe4854f403f588526a1c113f0610d757f8/pages/spa-beauty/facials/assets/review-2/facial-treatment.webp\\\" alt=\\\"Facial treatment from the Matrix skincare photo collection\\\" width=\\\"1200\\\" height=\\\"1000\\\" loading=\\\"lazy\\\"></figure><div class=\\\"copy\\\"><p class=\\\"eyebrow\\\">01 / PERSONA"
+        }
+      ]
+    },
+    {
+      "sha": "db10fa03c484d628e3aeea1ce9ec360af1ec5fdf",
+      "files": [
+        "pages/regional/twin-lakes-genoa-city/review-1/build-manifest.json"
+      ],
+      "needles": [
+        "facial-treatment.webp"
+      ],
+      "contexts": [
+        {
+          "needle": "facial-treatment.webp",
+          "line": 67,
+          "context": "    {\n      \"src\": \"https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@3410ffbe4854f403f588526a1c113f0610d757f8/pages/spa-beauty/facials/assets/review-2/facial-treatment.webp\",\n      \"alt\": \"Facial treatment from the Matrix skincare photo collection\"\n    },\n    {\n      \"src\": \"https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-component"
+        }
+      ]
+    },
+    {
+      "sha": "ebe554605a9d464ed7eb20fefde6218ae6cb21b3",
+      "files": [
+        "pages/regional/twin-lakes-genoa-city/review-1/WIX_SEO_SNIPPET_CANDIDATE.js"
+      ],
+      "needles": [
+        "facial-treatment.webp"
+      ],
+      "contexts": [
+        {
+          "needle": "facial-treatment.webp",
+          "line": 3,
+          "context": "rvice-photo\\\" src=\\\"https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@3410ffbe4854f403f588526a1c113f0610d757f8/pages/spa-beauty/facials/assets/review-2/facial-treatment.webp\\\" alt=\\\"Facial treatment from the Matrix skincare photo collection\\\" width=\\\"1200\\\" height=\\\"1000\\\" loading=\\\"lazy\\\"></figure><div class=\\\"copy\\\"><p class=\\\"eyebrow\\\">01 / PERSONA"
+        }
+      ]
+    },
+    {
+      "sha": "4b58d816833ff7859947b3efb40db5cceb2f415c",
+      "files": [
+        "pages/regional/twin-lakes-genoa-city/review-1/renderer.js"
+      ],
+      "needles": [
+        "facial-treatment.webp"
+      ],
+      "contexts": [
+        {
+          "needle": "facial-treatment.webp",
+          "line": 3,
+          "context": "rvice-photo\\\" src=\\\"https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@3410ffbe4854f403f588526a1c113f0610d757f8/pages/spa-beauty/facials/assets/review-2/facial-treatment.webp\\\" alt=\\\"Facial treatment from the Matrix skincare photo collection\\\" width=\\\"1200\\\" height=\\\"1000\\\" loading=\\\"lazy\\\"></figure><div class=\\\"copy\\\"><p class=\\\"eyebrow\\\">01 / PERSONA"
+        }
+      ]
+    },
+    {
+      "sha": "f7b516d8a94bd705ccd9269a128d2d7441680dae",
+      "files": [
+        "pages/regional/twin-lakes-genoa-city/review-1/body.html"
+      ],
+      "needles": [
+        "facial-treatment.webp"
+      ],
+      "contexts": [
+        {
+          "needle": "facial-treatment.webp",
+          "line": 5,
+          "context": "service-photo\" src=\"https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@3410ffbe4854f403f588526a1c113f0610d757f8/pages/spa-beauty/facials/assets/review-2/facial-treatment.webp\" alt=\"Facial treatment from the Matrix skincare photo collection\" width=\"1200\" height=\"1000\" loading=\"lazy\"></figure><div class=\"copy\"><p class=\"eyebrow\">01 / PERSONAL SKINCARE, P"
+        }
+      ]
+    },
+    {
+      "sha": "ca2f78c1fad320f6db6558ceb06a9e0b2bb078e2",
+      "files": [
+        "pages/regional/twin-lakes-genoa-city/review-2/WIX_SEO_SNIPPET_CANDIDATE.js"
+      ],
+      "needles": [
+        "facial-treatment.webp"
+      ],
+      "contexts": [
+        {
+          "needle": "facial-treatment.webp",
+          "line": 3,
+          "context": "rvice-photo\\\" src=\\\"https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@3410ffbe4854f403f588526a1c113f0610d757f8/pages/spa-beauty/facials/assets/review-2/facial-treatment.webp\\\" alt=\\\"Facial treatment from the Matrix skincare photo collection\\\" width=\\\"1200\\\" height=\\\"1000\\\" loading=\\\"lazy\\\"></figure><div class=\\\"copy\\\"><p class=\\\"eyebrow\\\">01 / PERSONA"
+        }
+      ]
+    },
+    {
+      "sha": "93882bb8406394802bd34b07128eaf0d80de56d6",
+      "files": [
+        "pages/regional/twin-lakes-genoa-city/review-2/build-manifest.json"
+      ],
+      "needles": [
+        "facial-treatment.webp"
+      ],
+      "contexts": [
+        {
+          "needle": "facial-treatment.webp",
+          "line": 67,
+          "context": "    {\n      \"src\": \"https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@3410ffbe4854f403f588526a1c113f0610d757f8/pages/spa-beauty/facials/assets/review-2/facial-treatment.webp\",\n      \"alt\": \"Facial treatment from the Matrix skincare photo collection\"\n    },\n    {\n      \"src\": \"https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-component"
+        }
+      ]
+    },
+    {
+      "sha": "33f3298121a09e8d61252a3378690721de46a062",
+      "files": [
+        "pages/regional/twin-lakes-genoa-city/review-1/preview.html"
+      ],
+      "needles": [
+        "facial-treatment.webp"
+      ],
+      "contexts": [
+        {
+          "needle": "facial-treatment.webp",
+          "line": 39,
+          "context": "service-photo\" src=\"https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@3410ffbe4854f403f588526a1c113f0610d757f8/pages/spa-beauty/facials/assets/review-2/facial-treatment.webp\" alt=\"Facial treatment from the Matrix skincare photo collection\" width=\"1200\" height=\"1000\" loading=\"lazy\"></figure><div class=\"copy\"><p class=\"eyebrow\">01 / PERSONAL SKINCARE, P"
+        }
+      ]
+    },
+    {
+      "sha": "1c2b1b6654dc028408ac3b0f288bfca9bc2e4566",
+      "files": [
+        "pages/regional/twin-lakes-genoa-city/seo-plan.json"
+      ],
+      "needles": [
+        "facial-treatment.webp"
+      ],
+      "contexts": [
+        {
+          "needle": "facial-treatment.webp",
+          "line": 10,
+          "context": ",\n  \"socialImage\": \"https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@3410ffbe4854f403f588526a1c113f0610d757f8/pages/spa-beauty/facials/assets/review-2/facial-treatment.webp\",\n  \"schemaFiles\": [\n    \"service-schema.json\",\n    \"review-2/faq-schema.json\"\n  ]\n}"
+        }
+      ]
+    },
+    {
+      "sha": "71e2af820ba1bfaefe2cbe1619997f0409aa3797",
+      "files": [
+        "pages/regional/twin-lakes-genoa-city/review-2/renderer.js"
+      ],
+      "needles": [
+        "facial-treatment.webp"
+      ],
+      "contexts": [
+        {
+          "needle": "facial-treatment.webp",
+          "line": 3,
+          "context": "rvice-photo\\\" src=\\\"https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@3410ffbe4854f403f588526a1c113f0610d757f8/pages/spa-beauty/facials/assets/review-2/facial-treatment.webp\\\" alt=\\\"Facial treatment from the Matrix skincare photo collection\\\" width=\\\"1200\\\" height=\\\"1000\\\" loading=\\\"lazy\\\"></figure><div class=\\\"copy\\\"><p class=\\\"eyebrow\\\">01 / PERSONA"
+        }
+      ]
+    },
+    {
+      "sha": "5d2b5ab354b3d10da98c5333758278c8eae42421",
+      "files": [
+        "pages/spa-beauty/facials/body.html",
+        "pages/spa-beauty/facials/review-2/body.html"
+      ],
+      "needles": [
+        "facial-treatment.webp"
+      ],
+      "contexts": [
+        {
+          "needle": "facial-treatment.webp",
+          "line": 1,
+          "context": "er split\"><img src=\"https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@f9c063da3d7970ff13667252772af99c2874585e/pages/spa-beauty/facials/assets/review-2/facial-treatment.webp\" alt=\"A facial treatment in progress from the Matrix treatment photo collection.\" width=\"1536\" height=\"1024\" loading=\"lazy\"><div class=\"split-copy\"><p class=\"eyebrow\">CLEAR + BALA"
+        }
+      ]
+    },
+    {
+      "sha": "535ede2041b1e92ae2cb9b68b4588a09980e01cf",
+      "files": [
+        "pages/regional/twin-lakes-genoa-city/review-2/preview.html"
+      ],
+      "needles": [
+        "facial-treatment.webp"
+      ],
+      "contexts": [
+        {
+          "needle": "facial-treatment.webp",
+          "line": 39,
+          "context": "service-photo\" src=\"https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@3410ffbe4854f403f588526a1c113f0610d757f8/pages/spa-beauty/facials/assets/review-2/facial-treatment.webp\" alt=\"Facial treatment from the Matrix skincare photo collection\" width=\"1200\" height=\"1000\" loading=\"lazy\"></figure><div class=\"copy\"><p class=\"eyebrow\">01 / PERSONAL SKINCARE, P"
+        }
+      ]
+    },
+    {
+      "sha": "2b9a40b5ffdf9a2827a7ccdca7c0141569d24fd8",
+      "files": [
+        "pages/spa-beauty/facials/review-2/build-manifest.json"
+      ],
+      "needles": [
+        "facial-treatment.webp"
+      ],
+      "contexts": [
+        {
+          "needle": "facial-treatment.webp",
+          "line": 73,
+          "context": "    {\n      \"src\": \"https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@f9c063da3d7970ff13667252772af99c2874585e/pages/spa-beauty/facials/assets/review-2/facial-treatment.webp\",\n      \"alt\": \"A facial treatment in progress from the Matrix treatment photo collection.\"\n    }\n  ],\n  \"files\": {\n    \"body.html\": \"39bb199a88dbf83694994bc8c3bc0ff368d160c938090"
+        }
+      ]
+    },
+    {
+      "sha": "b15b8bcdd22e3a512daacf31702d06064448f54f",
+      "files": [
+        "pages/spa-beauty/facials/review-2/WIX_SEO_SNIPPET_CANDIDATE.js"
+      ],
+      "needles": [
+        "facial-treatment.webp"
+      ],
+      "contexts": [
+        {
+          "needle": "facial-treatment.webp",
+          "line": 3,
+          "context": " split\\\"><img src=\\\"https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@f9c063da3d7970ff13667252772af99c2874585e/pages/spa-beauty/facials/assets/review-2/facial-treatment.webp\\\" alt=\\\"A facial treatment in progress from the Matrix treatment photo collection.\\\" width=\\\"1536\\\" height=\\\"1024\\\" loading=\\\"lazy\\\"><div class=\\\"split-copy\\\"><p class=\\\"eyebrow\\\""
+        }
+      ]
+    },
+    {
+      "sha": "298e2233d351153138e060ea618992c28b211a8d",
+      "files": [
+        "pages/spa-beauty/facials/review-2/preview.html"
+      ],
+      "needles": [
+        "facial-treatment.webp"
+      ],
+      "contexts": [
+        {
+          "needle": "facial-treatment.webp",
+          "line": 96,
+          "context": "er split\"><img src=\"https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@f9c063da3d7970ff13667252772af99c2874585e/pages/spa-beauty/facials/assets/review-2/facial-treatment.webp\" alt=\"A facial treatment in progress from the Matrix treatment photo collection.\" width=\"1536\" height=\"1024\" loading=\"lazy\"><div class=\"split-copy\"><p class=\"eyebrow\">CLEAR + BALA"
+        }
+      ]
+    },
+    {
+      "sha": "c25c9b71a84553765475d5e3ab35a703d367e9b0",
+      "files": [
+        "pages/spa-beauty/facials/review-2/renderer.js"
+      ],
+      "needles": [
+        "facial-treatment.webp"
+      ],
+      "contexts": [
+        {
+          "needle": "facial-treatment.webp",
+          "line": 3,
+          "context": " split\\\"><img src=\\\"https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@f9c063da3d7970ff13667252772af99c2874585e/pages/spa-beauty/facials/assets/review-2/facial-treatment.webp\\\" alt=\\\"A facial treatment in progress from the Matrix treatment photo collection.\\\" width=\\\"1536\\\" height=\\\"1024\\\" loading=\\\"lazy\\\"><div class=\\\"split-copy\\\"><p class=\\\"eyebrow\\\""
+        }
+      ]
+    },
+    {
+      "sha": "006e0873e39082305274ed585b15f73c2961d5dc",
+      "files": [
+        "pages/spa-beauty/facials/seo-execution-2026-11-07/dermaplane-link-patch/renderer.js"
+      ],
+      "needles": [
+        "facial-treatment.webp"
+      ],
+      "contexts": [
+        {
+          "needle": "facial-treatment.webp",
+          "line": 3,
+          "context": " split\\\"><img src=\\\"https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@f9c063da3d7970ff13667252772af99c2874585e/pages/spa-beauty/facials/assets/review-2/facial-treatment.webp\\\" alt=\\\"A facial treatment in progress from the Matrix treatment photo collection.\\\" width=\\\"1536\\\" height=\\\"1024\\\" loading=\\\"lazy\\\"><div class=\\\"split-copy\\\"><p class=\\\"eyebrow\\\""
+        }
+      ]
+    },
+    {
+      "sha": "8f69056db6c7f1787137b8c59bff236bfde4dd3e",
+      "files": [
+        "pages/spa-beauty/facials/seo-execution-2026-11-07/facial-context-link-patch/WIX_PAGE_CODE.js",
+        "pages/spa-beauty/facials/seo-execution-2026-11-07/published-1019/facial-native-saved-20261107.js"
+      ],
+      "needles": [
+        "facial-treatment.webp"
+      ],
+      "contexts": [
+        {
+          "needle": "facial-treatment.webp",
+          "line": 3,
+          "context": " split\\\"><img src=\\\"https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@f9c063da3d7970ff13667252772af99c2874585e/pages/spa-beauty/facials/assets/review-2/facial-treatment.webp\\\" alt=\\\"A facial treatment in progress from the Matrix treatment photo collection.\\\" width=\\\"1536\\\" height=\\\"1024\\\" loading=\\\"lazy\\\"><div class=\\\"split-copy\\\"><p class=\\\"eyebrow\\\""
+        }
+      ]
+    },
+    {
+      "sha": "0acb3aaac136d3761f9ba195f4af81d357511a82",
+      "files": [
+        "pages/spa-beauty/facials/seo-execution-2026-11-07/dermaplane-link-patch/WIX_PAGE_CODE.js"
+      ],
+      "needles": [
+        "facial-treatment.webp"
+      ],
+      "contexts": [
+        {
+          "needle": "facial-treatment.webp",
+          "line": 3,
+          "context": " split\\\"><img src=\\\"https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@f9c063da3d7970ff13667252772af99c2874585e/pages/spa-beauty/facials/assets/review-2/facial-treatment.webp\\\" alt=\\\"A facial treatment in progress from the Matrix treatment photo collection.\\\" width=\\\"1536\\\" height=\\\"1024\\\" loading=\\\"lazy\\\"><div class=\\\"split-copy\\\"><p class=\\\"eyebrow\\\""
+        }
+      ]
+    },
+    {
+      "sha": "cc33541a42a1b88e3312d77d4c9d54fe28eb6d85",
+      "files": [
+        "pages/spa-beauty/facials/seo-execution-2026-11-07/facial-context-link-patch/renderer.js"
+      ],
+      "needles": [
+        "facial-treatment.webp"
+      ],
+      "contexts": [
+        {
+          "needle": "facial-treatment.webp",
+          "line": 3,
+          "context": " split\\\"><img src=\\\"https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@f9c063da3d7970ff13667252772af99c2874585e/pages/spa-beauty/facials/assets/review-2/facial-treatment.webp\\\" alt=\\\"A facial treatment in progress from the Matrix treatment photo collection.\\\" width=\\\"1536\\\" height=\\\"1024\\\" loading=\\\"lazy\\\"><div class=\\\"split-copy\\\"><p class=\\\"eyebrow\\\""
+        }
+      ]
+    },
+    {
+      "sha": "dc9a44cfb9cad74c88aa969b98382e672b6c3589",
+      "files": [
+        "pages/spa-beauty/facials/seo-execution-2026-11-07/published-1019/facial-native-before-20261107.js",
+        "pages/spa-beauty/install-review-2-2026-11-06/facials/WIX_PAGE_CODE.js"
+      ],
+      "needles": [
+        "facial-treatment.webp"
+      ],
+      "contexts": [
+        {
+          "needle": "facial-treatment.webp",
+          "line": 3,
+          "context": " split\\\"><img src=\\\"https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@f9c063da3d7970ff13667252772af99c2874585e/pages/spa-beauty/facials/assets/review-2/facial-treatment.webp\\\" alt=\\\"A facial treatment in progress from the Matrix treatment photo collection.\\\" width=\\\"1536\\\" height=\\\"1024\\\" loading=\\\"lazy\\\"><div class=\\\"split-copy\\\"><p class=\\\"eyebrow\\\""
+        }
+      ]
+    },
+    {
+      "sha": "1cc1b38cb1e8b6a7da6c8f9d4afa877fb511c886",
+      "files": [
+        "pages/spa-beauty/subpage-review-2-2026-11-06/IMAGE_PROVENANCE.json"
+      ],
+      "needles": [
+        "facial-treatment.webp",
+        "facial-treatment-original.jpg",
+        "1YLL2SxXPpyzFAEYSWMdEtFmFGjVpzxR_",
+        "9d11494c9d64509d457ef08f8ea86715344ac810ac25751efae86dc141489d3a"
+      ],
+      "contexts": [
+        {
+          "needle": "facial-treatment.webp",
+          "line": 21,
+          "context": "rketing treatment photograph\",\n    \"original\": \"pages/spa-beauty/facials/assets/review-2/facial-treatment-original.jpg\",\n    \"optimized\": \"pages/spa-beauty/facials/assets/review-2/facial-treatment.webp\",\n    \"dimensions\": [\n      1135,\n      1600\n    ],\n    \"sha256\": \"9d11494c9d64509d457ef08f8ea86715344ac810ac25751efae86dc141489d3a\"\n  },\n  {\n    \"page\": \"facials\",\n    \"name\": \"c"
+        },
+        {
+          "needle": "facial-treatment-original.jpg",
+          "line": 20,
+          "context": "e.com/file/d/1YLL2SxXPpyzFAEYSWMdEtFmFGjVpzxR_/view\",\n    \"provenance\": \"Existing Matrix marketing treatment photograph\",\n    \"original\": \"pages/spa-beauty/facials/assets/review-2/facial-treatment-original.jpg\",\n    \"optimized\": \"pages/spa-beauty/facials/assets/review-2/facial-treatment.webp\",\n    \"dimensions\": [\n      1135,\n      1600\n    ],\n    \"sha256\": \"9d11494c9d64509d457ef08f8ea86"
+        },
+        {
+          "needle": "1YLL2SxXPpyzFAEYSWMdEtFmFGjVpzxR_",
+          "line": 18,
+          "context": ": \"8cd7c5097ad636980ac08bbefe76091cbc5dde67f4b22475bb361c146d5e5e21\"\n  },\n  {\n    \"page\": \"facials\",\n    \"name\": \"facial-treatment\",\n    \"source\": \"https://drive.google.com/file/d/1YLL2SxXPpyzFAEYSWMdEtFmFGjVpzxR_/view\",\n    \"provenance\": \"Existing Matrix marketing treatment photograph\",\n    \"original\": \"pages/spa-beauty/facials/assets/review-2/facial-treatment-original.jpg\",\n    \"optimized"
+        },
+        {
+          "needle": "9d11494c9d64509d457ef08f8ea86715344ac810ac25751efae86dc141489d3a",
+          "line": 26,
+          "context": "facial-treatment-original.jpg\",\n    \"optimized\": \"pages/spa-beauty/facials/assets/review-2/facial-treatment.webp\",\n    \"dimensions\": [\n      1135,\n      1600\n    ],\n    \"sha256\": \"9d11494c9d64509d457ef08f8ea86715344ac810ac25751efae86dc141489d3a\"\n  },\n  {\n    \"page\": \"facials\",\n    \"name\": \"circadia-serums\",\n    \"source\": \"https://drive.google.com/file/d/1dCj4qjWedZ3e4kubRM33swKyIcNHfUqg/view\",\n    \"provenance\": \"Existing"
+        }
+      ]
+    },
+    {
+      "sha": "eb736d7d9073cbfda55a3d85ae1e1d517a51f2b9",
+      "files": [
+        "pages/spa-beauty/subpage-review-2-2026-11-06/proofs/facials-online.html"
+      ],
+      "needles": [
+        "facial-treatment.webp"
+      ],
+      "contexts": [
+        {
+          "needle": "facial-treatment.webp",
+          "line": 96,
+          "context": "er split\"><img src=\"https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@f9c063da3d7970ff13667252772af99c2874585e/pages/spa-beauty/facials/assets/review-2/facial-treatment.webp\" alt=\"A facial treatment in progress from the Matrix treatment photo collection.\" width=\"1536\" height=\"1024\" loading=\"lazy\"><div class=\"split-copy\"><p class=\"eyebrow\">CLEAR + BALA"
+        }
+      ]
+    },
+    {
+      "sha": "9c1f7201b895f6a86edc60f6b04edabf7acb51da",
+      "files": [
+        "pages/spa-beauty/subpage-review-2-2026-11-06/qa/link-and-image-check.json"
+      ],
+      "needles": [
+        "facial-treatment.webp"
+      ],
+      "contexts": [
+        {
+          "needle": "facial-treatment.webp",
+          "line": 105,
+          "context": " },\n  {\n    \"url\": \"https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@f9c063da3d7970ff13667252772af99c2874585e/pages/spa-beauty/facials/assets/review-2/facial-treatment.webp\",\n    \"status\": 200,\n    \"bytes\": 77890,\n    \"final\": \"https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@f9c063da3d7970ff13667252772af99c2874585e/pages"
+        },
+        {
+          "needle": "facial-treatment.webp",
+          "line": 108,
+          "context": "7890,\n    \"final\": \"https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@f9c063da3d7970ff13667252772af99c2874585e/pages/spa-beauty/facials/assets/review-2/facial-treatment.webp\"\n  },\n  {\n    \"url\": \"https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@f9c063da3d7970ff13667252772af99c2874585e/pages/spa-beauty/head-spa/assets/revie"
+        }
+      ]
+    }
+  ],
+  "scope_note": "All recognized text files at exact main HEAD were read directly because indexed search returned incomplete results. Historical/source references are not automatically active deployments. Root confirmed current Cyber and current native Facials/Gift Cards sources separately. Additional Wix media alias51e016... was discovered after this scan and is checked separately."
+}

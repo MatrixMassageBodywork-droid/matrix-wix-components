@@ -3,13 +3,15 @@ const fs = require('node:fs');
 const vm = require('node:vm');
 const path = require('node:path');
 
-const base = path.resolve(__dirname, '../../../../pages/campaigns/cyber-monday');
+const base = path.resolve(process.env.MATRIX_CYBER_SOURCE_ROOT||path.join(__dirname,'../../../../pages/campaigns/cyber-monday'));
 const gs = fs.readFileSync(path.join(base, 'google/CyberMondayOffers.gs'), 'utf8');
 const core = fs.readFileSync(path.join(base, 'wix/cyberOfferCore.js'), 'utf8').replace(/export /g, '');
 const dateFunction = fs.readFileSync(path.join(__dirname, 'fixtures/MatrixPromotions-date-helper.gs'), 'utf8');
 const sheetId = '1-DYTaszxSVyB5q4cCQxQaDNeEVuVkEa3bmxyhpVzoUg';
 const header = ['Include','Offer name','Price or deal','Duration','Description','Terms','Photo','Start date (CT)','Last day (CT)','Button label','Booking destination'];
 let passed = 0;
+const shared=fs.readFileSync(process.env.MATRIX_PROMOTIONS_SOURCE||path.resolve(__dirname,'../../banner/google/MatrixPromotions.gs'),'utf8');
+const imageHelpers=shared.slice(shared.indexOf('const MATRIX_IMAGE_LIBRARY_HEADER'));
 
 function ctDate(date) {
   const parts = new Intl.DateTimeFormat('en-CA', {timeZone:'America/Chicago',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(date);
@@ -41,17 +43,19 @@ function setup(options = {}) {
   const tab = {
     getName:() => 'Cyber Monday Offers',
     getLastRow:() => state.lastRow,
+    getMaxColumns:()=>options.altColumn?12:11,
     getRange(a1) {
       if (a1 === 'B3') return {setValue(v) {state.status = v;}};
       if (a1 === 'A4:K4') return {getValues:() => [state.headers]};
-      if (a1 !== 'A5:K54') throw Error('Unexpected range ' + a1);
+      if(a1==='L4')return {getValues:()=>[[options.altHeader===undefined?'Photo alt text':options.altHeader]]};
+      if (a1 !== 'A5:K54' && a1 !== 'A5:L54') throw Error('Unexpected range ' + a1);
       return {
         getValues() {if (!state.lockHeld) state.readWhileUnlocked = true; return state.rows;},
         getDisplayValues:() => state.rows.map(r => r.map(v => v instanceof Date ? ctDate(v) : String(v)))
       };
     }
   };
-  const ss = {getId:() => options.sheetId || sheetId,getSpreadsheetTimeZone:() => options.timezone || 'America/Chicago',getSheetByName:name => name === 'Cyber Monday Offers' ? tab : null};
+  const ss = {getId:() => options.sheetId || sheetId,getSpreadsheetTimeZone:() => options.timezone || 'America/Chicago',getSheetByName:name => name === 'Cyber Monday Offers' ? tab : options.sheets?.[name] || null};
   const context = vm.createContext({
     Date, URL, console,
     MATRIX_PROMO_SHEET:sheetId,MATRIX_PROMO_TZ:'America/Chicago',
@@ -70,14 +74,14 @@ function setup(options = {}) {
       const body = JSON.parse(config.payload);
       state.calls.push({url,body,config});
       if (body.action === 'apply') {
-        if (!options.rejectApply) state.saved = {revision:body.revision,offers:body.offers};
+        if (!options.rejectApply) state.saved = {revision:body.revision,offers:body.offers,images:body.images};
         if (options.timeoutApply) throw Error('Timed out after persistence');
       }
       if (options.readFails && body.action === 'read') throw Error('Read failed');
-      return {getResponseCode:() => options.rejectApply && body.action === 'apply' ? 400 : 200,getContentText:() => JSON.stringify(state.saved)};
+      return {getResponseCode:() => options.rejectApply && body.action === 'apply' ? 400 : 200,getContentText:() => JSON.stringify(options.imageReadbackMismatch?{...state.saved,images:{}}:state.saved)};
     }}
   });
-  vm.runInContext(dateFunction + '\n' + gs + '\n' + core, context);
+  vm.runInContext(dateFunction + '\n' + imageHelpers + '\n' + gs + '\n' + core, context);
   // Worker tests use a minimal coordinator adapter; real queue/drain concurrency is tested with the shared coordinator.
   context.matrixWebsiteQueueSync_ = (workbook,stream) => {
     const lock=context.LockService.getScriptLock();
@@ -112,7 +116,7 @@ test('installed trigger uses event workbook without depending on an active UI sh
 
 test('irrelevant tabs, status cells, unrelated columns, absent events, and other workbooks do not sync', () => {
   const {context,state,event} = setup();
-  for (const e of [undefined,event({name:'Promotions'}),event({startRow:3}),event({startColumn:12})]) assert.equal(context.matrixCyberOfferEdit_(e), false);
+  for (const e of [undefined,event({name:'Promotions'}),event({startRow:3}),event({startColumn:13})]) assert.equal(context.matrixCyberOfferEdit_(e), false);
   const e=event(); e.source={getId:()=>'another-workbook'};
   assert.equal(context.matrixCyberOfferEdit_(e), false);
   assert.equal(state.calls.length, 0);
@@ -265,3 +269,41 @@ test('date conversion respects 23-hour spring and 25-hour fall Central days', ()
 });
 
 console.log('\n' + passed + ' behavioral tests passed. These are local tests; live Google/Wix verification is still required.');
+
+function imageTab(header,rows){return {getLastRow:()=>rows.length+1,getRange:(r,c,n,w)=>({getValues:()=>r===1?[header]:rows})};}
+test('direct public image URL and optional L alternative text synchronize with existing offer data',()=>{
+  const url='https://images.matrixmedia.com/custom.jpg?width=900&fit=cover';
+  const {context,state,event}=setup({altColumn:true,rows:[row({6:url,11:'Woman receiving a relaxing facial'})]});
+  context.matrixCyberOfferEdit_(event({startColumn:12}));
+  assert.equal(state.saved.offers[0].image.src,url);assert.equal(state.saved.offers[0].image.alt,'Woman receiving a relaxing facial');
+  assert.equal(state.saved.offers[0].photo,url);assert.equal(state.saved.offers[0].price,'$175');assert.equal(state.saved.offers[0].href,'sms:+12629399325');
+});
+test('legacy eleven-column worksheet resolves safe defaults before image tabs exist',()=>{
+  const {context,state,event}=setup({rows:[row({6:'Facial'})]});context.matrixCyberOfferEdit_(event());
+  assert.match(state.saved.offers[0].image.src,/f112c91dabaf413ea182eda711c97cb8/);
+  assert.match(state.saved.images.logo.src,/c35a32fb07bc4445bb822ed185350e25/);
+  assert.match(state.saved.images.hero.src,/2413040bb0e142369d76f3878b966792/);
+});
+test('named library reference and page settings resolve in the same verified snapshot',()=>{
+  const sheets={
+    'Photo Library':imageTab(['Key','Public HTTPS image URL','Alt text'],[['Custom facial','https://images.matrixmedia.com/female.jpg','Skincare'],['Water','https://images.matrixmedia.com/water.jpg',''],['Logo','https://images.matrixmedia.com/logo.png','Matrix logo']]),
+    'Image Settings':imageTab(['Setting','Image reference','Alt override'],[['Cyber Monday hero/background','Water','Ignored background alt'],['Cyber Monday logo','Logo','Owner logo']])
+  };
+  const {context,state,event}=setup({rows:[row({6:'Custom facial'})],sheets});context.matrixCyberOfferEdit_(event());
+  assert.equal(state.saved.offers[0].image.alt,'Skincare');assert.equal(state.saved.images.hero.alt,'');assert.equal(state.saved.images.logo.alt,'Owner logo');
+});
+test('rejected or non-public image values leave the last verified snapshot untouched',()=>{
+  for(const photo of ['https://127.0.0.1/image.jpg','http://images.matrixmedia.com/image.jpg','https://static.wixstatic.com/media/e4cc43_51e016a7dec74483b77b2a66a6c3a108~mv2.jpg']){
+    const {context,state,event}=setup({rows:[row({6:photo})]});assert.throws(()=>context.matrixCyberOfferEdit_(event()),/Row 5:/);assert.equal(state.calls.length,0);assert.equal(state.saved.revision,'old');assert.match(state.status,/NOT UPDATED/);
+  }
+});
+test('unused unchecked image rows may remain incomplete',()=>{
+  const {context,state,event}=setup({rows:[row(),row({0:false,6:'incomplete future photo'})]});context.matrixCyberOfferEdit_(event());assert.equal(state.saved.offers.length,1);
+});
+test('image readback mismatch does not claim verified success or retry the write',()=>{
+  const {context,state,event}=setup({imageReadbackMismatch:true});assert.throws(()=>context.matrixCyberOfferEdit_(event()),/could not be confirmed/);assert.match(state.status,/SYNC UNCONFIRMED/);assert.equal(state.calls.filter(x=>x.body.action==='apply').length,1);
+});
+test('unchecking all offers retains independently editable hero and logo settings',()=>{
+  const {context,state,event}=setup({rows:[row({0:false})]});context.matrixCyberOfferEdit_(event());assert.equal(state.saved.offers.length,0);assert.ok(state.saved.images.hero.src);assert.ok(state.saved.images.logo.src);
+});
+console.log(passed+' total Cyber worker checks passed.');

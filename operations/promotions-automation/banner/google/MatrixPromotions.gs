@@ -92,6 +92,9 @@ function matrixPromoApplyEdit(e){
   }
   const row=e.range.getRow(),column=e.range.getColumn();
   const lastRow=row+e.range.getNumRows()-1,lastColumn=column+e.range.getNumColumns()-1;
+  // Formula previews in Photo Library column D are display-only; A:C feed Cyber images.
+  const imageEdit=(name==='Photo Library'||name==='Image Settings')&&column<=3&&lastColumn>=1;
+  if(imageEdit){matrixWebsiteQueueSync_(e.source,'cyber');return;}
   const campaignEdit=name==='Promotions'&&lastRow>=1&&column<=15&&lastColumn>=1;
   const masterEdit=name==='Control'&&row<=3&&lastRow>=3&&column<=2&&lastColumn>=2;
   const retryEdit=name==='Control'&&row<=2&&lastRow>=2&&column<=2&&lastColumn>=2&&e.source.getSheetByName('Control').getRange('B2').getValue()===true;
@@ -191,4 +194,99 @@ function matrixPromoReadOnlyStatus(){
   const snap=matrixPromoTransport_(mode,'read');
   if(!snap)throw new Error('No snapshot.');
   const s=validateSnapshot(snap);return {mode,revision:s.revision,enabled:s.enabled,scheduledCount:s.promotions.length};
+}
+
+// Shared image choices remain in this same workbook. No Drive scopes or image-server fetches.
+const MATRIX_IMAGE_LIBRARY_HEADER=['Key','Public HTTPS image URL','Alt text'];
+const MATRIX_IMAGE_SETTINGS_HEADER=['Setting','Image reference','Alt override'];
+const MATRIX_IMAGE_SETTING_KEYS=['Cyber Monday hero/background','Cyber Monday logo'];
+const MATRIX_IMAGE_DEFAULTS=[
+  ['Massage','https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@6707c3cadc068d9c4bd20d34fb83a23dfb1c288a/pages/home/performance-2026-11-09/massage-720.webp','Hands working across the shoulder during a Matrix massage'],
+  ['Facial','https://static.wixstatic.com/media/e4cc43_f112c91dabaf413ea182eda711c97cb8~mv2.jpg','Facial treatment at Matrix Massage & Bodywork'],
+  ['Head Spa','https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@f9c063da3d7970ff13667252772af99c2874585e/pages/spa-beauty/head-spa/assets/review-2/matrix-waterfall.webp','Waterfall rinse during a Japanese Head Spa treatment'],
+  ['Lashes','https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@e949d41c1b782c57d5002c4d514ce0d4f3675c6e/pages/spa-beauty/lash-extensions/assets/hybrid.webp','Hybrid lash extensions from the Matrix portfolio'],
+  ['Brand water','https://static.wixstatic.com/media/11062b_2413040bb0e142369d76f3878b966792~mv2.jpeg',''],
+  ['Matrix logo','https://static.wixstatic.com/media/e4cc43_c35a32fb07bc4445bb822ed185350e25~mv2.jpg','Matrix Massage & Bodywork']
+];
+function matrixWebsiteSafeImageUrl_(value){
+  if(typeof value!=='string'||!value||value.length>2048||value.trim()!==value||/[\u0000-\u0020\u007f\\<>"'`]/.test(value)||/%(?:0[0-9a-f]|1[0-9a-f]|7f)/i.test(value))return false;
+  const match=/^https:\/\/([^/?#]+)(?:[/?#][^\s]*)?$/i.exec(value);
+  if(!match)return false;
+  const host=match[1].toLowerCase(),labels=host.split('.');
+  if(host.length>253||labels.length<2||labels.some(x=>x.length>63||!/^[a-z0-9](?:[a-z0-9-]*[a-z0-9])?$/.test(x))||!/^[a-z]{2,63}$/.test(labels[labels.length-1]))return false;
+  if(/(?:^|\.)(?:localhost|local|internal|invalid|test|example|home|lan|onion)$/.test(host))return false;
+  let decoded;try{decoded=decodeURIComponent(value);}catch(_){return false;}
+  return !/(?:e4cc43_4fd8d4df341349cf94f36d8937577367|e4cc43_ea6d3a31a61644a185ee752ab2c42716|e4cc43_51e016a7dec74483b77b2a66a6c3a108|1YLL2SxXPpyzFAEYSWMdEtFmFGjVpzxR_|\/pages\/spa-beauty\/facials\/assets\/review-2\/facial-treatment(?:-original)?\.(?:webp|jpg)(?:[/?#]|$)|\/pages\/home\/performance-2026-11-09\/facial-(?:480|720|960)\.webp(?:[/?#]|$))/i.test(decoded);
+}
+function matrixWebsiteImageAlt_(value){
+  if(value==null||value==='')return '';
+  if(typeof value!=='string')throw new Error('Photo alt text must be plain text.');
+  const result=value.trim();
+  if([...result].length>160||/[<>\u0000-\u001f\u007f]/.test(result))throw new Error('Photo alt text must be at most 160 plain-text characters.');
+  return result;
+}
+function matrixWebsiteImages_(ss){
+  if(!ss||ss.getId()!==MATRIX_PROMO_SHEET||ss.getSpreadsheetTimeZone()!==MATRIX_PROMO_TZ)throw new Error('Wrong sheet or time zone.');
+  let library=null;
+  function readLibrary(){
+    if(library)return library;
+    const tab=ss.getSheetByName('Photo Library');
+    let rows;
+    if(!tab)rows=MATRIX_IMAGE_DEFAULTS;
+    else{
+      const header=tab.getRange(1,1,1,3).getValues()[0];
+      if(JSON.stringify(header)!==JSON.stringify(MATRIX_IMAGE_LIBRARY_HEADER))throw new Error('Photo Library columns changed. Restore Key, Public HTTPS image URL, Alt text.');
+      if(tab.getLastRow()>101)throw new Error('Photo Library supports 100 entries in rows 2–101.');
+      rows=tab.getRange(2,1,100,3).getValues();
+    }
+    const byKey=Object.create(null);
+    rows.forEach((row,index)=>{
+      // An unfinished unused library row must not interrupt already-approved offers.
+      const key=typeof row[0]==='string'?row[0].trim():'';
+      if(!key)return;
+      if(!Object.prototype.hasOwnProperty.call(byKey,key))byKey[key]=[];
+      byKey[key].push({row:index+2,value:row});
+    });
+    library=byKey;return library;
+  }
+  function resolve(reference,altOverride,required){
+    if(reference==null||reference==='')reference='';
+    if(typeof reference!=='string')throw new Error('Choose a Photo Library key or paste a public HTTPS image URL.');
+    const ref=reference.trim(),override=matrixWebsiteImageAlt_(altOverride);
+    if(!ref){if(required)throw new Error('A photo reference is required.');return null;}
+    if(/^https?:\/\//i.test(ref)){
+      if(!matrixWebsiteSafeImageUrl_(ref))throw new Error('Use a public HTTPS image URL (maximum 2048 characters), without credentials, ports, or a removed photo.');
+      return {src:ref,alt:override};
+    }
+    if([...ref].length>60||/[<>\u0000-\u001f\u007f]/.test(ref))throw new Error('Photo Library keys must be 1–60 plain-text characters.');
+    const matches=readLibrary()[ref];
+    if(!matches)throw new Error('Photo Library key not found: '+ref+'.');
+    if(matches.length!==1)throw new Error('Photo Library key is duplicated: '+ref+'.');
+    const row=matches[0].value,src=typeof row[1]==='string'?row[1].trim():'';
+    if(!matrixWebsiteSafeImageUrl_(src))throw new Error('Photo Library row '+matches[0].row+': use a public HTTPS image URL, maximum 2048 characters; the removed photo is not allowed.');
+    return {src,alt:override||matrixWebsiteImageAlt_(row[2])};
+  }
+  return {
+    resolve,
+    get settings(){
+      const tab=ss.getSheetByName('Image Settings');
+      let rows;
+      if(!tab)rows=[[MATRIX_IMAGE_SETTING_KEYS[0],'Brand water',''],[MATRIX_IMAGE_SETTING_KEYS[1],'Matrix logo','']];
+      else{
+        const header=tab.getRange(1,1,1,3).getValues()[0];
+        if(JSON.stringify(header)!==JSON.stringify(MATRIX_IMAGE_SETTINGS_HEADER))throw new Error('Image Settings columns changed. Restore Setting, Image reference, Alt override.');
+        if(tab.getLastRow()>3)throw new Error('Keep only the two named image settings in rows 2–3.');
+        rows=tab.getRange(2,1,2,3).getValues();
+      }
+      const ordered=MATRIX_IMAGE_SETTING_KEYS.map(key=>{
+        const found=rows.filter(row=>typeof row[0]==='string'&&row[0].trim()===key);
+        if(found.length!==1)throw new Error('Image Settings must contain one '+key+' row.');
+        return found[0];
+      });
+      const hero=resolve(ordered[0][1],'',true);
+      const logo=resolve(ordered[1][1],ordered[1][2],true);
+      // Background photos are decorative; logos retain a descriptive alternative.
+      return {hero:{src:hero.src,alt:''},logo:{src:logo.src,alt:logo.alt||'Matrix Massage & Bodywork'}};
+    }
+  };
 }

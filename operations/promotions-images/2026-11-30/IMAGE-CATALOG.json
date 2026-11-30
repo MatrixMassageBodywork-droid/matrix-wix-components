@@ -1,0 +1,129 @@
+{
+  "date": "2026-11-30",
+  "scope": "Seed only the six current Cyber Monday photo choices. All seven existing promotion banners remain text-only. The same Sheet controls Cyber offer photos, its hero/background and its in-page logo; global Wix header/footer branding is outside this change.",
+  "defaults": [
+    {
+      "key": "Massage",
+      "url": "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@6707c3cadc068d9c4bd20d34fb83a23dfb1c288a/pages/home/performance-2026-11-09/massage-720.webp",
+      "alt": "Hands working across the shoulder during a Matrix massage",
+      "width": 720,
+      "height": 905,
+      "orientation": "portrait",
+      "bytes": 21332,
+      "sha256": "c7a825eef986bed33d331e11d69cda10257b494bd1c5d1b45298fd28ebcc01e1",
+      "publicImageFetchVerified": true,
+      "visuallyInspected": true,
+      "approvalBasis": "Preserve the existing Matrix treatment photo and its verified performance asset."
+    },
+    {
+      "key": "Facial",
+      "url": "https://static.wixstatic.com/media/e4cc43_f112c91dabaf413ea182eda711c97cb8~mv2.jpg",
+      "alt": "Facial skincare treatment at Matrix Massage & Bodywork",
+      "width": 1319,
+      "height": 1567,
+      "orientation": "portrait",
+      "bytes": 261048,
+      "sha256": "f9f6ee5e313b3483071b352fdbe536329f94b71057f8afaf7e144fd18f5afde6",
+      "publicImageFetchVerified": true,
+      "visuallyInspected": true,
+      "approvalBasis": "Real Matrix marketing photograph; exact source provenance verified and replacement visually approved by root for the owner request.",
+      "originalDriveFileId": "1b4ZwZtBk0nkrqF_QcboAC7BaM11vLufE"
+    },
+    {
+      "key": "Head Spa",
+      "url": "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@f9c063da3d7970ff13667252772af99c2874585e/pages/spa-beauty/head-spa/assets/review-2/matrix-waterfall.webp",
+      "alt": "Waterfall rinse during a Japanese Head Spa treatment",
+      "width": 1200,
+      "height": 1600,
+      "orientation": "portrait",
+      "bytes": 138562,
+      "sha256": "3d3ea560bbb7c9a6ee044aa9f0e37448e2c8e26efaf135cf659bdc739a417a55",
+      "publicImageFetchVerified": true,
+      "visuallyInspected": true,
+      "approvalBasis": "Preserve the existing real Matrix waterfall-rinse photograph and optimized asset.",
+      "originalPublicUrl": "https://static.wixstatic.com/media/e4cc43_a34c164981e64d1e94d5ebd93d9a7181~mv2.jpg"
+    },
+    {
+      "key": "Lashes",
+      "url": "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@e949d41c1b782c57d5002c4d514ce0d4f3675c6e/pages/spa-beauty/lash-extensions/assets/hybrid.webp",
+      "alt": "Hybrid lash extensions from the Matrix portfolio",
+      "width": 1206,
+      "height": 791,
+      "orientation": "landscape",
+      "bytes": 81658,
+      "sha256": "b736e4485ea095a996e59b5cd2fa04ab55d48ee336ebf73d5ee6fc948405bc27",
+      "publicImageFetchVerified": true,
+      "visuallyInspected": true,
+      "approvalBasis": "Preserve the existing Matrix lash portfolio image."
+    },
+    {
+      "key": "Brand water",
+      "url": "https://static.wixstatic.com/media/11062b_2413040bb0e142369d76f3878b966792~mv2.jpeg",
+      "alt": "",
+      "width": 3462,
+      "height": 3468,
+      "orientation": "portrait",
+      "bytes": 2750473,
+      "sha256": "56040fa930a62db61f322263aaf65f1fca296536b9b951128293e7743ecf1d24",
+      "publicImageFetchVerified": true,
+      "visuallyInspected": true,
+      "approvalBasis": "Preserve the exact existing pale aqua water background. Decorative alt remains empty."
+    },
+    {
+      "key": "Matrix logo",
+      "url": "https://static.wixstatic.com/media/e4cc43_c35a32fb07bc4445bb822ed185350e25~mv2.jpg",
+      "alt": "Matrix Massage & Bodywork",
+      "width": 2048,
+      "height": 1529,
+      "orientation": "landscape",
+      "bytes": 181940,
+      "sha256": "7ffb947caea7309fb8e4c42b24049b75b5f421e338711568a0085b4c39417708",
+      "publicImageFetchVerified": true,
+      "visuallyInspected": true,
+      "approvalBasis": "Exact owner-approved artwork identified by public URL and hash. Preserve complete logo and existing in-page frame; do not use filename lookalikes."
+    }
+  ],
+  "verifiedOptionalAssetsNotSeeded": [
+    {
+      "key": "Facial landscape crop",
+      "url": "https://static.wixstatic.com/media/e4cc43_db2ed2a5c37a46af95e61c5735dd360f~mv2.jpg",
+      "alt": "Facial skincare treatment at Matrix Massage & Bodywork",
+      "width": 1200,
+      "height": 800,
+      "orientation": "landscape",
+      "bytes": 126459,
+      "sha256": "3e0c2fac3a59e2d8db7ca2acff85a25b44fe5cf39824ffa1792e91ae950e8cf5",
+      "publicImageFetchVerified": true,
+      "visuallyInspected": true,
+      "approvalBasis": "Existing 1200×800 crop of the same approved woman facial photo, visually verified; no new generated content."
+    },
+    {
+      "key": "Facial social crop",
+      "url": "https://static.wixstatic.com/media/e4cc43_45f96a5e3821407b8a3f9d423faa7938~mv2.jpg",
+      "alt": "Facial skincare treatment at Matrix Massage & Bodywork",
+      "width": 1200,
+      "height": 630,
+      "orientation": "landscape",
+      "bytes": 105291,
+      "sha256": "4c9aca3bd5ddf5dc41cee10654557e335fd0660c6a5e5dee484a1ab108085122",
+      "publicImageFetchVerified": true,
+      "visuallyInspected": true,
+      "approvalBasis": "Existing 1200×630 crop of the same approved woman facial photo, visually verified; no new generated content."
+    },
+    {
+      "key": "Facial products",
+      "url": "https://static.wixstatic.com/media/e4cc43_814af6a67887454c9e23f5ea59f22782~mv2.jpg",
+      "alt": "Circadia facial skincare products at Matrix Massage & Bodywork",
+      "width": 908,
+      "height": 556,
+      "orientation": "landscape",
+      "bytes": 82699,
+      "sha256": "b004527aec4f1f9d42ab9850e5a28a14c71f0e7d694e0536811f06d9e068bccd",
+      "publicImageFetchVerified": true,
+      "visuallyInspected": true,
+      "approvalBasis": "Existing real Matrix product photograph with no person; original Drive source independently identified in committed provenance.",
+      "originalDriveFileId": "1dCj4qjWedZ3e4kubRM33swKyIcNHfUqg"
+    }
+  ],
+  "provenanceReference": "https://github.com/MatrixMassageBodywork-droid/matrix-wix-components/blob/ab3490ce9d3c9044ea9f3790899731e078c7a960/pages/spa-beauty/subpage-review-2-2026-11-06/IMAGE_PROVENANCE.json"
+}

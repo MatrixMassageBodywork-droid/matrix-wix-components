@@ -1,0 +1,257 @@
+{
+  "status": "SIX PHOTO PREVIEWS VERIFIED IN NATIVE SHEETS",
+  "updatedAt": "2026-11-30 20:30:25 UTC",
+  "priorReceipt": "SHEET-IMAGE-SETUP-VERIFIED.json",
+  "evidenceProvenance": "Root agent observed the native Sheets external-image banner, clicked Allow access for these public IMAGE formulas, and visually confirmed all6 correct thumbnails. Root reports no remaining banner and readable colors/rows. Screenshot observed but no exported image file supplied.",
+  "nativeThumbnails": [
+    "Massage",
+    "approved woman Facial",
+    "Head Spa",
+    "Lashes",
+    "Brand water",
+    "Matrix logo"
+  ],
+  "setupPermission": "One-time workbook external-image/IMPORT-function access. This is not a new Apps Script OAuth scope or trigger.",
+  "apiReadback": {
+    "spreadsheetId": "1-DYTaszxSVyB5q4cCQxQaDNeEVuVkEa3bmxyhpVzoUg",
+    "spreadsheetUrl": "https://docs.google.com/spreadsheets/d/1-DYTaszxSVyB5q4cCQxQaDNeEVuVkEa3bmxyhpVzoUg/edit?ouid=115582173124288192131",
+    "properties": {
+      "title": "Matrix Website Promotions Manager",
+      "locale": "en_US",
+      "timeZone": "America/Chicago"
+    },
+    "sheets": [
+      {
+        "properties": {
+          "sheetId": 7302027,
+          "title": "Photo Library",
+          "index": 4,
+          "sheetType": "GRID",
+          "gridProperties": {
+            "rowCount": 101,
+            "columnCount": 4,
+            "frozenRowCount": 1,
+            "frozenColumnCount": 1,
+            "hideGridlines": true
+          }
+        },
+        "data": [
+          {
+            "startRow": 1,
+            "rowData": [
+              {
+                "values": [
+                  {
+                    "formattedValue": "Massage",
+                    "userEnteredValue": {
+                      "stringValue": "Massage"
+                    },
+                    "effectiveValue": {
+                      "stringValue": "Massage"
+                    }
+                  },
+                  {
+                    "formattedValue": "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@6707c3cadc068d9c4bd20d34fb83a23dfb1c288a/pages/home/performance-2026-11-09/massage-720.webp",
+                    "userEnteredValue": {
+                      "stringValue": "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@6707c3cadc068d9c4bd20d34fb83a23dfb1c288a/pages/home/performance-2026-11-09/massage-720.webp"
+                    },
+                    "effectiveValue": {
+                      "stringValue": "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@6707c3cadc068d9c4bd20d34fb83a23dfb1c288a/pages/home/performance-2026-11-09/massage-720.webp"
+                    }
+                  },
+                  {
+                    "formattedValue": "Hands working across the shoulder during a Matrix massage",
+                    "userEnteredValue": {
+                      "stringValue": "Hands working across the shoulder during a Matrix massage"
+                    },
+                    "effectiveValue": {
+                      "stringValue": "Hands working across the shoulder during a Matrix massage"
+                    }
+                  },
+                  {
+                    "userEnteredValue": {
+                      "formulaValue": "=IF(B2=\"\",\"\",IFERROR(IMAGE(B2),\"Check image link\"))"
+                    }
+                  }
+                ]
+              },
+              {
+                "values": [
+                  {
+                    "formattedValue": "Facial",
+                    "userEnteredValue": {
+                      "stringValue": "Facial"
+                    },
+                    "effectiveValue": {
+                      "stringValue": "Facial"
+                    }
+                  },
+                  {
+                    "formattedValue": "https://static.wixstatic.com/media/e4cc43_f112c91dabaf413ea182eda711c97cb8~mv2.jpg",
+                    "userEnteredValue": {
+                      "stringValue": "https://static.wixstatic.com/media/e4cc43_f112c91dabaf413ea182eda711c97cb8~mv2.jpg"
+                    },
+                    "effectiveValue": {
+                      "stringValue": "https://static.wixstatic.com/media/e4cc43_f112c91dabaf413ea182eda711c97cb8~mv2.jpg"
+                    }
+                  },
+                  {
+                    "formattedValue": "Facial treatment at Matrix Massage & Bodywork",
+                    "userEnteredValue": {
+                      "stringValue": "Facial treatment at Matrix Massage & Bodywork"
+                    },
+                    "effectiveValue": {
+                      "stringValue": "Facial treatment at Matrix Massage & Bodywork"
+                    }
+                  },
+                  {
+                    "userEnteredValue": {
+                      "formulaValue": "=IF(B3=\"\",\"\",IFERROR(IMAGE(B3),\"Check image link\"))"
+                    }
+                  }
+                ]
+              },
+              {
+                "values": [
+                  {
+                    "formattedValue": "Head Spa",
+                    "userEnteredValue": {
+                      "stringValue": "Head Spa"
+                    },
+                    "effectiveValue": {
+                      "stringValue": "Head Spa"
+                    }
+                  },
+                  {
+                    "formattedValue": "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@f9c063da3d7970ff13667252772af99c2874585e/pages/spa-beauty/head-spa/assets/review-2/matrix-waterfall.webp",
+                    "userEnteredValue": {
+                      "stringValue": "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@f9c063da3d7970ff13667252772af99c2874585e/pages/spa-beauty/head-spa/assets/review-2/matrix-waterfall.webp"
+                    },
+                    "effectiveValue": {
+                      "stringValue": "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@f9c063da3d7970ff13667252772af99c2874585e/pages/spa-beauty/head-spa/assets/review-2/matrix-waterfall.webp"
+                    }
+                  },
+                  {
+                    "formattedValue": "Waterfall rinse during a Japanese Head Spa treatment",
+                    "userEnteredValue": {
+                      "stringValue": "Waterfall rinse during a Japanese Head Spa treatment"
+                    },
+                    "effectiveValue": {
+                      "stringValue": "Waterfall rinse during a Japanese Head Spa treatment"
+                    }
+                  },
+                  {
+                    "userEnteredValue": {
+                      "formulaValue": "=IF(B4=\"\",\"\",IFERROR(IMAGE(B4),\"Check image link\"))"
+                    }
+                  }
+                ]
+              },
+              {
+                "values": [
+                  {
+                    "formattedValue": "Lashes",
+                    "userEnteredValue": {
+                      "stringValue": "Lashes"
+                    },
+                    "effectiveValue": {
+                      "stringValue": "Lashes"
+                    }
+                  },
+                  {
+                    "formattedValue": "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@e949d41c1b782c57d5002c4d514ce0d4f3675c6e/pages/spa-beauty/lash-extensions/assets/hybrid.webp",
+                    "userEnteredValue": {
+                      "stringValue": "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@e949d41c1b782c57d5002c4d514ce0d4f3675c6e/pages/spa-beauty/lash-extensions/assets/hybrid.webp"
+                    },
+                    "effectiveValue": {
+                      "stringValue": "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@e949d41c1b782c57d5002c4d514ce0d4f3675c6e/pages/spa-beauty/lash-extensions/assets/hybrid.webp"
+                    }
+                  },
+                  {
+                    "formattedValue": "Hybrid lash extensions from the Matrix portfolio",
+                    "userEnteredValue": {
+                      "stringValue": "Hybrid lash extensions from the Matrix portfolio"
+                    },
+                    "effectiveValue": {
+                      "stringValue": "Hybrid lash extensions from the Matrix portfolio"
+                    }
+                  },
+                  {
+                    "userEnteredValue": {
+                      "formulaValue": "=IF(B5=\"\",\"\",IFERROR(IMAGE(B5),\"Check image link\"))"
+                    }
+                  }
+                ]
+              },
+              {
+                "values": [
+                  {
+                    "formattedValue": "Brand water",
+                    "userEnteredValue": {
+                      "stringValue": "Brand water"
+                    },
+                    "effectiveValue": {
+                      "stringValue": "Brand water"
+                    }
+                  },
+                  {
+                    "formattedValue": "https://static.wixstatic.com/media/11062b_2413040bb0e142369d76f3878b966792~mv2.jpeg",
+                    "userEnteredValue": {
+                      "stringValue": "https://static.wixstatic.com/media/11062b_2413040bb0e142369d76f3878b966792~mv2.jpeg"
+                    },
+                    "effectiveValue": {
+                      "stringValue": "https://static.wixstatic.com/media/11062b_2413040bb0e142369d76f3878b966792~mv2.jpeg"
+                    }
+                  },
+                  {},
+                  {
+                    "userEnteredValue": {
+                      "formulaValue": "=IF(B6=\"\",\"\",IFERROR(IMAGE(B6),\"Check image link\"))"
+                    }
+                  }
+                ]
+              },
+              {
+                "values": [
+                  {
+                    "formattedValue": "Matrix logo",
+                    "userEnteredValue": {
+                      "stringValue": "Matrix logo"
+                    },
+                    "effectiveValue": {
+                      "stringValue": "Matrix logo"
+                    }
+                  },
+                  {
+                    "formattedValue": "https://static.wixstatic.com/media/e4cc43_c35a32fb07bc4445bb822ed185350e25~mv2.jpg",
+                    "userEnteredValue": {
+                      "stringValue": "https://static.wixstatic.com/media/e4cc43_c35a32fb07bc4445bb822ed185350e25~mv2.jpg"
+                    },
+                    "effectiveValue": {
+                      "stringValue": "https://static.wixstatic.com/media/e4cc43_c35a32fb07bc4445bb822ed185350e25~mv2.jpg"
+                    }
+                  },
+                  {
+                    "formattedValue": "Matrix Massage & Bodywork",
+                    "userEnteredValue": {
+                      "stringValue": "Matrix Massage & Bodywork"
+                    },
+                    "effectiveValue": {
+                      "stringValue": "Matrix Massage & Bodywork"
+                    }
+                  },
+                  {
+                    "userEnteredValue": {
+                      "formulaValue": "=IF(B7=\"\",\"\",IFERROR(IMAGE(B7),\"Check image link\"))"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "apiInterpretation": "All6 exact IMAGE formulas remain; their previous Check image link effective strings are absent. The Sheets CellData API does not expose rendered image pixels; visual correctness comes from root's native observation."
+}

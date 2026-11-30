@@ -1,0 +1,451 @@
+{
+  "status": "SOURCE_CANDIDATES_READY_NOT_INSTALLED_CMS_APPLIED_VERIFIED",
+  "date": "2026-11-30",
+  "siteId": "cdec8df6-d518-4859-9f1e-f06bf5346d41",
+  "baselinePublishedRevision": 1416,
+  "approvedReplacement": "https://static.wixstatic.com/media/e4cc43_f112c91dabaf413ea182eda711c97cb8~mv2.jpg",
+  "replacementAlt": "Facial skincare treatment at Matrix Massage & Bodywork",
+  "scope": "Replace only the explicitly rejected facial photo and corresponding factual alt text. Preserve layouts, dimensions, styles, copy, prices, bookings, SEO structure, FAQ logic, banner automation, and all other images.",
+  "sources": [
+    {
+      "name": "home-native",
+      "pageId": "ghmgt",
+      "baselineSha256": "9ee9f67d122c08c6a169f753806728c409c73bac4dbeead97f4a4b49f2ef77ea",
+      "candidateSha256": "48063c16e8dbd31d2357fdd3cd4dc6bb08583337cf5b7c197bfd07b43b859a27",
+      "baselineCharacters": 25367,
+      "candidateCharacters": 24865,
+      "replacementCount": 3,
+      "replacements": [
+        {
+          "old": "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@6707c3cadc068d9c4bd20d34fb83a23dfb1c288a/pages/home/performance-2026-11-09/facial-480.webp 480w, https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@6707c3cadc068d9c4bd20d34fb83a23dfb1c288a/pages/home/performance-2026-11-09/facial-720.webp 720w, https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@6707c3cadc068d9c4bd20d34fb83a23dfb1c288a/pages/home/performance-2026-11-09/facial-960.webp 960w",
+          "new": "https://static.wixstatic.com/media/e4cc43_f112c91dabaf413ea182eda711c97cb8~mv2.jpg 1319w",
+          "expectedOccurrencesSequentially": 1
+        },
+        {
+          "old": "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@6707c3cadc068d9c4bd20d34fb83a23dfb1c288a/pages/home/performance-2026-11-09/facial-720.webp",
+          "new": "https://static.wixstatic.com/media/e4cc43_f112c91dabaf413ea182eda711c97cb8~mv2.jpg",
+          "expectedOccurrencesSequentially": 1
+        },
+        {
+          "old": "A facial treatment with steam at Matrix",
+          "new": "Facial skincare treatment at Matrix Massage &amp; Bodywork",
+          "expectedOccurrencesSequentially": 1
+        }
+      ],
+      "inverseRestoresExactBaseline": true,
+      "existingSourcePin": null,
+      "candidateRepoPath": "pages/home/image-update-2026-11-30/WIX_PAGE_CODE.js"
+    },
+    {
+      "name": "home-renderer",
+      "pageId": "ghmgt",
+      "baselineSha256": "29456a91fb2b165178020e792fff13686bb78c08de9fdb078022c98f7b25c811",
+      "candidateSha256": "066cb95fdc5833da7dcdab25833c23dbcd10d57bd023f96057a6d0c52a02ee83",
+      "baselineCharacters": 38395,
+      "candidateCharacters": 37893,
+      "replacementCount": 3,
+      "replacements": [
+        {
+          "old": "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@6707c3cadc068d9c4bd20d34fb83a23dfb1c288a/pages/home/performance-2026-11-09/facial-480.webp 480w, https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@6707c3cadc068d9c4bd20d34fb83a23dfb1c288a/pages/home/performance-2026-11-09/facial-720.webp 720w, https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@6707c3cadc068d9c4bd20d34fb83a23dfb1c288a/pages/home/performance-2026-11-09/facial-960.webp 960w",
+          "new": "https://static.wixstatic.com/media/e4cc43_f112c91dabaf413ea182eda711c97cb8~mv2.jpg 1319w",
+          "expectedOccurrencesSequentially": 1
+        },
+        {
+          "old": "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@6707c3cadc068d9c4bd20d34fb83a23dfb1c288a/pages/home/performance-2026-11-09/facial-720.webp",
+          "new": "https://static.wixstatic.com/media/e4cc43_f112c91dabaf413ea182eda711c97cb8~mv2.jpg",
+          "expectedOccurrencesSequentially": 1
+        },
+        {
+          "old": "A facial treatment with steam at Matrix",
+          "new": "Facial skincare treatment at Matrix Massage &amp; Bodywork",
+          "expectedOccurrencesSequentially": 1
+        }
+      ],
+      "inverseRestoresExactBaseline": true,
+      "existingSourcePin": "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@ccc3ea2ce4e5f83f51f8f977f377a0994c4cdbaf/pages/home/black-friday-removal-2026-11-29/renderer.js",
+      "candidateRepoPath": "pages/home/image-update-2026-11-30/renderer.js"
+    },
+    {
+      "name": "home-startup-part-0",
+      "pageId": "ghmgt",
+      "baselineSha256": "247cc0d4dcf7ffe04f64133442d4706e60bfe5fc1c6c0fd6b4ec3202b474f1df",
+      "candidateSha256": "4c7de70428c6d9139ca6352b4fd7289ee70019b50c1ca0edef19ce11f54624bd",
+      "baselineCharacters": 12671,
+      "candidateCharacters": 12169,
+      "replacementCount": 3,
+      "replacements": [
+        {
+          "old": "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@6707c3cadc068d9c4bd20d34fb83a23dfb1c288a/pages/home/performance-2026-11-09/facial-480.webp 480w, https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@6707c3cadc068d9c4bd20d34fb83a23dfb1c288a/pages/home/performance-2026-11-09/facial-720.webp 720w, https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@6707c3cadc068d9c4bd20d34fb83a23dfb1c288a/pages/home/performance-2026-11-09/facial-960.webp 960w",
+          "new": "https://static.wixstatic.com/media/e4cc43_f112c91dabaf413ea182eda711c97cb8~mv2.jpg 1319w",
+          "expectedOccurrencesSequentially": 1
+        },
+        {
+          "old": "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@6707c3cadc068d9c4bd20d34fb83a23dfb1c288a/pages/home/performance-2026-11-09/facial-720.webp",
+          "new": "https://static.wixstatic.com/media/e4cc43_f112c91dabaf413ea182eda711c97cb8~mv2.jpg",
+          "expectedOccurrencesSequentially": 1
+        },
+        {
+          "old": "A facial treatment with steam at Matrix",
+          "new": "Facial skincare treatment at Matrix Massage &amp; Bodywork",
+          "expectedOccurrencesSequentially": 1
+        }
+      ],
+      "inverseRestoresExactBaseline": true,
+      "existingSourcePin": null,
+      "embedId": "efc38ff7-bf28-4170-8685-b2bff22bbe79",
+      "embedRevision": "1",
+      "candidateRepoPath": "pages/home/image-update-2026-11-30/startup-part-0.html"
+    },
+    {
+      "name": "gift-cards-native",
+      "pageId": "t538a",
+      "baselineSha256": "acc6960d0b556328e5a56211ac40ae3dd5c6c33a90e04a2a3e317e537ab636c0",
+      "candidateSha256": "17576996e6a876438ef9cd69f7f2290184b7340a92c429f90498e40e6f230e82",
+      "baselineCharacters": 14826,
+      "candidateCharacters": 14725,
+      "replacementCount": 2,
+      "replacements": [
+        {
+          "old": "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@f9c063da3d7970ff13667252772af99c2874585e/pages/spa-beauty/facials/assets/review-2/facial-treatment.webp",
+          "new": "https://static.wixstatic.com/media/e4cc43_f112c91dabaf413ea182eda711c97cb8~mv2.jpg",
+          "expectedOccurrencesSequentially": 1
+        },
+        {
+          "old": "Facial treatment with steam at Matrix Massage &amp; Bodywork",
+          "new": "Facial skincare treatment at Matrix Massage &amp; Bodywork",
+          "expectedOccurrencesSequentially": 1
+        }
+      ],
+      "inverseRestoresExactBaseline": true,
+      "existingSourcePin": null,
+      "candidateRepoPath": "pages/gift-cards/image-update-2026-11-30/WIX_PAGE_CODE.js"
+    },
+    {
+      "name": "gift-cards-renderer",
+      "pageId": "t538a",
+      "baselineSha256": "326c6cc46a3051f9fede0da76f592a395c811443694285171f37c5390d25b281",
+      "candidateSha256": "66ba35b811e185d84cfc292ff833ed725d7d43ef7439c58ef846d51251cbf4dd",
+      "baselineCharacters": 25465,
+      "candidateCharacters": 25364,
+      "replacementCount": 2,
+      "replacements": [
+        {
+          "old": "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@f9c063da3d7970ff13667252772af99c2874585e/pages/spa-beauty/facials/assets/review-2/facial-treatment.webp",
+          "new": "https://static.wixstatic.com/media/e4cc43_f112c91dabaf413ea182eda711c97cb8~mv2.jpg",
+          "expectedOccurrencesSequentially": 1
+        },
+        {
+          "old": "Facial treatment with steam at Matrix Massage &amp; Bodywork",
+          "new": "Facial skincare treatment at Matrix Massage &amp; Bodywork",
+          "expectedOccurrencesSequentially": 1
+        }
+      ],
+      "inverseRestoresExactBaseline": true,
+      "existingSourcePin": "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@ccc3ea2ce4e5f83f51f8f977f377a0994c4cdbaf/pages/gift-cards/black-friday-removal-2026-11-29/renderer.js",
+      "candidateRepoPath": "pages/gift-cards/image-update-2026-11-30/renderer.js"
+    },
+    {
+      "name": "facials-native",
+      "pageId": "rrxx1",
+      "baselineSha256": "46916e8745bc5a69cdf711c551c45a9d799dc74ca66770df37328d173532de18",
+      "candidateSha256": "a532a2b967b5e675c3b8e1dfdbca7814bdeb02097239747d3adb4f3261b85d41",
+      "baselineCharacters": 18481,
+      "candidateCharacters": 18366,
+      "replacementCount": 2,
+      "replacements": [
+        {
+          "old": "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@f9c063da3d7970ff13667252772af99c2874585e/pages/spa-beauty/facials/assets/review-2/facial-treatment.webp",
+          "new": "https://static.wixstatic.com/media/e4cc43_f112c91dabaf413ea182eda711c97cb8~mv2.jpg",
+          "expectedOccurrencesSequentially": 1
+        },
+        {
+          "old": "A facial treatment in progress from the Matrix treatment photo collection.",
+          "new": "Facial skincare treatment at Matrix Massage &amp; Bodywork",
+          "expectedOccurrencesSequentially": 1
+        }
+      ],
+      "inverseRestoresExactBaseline": true,
+      "existingSourcePin": null,
+      "candidateRepoPath": "pages/spa-beauty/facials/image-update-2026-11-30/WIX_PAGE_CODE.js"
+    },
+    {
+      "name": "facials-renderer",
+      "pageId": "rrxx1",
+      "baselineSha256": "96c3f1745fc79b54b5bc86d35324667122bed9264243118301b111187e75d74d",
+      "candidateSha256": "3e6c61d5e089c9d99ddb02a1b93305052e2dcda7f16c77766e16d5b37747fd58",
+      "baselineCharacters": 32636,
+      "candidateCharacters": 32521,
+      "replacementCount": 2,
+      "replacements": [
+        {
+          "old": "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@f9c063da3d7970ff13667252772af99c2874585e/pages/spa-beauty/facials/assets/review-2/facial-treatment.webp",
+          "new": "https://static.wixstatic.com/media/e4cc43_f112c91dabaf413ea182eda711c97cb8~mv2.jpg",
+          "expectedOccurrencesSequentially": 1
+        },
+        {
+          "old": "A facial treatment in progress from the Matrix treatment photo collection.",
+          "new": "Facial skincare treatment at Matrix Massage &amp; Bodywork",
+          "expectedOccurrencesSequentially": 1
+        }
+      ],
+      "inverseRestoresExactBaseline": true,
+      "existingSourcePin": "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@90a5dcf4bf1d51146f28749503925c3585d16df6/pages/spa-beauty/facials/seo-revision-2026-11-25/candidate/facials-renderer.js",
+      "candidateRepoPath": "pages/spa-beauty/facials/image-update-2026-11-30/renderer.js"
+    },
+    {
+      "name": "twin-lakes-genoa-native",
+      "pageId": "dan8z",
+      "baselineSha256": "c0c367599a28fd6e0492d0e6e9d2eb38ba616662825197555789d599fafdca96",
+      "candidateSha256": "910338bf96d16f30dce2149c0797afe78e66a70e79abdbf40ceefbf565071f0e",
+      "baselineCharacters": 18612,
+      "candidateCharacters": 18513,
+      "replacementCount": 2,
+      "replacements": [
+        {
+          "old": "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@3410ffbe4854f403f588526a1c113f0610d757f8/pages/spa-beauty/facials/assets/review-2/facial-treatment.webp",
+          "new": "https://static.wixstatic.com/media/e4cc43_f112c91dabaf413ea182eda711c97cb8~mv2.jpg",
+          "expectedOccurrencesSequentially": 1
+        },
+        {
+          "old": "Facial treatment from the Matrix skincare photo collection",
+          "new": "Facial skincare treatment at Matrix Massage &amp; Bodywork",
+          "expectedOccurrencesSequentially": 1
+        }
+      ],
+      "inverseRestoresExactBaseline": true,
+      "existingSourcePin": null,
+      "candidateRepoPath": "pages/regional/twin-lakes-genoa-city/image-update-2026-11-30/WIX_PAGE_CODE.js"
+    },
+    {
+      "name": "twin-lakes-genoa-renderer",
+      "pageId": "dan8z",
+      "baselineSha256": "17783bacdc148dafff05ea51f4e59fb7fd6fcfa2490593f75e223d9a5d36c09f",
+      "candidateSha256": "c369fc4df71fb5f8aa24aa16cdbf717e291b08483e88ffbfd19c702dc86a4018",
+      "baselineCharacters": 31832,
+      "candidateCharacters": 31733,
+      "replacementCount": 2,
+      "replacements": [
+        {
+          "old": "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@3410ffbe4854f403f588526a1c113f0610d757f8/pages/spa-beauty/facials/assets/review-2/facial-treatment.webp",
+          "new": "https://static.wixstatic.com/media/e4cc43_f112c91dabaf413ea182eda711c97cb8~mv2.jpg",
+          "expectedOccurrencesSequentially": 1
+        },
+        {
+          "old": "Facial treatment from the Matrix skincare photo collection",
+          "new": "Facial skincare treatment at Matrix Massage &amp; Bodywork",
+          "expectedOccurrencesSequentially": 1
+        }
+      ],
+      "inverseRestoresExactBaseline": true,
+      "existingSourcePin": "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@e0a12d1366a3f6a9e70eee179fa348da90a60874/checkpoints/seo-approved-drafts-2026-11-12/links/candidates/twin-renderer.js",
+      "candidateRepoPath": "pages/regional/twin-lakes-genoa-city/image-update-2026-11-30/renderer.js"
+    }
+  ],
+  "cms": [
+    {
+      "collection": "MatrixServicePages",
+      "id": "facial-specialty-main",
+      "activeBeforeAndAfter": false,
+      "canonical": "https://www.matrixmassage.net/specialty-facials-salem-wi",
+      "observedUpdatedDate": {
+        "$date": "2026-10-05T22:09:43.466Z"
+      },
+      "patches": [
+        {
+          "field": "expectImageUrl",
+          "old": "https://static.wixstatic.com/media/e4cc43_4fd8d4df341349cf94f36d8937577367~mv2.jpg",
+          "new": "https://static.wixstatic.com/media/e4cc43_f112c91dabaf413ea182eda711c97cb8~mv2.jpg",
+          "imageUrlOccurrences": 1
+        },
+        {
+          "field": "galleryJson",
+          "old": "[{\"url\":\"https://static.wixstatic.com/media/e4cc43_333ec4c2ff3e4c748a95b1532c1e0d8b~mv2.jpg\",\"alt\":\"Matrix custom facial treatment in Salem WI\",\"caption\":\"PROFESSIONAL FACIAL CARE\"},{\"url\":\"https://static.wixstatic.com/media/e4cc43_4fd8d4df341349cf94f36d8937577367~mv2.jpg\",\"alt\":\"Matrix facial mask treatment in Salem WI\",\"caption\":\"SPECIALTY TREATMENT\"},{\"url\":\"https://static.wixstatic.com/media/e4cc43_814af6a67887454c9e23f5ea59f22782~mv2.jpg\",\"alt\":\"Matrix Circadia facial products in Salem WI\",\"caption\":\"CIRCADIA PROFESSIONAL SKINCARE\"}]",
+          "new": "[{\"url\":\"https://static.wixstatic.com/media/e4cc43_333ec4c2ff3e4c748a95b1532c1e0d8b~mv2.jpg\",\"alt\":\"Matrix custom facial treatment in Salem WI\",\"caption\":\"PROFESSIONAL FACIAL CARE\"},{\"url\":\"https://static.wixstatic.com/media/e4cc43_f112c91dabaf413ea182eda711c97cb8~mv2.jpg\",\"alt\":\"Facial skincare treatment at Matrix Massage & Bodywork in Salem WI\",\"caption\":\"SPECIALTY TREATMENT\"},{\"url\":\"https://static.wixstatic.com/media/e4cc43_814af6a67887454c9e23f5ea59f22782~mv2.jpg\",\"alt\":\"Matrix Circadia facial products in Salem WI\",\"caption\":\"CIRCADIA PROFESSIONAL SKINCARE\"}]",
+          "imageUrlOccurrences": 1
+        },
+        {
+          "field": "expectImageAlt",
+          "old": "Specialty facial treatment at Matrix Massage & Bodywork in Salem, Wisconsin",
+          "new": "Facial skincare treatment at Matrix Massage & Bodywork",
+          "matchingAltOnly": true
+        }
+      ],
+      "unchangedFieldCount": 55,
+      "unchangedFieldsDeepEqual": true,
+      "inverseRestoresExactBaseline": true,
+      "urlReplacementCount": 2
+    },
+    {
+      "collection": "MatrixServicePages",
+      "id": "facials-main",
+      "activeBeforeAndAfter": false,
+      "canonical": "https://www.matrixmassage.net/spa-and-beauty-services-salem-wi/facials-salem-wi",
+      "observedUpdatedDate": {
+        "$date": "2026-10-06T13:25:19.047Z"
+      },
+      "patches": [
+        {
+          "field": "galleryJson",
+          "old": "[{\"url\":\"https://static.wixstatic.com/media/e4cc43_333ec4c2ff3e4c748a95b1532c1e0d8b~mv2.jpg\",\"alt\":\"Matrix custom facial treatment in Salem WI\",\"caption\":\"CUSTOM FACIAL TREATMENT\"},{\"url\":\"https://static.wixstatic.com/media/e4cc43_4fd8d4df341349cf94f36d8937577367~mv2.jpg\",\"alt\":\"Matrix facial mask treatment in Salem WI\",\"caption\":\"CUSTOMIZED MASKING\"},{\"url\":\"https://static.wixstatic.com/media/e4cc43_814af6a67887454c9e23f5ea59f22782~mv2.jpg\",\"alt\":\"Matrix Circadia facial products in Salem WI\",\"caption\":\"PROFESSIONAL SKINCARE\"}]",
+          "new": "[{\"url\":\"https://static.wixstatic.com/media/e4cc43_333ec4c2ff3e4c748a95b1532c1e0d8b~mv2.jpg\",\"alt\":\"Matrix custom facial treatment in Salem WI\",\"caption\":\"CUSTOM FACIAL TREATMENT\"},{\"url\":\"https://static.wixstatic.com/media/e4cc43_f112c91dabaf413ea182eda711c97cb8~mv2.jpg\",\"alt\":\"Facial skincare treatment at Matrix Massage & Bodywork in Salem WI\",\"caption\":\"CUSTOMIZED MASKING\"},{\"url\":\"https://static.wixstatic.com/media/e4cc43_814af6a67887454c9e23f5ea59f22782~mv2.jpg\",\"alt\":\"Matrix Circadia facial products in Salem WI\",\"caption\":\"PROFESSIONAL SKINCARE\"}]",
+          "imageUrlOccurrences": 1
+        }
+      ],
+      "unchangedFieldCount": 61,
+      "unchangedFieldsDeepEqual": true,
+      "inverseRestoresExactBaseline": true,
+      "urlReplacementCount": 1
+    },
+    {
+      "collection": "MatrixSkinPathways",
+      "id": "brighten-smooth",
+      "activeBeforeAndAfter": true,
+      "canonical": "https://www.matrixmassage.net/facial-goals/brighten-smooth",
+      "observedUpdatedDate": {
+        "$date": "2026-10-06T13:36:05.844Z"
+      },
+      "patches": [
+        {
+          "field": "socialImageUrl",
+          "old": "https://static.wixstatic.com/media/e4cc43_4fd8d4df341349cf94f36d8937577367~mv2.jpg",
+          "new": "https://static.wixstatic.com/media/e4cc43_f112c91dabaf413ea182eda711c97cb8~mv2.jpg",
+          "imageUrlOccurrences": 1
+        },
+        {
+          "field": "structuredDataJson",
+          "old": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"WebPage\",\"@id\":\"https://www.matrixmassage.net/facial-goals/brighten-smooth#webpage\",\"url\":\"https://www.matrixmassage.net/facial-goals/brighten-smooth\",\"name\":\"Brighten + Smooth Facial in Salem, WI\",\"description\":\"Explore brightening facial options in Salem, WI for dull tone and uneven-looking texture, with personalized professional skincare at Matrix Massage & Bodywork.\",\"isPartOf\":{\"@type\":\"WebSite\",\"name\":\"Matrix Massage & Bodywork\",\"url\":\"https://www.matrixmassage.net/\"},\"about\":{\"@type\":\"Service\",\"name\":\"Personalized facial skincare\",\"provider\":{\"@type\":\"HealthAndBeautyBusiness\",\"name\":\"Matrix Massage & Bodywork\",\"url\":\"https://www.matrixmassage.net/\"}},\"primaryImageOfPage\":{\"@type\":\"ImageObject\",\"url\":\"https://static.wixstatic.com/media/e4cc43_4fd8d4df341349cf94f36d8937577367~mv2.jpg\"}},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://www.matrixmassage.net/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Custom Facials in Salem, WI\",\"item\":\"https://www.matrixmassage.net/spa-and-beauty-services-salem-wi/facials-salem-wi\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Brighten + Smooth Facial in Salem, WI\",\"item\":\"https://www.matrixmassage.net/facial-goals/brighten-smooth\"}]}]}",
+          "new": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"WebPage\",\"@id\":\"https://www.matrixmassage.net/facial-goals/brighten-smooth#webpage\",\"url\":\"https://www.matrixmassage.net/facial-goals/brighten-smooth\",\"name\":\"Brighten + Smooth Facial in Salem, WI\",\"description\":\"Explore brightening facial options in Salem, WI for dull tone and uneven-looking texture, with personalized professional skincare at Matrix Massage & Bodywork.\",\"isPartOf\":{\"@type\":\"WebSite\",\"name\":\"Matrix Massage & Bodywork\",\"url\":\"https://www.matrixmassage.net/\"},\"about\":{\"@type\":\"Service\",\"name\":\"Personalized facial skincare\",\"provider\":{\"@type\":\"HealthAndBeautyBusiness\",\"name\":\"Matrix Massage & Bodywork\",\"url\":\"https://www.matrixmassage.net/\"}},\"primaryImageOfPage\":{\"@type\":\"ImageObject\",\"url\":\"https://static.wixstatic.com/media/e4cc43_f112c91dabaf413ea182eda711c97cb8~mv2.jpg\"}},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://www.matrixmassage.net/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Custom Facials in Salem, WI\",\"item\":\"https://www.matrixmassage.net/spa-and-beauty-services-salem-wi/facials-salem-wi\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Brighten + Smooth Facial in Salem, WI\",\"item\":\"https://www.matrixmassage.net/facial-goals/brighten-smooth\"}]}]}",
+          "imageUrlOccurrences": 1
+        },
+        {
+          "field": "heroBackgroundUrl",
+          "old": "https://static.wixstatic.com/media/e4cc43_4fd8d4df341349cf94f36d8937577367~mv2.jpg",
+          "new": "https://static.wixstatic.com/media/e4cc43_f112c91dabaf413ea182eda711c97cb8~mv2.jpg",
+          "imageUrlOccurrences": 1
+        },
+        {
+          "field": "imageAlt",
+          "old": "Editorial water and skincare texture",
+          "new": "Facial skincare treatment at Matrix Massage & Bodywork",
+          "matchingAltOnly": true
+        }
+      ],
+      "unchangedFieldCount": 40,
+      "unchangedFieldsDeepEqual": true,
+      "inverseRestoresExactBaseline": true,
+      "urlReplacementCount": 3
+    },
+    {
+      "collection": "MatrixSkinPathways",
+      "id": "age-defying-firm",
+      "activeBeforeAndAfter": true,
+      "canonical": "https://www.matrixmassage.net/facial-goals/age-defying-firm",
+      "observedUpdatedDate": {
+        "$date": "2026-10-06T13:36:05.844Z"
+      },
+      "patches": [
+        {
+          "field": "socialImageUrl",
+          "old": "https://static.wixstatic.com/media/e4cc43_4fd8d4df341349cf94f36d8937577367~mv2.jpg",
+          "new": "https://static.wixstatic.com/media/e4cc43_f112c91dabaf413ea182eda711c97cb8~mv2.jpg",
+          "imageUrlOccurrences": 1
+        },
+        {
+          "field": "structuredDataJson",
+          "old": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"WebPage\",\"@id\":\"https://www.matrixmassage.net/facial-goals/age-defying-firm#webpage\",\"url\":\"https://www.matrixmassage.net/facial-goals/age-defying-firm\",\"name\":\"Age-Defying + Firm Facial in Salem, WI\",\"description\":\"Explore firming and radiance-focused facial options in Salem, WI, including Circadia LUXe Lift and customized professional skincare at Matrix.\",\"isPartOf\":{\"@type\":\"WebSite\",\"name\":\"Matrix Massage & Bodywork\",\"url\":\"https://www.matrixmassage.net/\"},\"about\":{\"@type\":\"Service\",\"name\":\"Personalized facial skincare\",\"provider\":{\"@type\":\"HealthAndBeautyBusiness\",\"name\":\"Matrix Massage & Bodywork\",\"url\":\"https://www.matrixmassage.net/\"}},\"primaryImageOfPage\":{\"@type\":\"ImageObject\",\"url\":\"https://static.wixstatic.com/media/e4cc43_4fd8d4df341349cf94f36d8937577367~mv2.jpg\"}},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://www.matrixmassage.net/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Custom Facials in Salem, WI\",\"item\":\"https://www.matrixmassage.net/spa-and-beauty-services-salem-wi/facials-salem-wi\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Age-Defying + Firm Facial in Salem, WI\",\"item\":\"https://www.matrixmassage.net/facial-goals/age-defying-firm\"}]}]}",
+          "new": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"WebPage\",\"@id\":\"https://www.matrixmassage.net/facial-goals/age-defying-firm#webpage\",\"url\":\"https://www.matrixmassage.net/facial-goals/age-defying-firm\",\"name\":\"Age-Defying + Firm Facial in Salem, WI\",\"description\":\"Explore firming and radiance-focused facial options in Salem, WI, including Circadia LUXe Lift and customized professional skincare at Matrix.\",\"isPartOf\":{\"@type\":\"WebSite\",\"name\":\"Matrix Massage & Bodywork\",\"url\":\"https://www.matrixmassage.net/\"},\"about\":{\"@type\":\"Service\",\"name\":\"Personalized facial skincare\",\"provider\":{\"@type\":\"HealthAndBeautyBusiness\",\"name\":\"Matrix Massage & Bodywork\",\"url\":\"https://www.matrixmassage.net/\"}},\"primaryImageOfPage\":{\"@type\":\"ImageObject\",\"url\":\"https://static.wixstatic.com/media/e4cc43_f112c91dabaf413ea182eda711c97cb8~mv2.jpg\"}},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://www.matrixmassage.net/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Custom Facials in Salem, WI\",\"item\":\"https://www.matrixmassage.net/spa-and-beauty-services-salem-wi/facials-salem-wi\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Age-Defying + Firm Facial in Salem, WI\",\"item\":\"https://www.matrixmassage.net/facial-goals/age-defying-firm\"}]}]}",
+          "imageUrlOccurrences": 1
+        },
+        {
+          "field": "heroBackgroundUrl",
+          "old": "https://static.wixstatic.com/media/e4cc43_4fd8d4df341349cf94f36d8937577367~mv2.jpg",
+          "new": "https://static.wixstatic.com/media/e4cc43_f112c91dabaf413ea182eda711c97cb8~mv2.jpg",
+          "imageUrlOccurrences": 1
+        },
+        {
+          "field": "imageAlt",
+          "old": "Editorial dermaplaning tools and skincare detail",
+          "new": "Facial skincare treatment at Matrix Massage & Bodywork",
+          "matchingAltOnly": true
+        }
+      ],
+      "unchangedFieldCount": 40,
+      "unchangedFieldsDeepEqual": true,
+      "inverseRestoresExactBaseline": true,
+      "urlReplacementCount": 3
+    }
+  ],
+  "preservedEmbeds": [
+    {
+      "id": "34f066d2-340b-4755-b4b3-3b537b1db21c",
+      "revision": "8",
+      "htmlSha256": "02066c9d1724aef559202d953e428a86b9fb2e70a4fbf771862bf4622505850e"
+    },
+    {
+      "id": "f222d34c-8cac-4b08-af23-5b47c7451c20",
+      "revision": "3",
+      "htmlSha256": "410b5eb538ea6e16acbc79802c3771ef1f1aacaa0c7df8ade1cfff8175f7984a"
+    }
+  ],
+  "cmsStatus": "APPLIED_AND_FULL_READBACK_VERIFIED",
+  "cmsAppliedAt": "2026-11-30T20:27:28.157Z",
+  "cmsReceipt": "operations/promotions-images/2026-11-30/CMS-IMAGE-REPLACEMENT-RECEIPT.json",
+  "doNotReapplyCms": true,
+  "noArchivalSourceModified": true,
+  "sourceSyntaxAndHashChecks": [
+    {
+      "repoPath": "pages/home/image-update-2026-11-30/WIX_PAGE_CODE.js",
+      "syntaxPassed": true,
+      "exactCandidateHashPassed": true,
+      "inverseRestoresFreshUiBaseline": true
+    },
+    {
+      "repoPath": "pages/home/image-update-2026-11-30/renderer.js",
+      "syntaxPassed": true,
+      "exactCandidateHashPassed": true,
+      "inverseRestoresFreshUiBaseline": true
+    },
+    {
+      "repoPath": "pages/home/image-update-2026-11-30/startup-part-0.html",
+      "syntaxPassed": true,
+      "exactCandidateHashPassed": true,
+      "inverseRestoresFreshUiBaseline": true
+    },
+    {
+      "repoPath": "pages/gift-cards/image-update-2026-11-30/WIX_PAGE_CODE.js",
+      "syntaxPassed": true,
+      "exactCandidateHashPassed": true,
+      "inverseRestoresFreshUiBaseline": true
+    },
+    {
+      "repoPath": "pages/gift-cards/image-update-2026-11-30/renderer.js",
+      "syntaxPassed": true,
+      "exactCandidateHashPassed": true,
+      "inverseRestoresFreshUiBaseline": true
+    },
+    {
+      "repoPath": "pages/spa-beauty/facials/image-update-2026-11-30/WIX_PAGE_CODE.js",
+      "syntaxPassed": true,
+      "exactCandidateHashPassed": true,
+      "inverseRestoresFreshUiBaseline": true
+    },
+    {
+      "repoPath": "pages/spa-beauty/facials/image-update-2026-11-30/renderer.js",
+      "syntaxPassed": true,
+      "exactCandidateHashPassed": true,
+      "inverseRestoresFreshUiBaseline": true
+    },
+    {
+      "repoPath": "pages/regional/twin-lakes-genoa-city/image-update-2026-11-30/WIX_PAGE_CODE.js",
+      "syntaxPassed": true,
+      "exactCandidateHashPassed": true,
+      "inverseRestoresFreshUiBaseline": true
+    },
+    {
+      "repoPath": "pages/regional/twin-lakes-genoa-city/image-update-2026-11-30/renderer.js",
+      "syntaxPassed": true,
+      "exactCandidateHashPassed": true,
+      "inverseRestoresFreshUiBaseline": true
+    }
+  ]
+}

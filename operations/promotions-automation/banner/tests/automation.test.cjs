@@ -15,7 +15,7 @@ function gas(){
   const rows=Array.from({length:100},()=>Array(15).fill(''));
   const cyberRows=Array.from({length:50},()=>Array(11).fill(''));
   const cyberHeaders=['Include','Offer name','Price or deal','Duration','Description','Terms','Photo','Start date (CT)','Last day (CT)','Button label','Booking destination'];
-  const cyberTab={getLastRow:()=>54,getRange:a1=>a1==='A4:K4'?{getValues:()=>[cyberHeaders]}:a1==='A5:K54'?{getValues:()=>cyberRows,getDisplayValues:()=>cyberRows.map(r=>r.map(v=>v instanceof Date?'11/30/2026':String(v)))}:{getValue:()=>cyberStatus.get(a1),setValue:v=>cyberStatus.set(a1,v)}};
+  const cyberTab={getLastRow:()=>54,getMaxColumns:()=>11,getRange:a1=>a1==='A4:K4'?{getValues:()=>[cyberHeaders]}:a1==='A5:K54'?{getValues:()=>cyberRows,getDisplayValues:()=>cyberRows.map(r=>r.map(v=>v instanceof Date?'11/30/2026':String(v)))}:{getValue:()=>cyberStatus.get(a1),setValue:v=>cyberStatus.set(a1,v)}};
   const range=(sheet,r,c,nr=1,nc=1,a1)=>({getValue:()=>control.get(a1),setValue:v=>{control.set(a1,v);writes.push([a1,v]);},getValues:()=>r===1?[headers]:rows.slice(r-2,r-2+nr).map(x=>x.slice(c-1,c-1+nc))});
   const sheets={Control:{getRange:a1=>range('Control',0,0,1,1,a1)},Promotions:{getRange:(...a)=>range('Promotions',...a),getLastRow:()=>state.last},'Cyber Monday Offers':cyberTab};
   const ss={getId:()=> '1-DYTaszxSVyB5q4cCQxQaDNeEVuVkEa3bmxyhpVzoUg',getSpreadsheetTimeZone:()=> 'America/Chicago',getSheetByName:n=>sheets[n]};
@@ -23,7 +23,7 @@ function gas(){
     SpreadsheetApp:{getActiveSpreadsheet:()=>ss,flush(){}},
     LockService:{getScriptLock:()=>({waitLock:ms=>{waits.push(ms);if(state.locked)throw new Error('Lock timeout');state.locked=true;if(state.lockHook)state.lockHook();},releaseLock(){state.locked=false;}})},
     Utilities:{getUuid:()=>`10000000-0000-0000-0000-${String(++state.revision).padStart(12,'0')}`,formatDate:(d,tz,p)=>p==='yyyy-MM-dd'?new Intl.DateTimeFormat('en-CA',{timeZone:tz,year:'numeric',month:'2-digit',day:'2-digit'}).format(d):'2026-11-30 11:00:00',parseDate:(s)=>new Date(s+'T06:00:00.000Z')},
-    UrlFetchApp:{fetch:(url,options)=>{const p=JSON.parse(options.payload);calls.push({url,...p});if(p.action==='apply'){if(url.includes('matrixCyberOffers'))state.cyberSaved={revision:p.revision,offers:p.offers};else state.saved=p.snapshot;if(state.fetchHook){const hook=state.fetchHook;state.fetchHook=null;hook(url,p);}if(state.failApply)throw new Error('ambiguous network reply');}return {getResponseCode:()=>200,getContentText:()=>JSON.stringify(url.includes('matrixCyberOffers')?state.cyberSaved:{ok:true,mode:p.mode,snapshot:state.saved})};}}
+    UrlFetchApp:{fetch:(url,options)=>{const p=JSON.parse(options.payload);calls.push({url,...p});if(p.action==='apply'){if(url.includes('matrixCyberOffers'))state.cyberSaved={revision:p.revision,offers:p.offers,images:p.images};else state.saved=p.snapshot;if(state.fetchHook){const hook=state.fetchHook;state.fetchHook=null;hook(url,p);}if(state.failApply)throw new Error('ambiguous network reply');}return {getResponseCode:()=>200,getContentText:()=>JSON.stringify(url.includes('matrixCyberOffers')?state.cyberSaved:{ok:true,mode:p.mode,snapshot:state.saved})};}}
   });
   vm.runInContext(script,context);
   vm.runInContext(cyberSource,context);
