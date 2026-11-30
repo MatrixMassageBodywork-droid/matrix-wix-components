@@ -1,0 +1,390 @@
+{
+  "expected_parent": "265542047b533b2db62fc79ab1ca2ee39e71d260",
+  "base_tree": "01879182733343fd6d11291db9950236cfae3f1e",
+  "files": [
+    {
+      "path": "operations/promotions-automation/CYBER-AUTOMATION.md",
+      "bytes": 7328,
+      "sha256": "a2ec4644d84f8b0a57ff33fcdb2723a9f5ab1dbbc00de9cbb4439a0a39bc58f3",
+      "git_blob_sha": "6e83aecd48da650d8724e80a9974b6c8e078b286",
+      "base_blob_sha": null,
+      "changed": true
+    },
+    {
+      "path": "operations/promotions-automation/NATIVE-PLACEMENTS.md",
+      "bytes": 3580,
+      "sha256": "7b2065e38df084c5e0a8c4b3976418dc18d8eadf4ea548e23eb5d1defa463a93",
+      "git_blob_sha": "e085c970ca4aaf30be0ea1094f51a1a8dbab9139",
+      "base_blob_sha": null,
+      "changed": true
+    },
+    {
+      "path": "operations/promotions-automation/QA-LOCAL.md",
+      "bytes": 2074,
+      "sha256": "66c3953ae9aeaebbc6f2f1eb381b322d9745c7798c1067b5776291601c8d19cc",
+      "git_blob_sha": "63636a3f0d8036681038c561da585eee010f34b9",
+      "base_blob_sha": null,
+      "changed": true
+    },
+    {
+      "path": "operations/promotions-automation/README.md",
+      "bytes": 4557,
+      "sha256": "2dbb1f6cb2ea83c6e3cdea9100e0bb0873431eb9d43105adb4b35c2eb0f411f5",
+      "git_blob_sha": "9b7bb75cf187d164d8c4981dae9150cf878a267a",
+      "base_blob_sha": null,
+      "changed": true
+    },
+    {
+      "path": "operations/promotions-automation/archive/README.md",
+      "bytes": 576,
+      "sha256": "1d994591ac377a66de6ee575381f043d8fbd41bd6982de5f79fae326ab4413da",
+      "git_blob_sha": "6054cc590ca351c11110d1bce73a207bdd136caf",
+      "base_blob_sha": null,
+      "changed": true
+    },
+    {
+      "path": "operations/promotions-automation/archive/matrix-promotions-v1/README.md",
+      "bytes": 1098,
+      "sha256": "a8507c924893880d00bfa7ab4196081103b1e342871124ff77271cdc51a63570",
+      "git_blob_sha": "57a57e286f6bcdf20a0bda4c8baf01589332d8f8",
+      "base_blob_sha": null,
+      "changed": true
+    },
+    {
+      "path": "operations/promotions-automation/archive/matrix-promotions-v1/WORK.md",
+      "bytes": 14193,
+      "sha256": "c015cdce1c3a54ae1cb66e70f36e8290837473c18c460c4faac7728591a13e96",
+      "git_blob_sha": "0d551e9c8b10f1bedd25ba9c8b27ad0ece724071",
+      "base_blob_sha": null,
+      "changed": true
+    },
+    {
+      "path": "operations/promotions-automation/archive/matrix-promotions-v1/google/MatrixPromotions.gs",
+      "bytes": 9326,
+      "sha256": "a04bbc16a16ead4afbff65a9f4dcb2b4ae62a82733d16751e4aa80a20a7fac56",
+      "git_blob_sha": "b9054df41dd6053048a5f7c2dff019bc2ea96170",
+      "base_blob_sha": null,
+      "changed": true
+    },
+    {
+      "path": "operations/promotions-automation/archive/matrix-promotions-v1/manifest.sha256",
+      "bytes": 1180,
+      "sha256": "44be735f3e6e9ad1397370a29d9a3c5c6dde17b03d5086ddc9e5f36226ca2a20",
+      "git_blob_sha": "380edb6b2cd97d0e67a779731610aadc451f4d39",
+      "base_blob_sha": null,
+      "changed": true
+    },
+    {
+      "path": "operations/promotions-automation/archive/matrix-promotions-v1/package.json",
+      "bytes": 70,
+      "sha256": "693ddf951d21a1d21afeda11ccdc92752e6868442bafed2193130aa670665d1e",
+      "git_blob_sha": "a9d953cc654c2ed7d40f7019715c96bb6de139e9",
+      "base_blob_sha": null,
+      "changed": true
+    },
+    {
+      "path": "operations/promotions-automation/archive/matrix-promotions-v1/tests/core.test.js",
+      "bytes": 3134,
+      "sha256": "38fc24525030dad2974b4c28f278f45cae7be803155361374dbb7a0772a93782",
+      "git_blob_sha": "01cfc7e878704de6ee4b36329402b582d4690494",
+      "base_blob_sha": null,
+      "changed": true
+    },
+    {
+      "path": "operations/promotions-automation/archive/matrix-promotions-v1/tests/results.txt",
+      "bytes": 5156,
+      "sha256": "77ce34c7917ed55c684caf549004cac1ea2f8f1495c5074c0539bc16aad3c7a2",
+      "git_blob_sha": "2c9de17e526b21d1614a601a5d3a1a7f914c0781",
+      "base_blob_sha": null,
+      "changed": true
+    },
+    {
+      "path": "operations/promotions-automation/archive/matrix-promotions-v1/wix/PAGE-CALLS.txt",
+      "bytes": 1007,
+      "sha256": "0b46cb5957c22253a5423c63d8ed7121fa65454316869acd89fe3c0139f91b5d",
+      "git_blob_sha": "ce736935a2aca7df1201de817386ebba68ad555e",
+      "base_blob_sha": null,
+      "changed": true
+    },
+    {
+      "path": "operations/promotions-automation/archive/matrix-promotions-v1/wix/backend/matrixPromo.web.js",
+      "bytes": 533,
+      "sha256": "e9c110106203a523246f8ccba35b5ca707c9243a332de427a0cce954e9406a7a",
+      "git_blob_sha": "bc98b366892a3384bfc9a4f98f8fe6aae02f4dc9",
+      "base_blob_sha": null,
+      "changed": true
+    },
+    {
+      "path": "operations/promotions-automation/archive/matrix-promotions-v1/wix/backend/matrixPromoCore.js",
+      "bytes": 3058,
+      "sha256": "e62ed3563335ee9fbde308a5a2d93bd45f647c85b3d83ca17cc124b8120082b6",
+      "git_blob_sha": "8f6dc81e88b336e324b74a2e15b5fedc09fa39bb",
+      "base_blob_sha": null,
+      "changed": true
+    },
+    {
+      "path": "operations/promotions-automation/archive/matrix-promotions-v1/wix/backend/matrixPromoHttp.js",
+      "bytes": 2183,
+      "sha256": "7e6ad5bb3bbdffc808a047eb9a39c3625f6a46574144282867e1a95312601051",
+      "git_blob_sha": "2f43d90ce0e12f1f8a806d7dadfc611c335d59ea",
+      "base_blob_sha": null,
+      "changed": true
+    },
+    {
+      "path": "operations/promotions-automation/archive/matrix-promotions-v1/wix/backend/matrixPromoStore.js",
+      "bytes": 1709,
+      "sha256": "94535cc0756ed2db79c7b6bc7708ed30dad43b225e6449770461a456cba4f09e",
+      "git_blob_sha": "9b0e30ebcbfecdc327cf8919e17bfe9535a9a018",
+      "base_blob_sha": null,
+      "changed": true
+    },
+    {
+      "path": "operations/promotions-automation/archive/matrix-promotions-v1/wix/http-functions-APPEND.js",
+      "bytes": 264,
+      "sha256": "f5999f30c5e9f34cf7cf397f9b55dd2f3b16edf597407e274e4edc670a6f4940",
+      "git_blob_sha": "0a7fa0a8dc9772fe9b2a13f0f1be5e88c636edc8",
+      "base_blob_sha": null,
+      "changed": true
+    },
+    {
+      "path": "operations/promotions-automation/archive/matrix-promotions-v1/wix/public/matrixPromoUi.js",
+      "bytes": 1467,
+      "sha256": "561848b669bddd1c0e8c2c9c3462139ac3caadb8d38e5626276a7ced271c1b22",
+      "git_blob_sha": "941b04146e9ad47d0aef228fc876e0cbf67cc79b",
+      "base_blob_sha": null,
+      "changed": true
+    },
+    {
+      "path": "operations/promotions-automation/banner/INTEGRATION.md",
+      "bytes": 8239,
+      "sha256": "62a44c21a584c85be995294451fda4e2e645e2e7e6f4b1aab2f484ef2d6e8b8a",
+      "git_blob_sha": "f54c00f560a539c685e56e6faf2870110fe87f1d",
+      "base_blob_sha": null,
+      "changed": true
+    },
+    {
+      "path": "operations/promotions-automation/banner/google/MatrixPromotions.gs",
+      "bytes": 13799,
+      "sha256": "4217b4b761e59f553cb44af2a8426f41a6deb052c7f464e2e81e98253d4484e4",
+      "git_blob_sha": "b2daefcd93d2a7a4b514318bb7870b7307f76d6e",
+      "base_blob_sha": null,
+      "changed": true
+    },
+    {
+      "path": "operations/promotions-automation/banner/package.json",
+      "bytes": 70,
+      "sha256": "693ddf951d21a1d21afeda11ccdc92752e6868442bafed2193130aa670665d1e",
+      "git_blob_sha": "a9d953cc654c2ed7d40f7019715c96bb6de139e9",
+      "base_blob_sha": null,
+      "changed": true
+    },
+    {
+      "path": "operations/promotions-automation/banner/source-hashes.json",
+      "bytes": 701,
+      "sha256": "2eabb44aeb9f80e41e3e5b6a1bc249ded0679f19b4b6c727addbe2618cce93a0",
+      "git_blob_sha": "fea5a2e8bbf01a28dd0c5b54cb6497094675059e",
+      "base_blob_sha": null,
+      "changed": true
+    },
+    {
+      "path": "operations/promotions-automation/banner/tests/automation.test.cjs",
+      "bytes": 20133,
+      "sha256": "c13be6cc9f7b9918d60a95f6b381776a14c229b1e87e9c999db85b5ae8d5824e",
+      "git_blob_sha": "f9eb3fafc70d25fe2fdc745cd80c5c4916cffd79",
+      "base_blob_sha": null,
+      "changed": true
+    },
+    {
+      "path": "operations/promotions-automation/banner/tests/core.test.js",
+      "bytes": 3134,
+      "sha256": "38fc24525030dad2974b4c28f278f45cae7be803155361374dbb7a0772a93782",
+      "git_blob_sha": "01cfc7e878704de6ee4b36329402b582d4690494",
+      "base_blob_sha": null,
+      "changed": true
+    },
+    {
+      "path": "operations/promotions-automation/banner/wix/PAGE-CALLS.txt",
+      "bytes": 1007,
+      "sha256": "0b46cb5957c22253a5423c63d8ed7121fa65454316869acd89fe3c0139f91b5d",
+      "git_blob_sha": "ce736935a2aca7df1201de817386ebba68ad555e",
+      "base_blob_sha": null,
+      "changed": true
+    },
+    {
+      "path": "operations/promotions-automation/banner/wix/backend/matrixPromo.web.js",
+      "bytes": 533,
+      "sha256": "e9c110106203a523246f8ccba35b5ca707c9243a332de427a0cce954e9406a7a",
+      "git_blob_sha": "bc98b366892a3384bfc9a4f98f8fe6aae02f4dc9",
+      "base_blob_sha": null,
+      "changed": true
+    },
+    {
+      "path": "operations/promotions-automation/banner/wix/backend/matrixPromoCore.js",
+      "bytes": 3058,
+      "sha256": "e62ed3563335ee9fbde308a5a2d93bd45f647c85b3d83ca17cc124b8120082b6",
+      "git_blob_sha": "8f6dc81e88b336e324b74a2e15b5fedc09fa39bb",
+      "base_blob_sha": null,
+      "changed": true
+    },
+    {
+      "path": "operations/promotions-automation/banner/wix/backend/matrixPromoHttp.js",
+      "bytes": 2416,
+      "sha256": "f33c6bf37059139c505e013315520811b6591e08368118461f9aa3a1b2473d62",
+      "git_blob_sha": "469986b22193c05874036f5bc32e88b26f27f1ba",
+      "base_blob_sha": null,
+      "changed": true
+    },
+    {
+      "path": "operations/promotions-automation/banner/wix/backend/matrixPromoStore.js",
+      "bytes": 1709,
+      "sha256": "94535cc0756ed2db79c7b6bc7708ed30dad43b225e6449770461a456cba4f09e",
+      "git_blob_sha": "9b0e30ebcbfecdc327cf8919e17bfe9535a9a018",
+      "base_blob_sha": null,
+      "changed": true
+    },
+    {
+      "path": "operations/promotions-automation/banner/wix/http-functions-APPEND.js",
+      "bytes": 264,
+      "sha256": "f5999f30c5e9f34cf7cf397f9b55dd2f3b16edf597407e274e4edc670a6f4940",
+      "git_blob_sha": "0a7fa0a8dc9772fe9b2a13f0f1be5e88c636edc8",
+      "base_blob_sha": null,
+      "changed": true
+    },
+    {
+      "path": "operations/promotions-automation/banner/wix/public/matrixPromoUi.js",
+      "bytes": 2825,
+      "sha256": "e27fa908ebc14f27459ffa67239ed1e433607028aa006bddef596a0a5919c073",
+      "git_blob_sha": "5e45902b439c72906fccc89955db5e98572019c5",
+      "base_blob_sha": null,
+      "changed": true
+    },
+    {
+      "path": "operations/promotions-automation/qa/SHEET-INSTRUCTIONS-RECEIPT.json",
+      "bytes": 4830,
+      "sha256": "fd352c69b4c781677579e171c5ec790d03fbc90cfeb09b8aec3b2d2c951e67b6",
+      "git_blob_sha": "aca405785ff7b66bd20d479466b18431f91f5daf",
+      "base_blob_sha": null,
+      "changed": true
+    },
+    {
+      "path": "operations/promotions-automation/tests/cyber/cyber-automation.test.cjs",
+      "bytes": 13971,
+      "sha256": "022db332bc0b56a3ca2284305c7fc227d8776ad349a296cf7fdef85316dca66e",
+      "git_blob_sha": "9c3fd82c477979fc6bb63bbe68d217a6acd89744",
+      "base_blob_sha": null,
+      "changed": true
+    },
+    {
+      "path": "operations/promotions-automation/tests/cyber/cyber-backend.test.cjs",
+      "bytes": 6033,
+      "sha256": "a9a92d6eb40becee35ffc76941a717f27d0028827a6f43f2bb24738d52e0387b",
+      "git_blob_sha": "ac5f0818540f72c95955539f9e59e9726746281a",
+      "base_blob_sha": null,
+      "changed": true
+    },
+    {
+      "path": "operations/promotions-automation/tests/cyber/cyber-polling.test.cjs",
+      "bytes": 3911,
+      "sha256": "b2a12b72bed00d421526f82beda027ca6c08a36fc319a64e0efe5ac94c69c360",
+      "git_blob_sha": "a542ad2f22eeb1778f45732151582e5fd42726de",
+      "base_blob_sha": null,
+      "changed": true
+    },
+    {
+      "path": "operations/promotions-automation/tests/cyber/fixtures/MatrixPromotions-date-helper.gs",
+      "bytes": 532,
+      "sha256": "d6ff90fb85ed48ae8cebaa74364d4496e8d3ea6c6e3ffffd3c5c8c4ccb281566",
+      "git_blob_sha": "5db1ad8ed29b81584e34f474990693b49bb83c7b",
+      "base_blob_sha": null,
+      "changed": true
+    },
+    {
+      "path": "pages/campaigns/cyber-monday/body.html",
+      "bytes": 1721,
+      "sha256": "356c47b7eacf166158c56999ee042a18723e01a05bf9d89499e2497003f04607",
+      "git_blob_sha": "20df8132528bd7b8bc11709735d8397c224ede94",
+      "base_blob_sha": "20df8132528bd7b8bc11709735d8397c224ede94",
+      "changed": false
+    },
+    {
+      "path": "pages/campaigns/cyber-monday/google/CyberMondayOffers.gs",
+      "bytes": 6986,
+      "sha256": "58f1689bf66034c5643627f44958bae0e27ecea0b6e04543d2f13407ddc811d5",
+      "git_blob_sha": "fb675390f34c81459b884b74e4a8ac559a98d1ba",
+      "base_blob_sha": "3e315bd8a48e9d4ec2af8fa475ea151efc29248b",
+      "changed": true
+    },
+    {
+      "path": "pages/campaigns/cyber-monday/page-config.json",
+      "bytes": 670,
+      "sha256": "1d76d1e726b4665c147181eaa4dd99154348e9ffdcd3e1678c2fb077ecb2c25d",
+      "git_blob_sha": "4701060633f9ae7715f664353898d32fdb744ea9",
+      "base_blob_sha": "4701060633f9ae7715f664353898d32fdb744ea9",
+      "changed": false
+    },
+    {
+      "path": "pages/campaigns/cyber-monday/style.css",
+      "bytes": 3465,
+      "sha256": "61aaa4b05c5b13e0a9d1932a837c1dcc40299c0fc585ee591a2b3fb32615d196",
+      "git_blob_sha": "c8fb3bccc4abf18b1201f2856755f48f6d13c3af",
+      "base_blob_sha": "c8fb3bccc4abf18b1201f2856755f48f6d13c3af",
+      "changed": false
+    },
+    {
+      "path": "pages/campaigns/cyber-monday/wix/WIX_PAGE_CODE.js",
+      "bytes": 1077,
+      "sha256": "695e60b771507964581f22a1aaf861eaf44835b9764079e83772c312fc6b24e0",
+      "git_blob_sha": "a9c8b641c8d7587260224be99880600144f60605",
+      "base_blob_sha": "89a025e9a9aaa03c02f4b0a4eabb8d87d9563fbb",
+      "changed": true
+    },
+    {
+      "path": "pages/campaigns/cyber-monday/wix/cyberOfferCore.js",
+      "bytes": 1647,
+      "sha256": "b25a3c51d267f6b4a10c9136e88f840926917419845ad5fc854294ee28429355",
+      "git_blob_sha": "171fdfe77440bbc7191f4202aafedca0ab2c994c",
+      "base_blob_sha": "171fdfe77440bbc7191f4202aafedca0ab2c994c",
+      "changed": false
+    },
+    {
+      "path": "pages/campaigns/cyber-monday/wix/cyberOffers.js",
+      "bytes": 3274,
+      "sha256": "773c857e434f8020a42a24f724115269e74ae9d56d003faf7772b6dcd096ae2c",
+      "git_blob_sha": "f34c57886e3d31b7cb7e62fb5612eeeae996dd6d",
+      "base_blob_sha": "e9ededa193fc81741f9cdffe80bcac8d5f1c840a",
+      "changed": true
+    },
+    {
+      "path": "pages/campaigns/cyber-monday/wix/cyberOffers.web.js",
+      "bytes": 362,
+      "sha256": "846201c847cc720d4a9c1dc274ded39f1896a1df1c74afff251ef32ebd9d38ea",
+      "git_blob_sha": "9190d5acbccffae9bac698ba39abcc3fbe0894c5",
+      "base_blob_sha": "9190d5acbccffae9bac698ba39abcc3fbe0894c5",
+      "changed": false
+    },
+    {
+      "path": "pages/campaigns/cyber-monday/wix/http-functions-APPEND.js",
+      "bytes": 144,
+      "sha256": "f1b93afa01ca25686e0300cebca25d386614071e9a91f33edc45535fe6e17097",
+      "git_blob_sha": "12929c29ac3e7baa54d181657d300b83ce971077",
+      "base_blob_sha": "12929c29ac3e7baa54d181657d300b83ce971077",
+      "changed": false
+    },
+    {
+      "path": "pages/campaigns/cyber-monday/wix/matrixCyberMonday.js",
+      "bytes": 8499,
+      "sha256": "f0fb8a85f731333c005613687ea39b4e3e872f9c5a301af32079b4ee0bd862d4",
+      "git_blob_sha": "fdf6b3fd544ec8324b3f8e3b145ca43600affae9",
+      "base_blob_sha": "fdf6b3fd544ec8324b3f8e3b145ca43600affae9",
+      "changed": false
+    },
+    {
+      "path": "pages/campaigns/cyber-monday/wix/matrixCyberOfferView.js",
+      "bytes": 3911,
+      "sha256": "24d510f674bbd218ef09252a073e68aa8b297aea6c2357fa4d582bef1862316a",
+      "git_blob_sha": "bd766fbe142720a1026eefbbcfdef71ff721857f",
+      "base_blob_sha": "bd766fbe142720a1026eefbbcfdef71ff721857f",
+      "changed": false
+    }
+  ]
+}

@@ -1,0 +1,238 @@
+TAP version 13
+# Subtest: before start
+ok 1 - before start
+  ---
+  duration_ms: 1.828949
+  type: 'test'
+  ...
+# Subtest: start inclusive
+ok 2 - start inclusive
+  ---
+  duration_ms: 0.30631
+  type: 'test'
+  ...
+# Subtest: last ms
+ok 3 - last ms
+  ---
+  duration_ms: 0.12018
+  type: 'test'
+  ...
+# Subtest: expiry exclusive
+ok 4 - expiry exclusive
+  ---
+  duration_ms: 0.16686
+  type: 'test'
+  ...
+# Subtest: targeted lashes
+ok 5 - targeted lashes
+  ---
+  duration_ms: 0.219339
+  type: 'test'
+  ...
+# Subtest: not on other pages
+ok 6 - not on other pages
+  ---
+  duration_ms: 0.113891
+  type: 'test'
+  ...
+# Subtest: unknown page fails closed
+ok 7 - unknown page fails closed
+  ---
+  duration_ms: 0.124948
+  type: 'test'
+  ...
+# Subtest: off ignores unfinished data
+ok 8 - off ignores unfinished data
+  ---
+  duration_ms: 0.487463
+  type: 'test'
+  ...
+# Subtest: all off
+ok 9 - all off
+  ---
+  duration_ms: 0.311048
+  type: 'test'
+  ...
+# Subtest: empty schedule
+ok 10 - empty schedule
+  ---
+  duration_ms: 0.425058
+  type: 'test'
+  ...
+# Subtest: overlap same page rejected
+ok 11 - overlap same page rejected
+  ---
+  duration_ms: 0.362945
+  type: 'test'
+  ...
+# Subtest: same dates disjoint pages permitted
+ok 12 - same dates disjoint pages permitted
+  ---
+  duration_ms: 0.184838
+  type: 'test'
+  ...
+# Subtest: touching date intervals allowed
+ok 13 - touching date intervals allowed
+  ---
+  duration_ms: 0.131608
+  type: 'test'
+  ...
+# Subtest: reject http://www.matrixmassage.net/
+ok 14 - reject http://www.matrixmassage.net/
+  ---
+  duration_ms: 0.056485
+  type: 'test'
+  ...
+# Subtest: reject javascript:alert(1)
+ok 15 - reject javascript:alert(1)
+  ---
+  duration_ms: 0.032158
+  type: 'test'
+  ...
+# Subtest: reject https://www.matrixmassage.net.evil.test/
+ok 16 - reject https://www.matrixmassage.net.evil.test/
+  ---
+  duration_ms: 0.028493
+  type: 'test'
+  ...
+# Subtest: reject https://www.matrixmassage.net@evil.test/
+ok 17 - reject https://www.matrixmassage.net@evil.test/
+  ---
+  duration_ms: 0.027451
+  type: 'test'
+  ...
+# Subtest: reject https://www.matrixmassage.net\\@evil.test/
+ok 18 - reject https://www.matrixmassage.net\\@evil.test/
+  ---
+  duration_ms: 0.027151
+  type: 'test'
+  ...
+# Subtest: reject https://evil.test/
+ok 19 - reject https://evil.test/
+  ---
+  duration_ms: 0.025458
+  type: 'test'
+  ...
+# Subtest: reject https://www.matrixmassage.net/%0d%0a
+ok 20 - reject https://www.matrixmassage.net/%0d%0a
+  ---
+  duration_ms: 0.025919
+  type: 'test'
+  ...
+# Subtest: allow https://matrixmassage.net/
+ok 21 - allow https://matrixmassage.net/
+  ---
+  duration_ms: 0.042854
+  type: 'test'
+  ...
+# Subtest: allow https://www.matrixmassage.net/path?a=b
+ok 22 - allow https://www.matrixmassage.net/path?a=b
+  ---
+  duration_ms: 0.032559
+  type: 'test'
+  ...
+# Subtest: allow https://book.squareup.com/appointments/test
+ok 23 - allow https://book.squareup.com/appointments/test
+  ---
+  duration_ms: 0.033951
+  type: 'test'
+  ...
+# Subtest: allow https://square.link/u/test
+ok 24 - allow https://square.link/u/test
+  ---
+  duration_ms: 0.026319
+  type: 'test'
+  ...
+# Subtest: reject {"title":"<script>"}
+ok 25 - reject {"title":"<script>"}
+  ---
+  duration_ms: 0.096585
+  type: 'test'
+  ...
+# Subtest: reject {"title":"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+ok 26 - reject {"title":"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+  ---
+  duration_ms: 0.052248
+  type: 'test'
+  ...
+# Subtest: reject {"body":"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+ok 27 - reject {"body":"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+  ---
+  duration_ms: 0.047442
+  type: 'test'
+  ...
+# Subtest: reject {"cta":"xxxxxxxxxxxxxxxxxxxxxxxxx"}
+ok 28 - reject {"cta":"xxxxxxxxxxxxxxxxxxxxxxxxx"}
+  ---
+  duration_ms: 0.043856
+  type: 'test'
+  ...
+# Subtest: reject {"title":""}
+ok 29 - reject {"title":""}
+  ---
+  duration_ms: 0.04013
+  type: 'test'
+  ...
+# Subtest: reject {"pages":[]}
+ok 30 - reject {"pages":[]}
+  ---
+  duration_ms: 0.043696
+  type: 'test'
+  ...
+# Subtest: reject {"pages":["home","home"]}
+ok 31 - reject {"pages":["home","home"]}
+  ---
+  duration_ms: 0.054822
+  type: 'test'
+  ...
+# Subtest: reject {"pages":["unknown"]}
+ok 32 - reject {"pages":["unknown"]}
+  ---
+  duration_ms: 0.093521
+  type: 'test'
+  ...
+# Subtest: reject {"endAt":"2026-11-30T06:00:00.000Z"}
+ok 33 - reject {"endAt":"2026-11-30T06:00:00.000Z"}
+  ---
+  duration_ms: 0.055974
+  type: 'test'
+  ...
+# Subtest: reject {"startAt":"not date"}
+ok 34 - reject {"startAt":"not date"}
+  ---
+  duration_ms: 0.040781
+  type: 'test'
+  ...
+# Subtest: reject {"startAt":"2026-02-30T06:00:00.000Z"}
+ok 35 - reject {"startAt":"2026-02-30T06:00:00.000Z"}
+  ---
+  duration_ms: 0.038117
+  type: 'test'
+  ...
+# Subtest: reject {"href":""}
+ok 36 - reject {"href":""}
+  ---
+  duration_ms: 0.042614
+  type: 'test'
+  ...
+# Subtest: private labels and extra fields stripped
+ok 37 - private labels and extra fields stripped
+  ---
+  duration_ms: 0.163515
+  type: 'test'
+  ...
+# Subtest: public result no future snapshot
+ok 38 - public result no future snapshot
+  ---
+  duration_ms: 0.091828
+  type: 'test'
+  ...
+1..38
+# tests 38
+# suites 0
+# pass 38
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 81.631099

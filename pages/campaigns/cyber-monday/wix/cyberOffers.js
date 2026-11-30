@@ -7,8 +7,8 @@ import { clean, current } from 'backend/cyberOfferCore';
 const collection = 'MatrixWebsitePromotionsV1';
 const options = {suppressAuth:true,consistentRead:true};
 const readSecret = elevate(secrets.getSecretValue);
-// Public release gate. The authenticated editor-preview path writes only the private preview record.
-const writeMode = 'disabled';
+// Published automation writes the live record. Editor preview still writes only the private preview record.
+const writeMode = 'live';
 const ids = {preview:'matrix-cyber-offers-preview-v1',live:'matrix-cyber-offers-live-v1',test:'matrix-cyber-offers-test-v1'};
 const reply = (status,body) => response({status,headers:{'Content-Type':'application/json','Cache-Control':'no-store'},body:JSON.stringify(body)});
 function matches(a,b) {

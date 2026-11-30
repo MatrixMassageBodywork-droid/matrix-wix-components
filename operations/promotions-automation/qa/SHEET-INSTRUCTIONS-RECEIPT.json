@@ -1,0 +1,104 @@
+{
+  "changes": [
+    {
+      "cell": "Control!A2",
+      "before": "Apply changes",
+      "after": "Retry (optional)",
+      "verified": true,
+      "formatPreserved": true,
+      "validationPreserved": true
+    },
+    {
+      "cell": "Control!C2",
+      "before": "Tick after editing. Resets after sync.",
+      "after": "After setup, edits update automatically. Retry only if needed.",
+      "verified": true,
+      "formatPreserved": true,
+      "validationPreserved": true
+    },
+    {
+      "cell": "Control!C3",
+      "before": "OFF removes all banners after Apply.",
+      "after": "After setup, OFF hides all banners automatically.",
+      "verified": true,
+      "formatPreserved": true,
+      "validationPreserved": true
+    },
+    {
+      "cell": "Control!A8",
+      "before": "1. Edit a row on Promotions.  2. Enable it and select pages.  3. Turn Show promotions ON.  4. Tick Apply changes.",
+      "after": "After setup: edit a Promotions row, choose pages and dates, then enable it. Keep Show promotions ON. Changes update automatically.",
+      "verified": true,
+      "formatPreserved": true,
+      "validationPreserved": true
+    },
+    {
+      "cell": "Control!A9",
+      "before": "Safe starting state: OFF. Example copy is disabled. Nothing publishes until the Wix connection is installed and released.",
+      "after": "Live setup is still pending. A private preview or saved sheet does not confirm public updates. Check the connection status.",
+      "verified": true,
+      "formatPreserved": true,
+      "validationPreserved": true
+    },
+    {
+      "cell": "Guide!B9",
+      "before": "Check any of the seven page columns. Only one banner per page. If enabled campaigns overlap on the same page and date, Apply will reject them.",
+      "after": "Choose the page checkboxes. One banner per page at a time; overlapping enabled campaigns are rejected.",
+      "verified": true,
+      "formatPreserved": true,
+      "validationPreserved": true
+    },
+    {
+      "cell": "Guide!A10",
+      "before": "Apply changes",
+      "after": "Automatic updates",
+      "verified": true,
+      "formatPreserved": true,
+      "validationPreserved": true
+    },
+    {
+      "cell": "Guide!B10",
+      "before": "Edit with Enabled unchecked; finish copy, check Enabled, then tick Apply on Control. Last sync status must confirm success. Until Apply succeeds, the previous approved snapshot remains.",
+      "after": "After setup, edit with Enabled unchecked; finish the details, then enable the row. Updates send automatically. Check Last sync status. Retry on Control is optional.",
+      "verified": true,
+      "formatPreserved": true,
+      "validationPreserved": true
+    },
+    {
+      "cell": "Guide!B11",
+      "before": "Uncheck Show promotions on Control, then tick Apply. Verify sync success; all banners collapse without leaving a gap.",
+      "after": "After setup, uncheck Show promotions on Control. All banners hide automatically after the update is verified.",
+      "verified": true,
+      "formatPreserved": true,
+      "validationPreserved": true
+    },
+    {
+      "cell": "Guide!B12",
+      "before": "Uncheck Enabled on its row and tick Apply on Control. Leave its row for future reuse.",
+      "after": "After setup, uncheck Enabled on that row. It stops showing automatically; keep the row to reuse later.",
+      "verified": true,
+      "formatPreserved": true,
+      "validationPreserved": true
+    },
+    {
+      "cell": "Guide!B13",
+      "before": "Add rows for future specials and Apply once. Each accepted banner starts and expires automatically. An already-open page may need reload.",
+      "after": "After setup, enter future dates and enable each ready row. Accepted banners start and expire automatically, including on open pages.",
+      "verified": true,
+      "formatPreserved": true,
+      "validationPreserved": true
+    },
+    {
+      "cell": "Cyber Monday Offers!A2",
+      "before": "One offer per row, in display order. On desktop, choose Extensions → Macros → Preview Cyber Monday offers. Include selects public offers after launch. Dates use Central time.",
+      "after": "After live setup: edit offers here; Include selects what appears publicly. Updates are automatic, with no Wix or macro needed. Dates use Central time. Check Connection below.",
+      "verified": true,
+      "formatPreserved": true,
+      "validationPreserved": true
+    }
+  ],
+  "unchangedSurroundingCells": true,
+  "spreadsheetUrl": "https://docs.google.com/spreadsheets/d/1-DYTaszxSVyB5q4cCQxQaDNeEVuVkEa3bmxyhpVzoUg/edit?ouid=115582173124288192131",
+  "scope": "12 plain-text instruction cells only; no status, checkbox, offer data, header, date, formatting or validation changes.",
+  "visualVerification": "Connected metadata/readback only; native visual fit not inspected by this agent."
+}

@@ -1,0 +1,17 @@
+[
+  {
+    "file": "google/MatrixPromotions.gs",
+    "original_sha256": "a04bbc16a16ead4afbff65a9f4dcb2b4ae62a82733d16751e4aa80a20a7fac56",
+    "updated_sha256": "4217b4b761e59f553cb44af2a8426f41a6deb052c7f464e2e81e98253d4484e4"
+  },
+  {
+    "file": "wix/public/matrixPromoUi.js",
+    "original_sha256": "561848b669bddd1c0e8c2c9c3462139ac3caadb8d38e5626276a7ced271c1b22",
+    "updated_sha256": "e27fa908ebc14f27459ffa67239ed1e433607028aa006bddef596a0a5919c073"
+  },
+  {
+    "file": "wix/backend/matrixPromoHttp.js",
+    "original_sha256": "7e6ad5bb3bbdffc808a047eb9a39c3625f6a46574144282867e1a95312601051",
+    "updated_sha256": "f33c6bf37059139c505e013315520811b6591e08368118461f9aa3a1b2473d62"
+  }
+]
