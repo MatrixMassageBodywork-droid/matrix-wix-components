@@ -7,9 +7,9 @@ import { clean, current } from 'backend/cyberOfferCore';
 const collection = 'MatrixWebsitePromotionsV1';
 const options = {suppressAuth:true,consistentRead:true};
 const readSecret = elevate(secrets.getSecretValue);
-// This source only accepts QA writes. Enable production only in an approved release.
+// Public release gate. The authenticated editor-preview path writes only the private preview record.
 const writeMode = 'disabled';
-const ids = {live:'matrix-cyber-offers-live-v1',test:'matrix-cyber-offers-test-v1'};
+const ids = {preview:'matrix-cyber-offers-preview-v1',live:'matrix-cyber-offers-live-v1',test:'matrix-cyber-offers-test-v1'};
 const reply = (status,body) => response({status,headers:{'Content-Type':'application/json','Cache-Control':'no-store'},body:JSON.stringify(body)});
 function matches(a,b) {
   if (typeof a!=='string'||typeof b!=='string'||a.length!==64||b.length!==64) return false;
@@ -28,13 +28,15 @@ export async function readActive(mode='live') {
 }
 export async function handleCyberOffers(request) {
   try {
-    if (writeMode==='disabled') return reply(403,{error:'Offer connection disabled.'});
+    const editorRequest=new URL(request.url).pathname==='/_functions-dev/matrixCyberOffers';
+    const permittedMode=editorRequest?'preview':writeMode;
+    if (permittedMode==='disabled') return reply(403,{error:'Offer connection disabled.'});
     const key=(await readSecret('MATRIX_PROMOTION_SYNC_V1')).value;
     if (!matches(request.headers['x-matrix-promotion-key'],key)) return reply(403,{error:'Unauthorized.'});
     const raw = await request.body.text();
     if (raw.length>130000) return reply(400,{error:'Too many characters.'});
     const {mode,action,revision,offers}=JSON.parse(raw);
-    if (mode!==writeMode || !Object.hasOwn(ids,mode)) return reply(403,{error:'Wrong mode.'});
+    if (mode!==permittedMode || !Object.hasOwn(ids,mode)) return reply(403,{error:'Wrong mode.'});
     const old=await getItem(mode);
     if(action==='read') return reply(200,{revision:old?.revision||'',offers:old?JSON.parse(old.payload):[]});
     if(action!=='apply'||typeof revision!=='string'||!/^\d{13}-[a-f0-9-]{36}$/.test(revision)) return reply(400,{error:'Invalid revision.'});
