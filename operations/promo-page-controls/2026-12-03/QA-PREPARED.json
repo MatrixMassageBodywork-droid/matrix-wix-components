@@ -13,5 +13,10 @@
     "No live Wix or Apps Script execution",
     "No actual public/mobile verification",
     "Node source syntax fixture runner prepared but not executed in this environment"
-  ]
+  ],
+  "followupDefensivePatch": {
+    "closedReader": "Restricts inactive campaign data to closed fields and visible links; new backend runtime not tested.",
+    "appsScript": "Uses Object.prototype.hasOwnProperty.call instead of Object.hasOwn for compatibility.",
+    "status": "SOURCE REVIEW ONLY"
+  }
 }

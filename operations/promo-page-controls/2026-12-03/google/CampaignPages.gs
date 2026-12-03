@@ -24,13 +24,13 @@ function mcText(v,max=1500,required=false){if(typeof v!=="string"||/[\u0000-\u00
 
 function mcImage(v){if(!v||!mcSafeImageUrl(v.src)||typeof v.alt!=="string"||[...v.alt].length>160||/[<>\u0000-\u001f\u007f]/.test(v.alt))throw Error("Check photo URL or alternative text.");return {src:v.src,alt:v.alt.trim()};}
 
-function mcDefaults(page){if(!Object.hasOwn(MC_SCHEMAS,page))throw Error("Unknown campaign page.");return JSON.parse(JSON.stringify(MC_DEFAULTS[page]));}
+function mcDefaults(page){if(!Object.prototype.hasOwnProperty.call(MC_SCHEMAS,page))throw Error("Unknown campaign page.");return JSON.parse(JSON.stringify(MC_DEFAULTS[page]));}
 
 function mcCleanFields(page,raw){
  const schema=MC_SCHEMAS[page];if(!schema||!raw||typeof raw!=="object"||Array.isArray(raw)||Object.keys(raw).length!==Object.keys(schema).length)throw Error("Page content fields changed.");
  const result={};
  for(const [key,kind] of Object.entries(schema)){
- if(!Object.hasOwn(raw,key))throw Error("Missing page field "+key+".");
+ if(!Object.prototype.hasOwnProperty.call(raw,key))throw Error("Missing page field "+key+".");
  try{
  const v=raw[key];
  if(kind==="Photo"){const image=mcImage(v);if(key==="hero.background")image.alt="";result[key]=image;}

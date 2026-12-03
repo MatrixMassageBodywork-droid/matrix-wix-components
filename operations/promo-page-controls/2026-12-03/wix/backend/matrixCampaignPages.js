@@ -16,7 +16,16 @@ export async function readCampaignPage(page,mode='live'){
  if(!Object.hasOwn(ids,page)||!Object.hasOwn(ids[page],mode))throw Error('Unknown page.');
  let snapshot=fallback(page);
  try{snapshot=decode(page,await getItem(page,mode));}catch{}
- if(page==='blackFriday'){const offers=mcActive(snapshot.offers);return {fields:snapshot.fields,offers,links:mcPublicLinks(snapshot.links,offers)};}
+ if(page==='blackFriday'){
+ const offers=mcActive(snapshot.offers);
+ if(!offers.length){
+  // Do not expose unpublished seasonal copy in the public off-season response.
+  const fields=mcDefaults(page),visible=new Set(['hero.background','hero.logo','closed.heading','closed.intro','closed.button','closed.button.url']);
+  for(const key of visible)fields[key]=snapshot.fields[key];
+  return {fields,offers:[],links:snapshot.links.filter(l=>!l.offer&&visible.has(l.field))};
+ }
+ return {fields:snapshot.fields,offers,links:mcPublicLinks(snapshot.links,offers)};
+}
  let cyber={offers:[],images:null};try{cyber=await readCyberOffers(mode);}catch{}
  const offers=Array.isArray(cyber.offers)?cyber.offers:[];
  return {fields:snapshot.fields,offers,images:cyber.images,links:mcPublicLinks(snapshot.links,offers)};
