@@ -1,0 +1,270 @@
+{
+  "asOf": 1827252000000,
+  "blackFriday": {
+    "version": 1,
+    "fields": {
+      "hero.eyebrow": "EARLY BIRD BLACK FRIDAY · 2026",
+      "hero.heading": "Black Friday Spa Deals\nin Salem, WI",
+      "hero.intro": "Put yourself on the calendar.\nA scalp massage you can sink into. Freshly cared-for skin. Lashes that make getting ready feel easier. Explore Black Friday massage, Head Spa, facial and lash offers at Matrix Massage & Bodywork in Salem, Wisconsin.",
+      "hero.primary": "Find my Black Friday offer",
+      "hero.primary.url": "#pairings",
+      "hero.secondary": "Ask Matrix a question",
+      "hero.secondary.url": "sms:+12629399325",
+      "hero.note": "Spa pairings from $135. Lash packages from $170, with one matching fill included. Appointments are subject to availability.",
+      "hero.background": {
+        "src": "https://static.wixstatic.com/media/11062b_2413040bb0e142369d76f3878b966792~mv2.jpeg",
+        "alt": ""
+      },
+      "hero.logo": {
+        "src": "https://static.wixstatic.com/media/e4cc43_c35a32fb07bc4445bb822ed185350e25~mv2.jpg",
+        "alt": "Matrix Massage & Bodywork"
+      },
+      "ribbon.first": "Massage · Head Spa · Facials",
+      "ribbon.second": "Full set + one FREE lash fill",
+      "ribbon.third": "Salem, Wisconsin",
+      "pairings.eyebrow": "MAKE TIME FOR YOURSELF",
+      "pairings.heading": "Two services.\nTime to fully settle in.",
+      "pairings.intro": "Choose scalp care and a facial, massage and Head Spa, or massage and a facial. One appointment, with time for both.",
+      "lashes.eyebrow": "YOUR HOLIDAY LASHES, YOUR WAY",
+      "lashes.heading": "Love the full set.\nYour first fill is on us.",
+      "lashes.intro": "Soft and natural-looking, textured and fuller, or boldly defined—choose the lash line you want to see in the mirror. Each Black Friday package includes your full set plus one FREE matching 45-minute fill as a separate visit within 21 days.",
+      "lashes.fine": "Full-set appointments are 60 minutes. Your included matching fill is a separate 45-minute appointment within 21 days; arrange it with Matrix. Savings compare the regular full-set price plus the matching three-week fill. Earlier fills have a lower regular price. Your finished look varies with your natural lashes and selected style.",
+      "lashes.button": "Help me choose my lash style",
+      "lashes.button.url": "sms:+12629399325",
+      "lashes.image": {
+        "src": "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@e949d41c1b782c57d5002c4d514ce0d4f3675c6e/pages/spa-beauty/lash-extensions/assets/hybrid.webp",
+        "alt": "Lash extension service imagery"
+      },
+      "gift.artEyebrow": "A GIFT OF TIME",
+      "gift.artHeadline": "Their next good day\nstarts here.",
+      "gift.artLabel": "Matrix eGift cards",
+      "gift.eyebrow": "FOR SOMEONE WHO DOES SO MUCH",
+      "gift.heading": "Give them time\nto be taken care of.",
+      "gift.intro": "A quiet appointment. Hands-on care. Time with nothing else to organize. A Matrix eGift card lets someone you love choose the service they’ve been meaning to book at our Salem studio. Give them something to look forward to, with the freedom to choose their own experience.",
+      "gift.button": "Choose a Matrix eGift card",
+      "gift.button.url": "https://app.squareup.com/gift/MLJ7B3VJVPBSS/order",
+      "gift.fine": "Regular Matrix eGift cards are available separately. No Black Friday bonus credit is included. Explore gift-card details.",
+      "steps.eyebrow": "MAKE IT HAPPEN",
+      "steps.heading": "Pick your offer.\nPut yourself on the calendar.",
+      "steps.oneHeading": "Choose your kind of care",
+      "steps.oneText": "Pick your spa pairing or lash style. Each offer shows the price, appointment time and what’s included.",
+      "steps.twoHeading": "Reserve online or text Matrix",
+      "steps.twoText": "Book Head Spa + Express Facial or a lash full set online. For Massage + Head Spa or Massage + Facial, text 262-939-9325 with the offer name and your preferred timing.",
+      "steps.threeHeading": "Arrange your included lash fill",
+      "steps.threeText": "A lash booking reserves your full set only. Arrange the included 45-minute matching fill with Matrix as a separate visit within 21 days of your full set.",
+      "faq.eyebrow": "BEFORE YOU BOOK",
+      "faq.heading": "Your questions, answered.",
+      "faq.intro": "Need help choosing? Text Matrix and we’ll help you find the right appointment.",
+      "faq.q1": "How do I book a Black Friday offer?",
+      "faq.a1": "Book Head Spa + Express Facial or a Classic, Hybrid or Volume lash full set through the offer’s online booking button. For Massage + Head Spa or Massage + Facial, text Matrix at 262-939-9325 with the offer you want and your preferred timing. Opening a text message does not reserve an appointment; Matrix will help you arrange your visit.",
+      "faq.q2": "Which lash package should I choose, and what is included?",
+      "faq.a2": "Choose Classic for soft, natural-looking definition, Hybrid for a textured, fuller look, or Volume for the boldest finish. Black Friday packages are $170 for Classic, $190 for Hybrid and $210 for Volume. Each includes a 60-minute full-set appointment plus one FREE matching 45-minute fill as a separate visit within 21 days. Your finished look depends on your natural lashes and chosen style.",
+      "faq.q3": "Does booking my lash full set also reserve the included fill?",
+      "faq.a3": "No. The online booking reserves your full-set appointment only. Arrange your separate 45-minute matching fill with Matrix. That included fill must take place within 21 days of your full-set visit and match the style you booked: Classic, Hybrid or Volume.",
+      "faq.q4": "Can I give a Matrix eGift card instead?",
+      "faq.a4": "Yes. The gift-card button opens Matrix’s regular eGift-card page, where you can purchase a gift separately from these service offers. No Black Friday bonus card or additional gift-card credit is included. See the gift-card details page for more information.",
+      "faq.q5": "Where will my appointment take place?",
+      "faq.a5": "All appointments take place at Matrix Massage & Bodywork, 24804 75th St, Salem, WI 53168. Our Salem studio is near Paddock Lake and Bristol and welcomes guests from the surrounding Kenosha County area and nearby Antioch, Illinois. Text 262-939-9325 if you need help planning your visit.",
+      "close.eyebrow": "YOUR SALEM STUDIO",
+      "close.heading": "Make this the appointment\nyou look forward to.",
+      "close.intro": "Choose your Black Friday spa pairing or lash package, reserve your time and let us take care of the rest. Visit our Salem studio near Paddock Lake and Bristol, with one convenient location for guests from Kenosha County and nearby Antioch.",
+      "close.button": "Text Matrix · 262-939-9325",
+      "close.button.url": "sms:+12629399325",
+      "close.address": "Matrix Massage & Bodywork\n24804 75th St · Salem, WI 53168",
+      "close.nav1": "Massage in Salem",
+      "close.nav1.url": "https://www.matrixmassage.net/massage-therapy-services-salem-wi",
+      "close.nav2": "Massage & spa gift cards",
+      "close.nav2.url": "https://www.matrixmassage.net/massage-spa-gift-cards-salem-wi",
+      "close.nav3": "Explore Matrix",
+      "close.nav3.url": "https://www.matrixmassage.net/",
+      "closed.heading": "Black Friday Spa Deals in Salem, WI",
+      "closed.intro": "There are no Black Friday offers available right now. Explore our year-round massage, Head Spa and spa services, or choose a Matrix eGift card.",
+      "closed.button": "Explore spa and beauty services",
+      "closed.button.url": "https://www.matrixmassage.net/spa-and-beauty-services-salem-wi"
+    },
+    "offers": [
+      {
+        "group": "Spa pairing",
+        "name": "Head Spa + Express Facial",
+        "price": "$135",
+        "duration": "75 minutes",
+        "eyebrow": "SCALP CARE MEETS A FRESH-FACED FINISH",
+        "breakdown": "45-minute Head Spa + 30-minute Express Facial",
+        "description": "Warm water, soothing scalp massage and time to close your eyes. Settle into 45 minutes of Head Spa care, then enjoy a 30-minute Express Facial for refreshed-looking skin. It’s 75 minutes devoted to you, from the relaxing scalp ritual to that fresh-faced feeling you’ll want to take into the rest of your day.",
+        "savings": "",
+        "comparison": "",
+        "label": "Book Head Spa + Express Facial",
+        "image": {
+          "src": "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@f9c063da3d7970ff13667252772af99c2874585e/pages/spa-beauty/head-spa/assets/review-2/matrix-waterfall.webp",
+          "alt": "Head Spa + Express Facial service imagery"
+        },
+        "href": "https://book.squareup.com/appointments/m9m6r64pq02ode/location/LGNQ4P8GPMSEQ/services/KCPFX5WH2RD3ZGF7MLR3QYFR",
+        "startAt": "2027-11-26T06:00:00.000Z",
+        "endAt": "2027-11-27T06:00:00.000Z"
+      },
+      {
+        "group": "Spa pairing",
+        "name": "Massage + Head Spa",
+        "price": "$175",
+        "duration": "90 minutes",
+        "eyebrow": "HANDS-ON CARE. A SLOWER PACE.",
+        "breakdown": "45-minute massage + 45-minute Head Spa",
+        "description": "Settle into 45 minutes of personalized massage, paired with 45 minutes of relaxing scalp care. It’s the appointment for days when your shoulders feel overworked and your mind is still running through the list: close your eyes, ease into the touch and let the next 90 minutes belong to you.",
+        "savings": "",
+        "comparison": "",
+        "label": "Text to book Massage + Head Spa",
+        "image": {
+          "src": "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@6707c3cadc068d9c4bd20d34fb83a23dfb1c288a/pages/home/performance-2026-11-09/massage-720.webp",
+          "alt": "Massage + Head Spa service imagery"
+        },
+        "href": "sms:+12629399325",
+        "startAt": "2027-11-26T06:00:00.000Z",
+        "endAt": "2027-11-27T06:00:00.000Z"
+      },
+      {
+        "group": "Spa pairing",
+        "name": "Massage + Facial",
+        "price": "$165",
+        "duration": "90 minutes",
+        "eyebrow": "CARE FOR YOUR BODY AND YOUR SKIN",
+        "breakdown": "45-minute massage + 45-minute facial",
+        "description": "Let your body settle into 45 minutes of personalized massage, then enjoy a 45-minute facial with attention focused on your skin. It’s a full 90 minutes for the shoulders you’ve been carrying high and the fresh-faced finish you’ve been craving—two reasons to head into the holiday season feeling cared for.",
+        "savings": "",
+        "comparison": "",
+        "label": "Text to book Massage + Facial",
+        "image": {
+          "src": "https://static.wixstatic.com/media/e4cc43_f112c91dabaf413ea182eda711c97cb8~mv2.jpg",
+          "alt": "Massage + Facial service imagery"
+        },
+        "href": "sms:+12629399325",
+        "startAt": "2027-11-26T06:00:00.000Z",
+        "endAt": "2027-11-27T06:00:00.000Z"
+      },
+      {
+        "group": "Lashes",
+        "name": "Classic lash extensions",
+        "price": "$170",
+        "duration": "Full set + one FREE fill",
+        "eyebrow": "",
+        "breakdown": "Includes one 45-minute Classic fill as a separate visit within 21 days of your full set.",
+        "description": "Classic gives your eyes soft definition and a natural-looking lash line. It’s the set to choose when you love a fresh face, simple makeup and lashes that bring your whole look together. Polished enough for holiday plans; easy to wear with your everyday style.",
+        "savings": "Save up to $75",
+        "comparison": "Regular full set: $170. Matching three-week fill: $75. Combined regular price: $245.",
+        "label": "Book my Classic lash offer",
+        "image": {
+          "src": "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@e949d41c1b782c57d5002c4d514ce0d4f3675c6e/pages/spa-beauty/lash-extensions/assets/classic.webp",
+          "alt": "Classic lash extension style image"
+        },
+        "href": "https://book.squareup.com/appointments/m9m6r64pq02ode/location/LGNQ4P8GPMSEQ/services/62DUXAO3FORLYQ67CWJDSVJV",
+        "startAt": "2027-11-26T06:00:00.000Z",
+        "endAt": "2027-11-27T06:00:00.000Z"
+      },
+      {
+        "group": "Lashes",
+        "name": "Hybrid lash extensions",
+        "price": "$190",
+        "duration": "Full set + one FREE fill",
+        "eyebrow": "",
+        "breakdown": "Includes one 45-minute Hybrid fill as a separate visit within 21 days of your full set.",
+        "description": "Textured and fuller-looking, Hybrid gives your eyes more presence while keeping the finish soft. Picture the look with your everyday makeup, then dressed up for dinner or holiday photos. It’s the middle ground between natural-looking Classic and bolder Volume.",
+        "savings": "Save up to $95",
+        "comparison": "Regular full set: $200. Matching three-week fill: $85. Combined regular price: $285.",
+        "label": "Book my Hybrid lash offer",
+        "image": {
+          "src": "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@e949d41c1b782c57d5002c4d514ce0d4f3675c6e/pages/spa-beauty/lash-extensions/assets/hybrid.webp",
+          "alt": "Hybrid lash extension style image"
+        },
+        "href": "https://book.squareup.com/appointments/m9m6r64pq02ode/location/LGNQ4P8GPMSEQ/services/ZRVT6JC3N6L5CH2MRUT2DUPQ",
+        "startAt": "2027-11-26T06:00:00.000Z",
+        "endAt": "2027-11-27T06:00:00.000Z"
+      },
+      {
+        "group": "Lashes",
+        "name": "Volume lash extensions",
+        "price": "$210",
+        "duration": "Full set + one FREE fill",
+        "eyebrow": "",
+        "breakdown": "Includes one 45-minute Volume fill as a separate visit within 21 days of your full set.",
+        "description": "If you love your lashes to be the first thing you notice, choose Volume. It gives the boldest, fullest-looking finish of these three styles, with a more noticeable lash line that makes your eyes the focus. Wear it with your holiday makeup or let your lashes make the statement on their own.",
+        "savings": "Save up to $105",
+        "comparison": "Regular full set: $220. Matching three-week fill: $95. Combined regular price: $315.",
+        "label": "Book my Volume lash offer",
+        "image": {
+          "src": "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@e949d41c1b782c57d5002c4d514ce0d4f3675c6e/pages/spa-beauty/lash-extensions/assets/volume.webp",
+          "alt": "Volume lash extension style image"
+        },
+        "href": "https://book.squareup.com/appointments/m9m6r64pq02ode/location/LGNQ4P8GPMSEQ/services/H3MLEFE3PQ6F6M7F666DRVY2",
+        "startAt": "2027-11-26T06:00:00.000Z",
+        "endAt": "2027-11-27T06:00:00.000Z"
+      }
+    ],
+    "links": [
+      {
+        "field": "gift.fine",
+        "offer": "",
+        "words": "Explore gift-card details.",
+        "href": "https://www.matrixmassage.net/massage-spa-gift-cards-salem-wi"
+      },
+      {
+        "field": "offer.description",
+        "offer": "Head Spa + Express Facial",
+        "words": "Head Spa care",
+        "href": "https://www.matrixmassage.net/japanese-head-spa-salem-wi"
+      },
+      {
+        "field": "closed.intro",
+        "offer": "",
+        "words": "Head Spa",
+        "href": "https://www.matrixmassage.net/japanese-head-spa-salem-wi"
+      }
+    ]
+  },
+  "cyberPage": {
+    "fields": {
+      "hero.eyebrow": "Salem, Wisconsin · Near Paddock Lake",
+      "hero.heading": "Cyber Monday Spa Deals\nin Salem, WI",
+      "hero.intro": "Give your shoulders some attention, your skin a fresh start, or yourself an evening with nowhere else to be.",
+      "hero.button": "Explore the offers",
+      "offers.eyebrow": "At the Salem studio",
+      "offers.heading": "Choose your spa experience",
+      "empty.intro": "There are no Cyber Monday offers available right now.",
+      "empty.button": "Explore spa and beauty services",
+      "empty.button.url": "https://www.matrixmassage.net/spa-and-beauty-services-salem-wi",
+      "visit.heading": "Visit Matrix in Salem",
+      "visit.intro": "Find us at 24804 75th St, Salem, WI 53168, near Paddock Lake. The studio welcomes guests from Bristol, Trevor, Twin Lakes and Pleasant Prairie, and from just across the state line in Antioch, Illinois.",
+      "visit.question": "Questions about an offer?",
+      "visit.text": "Text the name of the experience and your preferred time. The studio will reply with availability.",
+      "visit.button": "Text 262-939-9325",
+      "visit.button.url": "sms:+12629399325",
+      "nav.1": "Massage therapy",
+      "nav.1.url": "https://www.matrixmassage.net/massage-therapy-services-salem-wi",
+      "nav.2": "Japanese Head Spa",
+      "nav.2.url": "https://www.matrixmassage.net/japanese-head-spa-salem-wi",
+      "nav.3": "Custom facials",
+      "nav.3.url": "https://www.matrixmassage.net/spa-and-beauty-services-salem-wi/facials-salem-wi"
+    },
+    "offers": [
+      {
+        "name": "Massage + Head Spa",
+        "description": "Enjoy warm water after massage.",
+        "duration": "90 minutes",
+        "price": "$175",
+        "terms": "Text to confirm.",
+        "photo": "Massage",
+        "href": "sms:+12629399325",
+        "label": "Text to book",
+        "startAt": "2027-11-26T06:00:00.000Z",
+        "endAt": "2027-11-27T06:00:00.000Z"
+      }
+    ],
+    "links": [
+      {
+        "field": "offer.description",
+        "offer": "Massage + Head Spa",
+        "words": "warm water",
+        "href": "https://www.matrixmassage.net/japanese-head-spa-salem-wi"
+      }
+    ],
+    "images": null
+  }
+}

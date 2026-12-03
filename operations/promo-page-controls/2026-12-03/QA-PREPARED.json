@@ -1,0 +1,17 @@
+{
+  "status": "PURE_SOURCE_CHECKS_PASSED_NOT_INSTALLED",
+  "tests": 48,
+  "baseline": "cd5993d6369517653444887f9e394cf96844d7dd",
+  "archive": "83287cf482c42691e60d510609de8dac32c9a212",
+  "stagedTabs": {
+    "blackFridayOffers": 7302029,
+    "blackFridayPage": 7302030,
+    "cyberMondayPage": 7302031,
+    "promotionLinks": 7302032
+  },
+  "limits": [
+    "No live Wix or Apps Script execution",
+    "No actual public/mobile verification",
+    "Node source syntax fixture runner prepared but not executed in this environment"
+  ]
+}
