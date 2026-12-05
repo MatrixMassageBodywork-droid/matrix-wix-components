@@ -1,0 +1,72 @@
+{
+  "status": "SAVED / INSTALLED / EXACT SOURCE READBACK VERIFIED / NATIVE WIX PREVIEW VERIFIED / NOT PUBLISHED",
+  "revision": "review-9",
+  "config": {
+    "serviceName": "Matrix Christmas & Holiday Gifts",
+    "revision": "review-9",
+    "tagName": "matrix-christmas-holiday-page",
+    "elementId": "matrixChristmasHoliday",
+    "rootClass": "matrix-holiday",
+    "pageUrl": "https://www.matrixmassage.net/christmas-holiday-gifts-salem-wi",
+    "seoTitle": "Christmas & Holiday Gifts in Salem, WI | Matrix",
+    "seoDescription": "Discover Christmas and holiday gift ideas in Salem, WI. Choose Matrix spa gift cards, explore services and ask about retail gifts and local pickup.",
+    "bodyFile": "body.html",
+    "cssFile": "style.css",
+    "expectedFaqCount": 8
+  },
+  "isolatedChange": "Holiday-only white perimeter lights, a small evergreen sprig and ivory bow, plus a Santa hat and Christmas tree on each of five main CTA buttons. Original template flow, customer copy, links, data and runtime behavior are preserved.",
+  "rendererBytes": 88798,
+  "h1Count": 1,
+  "authoredFaqCount": 8,
+  "editableDefaultFields": 101,
+  "defaultPublicOffers": 4,
+  "dynamicInterface": {
+    "tagName": "matrix-christmas-holiday-page",
+    "elementId": "matrixChristmasHoliday",
+    "attribute": "landing-data",
+    "seoExport": "renderSeoMarkup(view)",
+    "faqExport": "renderFaqSchema(view)",
+    "source": "server-selected public view",
+    "offerCap": "No client-side count cap; backend capacity applies"
+  },
+  "verification": {
+    "pureRenderingChecksPassed": 12,
+    "additionalPhaseAndEditChecksPassed": 3,
+    "focusedStaticDecorationChecksPassed": 13,
+    "nativeReview9Qa": "PASS within native-qa-receipt.json scope",
+    "exactRendererAndSeoReadback": true,
+    "savedWixRevision": 1467,
+    "savedAtCentral": "2026-12-04 23:25 America/Chicago",
+    "publishedWixRevisionUnchanged": 1452,
+    "review9Published": false,
+    "notTested": [
+      "Native reduced-motion preference toggle; static CSS behavior checked",
+      "Native hover-state transition; attempted hover was inconclusive",
+      "Publication and the public route"
+    ]
+  },
+  "priorPublicReviewsPreserved": [
+    "review-3",
+    "review-4",
+    "review-5",
+    "review-7"
+  ],
+  "files": {
+    "body.html": "cedb8741bd125104326e9959f01ffc9880fdaf4f8f307f7b840259a5c70129f0",
+    "style.css": "63ca701e2802d0605c63d5a15634c6670f2a9fc917ad62cbc0f84e4b87b9d8e5",
+    "seo-markup.js": "6707ddfa04eca624fca00cf836f3c884d543c4be54897cab0663f6e720527261",
+    "page-config.json": "74ba1c9cf6d00a8b59bcd5a0ef829891c7d3007138113ed8979b3c03c9c8dde0",
+    "README.md": "1e1edb5e9cf340902cf3ff8c1d67b5d29e1b31d4cb1ff67697c4899cf1837eaa",
+    "review-9/renderer.js": "8f08d5e0dc4d6895f0c27b567c35341d41acef718236be187b43f2a7c27b1b71",
+    "review-9/qa-receipt.json": "f54d3aa43bfff4dbfc225e937ab0289cec3367a8d1f2e37c7e6c1e49a44e71cd",
+    "review-9/decor-qa-receipt.json": "1bc1038b0834115f9072ec7e56faf389b6409dd7676c9d5fc7b4de8e30e64683",
+    "review-9/button-phase-qa-receipt.json": "2712d2676345165bc29e26b61e5500b8d43fada1ede5728cddbbaded0092bbed",
+    "review-9/native-qa-receipt.json": "016e4f679cb27e4aa60e5d61df32ac1f936a3b230d793d5a677750fe8667220c"
+  },
+  "unchangedSourceFiles": {
+    "data-runtime.js": "c469144f5cab99b37b5da6f5b6e8b978338533c9f2b171adccf2c3c73486634e",
+    "dom-runtime.js": "0ff6908d3ad7535ea3740b2ede5f049954d7df431830a365ed742c4fb05fdeed",
+    "fields.json": "abbef2dbb3afef00b2bf1ecca47d5ef838bddab1f9958f2743485e258464ea39",
+    "default-offers.json": "0ce4a528b3b02430147deadeea8fffb5b34d8962fc7a50d0d69d9bd67f470a11"
+  }
+}

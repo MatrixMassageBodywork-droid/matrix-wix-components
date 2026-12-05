@@ -1,0 +1,82 @@
+{
+  "revision": "review-9",
+  "status": "13 STATIC CHECKS PASSED / INSTALLED / NATIVE PREVIEW VERIFIED / NOT PUBLISHED",
+  "checks": [
+    {
+      "name": "The original body is byte-identical after removing only ten new decorative spans",
+      "result": "PASS",
+      "type": "STATIC SOURCE CHECK"
+    },
+    {
+      "name": "Each of the five main CTAs has exactly one hat and one tree; all links and labels are preserved",
+      "result": "PASS",
+      "type": "STATIC SOURCE CHECK"
+    },
+    {
+      "name": "All ten new decorative wrappers are aria-hidden and contain only an empty noninteractive shape",
+      "result": "PASS",
+      "type": "STATIC SOURCE CHECK"
+    },
+    {
+      "name": "Review8 CSS is byte-preserved, including white lights, cord, bow, sprig and reduced-motion behavior",
+      "result": "PASS",
+      "type": "STATIC SOURCE CHECK"
+    },
+    {
+      "name": "Only positioned decorative shapes are added; button spacing, line height, dimensions, flow and arrows remain untouched",
+      "result": "PASS",
+      "type": "STATIC SOURCE CHECK"
+    },
+    {
+      "name": "Button decorations are hidden by default and shown only under the existing holiday theme",
+      "result": "PASS",
+      "type": "STATIC SOURCE CHECK"
+    },
+    {
+      "name": "Decorations cannot intercept clicks, select text, enter keyboard order or add animation",
+      "result": "PASS",
+      "type": "STATIC SOURCE CHECK"
+    },
+    {
+      "name": "Santa hat uses a folded red cone, white cuff and round white pompom; fir uses tiered green foliage, ivory edging, trunk and star",
+      "result": "PASS",
+      "type": "STATIC SOURCE CHECK"
+    },
+    {
+      "name": "Corner shapes fit existing mobile gutters and stacked-button gaps without overlapping the button text area",
+      "result": "PASS",
+      "type": "STATIC SOURCE CHECK"
+    },
+    {
+      "name": "Decorative colors stay explicit for light, dark and hover states without changing existing button hover colors",
+      "result": "PASS",
+      "type": "STATIC SOURCE CHECK"
+    },
+    {
+      "name": "Renderer and SEO logic are exact baseline matches; editable text already preserves direct aria-hidden children",
+      "result": "PASS",
+      "type": "STATIC SOURCE CHECK"
+    },
+    {
+      "name": "All 101 fields, default offers, phase fixtures and FAQ schema are byte-identical",
+      "result": "PASS",
+      "type": "STATIC SOURCE CHECK"
+    },
+    {
+      "name": "No assets, data URIs, external dependencies, network activity or timers are introduced",
+      "result": "PASS",
+      "type": "STATIC SOURCE CHECK"
+    }
+  ],
+  "nativeVisualQa": "PASS: native desktop and 320 px mobile appearance, exact source readback and holiday/winter visibility. See native-qa-receipt.json for scope and untested behaviors.",
+  "geometryScope": "Native 320 px mobile preview retained the primary CTA at top 376.8125 px and bottom 426.8125 px, with no horizontal overflow. Closing buttons retain a 12 px gap; the following tree clears the prior button by 3 px.",
+  "scope": "Two decorative aria-hidden spans on each of five main CTA buttons; appended holiday-only CSS. Existing content, behavior and layout are preserved.",
+  "semanticQa": "Separate button-phase-qa-receipt.json verifies all six phases and edited labels/destinations.",
+  "preserved": [
+    "Perimeter lights, bow and sprig from review-8",
+    "101 editable fields and all existing customer copy, links and images",
+    "Offer rendering and existing eligibility behavior",
+    "Scheduled theme transitions",
+    "Global header and footer"
+  ]
+}

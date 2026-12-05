@@ -1,0 +1,88 @@
+{
+  "revision": "review-9",
+  "status": "INSTALLED / EXACT SOURCE READBACK VERIFIED / NATIVE WIX PREVIEW VERIFIED / NOT PUBLISHED",
+  "evidenceSource": "Root agent native Wix preview, source readback, scheduling controls and Site History observations",
+  "sourceReadback": {
+    "rendererBytes": 88798,
+    "rendererSha256": "8f08d5e0dc4d6895f0c27b567c35341d41acef718236be187b43f2a7c27b1b71",
+    "seoBytes": 45774,
+    "seoSha256": "6707ddfa04eca624fca00cf836f3c884d543c4be54897cab0663f6e720527261",
+    "exactMatches": true
+  },
+  "desktop": {
+    "width": 1348,
+    "scrollWidth": 1348,
+    "h1s": 1,
+    "cards": 4,
+    "theme": "holiday",
+    "version": "peak"
+  },
+  "mobile": {
+    "width": 320,
+    "scrollWidth": 320,
+    "h1s": 1,
+    "cards": 4,
+    "theme": "holiday",
+    "version": "peak",
+    "cta": {
+      "bottom": 426.8125,
+      "height": 50,
+      "top": 376.8125
+    },
+    "closingGap": 12,
+    "closingTreeClearance": 3
+  },
+  "buttonDecorations": {
+    "mainButtons": 5,
+    "visibleHatsAndTrees": 10,
+    "allAriaHidden": true,
+    "allPointerEventsNone": true,
+    "nativeDesktopAndMobileAppearance": "PASS"
+  },
+  "themeCheck": {
+    "method": "Ordinary manual winter selection followed by restoration of scheduled peak mode",
+    "winterDecorationsHidden": 16,
+    "winterPickupHidden": true,
+    "restoredMode": "SCHEDULED",
+    "restoredPhase": "peak",
+    "restoredTheme": "holiday",
+    "restoredVisibleButtonDecorations": 10,
+    "restoredPickupHidden": false
+  },
+  "siteHistory": {
+    "savedRevision": 1467,
+    "savedAtCentral": "2026-12-04 23:25 America/Chicago",
+    "publishedRevisionUnchanged": 1452,
+    "publishedAtCentral": "2026-12-04 20:15 America/Chicago",
+    "publishedHistoryVerified": true,
+    "publicationPerformed": false
+  },
+  "priorReview8Evidence": {
+    "scope": "Native review-8 observations; review-9 preserves perimeter decoration CSS and changes only button decoration markup/CSS and build revision.",
+    "faqHeightBefore": 6436.625,
+    "faqHeightAfter": 6578.578125,
+    "sideHeightAfter": 6578.578125,
+    "footerGapBeforeAndAfter": 55,
+    "perimeterFollowsComponentGrowth": true,
+    "twinklePeriodsSeconds": [
+      6.6,
+      7.8,
+      8.8
+    ],
+    "firstSampleOpacities": [
+      0.800231,
+      0.858089,
+      0.973202
+    ],
+    "secondSampleOpacities": [
+      0.867967,
+      0.91641,
+      0.91491
+    ]
+  },
+  "notTested": [
+    "Native reduced-motion preference toggle; static CSS behavior checked",
+    "Native hover-state transition; attempted hover was inconclusive",
+    "Publication and the public route"
+  ]
+}

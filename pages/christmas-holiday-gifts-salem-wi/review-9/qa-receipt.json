@@ -1,0 +1,56 @@
+{
+  "status": "STATIC AND PURE RENDERING CHECKS PASSED / INSTALLED / NATIVE PREVIEW VERIFIED / NOT PUBLISHED",
+  "revision": "review-9",
+  "checks": [
+    {
+      "name": "All six scheduled sample views render exactly one H1 and their selected heading",
+      "result": "PASS"
+    },
+    {
+      "name": "No held retail set is rendered by any public phase",
+      "result": "PASS"
+    },
+    {
+      "name": "Dated pickup section, jump link, guarantee and pickup FAQs are removed after cutoff",
+      "result": "PASS"
+    },
+    {
+      "name": "Before-cutoff pickup FAQs and all eight FAQ schema entries agree",
+      "result": "PASS"
+    },
+    {
+      "name": "Text cannot introduce HTML, scripts, event handlers or nested anchors",
+      "result": "PASS"
+    },
+    {
+      "name": "Invalid button destinations and image URLs are rejected",
+      "result": "PASS"
+    },
+    {
+      "name": "Unlimited-card layout renders a seventh and eighth approved offer",
+      "result": "PASS"
+    },
+    {
+      "name": "HOLD and unknown offer states stay hidden even when provided to renderer",
+      "result": "PASS"
+    },
+    {
+      "name": "INQUIRY never shows a numeric price, discount or duration",
+      "result": "PASS"
+    },
+    {
+      "name": "Verified cents, sale override and service duration render exactly",
+      "result": "PASS"
+    },
+    {
+      "name": "Exact word-range inline links are escaped, range-checked and limited to Matrix URLs",
+      "result": "PASS"
+    },
+    {
+      "name": "Boolean pickup and urgency controls are honored independently",
+      "result": "PASS"
+    }
+  ],
+  "visualBrowserQa": "PASS within the scope recorded in native-qa-receipt.json. Native reduced-motion and hover-state transitions were not tested.",
+  "liveState": "Review-9 is installed in saved Wix draft revision 1467. Latest published revision 1452 remains unchanged."
+}
