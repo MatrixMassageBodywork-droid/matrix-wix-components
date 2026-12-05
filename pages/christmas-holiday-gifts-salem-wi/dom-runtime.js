@@ -31,7 +31,7 @@ function makeOffer(offer,view,index,doc) {
   if(d.regular){const price=makeElement(doc,'p','mh-price');if(d.sale){price.append(makeElement(doc,'s','',d.regular),doc.createTextNode(' '),makeElement(doc,'strong','',d.sale));}else price.textContent=d.regular;copy.appendChild(price);}
   if(d.duration)copy.appendChild(makeElement(doc,'p','mh-offer-meta',d.duration));
   for(const [field,className] of [['description',''],['inclusions','mh-offer-terms']])if(offer[field]){const p=makeElement(doc,'p',className);putText(p,offer[field],field,offer.id,view);copy.appendChild(p);}
-  if(d.href){const link=makeElement(doc,'a','mh-card-link',offer.button);link.href=d.href;const arrow=makeElement(doc,'span','','↗');arrow.setAttribute('aria-hidden','true');link.appendChild(arrow);copy.appendChild(link);}
+  if(d.href){const link=makeElement(doc,'a','mh-card-link',offer.button);link.href=d.href;const arrow=makeElement(doc,'span','mh-arrow');arrow.setAttribute('aria-hidden','true');link.appendChild(arrow);copy.appendChild(link);}
   article.append(art,copy);return article;
 }
 class MatrixHolidayPage extends HTMLElement {

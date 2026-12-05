@@ -1,0 +1,48 @@
+{
+  "status": "PASS",
+  "inputSchema": "pickups[]",
+  "checks": [
+    {
+      "name": "peak",
+      "pickupState": "before",
+      "faqCount": 8,
+      "publicCards": 4,
+      "pass": true
+    },
+    {
+      "name": "lastminute",
+      "pickupState": "before",
+      "faqCount": 8,
+      "publicCards": 4,
+      "pass": true
+    },
+    {
+      "name": "pickup",
+      "pickupState": "open",
+      "faqCount": 8,
+      "publicCards": 4,
+      "pass": true
+    },
+    {
+      "name": "afterpickup",
+      "pickupState": "after",
+      "faqCount": 6,
+      "publicCards": 4,
+      "pass": true
+    },
+    {
+      "name": "winter",
+      "pickupState": "after",
+      "faqCount": 6,
+      "publicCards": 4,
+      "pass": true
+    },
+    {
+      "name": "evergreen",
+      "pickupState": "after",
+      "faqCount": 6,
+      "publicCards": 4,
+      "pass": true
+    }
+  ]
+}

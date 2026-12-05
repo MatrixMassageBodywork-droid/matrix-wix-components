@@ -1,0 +1,106 @@
+{
+  "status": "STATIC AND PURE RENDERING CHECKS PASSED",
+  "revision": "review-5",
+  "checks": [
+    {
+      "name": "All six scheduled sample views render exactly one H1 and their selected heading",
+      "result": "PASS"
+    },
+    {
+      "name": "No held retail set is rendered by any public phase",
+      "result": "PASS"
+    },
+    {
+      "name": "Dated pickup section, jump link, guarantee and pickup FAQs are removed after cutoff",
+      "result": "PASS"
+    },
+    {
+      "name": "Before-cutoff pickup FAQs and all eight FAQ schema entries agree",
+      "result": "PASS"
+    },
+    {
+      "name": "Text cannot introduce HTML, scripts, event handlers or nested anchors",
+      "result": "PASS"
+    },
+    {
+      "name": "Invalid button destinations and image URLs are rejected",
+      "result": "PASS"
+    },
+    {
+      "name": "Unlimited-card layout renders a seventh and eighth approved offer",
+      "result": "PASS"
+    },
+    {
+      "name": "HOLD and unknown offer states stay hidden even when provided to renderer",
+      "result": "PASS"
+    },
+    {
+      "name": "INQUIRY never shows a numeric price, discount or duration",
+      "result": "PASS"
+    },
+    {
+      "name": "Verified cents, sale override and service duration render exactly",
+      "result": "PASS"
+    },
+    {
+      "name": "Exact word-range inline links are escaped, range-checked and limited to Matrix URLs",
+      "result": "PASS"
+    },
+    {
+      "name": "Boolean pickup and urgency controls are honored independently",
+      "result": "PASS"
+    }
+  ],
+  "visualBrowserQa": "PASS: actual native Wix Preview desktop/mobile screenshots and DOM. CSS-drawn arrows render clearly with empty decorative spans.",
+  "liveState": "SAVED / NATIVE PREVIEW VERIFIED: Wix draft revision1462. Latest published revision1452 unchanged; publication not performed.",
+  "referenceNativeQa": {
+    "revision": "review-3",
+    "reportedBy": "root agent live Wix Preview",
+    "desktopWidth": 1348,
+    "mobileWidth": 320,
+    "mobileViewportHeight": 568,
+    "nativeHeaderHeight": 62,
+    "primaryCtaBottom": 495.8,
+    "h1Count": 1,
+    "imagesLoaded": 4,
+    "horizontalOverflow": false,
+    "faqGrowthHeightBefore": 6482,
+    "faqGrowthHeightAfter": 6647,
+    "footerGapAfterExpansion": 55,
+    "remainingIssue": "↗ glyph rendered as tofu; review-4 adds isolated symbol-font fallback",
+    "review4ArrowResult": "FAIL: arrow glyph remained tofu with Arial/Segoe UI Symbol/Apple Symbols computed font.",
+    "evidence": "Earlier native preview evidence retained in project QA."
+  },
+  "isolatedDiff": {
+    "nonIconRendererLogicIdentical": true,
+    "copyLinksFieldsAndOfferDataUnchanged": true,
+    "fontDependentArrowGlyphCount": 0,
+    "changes": [
+      "Empty aria-hidden spans with CSS-drawn arrows",
+      "Matching decorative markup in static and dynamic SEO",
+      "Build revision review-5"
+    ]
+  },
+  "review5NativeQa": {
+    "status": "PASS",
+    "reportedBy": "root agent actual Wix Preview and DOM",
+    "desktop": "PASS",
+    "mobileWidth": 320,
+    "mobileScrollWidth": 320,
+    "h1Count": 1,
+    "publicOfferCards": 4,
+    "mobileViewportHeight": 568,
+    "nativeHeaderHeight": 62,
+    "primaryCtaBottomWithinHost": 426.8,
+    "primaryCtaWithinViewportIncludingHeader": true,
+    "arrowSpanTextEmpty": true,
+    "cssDrawnArrowsVisuallyClear": true,
+    "rendererAndSeoExactReadback": true,
+    "savedWixRevision": 1462,
+    "savedAtCentral": "2026-12-04 22:33 America/Chicago",
+    "latestPublishedWixRevision": 1452,
+    "publishedAtCentral": "2026-12-04 20:15 America/Chicago",
+    "publicationUnchanged": true,
+    "evidence": "Desktop/mobile screenshots and exact source readbacks retained in project QA."
+  }
+}

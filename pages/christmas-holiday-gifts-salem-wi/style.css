@@ -10,5 +10,10 @@ matrix-christmas-holiday-page{display:block;width:100%;height:auto;min-width:0}
 
 .matrix-holiday .mh-hero-art[data-has-photo="true"]>*{visibility:hidden}.matrix-holiday .mh-price s{font-family:Montserrat,Arial,sans-serif;font-size:13px;color:#5c7568;margin-right:6px}.matrix-holiday .mh-price strong{font-weight:400}.matrix-holiday .mh-inline-link{text-decoration:underline}.matrix-holiday[data-theme="winter"] .mh-parcel,.matrix-holiday[data-theme="evergreen"] .mh-parcel{display:none}.matrix-holiday[data-theme="winter"] .mh-gift-note,.matrix-holiday[data-theme="evergreen"] .mh-gift-note{transform:rotate(0deg);left:50%;top:50%;translate:-50% -50%}.matrix-holiday[data-theme="winter"] .mh-hero-art,.matrix-holiday[data-theme="evergreen"] .mh-hero-art{background-color:#dce9e3}
 
-/* Decorative navigation symbols use a font with arrow glyph coverage. */
-.matrix-holiday a > span[aria-hidden="true"]{font-family:Arial,"Segoe UI Symbol","Apple Symbols",sans-serif!important;font-style:normal}
+
+/* Decorative arrows use borders, independent of installed font glyphs. */
+.matrix-holiday .mh-arrow{display:inline-block;position:relative;flex:0 0 auto;width:1em;height:1em;vertical-align:middle}
+.matrix-holiday .mh-arrow:before,.matrix-holiday .mh-arrow:after{content:"";position:absolute;box-sizing:border-box}
+.matrix-holiday .mh-arrow:before{top:.18em;right:.18em;width:.42em;height:.42em;border-top:1.5px solid currentColor;border-right:1.5px solid currentColor}
+.matrix-holiday .mh-arrow:after{left:.12em;top:.48em;width:.8em;height:0;border-top:1.5px solid currentColor;transform:rotate(-45deg)}
+.matrix-holiday .mh-arrow-down{transform:rotate(135deg)}

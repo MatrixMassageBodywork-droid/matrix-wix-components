@@ -82,7 +82,7 @@ function renderOfferHtml(offer, view, index) {
   if (display.duration) copy += '<p class="mh-offer-meta">' + escapeHtml(display.duration) + '</p>';
   if (offer.description) copy += '<p>' + renderText(offer.description,'description',offer.id,view) + '</p>';
   if (offer.inclusions) copy += '<p class="mh-offer-terms">' + renderText(offer.inclusions,'inclusions',offer.id,view) + '</p>';
-  if (display.href) copy += '<a class="mh-card-link" href="' + escapeHtml(display.href) + '">' + escapeHtml(offer.button) + '<span aria-hidden="true">↗</span></a>';
+  if (display.href) copy += '<a class="mh-card-link" href="' + escapeHtml(display.href) + '">' + escapeHtml(offer.button) + '<span class="mh-arrow" aria-hidden="true"></span></a>';
   return '<article class="mh-offer-card ' + display.variant[0] + '" data-offer-id="' + escapeHtml(offer.id) + '">' + art + copy + '</div></article>';
 }
 function backgroundStyle(key, fields) {
