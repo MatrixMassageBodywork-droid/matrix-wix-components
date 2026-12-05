@@ -1,0 +1,84 @@
+{
+  "status": "BUILT / STATIC CHECKED / DATA RENDERING CHECKED; VISUAL BROWSER QA BLOCKED; NOT INSTALLED OR PUBLISHED",
+  "config": {
+    "serviceName": "Matrix Christmas & Holiday Gifts",
+    "revision": "review-3",
+    "tagName": "matrix-christmas-holiday-page",
+    "elementId": "matrixChristmasHoliday",
+    "rootClass": "matrix-holiday",
+    "pageUrl": "https://www.matrixmassage.net/christmas-holiday-gifts-salem-wi",
+    "seoTitle": "Christmas & Holiday Gifts in Salem, WI | Matrix",
+    "seoDescription": "Discover Christmas and holiday gift ideas in Salem, WI. Choose Matrix spa gift cards, explore services and ask about retail gifts and local pickup.",
+    "seoSource": "Owner-approved Christmas/holiday scope and permanent URL, December 4, 2026; current Matrix promotional checkpoint 1khWf1gV0ifX5yTUDV_B-Lbi33U9IoyiKsw-h--kehxs",
+    "bodyFile": "body.html",
+    "cssFile": "style.css",
+    "expectedFaqCount": 8
+  },
+  "seo": {
+    "title": "Christmas & Holiday Gifts in Salem, WI | Matrix",
+    "description": "Discover Christmas and holiday gift ideas in Salem, WI. Choose Matrix spa gift cards, explore services and ask about retail gifts and local pickup.",
+    "canonical": "https://www.matrixmassage.net/christmas-holiday-gifts-salem-wi",
+    "source": "Owner-approved Christmas/holiday scope and permanent URL, December 4, 2026; current Matrix promotional checkpoint 1khWf1gV0ifX5yTUDV_B-Lbi33U9IoyiKsw-h--kehxs"
+  },
+  "h1": "Christmas & holiday gifts in Salem, WI",
+  "faqCount": 8,
+  "links": [
+    "https://app.squareup.com/gift/MLJ7B3VJVPBSS/order",
+    "https://app.squareup.com/gift/MLJ7B3VJVPBSS/order",
+    "#mh-gift-ideas",
+    "#mh-gift-ideas",
+    "#mh-retail",
+    "#mh-pickup",
+    "#mh-questions",
+    "https://www.matrixmassage.net/massage-therapy-services-salem-wi",
+    "https://www.matrixmassage.net/japanese-head-spa-salem-wi",
+    "https://www.matrixmassage.net/spa-and-beauty-services-salem-wi/facials-salem-wi",
+    "https://app.squareup.com/gift/MLJ7B3VJVPBSS/order",
+    "sms:+12629399325",
+    "sms:+12629399325",
+    "sms:+12629399325",
+    "https://app.squareup.com/gift/MLJ7B3VJVPBSS/order",
+    "https://www.matrixmassage.net/massage-spa-gift-cards-salem-wi",
+    "https://app.squareup.com/gift/MLJ7B3VJVPBSS/order",
+    "sms:+12629399325",
+    "https://www.matrixmassage.net/massage-spa-gift-cards-salem-wi",
+    "https://www.matrixmassage.net/spa-and-beauty-services-salem-wi",
+    "https://www.matrixmassage.net/"
+  ],
+  "images": [
+    {
+      "src": "https://static.wixstatic.com/media/e4cc43_c35a32fb07bc4445bb822ed185350e25~mv2.jpg",
+      "alt": "Matrix Massage & Bodywork"
+    }
+  ],
+  "files": {
+    "page-config.json": "736faf0228d892ded6734f391848eece1b576035db36a2a51483eaf1f59560fb",
+    "fields.json": "abbef2dbb3afef00b2bf1ecca47d5ef838bddab1f9958f2743485e258464ea39",
+    "preview-live.html": "8dd80e95190ed6350c8fbc9cd001524b8db6067ad3b5ed644958ec1b714a4f23",
+    "renderer-static-builder.js": "3f275e5d0e5d876d5f2ed240e9aa36d97a2d385a203626a711457d1fe040a5cb",
+    "private-retail-example.html": "d93ba12a7a0b3652bad020a8caddb113d69641268c04073f43935bed1eba8a48",
+    "private-retail-offers.json": "1f5754b5f550168d14bf7bfcba65328a263dfdf57914061a4a42b0dcfb3e965f",
+    "qa-receipt.json": "548082ba3cba4a7bb6b93c6916346eb2e49ced50d6c1c510508841d56828a5d8",
+    "body.html": "f92845401779af3337ede6594c3a34e681b9b7853a05279f20d0dda5bca61ac6",
+    "default-offers.json": "0ce4a528b3b02430147deadeea8fffb5b34d8962fc7a50d0d69d9bd67f470a11",
+    "renderer.js": "d9a23c5e9eb97b9f7ddf267396168787172ae554324f95b7cb3adda047be781a",
+    "phase-views.json": "311a4e7c1d8ba04f3b42570f863010b438441994e2319eab6cb2f9fa3452f428",
+    "style.css": "acedb65e50058d62cf409178da1c59cd6b79f056a2ef621bc87792298bc162be",
+    "seo-markup.js": "ac69797f1fa9fe5114c30c21598c12bf855984c3f700bf2604431224d1237e83",
+    "faq-schema.json": "4831adb5c1984228554ae69679af541c536dd51ad65009f80aa5e87e2fb87d29",
+    "WIX_SEO_SNIPPET_CANDIDATE.js": "7b6d9d6eebd3d913a154c6340643d12bc8f354f2fe044fc26c5da091bbc84412",
+    "preview.html": "26707085347b477702feabcf7d4a31b1304ba6bdc7842731f4405d9cb5ed1fa6"
+  },
+  "rendererBytes": 74259,
+  "dynamicInterface": {
+    "tagName": "matrix-christmas-holiday-page",
+    "elementId": "matrixChristmasHoliday",
+    "attribute": "landing-data",
+    "seoExport": "renderSeoMarkup(view)",
+    "faqExport": "renderFaqSchema(view)",
+    "source": "root scheduler publicView",
+    "offerCap": "No client-side count cap; backend capacity applies"
+  },
+  "verificationReceipt": "qa-receipt.json",
+  "checksPassed": 12
+}
