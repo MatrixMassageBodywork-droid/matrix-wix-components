@@ -1,0 +1,75 @@
+{
+  "status": "SAVED / INSTALLED / EXACT SOURCE READBACK VERIFIED / NATIVE WIX PREVIEW VERIFIED / NOT PUBLISHED",
+  "revision": "review-11",
+  "config": {
+    "serviceName": "Matrix Christmas & Holiday Gifts",
+    "revision": "review-11",
+    "tagName": "matrix-christmas-holiday-page",
+    "elementId": "matrixChristmasHoliday",
+    "rootClass": "matrix-holiday",
+    "pageUrl": "https://www.matrixmassage.net/christmas-holiday-gifts-salem-wi",
+    "seoTitle": "Christmas & Holiday Gifts in Salem, WI | Matrix",
+    "seoDescription": "Discover Christmas and holiday gift ideas in Salem, WI. Choose Matrix spa gift cards, explore services and ask about retail gifts and local pickup.",
+    "bodyFile": "body.html",
+    "cssFile": "style.css",
+    "expectedFaqCount": 8
+  },
+  "isolatedChange": "Stronger smooth light pulses and seven static CSS snowflakes; existing Santa hats, trees, bow, sprig, original Matrix flow, customer copy, links, data and runtime behavior are preserved.",
+  "rendererBytes": 93042,
+  "h1Count": 1,
+  "authoredFaqCount": 8,
+  "editableDefaultFields": 101,
+  "defaultPublicOffers": 4,
+  "dynamicInterface": {
+    "tagName": "matrix-christmas-holiday-page",
+    "elementId": "matrixChristmasHoliday",
+    "attribute": "landing-data",
+    "seoExport": "renderSeoMarkup(view)",
+    "faqExport": "renderFaqSchema(view)",
+    "source": "server-selected public view",
+    "offerCap": "No client-side count cap; backend capacity applies"
+  },
+  "verification": {
+    "pureRenderingChecksPassed": 12,
+    "additionalPhaseAndEditChecksPassed": 3,
+    "focusedStaticDecorationChecksPassed": 13,
+    "nativeReview11Qa": "PASS within native-qa-receipt.json scope",
+    "exactRendererAndSeoReadback": true,
+    "savedWixRevision": 1469,
+    "savedAtCentral": "2026-12-04 23:49 America/Chicago",
+    "publishedWixRevisionUnchanged": 1452,
+    "review11Published": false,
+    "nativeTwinkleFrames": 90,
+    "nativeTwinkleDurationSeconds": 3.668,
+    "notTested": [
+      "Native reduced-motion preference toggle; static CSS behavior checked",
+      "Native hover-state transition was not separately retested for this revision",
+      "Publication and the public route"
+    ]
+  },
+  "priorPublicReviewsPreserved": [
+    "review-3",
+    "review-4",
+    "review-5",
+    "review-7",
+    "review-9"
+  ],
+  "files": {
+    "body.html": "c5d2e8e004f81a75b43137ff6fbe36f7d9e6295ecce6a0ef639fbc755853835f",
+    "style.css": "1901adb53b30753013cc484d654ad2526ae5f3198ec9beb044b3b075bb2e3cd0",
+    "seo-markup.js": "8430a527e143d5b20d2743272798fe1cf46d9bf143074c643219da1eaa2c1a2b",
+    "page-config.json": "98cc339e50e723d862d9a32d8ae008a670457a9aaa1e149e0a2b477efbca700e",
+    "README.md": "a59c4c4cf4337db6b44170eb1c77dacd80c8b608d52c84ca585e4b9d090a9107",
+    "review-11/renderer.js": "a9fb78eb083637f61aecb0c658b69a44cf8db3e6966cde7414ea008aafb5f69e",
+    "review-11/qa-receipt.json": "e953374f5b4d5320381d4ef37ebb4f9d6512c694856b638fc4ccfdcb21f0f4cf",
+    "review-11/decor-qa-receipt.json": "33911c0f9ae6f80d0871cf16891ebfc5238d27da942e1a9d6373c62bae8d7ef1",
+    "review-11/phase-edit-qa-receipt.json": "79d3583a1136208add8f0d3c8307f9f7fd4eab83b2f1478ec78b6fe19de72616",
+    "review-11/native-qa-receipt.json": "e3ffa9fe4bbb0cda3b685e966dbfc88deb219d1a9b3cf3e1ef18a3b63063062f"
+  },
+  "unchangedSourceFiles": {
+    "data-runtime.js": "c469144f5cab99b37b5da6f5b6e8b978338533c9f2b171adccf2c3c73486634e",
+    "dom-runtime.js": "0ff6908d3ad7535ea3740b2ede5f049954d7df431830a365ed742c4fb05fdeed",
+    "fields.json": "abbef2dbb3afef00b2bf1ecca47d5ef838bddab1f9958f2743485e258464ea39",
+    "default-offers.json": "0ce4a528b3b02430147deadeea8fffb5b34d8962fc7a50d0d69d9bd67f470a11"
+  }
+}

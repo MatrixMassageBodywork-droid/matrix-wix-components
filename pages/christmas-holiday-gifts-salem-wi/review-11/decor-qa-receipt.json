@@ -1,0 +1,84 @@
+{
+  "revision": "review-11",
+  "status": "13 STATIC CHECKS PASSED / INSTALLED / NATIVE PREVIEW VERIFIED / NOT PUBLISHED",
+  "checks": [
+    {
+      "name": "Original body, customer copy, links and button decorations are byte-preserved after removing seven new snowflake lines",
+      "result": "PASS",
+      "type": "STATIC SOURCE CHECK"
+    },
+    {
+      "name": "Exactly three hero-art flakes and four page-root gutter flakes are added",
+      "result": "PASS",
+      "type": "STATIC SOURCE CHECK"
+    },
+    {
+      "name": "All seven wrappers are aria-hidden and contain only three empty, noninteractive CSS axes",
+      "result": "PASS",
+      "type": "STATIC SOURCE CHECK"
+    },
+    {
+      "name": "Before appended snowflake CSS, only approved light glow, timing and opacity values differ from review9",
+      "result": "PASS",
+      "type": "STATIC SOURCE CHECK"
+    },
+    {
+      "name": "Twinkle uses smooth opacity-only pulses from 0.28 to 1 at 2.8/3.6/4.4 seconds with staggered offsets",
+      "result": "PASS",
+      "type": "STATIC SOURCE CHECK"
+    },
+    {
+      "name": "Reduced motion remains steady at 0.9 opacity; snowflakes add no animation",
+      "result": "PASS",
+      "type": "STATIC SOURCE CHECK"
+    },
+    {
+      "name": "New flakes default hidden and display only under existing holiday theme",
+      "result": "PASS",
+      "type": "STATIC SOURCE CHECK"
+    },
+    {
+      "name": "Six arms and forked tips use CSS lines with no glyph or image dependency",
+      "result": "PASS",
+      "type": "STATIC SOURCE CHECK"
+    },
+    {
+      "name": "Mobile gutter flakes fit within 12px edge strips; desktop flakes fit minimum 32px content gutter",
+      "result": "PASS",
+      "type": "STATIC SOURCE CHECK"
+    },
+    {
+      "name": "Mobile hero flakes are recognizable 18px shapes in reserved corners, clear of caption/kicker insets without new flow",
+      "result": "PASS",
+      "type": "STATIC SOURCE CHECK"
+    },
+    {
+      "name": "Existing hero photo override hides all three new art flakes",
+      "result": "PASS",
+      "type": "STATIC SOURCE CHECK"
+    },
+    {
+      "name": "All 101 editable fields, default offers, phase fixtures and FAQ schema remain byte-identical",
+      "result": "PASS",
+      "type": "STATIC SOURCE CHECK"
+    },
+    {
+      "name": "Renderer/SEO logic is unchanged; no dependencies, timers, requests or customer fields are added",
+      "result": "PASS",
+      "type": "STATIC SOURCE CHECK"
+    }
+  ],
+  "nativeVisualQa": "PASS: native desktop and 320 px mobile appearance, exact source readback, actual light-motion capture and holiday/winter visibility. See native-qa-receipt.json for scope and limitations.",
+  "scope": "Stronger existing light pulses and seven static six-arm CSS snowflakes only.",
+  "supersedes": "Intermediate local review-10 candidate; review-11 enlarges mobile hero-art snowflakes to 18 px.",
+  "geometryScope": "Native 320 px preview retains the primary CTA at top 376.8125 px and bottom 426.8125 px with no horizontal overflow. All seven snowflakes are visible and noninteractive; the three mobile hero-art snowflakes are 18 px.",
+  "preserved": [
+    "Original Matrix layout and customer copy",
+    "101 editable fields and all links",
+    "Santa hats, Christmas trees, bow and evergreen sprig",
+    "Existing light strip dimensions and cord",
+    "Offers, pricing and schedule behavior",
+    "Steady reduced-motion CSS",
+    "Global header and footer"
+  ]
+}

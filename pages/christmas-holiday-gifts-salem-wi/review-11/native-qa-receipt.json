@@ -1,0 +1,89 @@
+{
+  "revision": "review-11",
+  "status": "INSTALLED / EXACT SOURCE READBACK VERIFIED / NATIVE WIX PREVIEW VERIFIED / NOT PUBLISHED",
+  "evidenceSource": "Root agent native Wix preview, source readback, scheduling controls, Site History and actual preview motion capture",
+  "sourceReadback": {
+    "rendererBytes": 93042,
+    "rendererSha256": "a9fb78eb083637f61aecb0c658b69a44cf8db3e6966cde7414ea008aafb5f69e",
+    "seoBytes": 47692,
+    "seoSha256": "8430a527e143d5b20d2743272798fe1cf46d9bf143074c643219da1eaa2c1a2b",
+    "exactMatches": true
+  },
+  "desktop": {
+    "width": 1348,
+    "scrollWidth": 1348,
+    "h1s": 1,
+    "cards": 4,
+    "theme": "holiday",
+    "version": "peak",
+    "buttonDecor": 10
+  },
+  "mobile": {
+    "width": 320,
+    "scrollWidth": 320,
+    "h1s": 1,
+    "cards": 4,
+    "version": "peak",
+    "cta": {
+      "bottom": 426.8125,
+      "height": 50,
+      "top": 376.8125
+    },
+    "buttonDecor": 10
+  },
+  "snowflakes": {
+    "count": 7,
+    "heroArtCount": 3,
+    "pageGutterCount": 4,
+    "mobileHeroSizePx": 18,
+    "mobileGutterSizePx": 9,
+    "allAriaHidden": true,
+    "allPointerEventsNone": true,
+    "nativeDesktopAndMobileAppearance": "PASS"
+  },
+  "twinkle": {
+    "animation": "Opacity only",
+    "cycleSeconds": [
+      2.8,
+      3.6,
+      4.4
+    ],
+    "authoredOpacityRange": [
+      0.28,
+      1
+    ],
+    "nativeObservedOpacityRange": [
+      0.280023,
+      1
+    ],
+    "nativeFramesCaptured": 90,
+    "captureDurationSeconds": 3.668,
+    "captureType": "Actual native Wix preview screenshots; no simulated animation",
+    "reducedMotionCss": "Steady opacity 0.9; source-verified",
+    "nativeReducedMotionPreferenceToggle": "NOT TESTED"
+  },
+  "themeCheck": {
+    "method": "Ordinary manual winter selection followed by restoration of scheduled peak mode",
+    "winterDecorationsHidden": 23,
+    "restoredMode": "SCHEDULED",
+    "restoredPhase": "peak",
+    "restoredTheme": "holiday",
+    "restoredButtonDecorations": 10,
+    "restoredVisibleSnowflakes": 7,
+    "restoredPickupVisible": true,
+    "beforeAndAfterScheduleIdentical": true
+  },
+  "siteHistory": {
+    "savedRevision": 1469,
+    "savedAtCentral": "2026-12-04 23:49 America/Chicago",
+    "publishedRevisionUnchanged": 1452,
+    "publishedAtCentral": "2026-12-04 20:15 America/Chicago",
+    "publishedHistoryVerified": true,
+    "publicationPerformed": false
+  },
+  "notTested": [
+    "Native reduced-motion preference toggle; static CSS behavior checked",
+    "Native hover-state transition was not separately retested for this revision",
+    "Publication and the public route"
+  ]
+}
