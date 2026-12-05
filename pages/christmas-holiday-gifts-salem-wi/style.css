@@ -17,3 +17,63 @@ matrix-christmas-holiday-page{display:block;width:100%;height:auto;min-width:0}
 .matrix-holiday .mh-arrow:before{top:.18em;right:.18em;width:.42em;height:.42em;border-top:1.5px solid currentColor;border-right:1.5px solid currentColor}
 .matrix-holiday .mh-arrow:after{left:.12em;top:.48em;width:.8em;height:0;border-top:1.5px solid currentColor;transform:rotate(-45deg)}
 .matrix-holiday .mh-arrow-down{transform:rotate(135deg)}
+
+
+/* Holiday-only perimeter: CSS cord/bulbs, no asset requests or layout height. */
+.matrix-holiday{position:relative}
+.matrix-holiday .mh-hero{position:relative}
+.matrix-holiday .mh-christmas-lights,.matrix-holiday .mh-christmas-accent{display:none;pointer-events:none;user-select:none}
+.matrix-holiday[data-theme="holiday"] .mh-christmas-lights,.matrix-holiday[data-theme="holiday"] .mh-christmas-accent{display:block}
+.matrix-holiday .mh-christmas-lights{position:absolute;z-index:3;overflow:hidden;background-repeat:repeat-x;background-image:radial-gradient(ellipse 48px 10px at 48px 4px,transparent 92%,rgba(60,85,71,.72) 96%,rgba(60,85,71,.72) 99%,transparent 100%);background-size:96px 24px}
+.matrix-holiday .mh-lights-top,.matrix-holiday .mh-lights-bottom{left:0;right:0;height:24px}
+.matrix-holiday .mh-lights-top{top:0}
+.matrix-holiday .mh-lights-bottom{bottom:0;transform:rotate(180deg)}
+.matrix-holiday .mh-lights-left,.matrix-holiday .mh-lights-right{top:0;bottom:0;width:24px;background-repeat:repeat-y;background-image:radial-gradient(ellipse 10px 64px at 4px 64px,transparent 92%,rgba(60,85,71,.72) 96%,rgba(60,85,71,.72) 99%,transparent 100%);background-size:24px 128px}
+.matrix-holiday .mh-lights-left{left:0}
+.matrix-holiday .mh-lights-right{right:0;transform:scaleX(-1)}
+.matrix-holiday .mh-light-group{position:absolute;inset:0;pointer-events:none;background-repeat:repeat-x;background-size:288px 24px;background-image:radial-gradient(ellipse 1.6px 1px at 48px 13.5px,#496252 95%,transparent 100%),radial-gradient(ellipse 2.7px 4px at 48px 17px,#fff 0 44%,#fcfbf1 63%,rgba(181,189,172,.8) 78%,transparent 100%),radial-gradient(circle 7px at 48px 17px,rgba(255,255,255,.9),rgba(255,255,244,.45) 36%,rgba(255,255,255,0) 100%);animation:mh-christmas-twinkle 7.8s ease-in-out infinite;opacity:.82}
+.matrix-holiday .mh-light-group-b{background-position:96px 0;animation-duration:6.6s;animation-delay:-4.1s}
+.matrix-holiday .mh-light-group-c{background-position:192px 0;animation-duration:8.8s;animation-delay:-6.3s}
+.matrix-holiday .mh-lights-left .mh-light-group,.matrix-holiday .mh-lights-right .mh-light-group{background-repeat:repeat-y;background-size:24px 384px;background-image:radial-gradient(ellipse 1px 1.6px at 13.5px 64px,#496252 95%,transparent 100%),radial-gradient(ellipse 4px 2.7px at 17px 64px,#fff 0 44%,#fcfbf1 63%,rgba(181,189,172,.8) 78%,transparent 100%),radial-gradient(circle 7px at 17px 64px,rgba(255,255,255,.9),rgba(255,255,244,.45) 36%,rgba(255,255,255,0) 100%)}
+.matrix-holiday .mh-lights-left .mh-light-group-b,.matrix-holiday .mh-lights-right .mh-light-group-b{background-position:0 128px}
+.matrix-holiday .mh-lights-left .mh-light-group-c,.matrix-holiday .mh-lights-right .mh-light-group-c{background-position:0 256px}
+.matrix-holiday .mh-lights-right .mh-light-group-a{animation-delay:-2.5s}
+.matrix-holiday .mh-lights-bottom .mh-light-group-a{animation-delay:-3.3s}
+@keyframes mh-christmas-twinkle{0%,100%{opacity:.62}34%{opacity:.88}52%{opacity:1}76%{opacity:.74}}
+
+/* Two small evergreen/ivory accents stay inside the existing hero artwork. */
+.matrix-holiday .mh-christmas-accent{position:absolute;z-index:1}
+.matrix-holiday .mh-evergreen-sprig{top:24px;right:25px;width:64px;height:76px;transform:rotate(28deg);transform-origin:center}
+.matrix-holiday .mh-evergreen-sprig:before{content:"";position:absolute;top:2px;bottom:0;left:31px;width:1.5px;background:#a2b49b;border-radius:50%}
+.matrix-holiday .mh-evergreen-sprig i{position:absolute;left:50%;height:12px;transform:translateX(-50%)}
+.matrix-holiday .mh-evergreen-sprig i:before,.matrix-holiday .mh-evergreen-sprig i:after{content:"";position:absolute;top:1px;width:58%;height:1.5px;background:#8fa98b;border-radius:50%}
+.matrix-holiday .mh-evergreen-sprig i:before{left:0;transform:rotate(32deg);transform-origin:right center}
+.matrix-holiday .mh-evergreen-sprig i:after{right:0;transform:rotate(-32deg);transform-origin:left center}
+.matrix-holiday .mh-evergreen-sprig i:nth-child(1){top:8px;width:18px}
+.matrix-holiday .mh-evergreen-sprig i:nth-child(2){top:18px;width:26px}
+.matrix-holiday .mh-evergreen-sprig i:nth-child(3){top:28px;width:34px}
+.matrix-holiday .mh-evergreen-sprig i:nth-child(4){top:38px;width:42px}
+.matrix-holiday .mh-evergreen-sprig i:nth-child(5){top:48px;width:49px}
+.matrix-holiday .mh-evergreen-sprig i:nth-child(6){top:58px;width:56px}
+.matrix-holiday .mh-christmas-bow{left:23px;bottom:80px;width:43px;height:35px;transform:rotate(-13deg);color:#e9dfc9}
+.matrix-holiday .mh-christmas-bow:before,.matrix-holiday .mh-christmas-bow:after{content:"";position:absolute;top:1px;width:20px;height:13px;border:1.7px solid currentColor}
+.matrix-holiday .mh-christmas-bow:before{left:1px;border-radius:65% 65% 12% 65%;transform:rotate(12deg)}
+.matrix-holiday .mh-christmas-bow:after{right:1px;border-radius:65% 65% 65% 12%;transform:rotate(-12deg)}
+.matrix-holiday .mh-christmas-bow>span{position:absolute;left:19px;top:10px;width:5px;height:5px;background:currentColor;border-radius:1px}
+.matrix-holiday .mh-christmas-bow>span:before,.matrix-holiday .mh-christmas-bow>span:after{content:"";position:absolute;top:4px;width:9px;height:20px;border-left:2px solid currentColor}
+.matrix-holiday .mh-christmas-bow>span:before{left:-5px;transform:rotate(21deg)}
+.matrix-holiday .mh-christmas-bow>span:after{right:-10px;transform:rotate(-21deg)}
+
+@media(max-width:600px){
+  .matrix-holiday .mh-lights-top,.matrix-holiday .mh-lights-bottom{height:14px;background-image:radial-gradient(ellipse 32px 5px at 32px 2px,transparent 90%,rgba(60,85,71,.65) 95%,rgba(60,85,71,.65) 99%,transparent 100%);background-size:64px 14px}
+  .matrix-holiday .mh-lights-top .mh-light-group,.matrix-holiday .mh-lights-bottom .mh-light-group{background-size:192px 14px;background-image:radial-gradient(ellipse 1px .8px at 32px 7px,#496252 95%,transparent 100%),radial-gradient(ellipse 1.8px 2.7px at 32px 9px,#fff 0 44%,#fcfbf1 63%,rgba(181,189,172,.8) 78%,transparent 100%),radial-gradient(circle 5px at 32px 9px,rgba(255,255,255,.9),rgba(255,255,244,.4) 36%,rgba(255,255,255,0) 100%)}
+  .matrix-holiday .mh-lights-top .mh-light-group-b,.matrix-holiday .mh-lights-bottom .mh-light-group-b{background-position:64px 0}
+  .matrix-holiday .mh-lights-top .mh-light-group-c,.matrix-holiday .mh-lights-bottom .mh-light-group-c{background-position:128px 0}
+  .matrix-holiday .mh-lights-left,.matrix-holiday .mh-lights-right{width:12px;background-image:radial-gradient(ellipse 4px 48px at 2px 48px,transparent 90%,rgba(60,85,71,.65) 95%,rgba(60,85,71,.65) 99%,transparent 100%);background-size:12px 96px}
+  .matrix-holiday .mh-lights-left .mh-light-group,.matrix-holiday .mh-lights-right .mh-light-group{background-size:12px 288px;background-image:radial-gradient(ellipse .8px 1px at 6px 48px,#496252 95%,transparent 100%),radial-gradient(ellipse 2.7px 1.8px at 8px 48px,#fff 0 44%,#fcfbf1 63%,rgba(181,189,172,.8) 78%,transparent 100%),radial-gradient(circle 5px at 8px 48px,rgba(255,255,255,.9),rgba(255,255,244,.4) 36%,rgba(255,255,255,0) 100%)}
+  .matrix-holiday .mh-lights-left .mh-light-group-b,.matrix-holiday .mh-lights-right .mh-light-group-b{background-position:0 96px}
+  .matrix-holiday .mh-lights-left .mh-light-group-c,.matrix-holiday .mh-lights-right .mh-light-group-c{background-position:0 192px}
+  .matrix-holiday .mh-evergreen-sprig{top:16px;right:15px;transform:scale(.72) rotate(28deg);transform-origin:right top}
+  .matrix-holiday .mh-christmas-bow{left:13px;bottom:60px;transform:scale(.75) rotate(-13deg);transform-origin:left bottom}
+}
+@media(prefers-reduced-motion:reduce){.matrix-holiday .mh-light-group{animation:none!important;opacity:.9}}

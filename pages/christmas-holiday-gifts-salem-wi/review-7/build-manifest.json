@@ -1,0 +1,64 @@
+{
+  "status": "SOURCE CANDIDATE / STATIC CHECKED / NOT INSTALLED / NOT VISUALLY VERIFIED / NOT PUBLISHED",
+  "revision": "review-7",
+  "config": {
+    "serviceName": "Matrix Christmas & Holiday Gifts",
+    "revision": "review-7",
+    "tagName": "matrix-christmas-holiday-page",
+    "elementId": "matrixChristmasHoliday",
+    "rootClass": "matrix-holiday",
+    "pageUrl": "https://www.matrixmassage.net/christmas-holiday-gifts-salem-wi",
+    "seoTitle": "Christmas & Holiday Gifts in Salem, WI | Matrix",
+    "seoDescription": "Discover Christmas and holiday gift ideas in Salem, WI. Choose Matrix spa gift cards, explore services and ask about retail gifts and local pickup.",
+    "bodyFile": "body.html",
+    "cssFile": "style.css",
+    "expectedFaqCount": 8
+  },
+  "isolatedChange": "Holiday-only white perimeter lights with gentle twinkling, one small evergreen sprig and one ivory bow positioned above the existing caption; original template flow, customer copy, links, data and runtime behavior preserved.",
+  "rendererBytes": 84948,
+  "h1Count": 1,
+  "authoredFaqCount": 8,
+  "editableDefaultFields": 101,
+  "defaultPublicOffers": 4,
+  "dynamicInterface": {
+    "tagName": "matrix-christmas-holiday-page",
+    "elementId": "matrixChristmasHoliday",
+    "attribute": "landing-data",
+    "seoExport": "renderSeoMarkup(view)",
+    "faqExport": "renderFaqSchema(view)",
+    "source": "server-selected public view",
+    "offerCap": "No client-side count cap; backend capacity applies"
+  },
+  "verification": {
+    "pureRenderingChecksPassed": 12,
+    "focusedStaticDecorationChecksPassed": 13,
+    "nativeReview7Qa": "NOT TESTED",
+    "review7Installed": false,
+    "review7Published": false,
+    "lastVerifiedInstalledReview": "review-5",
+    "lastVerifiedSavedWixRevision": 1462,
+    "lastVerifiedPublishedWixRevision": 1452,
+    "existingInstallationChangedBySourceSave": false
+  },
+  "priorPublicReviewsPreserved": [
+    "review-3",
+    "review-4",
+    "review-5"
+  ],
+  "files": {
+    "body.html": "4c4001bd6484f0581a26687de2d3b676e23aebe1a36d8e60c25df54bc40e57f0",
+    "style.css": "795bfb2ad1467c4a767165bb4ac3217c3012c54fde193a100fea534fcf3fe950",
+    "seo-markup.js": "d28c6e252f5d4beb6219b37f324383dc5a63d75b7be30206cb03ebde9a9f8ee8",
+    "page-config.json": "3a7accc3942232a5df6afdde603cb54c9f2402dea964870d7ab4413c247141ab",
+    "README.md": "a0b83ca80f0549d322faa497cc60b172d50287db611631f61973977d72d11e1f",
+    "review-7/renderer.js": "e722f40cdd304c780fafe76aace14a261d13d4647bef7d8e22fbf32528bcd40e",
+    "review-7/qa-receipt.json": "a7e5109681154e2a3944cd60a29fafe39009459572a0e6eca6c306fe8df1aca9",
+    "review-7/decor-qa-receipt.json": "eafedb98ceecaa4b8d9994a98d963277f4e778390520be87d6979355c8a63718"
+  },
+  "unchangedSourceFiles": {
+    "data-runtime.js": "c469144f5cab99b37b5da6f5b6e8b978338533c9f2b171adccf2c3c73486634e",
+    "dom-runtime.js": "0ff6908d3ad7535ea3740b2ede5f049954d7df431830a365ed742c4fb05fdeed",
+    "fields.json": "abbef2dbb3afef00b2bf1ecca47d5ef838bddab1f9958f2743485e258464ea39",
+    "default-offers.json": "0ce4a528b3b02430147deadeea8fffb5b34d8962fc7a50d0d69d9bd67f470a11"
+  }
+}

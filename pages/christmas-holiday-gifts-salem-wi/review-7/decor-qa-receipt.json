@@ -1,0 +1,89 @@
+{
+  "status": "SOURCE CANDIDATE / STATIC CHECKED / NOT INSTALLED / NOT VISUALLY VERIFIED / NOT PUBLISHED",
+  "revision": "review-7",
+  "checks": [
+    {
+      "name": "Every original non-decorative element, attribute, customer text and link is unchanged",
+      "result": "PASS",
+      "type": "STATIC SOURCE CHECK"
+    },
+    {
+      "name": "Exactly four perimeter strands and two small accents are added",
+      "result": "PASS",
+      "type": "STATIC SOURCE CHECK"
+    },
+    {
+      "name": "All six decorative wrappers are aria-hidden and contain no interactive or customer-content nodes",
+      "result": "PASS",
+      "type": "STATIC SOURCE CHECK"
+    },
+    {
+      "name": "Top strand is inside hero below urgency; other perimeter strips attach to growing page root",
+      "result": "PASS",
+      "type": "STATIC SOURCE CHECK"
+    },
+    {
+      "name": "Original template CSS is byte-preserved; extra decoration adds no normal-flow padding or margin",
+      "result": "PASS",
+      "type": "STATIC SOURCE CHECK"
+    },
+    {
+      "name": "Lights and accents default hidden and are positively enabled only for holiday theme",
+      "result": "PASS",
+      "type": "STATIC SOURCE CHECK"
+    },
+    {
+      "name": "Reduced motion disables animation and leaves stable illumination",
+      "result": "PASS",
+      "type": "STATIC SOURCE CHECK"
+    },
+    {
+      "name": "Twinkle changes opacity only, uses gentle staggered periods and never reaches zero",
+      "result": "PASS",
+      "type": "STATIC SOURCE CHECK"
+    },
+    {
+      "name": "No new assets, data URIs, filters, fixed overlays, network dependencies or JavaScript timers",
+      "result": "PASS",
+      "type": "STATIC SOURCE CHECK"
+    },
+    {
+      "name": "Mobile side and top strips fit inside unchanged content gutter and hero padding",
+      "result": "PASS",
+      "type": "STATIC SOURCE CHECK"
+    },
+    {
+      "name": "Existing hero photo override still hides decorative artwork",
+      "result": "PASS",
+      "type": "STATIC SOURCE CHECK"
+    },
+    {
+      "name": "All 101 fields, four default offers and six scheduled view fixtures remain byte-identical",
+      "result": "PASS",
+      "type": "STATIC SOURCE CHECK"
+    },
+    {
+      "name": "Review-7 changes only bow bottom offsets to 80 px desktop and 60 px mobile above the existing caption area; body, SEO, data and all other renderer logic exactly match the superseded local review-6 candidate",
+      "result": "PASS",
+      "type": "STATIC SOURCE DIFF CHECK"
+    }
+  ],
+  "nativeVisualQa": "NOT TESTED: native Wix visual and interaction QA for review-7 is pending.",
+  "geometryScope": "Static containment/flow rules checked; rendered dimensions, animation appearance and live clicks still require native QA.",
+  "preserved": [
+    "101 editable fields",
+    "All existing text, photos, buttons and hyperlinks",
+    "Four current default public offers",
+    "Existing runtime behavior",
+    "Installed Wix review-5 source"
+  ],
+  "approvedNewDecor": [
+    "White perimeter lights on fine muted-green cord",
+    "Gentle staggered opacity-only twinkle",
+    "One small evergreen sprig",
+    "One ivory ribbon bow",
+    "Holiday-only visibility; static reduced-motion mode"
+  ],
+  "supersedes": "review-6 decorative candidate only; installed Wix remains review5",
+  "captionClearance": "The bow is moved into the existing parcel illustration area, above the caption at bottom 36 px desktop and bottom 12 px mobile. Rendered clearance still requires native visual QA."
+}
