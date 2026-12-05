@@ -1,0 +1,72 @@
+{
+  "status": "PUBLISHED / PUBLIC DESKTOP VERIFIED / LIVE EDITING VERIFIED",
+  "pageUrl": "https://www.matrixmassage.net/christmas-holiday-gifts-salem-wi",
+  "publishedWixRevision": 1470,
+  "publishedAtCentral": "2026-12-05 00:16 America/Chicago",
+  "sourceDraftRevision": 1469,
+  "installedSourceReview": "review-11",
+  "installedSourceCommit": "db647ad6767a834828012f537b619e7646b46f0d",
+  "sourceChangedDuringRelease": false,
+  "verifiedAt": "2026-12-05T00:21:02-06:00",
+  "verification": {
+    "publicRouteLoaded": true,
+    "activeVersion": "peak",
+    "activeTheme": "holiday",
+    "h1Count": 1,
+    "publicOfferCards": 4,
+    "pricedOfferCards": 0,
+    "whitePerimeterLightStrands": 4,
+    "twinkleObservedInPublicPage": true,
+    "staticSnowflakes": 7,
+    "santaHatAndTreeDecorations": 10,
+    "horizontalOverflowObserved": false,
+    "pickupFaqExpanded": true,
+    "footerFollowsContent": true,
+    "faqSchemaMatchesContent": true,
+    "title": "Christmas & Holiday Gifts in Salem, WI | Matrix",
+    "description": "Discover Christmas and holiday gift ideas in Salem, WI. Choose Matrix spa gift cards, explore services and ask about retail gifts and local pickup.",
+    "canonical": "https://www.matrixmassage.net/christmas-holiday-gifts-salem-wi",
+    "robotsMetaTags": [],
+    "publishedPickupText": "Wednesday, December 23, 2026 Noon–8 p.m. Central",
+    "linkDestinationsInspected": [
+      "Matrix eGift cards",
+      "Matrix service pages",
+      "Local pickup and retail text inquiry"
+    ],
+    "ordinarySpreadsheetEdit": {
+      "liveUpdateObserved": true,
+      "sameOpenPublicTabWithoutReload": true,
+      "originalTextRestoredAndObserved": true,
+      "additionalPublicationRequired": false
+    },
+    "existingBlackFridayPage": "No offers available",
+    "existingCyberMondayPage": "No offers available"
+  },
+  "schedule": {
+    "timezone": "America/Chicago",
+    "mode": "SCHEDULED",
+    "nextBoundaryUtc": "2026-12-16T06:00:00.000Z",
+    "christmasDecorRemoval": "2026-12-26 00:00 America/Chicago",
+    "evergreenFallbackBegins": "2027-01-11 00:00 America/Chicago",
+    "futureWallClockTransitionTested": false
+  },
+  "inheritedPreviewEvidence": {
+    "review": "review-11",
+    "mobileWidthPx": 320,
+    "desktopWidthPx": 1348,
+    "scope": "Saved draft preview; no separate public mobile rerun during this release",
+    "reference": "../review-11/native-qa-receipt.json"
+  },
+  "remainingLimits": [
+    "Seasonal Square synchronization remains disabled; publication does not enable commercial updates.",
+    "Held gift-set rows remain excluded from public content.",
+    "No purchase, booking or text-message submission was performed.",
+    "Future scheduled wall-clock changes have not occurred or been observed.",
+    "Native reduced-motion preference switching was not tested; source CSS retains steady lights."
+  ],
+  "documentationOnlyCommit": true,
+  "priorFilesPreserved": true,
+  "mainBranchUnchanged": true,
+  "mergePerformed": false,
+  "privateOperationalEvidenceIncluded": false
+}
