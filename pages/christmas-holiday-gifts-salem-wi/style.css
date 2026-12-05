@@ -9,3 +9,6 @@ matrix-christmas-holiday-page{display:block;width:100%;height:auto;min-width:0}
 @media(prefers-reduced-motion:reduce){.matrix-holiday *{transition:none!important;scroll-behavior:auto!important}}
 
 .matrix-holiday .mh-hero-art[data-has-photo="true"]>*{visibility:hidden}.matrix-holiday .mh-price s{font-family:Montserrat,Arial,sans-serif;font-size:13px;color:#5c7568;margin-right:6px}.matrix-holiday .mh-price strong{font-weight:400}.matrix-holiday .mh-inline-link{text-decoration:underline}.matrix-holiday[data-theme="winter"] .mh-parcel,.matrix-holiday[data-theme="evergreen"] .mh-parcel{display:none}.matrix-holiday[data-theme="winter"] .mh-gift-note,.matrix-holiday[data-theme="evergreen"] .mh-gift-note{transform:rotate(0deg);left:50%;top:50%;translate:-50% -50%}.matrix-holiday[data-theme="winter"] .mh-hero-art,.matrix-holiday[data-theme="evergreen"] .mh-hero-art{background-color:#dce9e3}
+
+/* Decorative navigation symbols use a font with arrow glyph coverage. */
+.matrix-holiday a > span[aria-hidden="true"]{font-family:Arial,"Segoe UI Symbol","Apple Symbols",sans-serif!important;font-style:normal}

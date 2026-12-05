@@ -1,0 +1,81 @@
+{
+  "status": "STATIC AND PURE RENDERING CHECKS PASSED",
+  "revision": "review-4",
+  "checks": [
+    {
+      "name": "All six scheduled sample views render exactly one H1 and their selected heading",
+      "result": "PASS"
+    },
+    {
+      "name": "No held retail set is rendered by any public phase",
+      "result": "PASS"
+    },
+    {
+      "name": "Dated pickup section, jump link, guarantee and pickup FAQs are removed after cutoff",
+      "result": "PASS"
+    },
+    {
+      "name": "Before-cutoff pickup FAQs and all eight FAQ schema entries agree",
+      "result": "PASS"
+    },
+    {
+      "name": "Text cannot introduce HTML, scripts, event handlers or nested anchors",
+      "result": "PASS"
+    },
+    {
+      "name": "Invalid button destinations and image URLs are rejected",
+      "result": "PASS"
+    },
+    {
+      "name": "Unlimited-card layout renders a seventh and eighth approved offer",
+      "result": "PASS"
+    },
+    {
+      "name": "HOLD and unknown offer states stay hidden even when provided to renderer",
+      "result": "PASS"
+    },
+    {
+      "name": "INQUIRY never shows a numeric price, discount or duration",
+      "result": "PASS"
+    },
+    {
+      "name": "Verified cents, sale override and service duration render exactly",
+      "result": "PASS"
+    },
+    {
+      "name": "Exact word-range inline links are escaped, range-checked and limited to Matrix URLs",
+      "result": "PASS"
+    },
+    {
+      "name": "Boolean pickup and urgency controls are honored independently",
+      "result": "PASS"
+    }
+  ],
+  "visualBrowserQa": "Review-3 native Wix Preview passed at desktop1348/mobile320 except the isolated external-link arrow glyph. Review-4 was installed in the Wix draft and read back exactly; targeted arrow retest remains pending.",
+  "liveState": "Review-4 installed in Wix draft with exact source readback; publication not performed; targeted arrow retest pending.",
+  "referenceNativeQa": {
+    "revision": "review-3",
+    "reportedBy": "root agent live Wix Preview",
+    "desktopWidth": 1348,
+    "mobileWidth": 320,
+    "mobileViewportHeight": 568,
+    "nativeHeaderHeight": 62,
+    "primaryCtaBottom": 495.8,
+    "h1Count": 1,
+    "imagesLoaded": 4,
+    "horizontalOverflow": false,
+    "faqGrowthHeightBefore": 6482,
+    "faqGrowthHeightAfter": 6647,
+    "footerGapAfterExpansion": 55,
+    "remainingIssue": "↗ glyph rendered as tofu; review-4 adds isolated symbol-font fallback",
+    "evidence": "Screenshots and native preview measurements are retained in project QA."
+  },
+  "isolatedDiff": {
+    "rendererBehaviorIdentical": true,
+    "copyDataAndSeoModuleByteIdentical": true,
+    "changes": [
+      "One decorative-arrow font fallback CSS rule",
+      "Build revision identifier review-4"
+    ]
+  }
+}
