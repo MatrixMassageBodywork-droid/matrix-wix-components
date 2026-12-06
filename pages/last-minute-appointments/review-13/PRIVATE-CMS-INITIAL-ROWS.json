@@ -1,0 +1,371 @@
+{
+  "schemaVersion": 13,
+  "generatedFrom": "Read-only Square service map December 6, 2026",
+  "prerequisites": "Reverify current Square service assignments, eligibility, and buffers; obtain owner source policy/room turnover. Every false gate must stay false until verified. Confirm all Square bookable recovery-room service variation IDs and their actual room occupancy; do not guess. Legacy Square-only recurring events belong in a private, non-Import-Only Google mirror if needed.",
+  "privateCollectionId": "MatrixLastMinutePrivateCoverage",
+  "expectedEnabledServiceRows": 27,
+  "expectedStaffPolicyRows": 3,
+  "expectedRecoveryRows": 1,
+  "rows": [
+    {
+      "kind": "staff_policy",
+      "enabled": true,
+      "providerKey": "TM9QAb_o_MEVYMVP",
+      "ownerApproved": false,
+      "googleCanonicalConfirmed": false,
+      "squareLegacyReconciled": false,
+      "recurringCoverageVerified": false
+    },
+    {
+      "kind": "staff_policy",
+      "enabled": true,
+      "providerKey": "TMPI8PcGwojPrWrm",
+      "ownerApproved": false,
+      "googleCanonicalConfirmed": false,
+      "squareLegacyReconciled": false,
+      "recurringCoverageVerified": false
+    },
+    {
+      "kind": "staff_policy",
+      "enabled": true,
+      "providerKey": "TMDgAKDYaCU7oYvG",
+      "ownerApproved": false,
+      "googleCanonicalConfirmed": false,
+      "squareLegacyReconciled": false,
+      "recurringCoverageVerified": false
+    },
+    {
+      "kind": "service",
+      "enabled": true,
+      "serviceKey": "facials-circadia-dream-facial-90",
+      "serviceName": "Circadia Dream Facial",
+      "family": "facials",
+      "durationMinutes": 90,
+      "beforeBufferMinutes": 0,
+      "afterBufferMinutes": 30,
+      "eligibleProviderKeysJson": "[\"TMPI8PcGwojPrWrm\",\"TMDgAKDYaCU7oYvG\"]"
+    },
+    {
+      "kind": "service",
+      "enabled": true,
+      "serviceKey": "facials-circadia-luxe-lift-facial-90",
+      "serviceName": "Circadia Luxe Lift Facial",
+      "family": "facials",
+      "durationMinutes": 90,
+      "beforeBufferMinutes": 0,
+      "afterBufferMinutes": 30,
+      "eligibleProviderKeysJson": "[\"TMPI8PcGwojPrWrm\",\"TMDgAKDYaCU7oYvG\"]"
+    },
+    {
+      "kind": "service",
+      "enabled": true,
+      "serviceKey": "facials-custom-dermaplane-facial-60",
+      "serviceName": "Custom Dermaplane Facial",
+      "family": "facials",
+      "durationMinutes": 60,
+      "beforeBufferMinutes": 0,
+      "afterBufferMinutes": 30,
+      "eligibleProviderKeysJson": "[\"TMPI8PcGwojPrWrm\",\"TMDgAKDYaCU7oYvG\"]"
+    },
+    {
+      "kind": "service",
+      "enabled": true,
+      "serviceKey": "facials-custom-facial-60",
+      "serviceName": "Custom Facial",
+      "family": "facials",
+      "durationMinutes": 60,
+      "beforeBufferMinutes": 0,
+      "afterBufferMinutes": 30,
+      "eligibleProviderKeysJson": "[\"TMPI8PcGwojPrWrm\",\"TMDgAKDYaCU7oYvG\"]"
+    },
+    {
+      "kind": "service",
+      "enabled": true,
+      "serviceKey": "facials-custom-facial-90",
+      "serviceName": "Custom Facial",
+      "family": "facials",
+      "durationMinutes": 90,
+      "beforeBufferMinutes": 0,
+      "afterBufferMinutes": 30,
+      "eligibleProviderKeysJson": "[\"TMPI8PcGwojPrWrm\",\"TMDgAKDYaCU7oYvG\"]"
+    },
+    {
+      "kind": "service",
+      "enabled": true,
+      "serviceKey": "facials-luxe-dermaplane-facial-90",
+      "serviceName": "Luxe Dermaplane Facial",
+      "family": "facials",
+      "durationMinutes": 90,
+      "beforeBufferMinutes": 0,
+      "afterBufferMinutes": 30,
+      "eligibleProviderKeysJson": "[\"TMPI8PcGwojPrWrm\",\"TMDgAKDYaCU7oYvG\"]"
+    },
+    {
+      "kind": "service",
+      "enabled": true,
+      "serviceKey": "facials-seasonal-special-circadia-luxe-lift-facial-90",
+      "serviceName": "Circadia LUXe Lift Facial",
+      "family": "facials",
+      "durationMinutes": 90,
+      "beforeBufferMinutes": 0,
+      "afterBufferMinutes": 15,
+      "eligibleProviderKeysJson": "[\"TMDgAKDYaCU7oYvG\"]"
+    },
+    {
+      "kind": "service",
+      "enabled": true,
+      "serviceKey": "head-spa-matrix-deep-relaxation-head-spa-90",
+      "serviceName": "Matrix Deep Relaxation Head Spa",
+      "family": "head-spa",
+      "durationMinutes": 90,
+      "beforeBufferMinutes": 0,
+      "afterBufferMinutes": 30,
+      "eligibleProviderKeysJson": "[\"TMPI8PcGwojPrWrm\",\"TMDgAKDYaCU7oYvG\"]"
+    },
+    {
+      "kind": "service",
+      "enabled": true,
+      "serviceKey": "head-spa-matrix-intensive-scalp-renewal-head-spa-120",
+      "serviceName": "Matrix Intensive Scalp Renewal Head Spa",
+      "family": "head-spa",
+      "durationMinutes": 120,
+      "beforeBufferMinutes": 0,
+      "afterBufferMinutes": 30,
+      "eligibleProviderKeysJson": "[\"TMPI8PcGwojPrWrm\",\"TMDgAKDYaCU7oYvG\"]"
+    },
+    {
+      "kind": "service",
+      "enabled": true,
+      "serviceKey": "head-spa-matrix-scalp-cleanse-refresh-head-spa-45",
+      "serviceName": "Matrix Scalp Cleanse & Refresh Head Spa",
+      "family": "head-spa",
+      "durationMinutes": 45,
+      "beforeBufferMinutes": 0,
+      "afterBufferMinutes": 30,
+      "eligibleProviderKeysJson": "[\"TMPI8PcGwojPrWrm\",\"TMDgAKDYaCU7oYvG\"]"
+    },
+    {
+      "kind": "service",
+      "enabled": true,
+      "serviceKey": "head-spa-matrix-signature-head-spa-60",
+      "serviceName": "Matrix Signature Head Spa",
+      "family": "head-spa",
+      "durationMinutes": 60,
+      "beforeBufferMinutes": 0,
+      "afterBufferMinutes": 20,
+      "eligibleProviderKeysJson": "[\"TMPI8PcGwojPrWrm\",\"TMDgAKDYaCU7oYvG\"]"
+    },
+    {
+      "kind": "service",
+      "enabled": true,
+      "serviceKey": "lashes-classic-lash-extensions-1-week-fill-45",
+      "serviceName": "Classic Lash Extensions | 1-Week Fill",
+      "family": "lashes",
+      "durationMinutes": 45,
+      "beforeBufferMinutes": 0,
+      "afterBufferMinutes": 15,
+      "eligibleProviderKeysJson": "[\"TMDgAKDYaCU7oYvG\"]"
+    },
+    {
+      "kind": "service",
+      "enabled": true,
+      "serviceKey": "lashes-classic-lash-extensions-2-week-fill-45",
+      "serviceName": "Classic Lash Extensions | 2-Week Fill",
+      "family": "lashes",
+      "durationMinutes": 45,
+      "beforeBufferMinutes": 0,
+      "afterBufferMinutes": 15,
+      "eligibleProviderKeysJson": "[\"TMDgAKDYaCU7oYvG\"]"
+    },
+    {
+      "kind": "service",
+      "enabled": true,
+      "serviceKey": "lashes-classic-lash-extensions-3-week-fill-45",
+      "serviceName": "Classic Lash Extensions | 3-Week Fill",
+      "family": "lashes",
+      "durationMinutes": 45,
+      "beforeBufferMinutes": 0,
+      "afterBufferMinutes": 15,
+      "eligibleProviderKeysJson": "[\"TMDgAKDYaCU7oYvG\"]"
+    },
+    {
+      "kind": "service",
+      "enabled": true,
+      "serviceKey": "lashes-classic-lash-extensions-full-set-60",
+      "serviceName": "Classic Lash Extensions | Full Set",
+      "family": "lashes",
+      "durationMinutes": 60,
+      "beforeBufferMinutes": 0,
+      "afterBufferMinutes": 15,
+      "eligibleProviderKeysJson": "[\"TMDgAKDYaCU7oYvG\"]"
+    },
+    {
+      "kind": "service",
+      "enabled": true,
+      "serviceKey": "lashes-hybrid-lash-extensions-1-week-fill-45",
+      "serviceName": "Hybrid Lash Extensions | 1-Week Fill",
+      "family": "lashes",
+      "durationMinutes": 45,
+      "beforeBufferMinutes": 0,
+      "afterBufferMinutes": 15,
+      "eligibleProviderKeysJson": "[\"TMDgAKDYaCU7oYvG\"]"
+    },
+    {
+      "kind": "service",
+      "enabled": true,
+      "serviceKey": "lashes-hybrid-lash-extensions-2-week-fill-45",
+      "serviceName": "Hybrid Lash Extensions | 2-Week Fill",
+      "family": "lashes",
+      "durationMinutes": 45,
+      "beforeBufferMinutes": 0,
+      "afterBufferMinutes": 15,
+      "eligibleProviderKeysJson": "[\"TMDgAKDYaCU7oYvG\"]"
+    },
+    {
+      "kind": "service",
+      "enabled": true,
+      "serviceKey": "lashes-hybrid-lash-extensions-3-week-fill-45",
+      "serviceName": "Hybrid Lash Extensions | 3-Week Fill",
+      "family": "lashes",
+      "durationMinutes": 45,
+      "beforeBufferMinutes": 0,
+      "afterBufferMinutes": 15,
+      "eligibleProviderKeysJson": "[\"TMDgAKDYaCU7oYvG\"]"
+    },
+    {
+      "kind": "service",
+      "enabled": true,
+      "serviceKey": "lashes-hybrid-lash-extensions-full-set-60",
+      "serviceName": "Hybrid Lash Extensions | Full Set",
+      "family": "lashes",
+      "durationMinutes": 60,
+      "beforeBufferMinutes": 0,
+      "afterBufferMinutes": 15,
+      "eligibleProviderKeysJson": "[\"TMDgAKDYaCU7oYvG\"]"
+    },
+    {
+      "kind": "service",
+      "enabled": true,
+      "serviceKey": "lashes-volume-lash-extensions-1-week-fill-45",
+      "serviceName": "Volume Lash Extensions | 1-Week Fill",
+      "family": "lashes",
+      "durationMinutes": 45,
+      "beforeBufferMinutes": 0,
+      "afterBufferMinutes": 15,
+      "eligibleProviderKeysJson": "[\"TMDgAKDYaCU7oYvG\"]"
+    },
+    {
+      "kind": "service",
+      "enabled": true,
+      "serviceKey": "lashes-volume-lash-extensions-2-week-fill-45",
+      "serviceName": "Volume Lash Extensions | 2-Week Fill",
+      "family": "lashes",
+      "durationMinutes": 45,
+      "beforeBufferMinutes": 0,
+      "afterBufferMinutes": 15,
+      "eligibleProviderKeysJson": "[\"TMDgAKDYaCU7oYvG\"]"
+    },
+    {
+      "kind": "service",
+      "enabled": true,
+      "serviceKey": "lashes-volume-lash-extensions-3-week-fill-45",
+      "serviceName": "Volume Lash Extensions | 3-Week Fill",
+      "family": "lashes",
+      "durationMinutes": 45,
+      "beforeBufferMinutes": 0,
+      "afterBufferMinutes": 15,
+      "eligibleProviderKeysJson": "[\"TMDgAKDYaCU7oYvG\"]"
+    },
+    {
+      "kind": "service",
+      "enabled": true,
+      "serviceKey": "lashes-volume-lash-extensions-full-set-60",
+      "serviceName": "Volume Lash Extensions | Full Set",
+      "family": "lashes",
+      "durationMinutes": 60,
+      "beforeBufferMinutes": 0,
+      "afterBufferMinutes": 15,
+      "eligibleProviderKeysJson": "[\"TMDgAKDYaCU7oYvG\"]"
+    },
+    {
+      "kind": "service",
+      "enabled": true,
+      "serviceKey": "massage-custom-therapeutic-massage-120",
+      "serviceName": "Custom Therapeutic Massage",
+      "family": "massage",
+      "durationMinutes": 120,
+      "beforeBufferMinutes": 0,
+      "afterBufferMinutes": 15,
+      "eligibleProviderKeysJson": "[\"TM9QAb_o_MEVYMVP\"]"
+    },
+    {
+      "kind": "service",
+      "enabled": true,
+      "serviceKey": "massage-custom-therapeutic-massage-30",
+      "serviceName": "Custom Therapeutic Massage",
+      "family": "massage",
+      "durationMinutes": 30,
+      "beforeBufferMinutes": 0,
+      "afterBufferMinutes": 15,
+      "eligibleProviderKeysJson": "[\"TM9QAb_o_MEVYMVP\"]"
+    },
+    {
+      "kind": "service",
+      "enabled": true,
+      "serviceKey": "massage-custom-therapeutic-massage-60",
+      "serviceName": "Custom Therapeutic Massage",
+      "family": "massage",
+      "durationMinutes": 60,
+      "beforeBufferMinutes": 0,
+      "afterBufferMinutes": 15,
+      "eligibleProviderKeysJson": "[\"TM9QAb_o_MEVYMVP\"]"
+    },
+    {
+      "kind": "service",
+      "enabled": true,
+      "serviceKey": "massage-custom-therapeutic-massage-90",
+      "serviceName": "Custom Therapeutic Massage",
+      "family": "massage",
+      "durationMinutes": 90,
+      "beforeBufferMinutes": 0,
+      "afterBufferMinutes": 15,
+      "eligibleProviderKeysJson": "[\"TM9QAb_o_MEVYMVP\"]"
+    },
+    {
+      "kind": "recovery_control",
+      "enabled": true,
+      "covered": false,
+      "roomOccupancyCovered": false,
+      "ownerHandoffCovered": false,
+      "ownerProviderKey": "TM9QAb_o_MEVYMVP",
+      "ownerMassageVariationIdsJson": "[\"NFKTO32K5ES3DEYF6T4JBJPK\",\"L6MM7BDH27CPUCUE7ZHUNCL7\",\"DCLTEVH6QD4MRKGMXXKPWTW6\",\"SZKW5YREU44PNR7IJUEC5ZEB\"]",
+      "wellnessOpenIntervalsJson": "[]",
+      "sharedBusyJson": "[]",
+      "saunaBusyJson": "[]",
+      "redLightBusyJson": "[]",
+      "saunaTurnoverMinutes": null,
+      "redLightTurnoverMinutes": null,
+      "roomBookingCoverageVerified": false,
+      "roomVariationIdsJson": "[]"
+    }
+  ],
+  "roomVariationCandidatesForNativeVerification": [
+    {
+      "label": "Infrared Sauna (Add-On), 30-minute",
+      "id": "W5EIMCHNBZZW7SL3ELWTGIJB"
+    },
+    {
+      "label": "Full Body Red Light Therapy (add-on), 20-minute",
+      "id": "VC4XTO2AGWL55ZLVWQ7TBDOT"
+    },
+    {
+      "label": "Full Body Red Light Therapy (add-on), 30-minute",
+      "id": "7C3LQKGBYVHE5VX45PPS6JZM"
+    },
+    {
+      "label": "Cupping + Red Light Therapy | Matrix Muscle Reset, 30-minute",
+      "id": "OHOCF2WSJZOAZB4UXBRCJTBO"
+    }
+  ],
+  "noteRoomVariations": "CANDIDATES ONLY. Verify current active Square variation IDs, their resource usage and every other resource-consuming variation against native calendar. Only after complete exact service-to-room mapping may roomBookingCoverageVerified become true."
+}
