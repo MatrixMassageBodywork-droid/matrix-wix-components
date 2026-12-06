@@ -120,9 +120,17 @@ function doPost(e) {
       if (!/^[A-Za-z0-9_-]{1,128}$/.test(providerKey)) {
         throw new Error('invalid provider key');
       }
-      var result = matrixR11ReadCalendar_(config.providers[providerKey], start, end, true);
-      return { providerKey: providerKey, busy: result.busy,
-        work: result.work, closedDates: result.closedDates };
+      var mapping = config.providers[providerKey];
+      if (!mapping || typeof mapping !== 'object') {
+        throw new Error('provider calendar mapping incomplete');
+      }
+      var blocksId = mapping.blocksCalendarId, hoursId = mapping.workCalendarId;
+      var blocks = matrixR11ReadCalendar_(blocksId, start, end, blocksId === hoursId);
+      var hours = blocksId === hoursId
+        ? blocks : matrixR11ReadCalendar_(hoursId, start, end, true);
+      return { providerKey: providerKey,
+        busy: blocksId === hoursId ? blocks.busy : blocks.busy.concat(hours.busy),
+        work: hours.work, closedDates: hours.closedDates };
     });
     var resources = resourceNames.map(function(name) {
       if (!/^[A-Za-z0-9_-]{1,64}$/.test(name)) throw new Error('invalid resource');
