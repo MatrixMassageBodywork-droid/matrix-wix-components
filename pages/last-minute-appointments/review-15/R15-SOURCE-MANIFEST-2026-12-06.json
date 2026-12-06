@@ -1,7 +1,7 @@
 {
   "purpose": "MATRIX R15 request-only Square bookings + Google Sheets hours + optional personal Google Busy",
   "status": "SOURCE SAVED / TEST FIXTURES PASSED / WIX NOT INSTALLED / GOOGLE WEB APP NOT DEPLOYED",
-  "sourceCommit": "954a4eab5e4b52175c1aa5e400fb847eceb7b75a",
+  "sourceCommit": "27251b62f94e094296f4f290536632cf2b65825b",
   "repo": "MatrixMassageBodywork-droid/matrix-wix-components",
   "manifest": [
     {
@@ -83,6 +83,16 @@
       "path": "pages/last-minute-appointments/wix/page-code/REVIEW-10-AVAILABILITY-BINDING-CANDIDATE.js",
       "blobSha": "7cb3bc061cf03ca992509e2cbd76692582e588ab",
       "characters": 8443
+    },
+    {
+      "path": "pages/last-minute-appointments/review-15/google-broker/OwnerPreflight.gs",
+      "blobSha": "aa11febf73f3ce3fbe13323b487daa45b2b91033",
+      "characters": 1056
+    },
+    {
+      "path": "pages/last-minute-appointments/review-15/wix/page-code/R15-ADDITIVE-PAGE-BINDING.js",
+      "blobSha": "ad9fe8f47a1a7e61bbdc8b01d4ddaec376254788",
+      "characters": 1430
     }
   ],
   "googleSheet": {
@@ -117,6 +127,7 @@
   "tests": [
     "full R15 core fixtures: 3 practitioners -> 9 regular slots on one date; one unknown staff -> remaining 6; stale/missing Sheet -> unavailable; Google personal Busy missing -> regular slots stay",
     "Google Apps Script code mock against native Sheet headers: status and schema pass, wrong key denies",
-    "Wix Velo source local syntax/admin preflight fixtures passed"
+    "Wix Velo source local syntax/admin preflight fixtures passed",
+    "owner-side Apps Script read-only preflight code saved; page additive handler source saved and parsed locally"
   ]
 }
