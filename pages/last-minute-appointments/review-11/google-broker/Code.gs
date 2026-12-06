@@ -134,8 +134,11 @@ function doPost(e) {
     });
     var resources = resourceNames.map(function(name) {
       if (!/^[A-Za-z0-9_-]{1,64}$/.test(name)) throw new Error('invalid resource');
-      var result = matrixR11ReadCalendar_(config.resources[name], start, end, false);
-      return { name: name, busy: result.busy };
+      var result = matrixR11ReadCalendar_(
+        config.resources[name], start, end, name === 'recoveryRoom'
+      );
+      return { name: name, busy: result.busy, work: result.work,
+        closedDates: result.closedDates };
     });
     return matrixR11Respond_({
       status: 'ok', generatedAt: generated.toISOString(),
