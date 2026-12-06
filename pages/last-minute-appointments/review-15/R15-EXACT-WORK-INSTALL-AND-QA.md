@@ -7,7 +7,7 @@ Prepared December 6, 2026 · America/Chicago · FACIAL WEB SEO PW
 
 ## Canonical sources and pinned executable source
 - Current controlling checkpoint: https://docs.google.com/document/d/1UMJ1VnfGs1OhQDq4P2yBmi3fUgsX0z-MPtYijydZbv8/edit
-- Source manifest (pin its immutable sourceCommit + all blob hashes): https://github.com/MatrixMassageBodywork-droid/matrix-wix-components/blob/4f179f4ed1394bd7c91ffbb17b09b664bbbaab28/pages/last-minute-appointments/review-15/R15-SOURCE-MANIFEST-2026-12-06.json
+- Source manifest (pin its immutable sourceCommit + all blob hashes): https://github.com/MatrixMassageBodywork-droid/matrix-wix-components/blob/ac16513dca7217cfe462c80089af0456087dfda6/pages/last-minute-appointments/review-15/R15-SOURCE-MANIFEST-2026-12-06.json
 - **Pinned code snapshot:** https://github.com/MatrixMassageBodywork-droid/matrix-wix-components/tree/27251b62f94e094296f4f290536632cf2b65825b/pages/last-minute-appointments
 - **Google hours workbook (already exists):** https://docs.google.com/spreadsheets/d/1nfNrJ10KIW7rfwUxWGHL-uVHLSHp2S5vxwF1syqV8Yk/edit
 - Project documentation folder (already exists): https://drive.google.com/drive/folders/1jthRMAHOoockNm8hAVBK6mz4iaHbhNK8
