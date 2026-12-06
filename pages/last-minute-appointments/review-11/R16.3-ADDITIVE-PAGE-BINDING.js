@@ -1,15 +1,23 @@
 /*
  * MATRIX R16.3 — Replace only the existing R15 availability-binding block
  * inside the already-present $w.onReady on Wix page p8iyg.
- * Keep the original top-level getLastMinuteFeed import, original $w.onReady,
- * SEO/FAQ, all other handlers and all backend sources unchanged.
+ * Keep the original top-level getLastMinuteFeed import and add ONE top-level
+ * import: import { session } from 'wix-storage-frontend';
+ * Keep original $w.onReady, SEO/FAQ, other handlers and backend unchanged.
  * DO NOT paste the file wholesale over the Wix page.
  */
 const matrixLastMinuteElement=$w('#matrixLastMinutePage');
 let matrixAvailabilityPending=false;
-let matrixSelectedFamily='all';
 let matrixCurrentPublicFeed=null;
 const matrixAllowedFamilies=new Set(['all','massage','facials','head-spa','lashes','sauna','red-light']);
+const matrixFamilySessionKey='matrix:lastminute:p8iyg:family';
+function matrixRestoreFamily(){
+ try {
+  const stored=session.getItem(matrixFamilySessionKey);
+  return matrixAllowedFamilies.has(stored)?stored:'all';
+ }catch(_){return 'all';}
+}
+let matrixSelectedFamily=matrixRestoreFamily();
 function matrixUnavailablePayload(){
  const t=Date.now();
  return {status:'unavailable',generatedAt:new Date(t).toISOString(),
@@ -40,6 +48,7 @@ matrixLastMinuteElement.on('matrix-family-selected',(event)=>{
  if(!matrixAllowedFamilies.has(requested))return;
  if(matrixSelectedFamily===requested)return;
  matrixSelectedFamily=requested;
+ try{session.setItem(matrixFamilySessionKey,requested);}catch(_){}
  // Immediately reflect selection in the single authoritative page-owned
  // transport attribute; next 60-second refresh updates only the feed value.
  matrixPresentAvailability(matrixCurrentPublicFeed||matrixUnavailablePayload());
