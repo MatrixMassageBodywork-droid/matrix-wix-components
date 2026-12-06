@@ -37,17 +37,19 @@ function sanitize(slots,nowMs){
  });
 }
 export async function buildLastMinuteFeed({
-  locationId,fetchJSON,loadPrivateRows,nowMs=Date.now()
+  locationId,fetchJSON,loadPrivateRows,clock=()=>Date.now()
 }){
- const no=()=>unavailable(nowMs);
+ const started=clock();
+ const no=()=>unavailable(clock());
  try{
-  if(typeof fetchJSON!=='function'||typeof loadPrivateRows!=='function'||!Number.isFinite(nowMs))return no();
+  if(typeof fetchJSON!=='function'||typeof loadPrivateRows!=='function'||!Number.isFinite(started))return no();
   const roster=await readSquareRoster({locationId,fetchJSON});
   const [bookingSnapshot,rows]=await Promise.all([
-   readSquareBookings({locationId,fetchJSON,nowMs}),loadPrivateRows()
+   readSquareBookings({locationId,fetchJSON,nowMs:started,clock}),loadPrivateRows()
   ]);
   // Can't infer that personal/recurring/room blocks are covered merely
   // because Square's ordinary booking pagination succeeded.
+  const nowMs=clock();
   const schedule=decodePrivateSchedule({rows,roster:roster.ids,nowMs});
   const candidates=generateRegularCandidates({nowMs,schedule,busy:bookingSnapshot.busy});
   const regular=selectRegularPerPractitioner({
