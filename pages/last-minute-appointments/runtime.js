@@ -158,5 +158,5 @@
   }
   const api={validatePayload,filterSlots,buildMessage,smsUri,mount};
   if(typeof module!=='undefined' && module.exports)module.exports=api;
-  else scope.MatrixLastMinuteRuntime=api;
+  scope.MatrixLastMinuteRuntime=api;
 })(typeof globalThis!=='undefined'?globalThis:this);

@@ -1,4 +1,4 @@
-matrix-last-minute-page{display:block;width:100%;height:auto;min-width:0}
+matrix-last-minute-page{display:block;width:100%;height:auto;min-width:0;align-self:flex-start;min-height:0}
 .matrix-last-minute{--mlm-cream:#f7f1e8;--mlm-paper:#fdfcf9;--mlm-ink:#123d40;--mlm-dark:#102e30;--mlm-accent:#087776;--mlm-aqua:#eaf5f1;--mlm-line:#d7ded7;color:var(--mlm-ink);background:var(--mlm-paper);font-family:Montserrat,Arial,sans-serif;font-size:16px;line-height:1.65;width:100%;overflow-wrap:break-word;box-sizing:border-box}
 .matrix-last-minute *,.matrix-last-minute *::before,.matrix-last-minute *::after{box-sizing:border-box}
 .matrix-last-minute [hidden]{display:none!important}
@@ -21,7 +21,7 @@ matrix-last-minute-page{display:block;width:100%;height:auto;min-width:0}
 .matrix-last-minute .mlm-button{display:inline-flex;align-items:center;justify-content:center;gap:18px;min-height:52px;padding:13px 24px;text-decoration:none;border:1px solid transparent;border-radius:4px;font-size:13px;font-weight:700;letter-spacing:.1px;transition:background .15s,color .15s}
 .matrix-last-minute .mlm-button-primary{background:var(--mlm-ink);color:#fff}
 .matrix-last-minute .mlm-button-primary:hover{background:var(--mlm-accent)}
-.matrix-last-minute .mlm-button span{font-size:19px;font-weight:400;line-height:1}
+.matrix-last-minute .mlm-button span{font-family:Arial,sans-serif;font-size:19px;font-weight:400;line-height:1}
 .matrix-last-minute .mlm-hero-note{font-size:11px;letter-spacing:.35px;margin-top:13px;color:#4b6768}
 .matrix-last-minute .mlm-openings-section{padding:64px 0 54px}
 .matrix-last-minute .mlm-section-heading{display:flex;justify-content:space-between;align-items:flex-end;gap:28px;margin-bottom:30px}
@@ -47,10 +47,10 @@ matrix-last-minute-page{display:block;width:100%;height:auto;min-width:0}
 .matrix-last-minute .mlm-slot-request{display:flex;align-items:center;justify-content:space-between;gap:12px;flex:1;min-width:0;min-height:49px;border:1px solid #c9dcd2;border-radius:4px;background:var(--mlm-aqua);padding:10px 14px;text-decoration:none}
 .matrix-last-minute .mlm-slot-request:hover{background:#dbeee5;border-color:#93b7a4}
 .matrix-last-minute .mlm-time{font-size:18px;font-weight:600;letter-spacing:-.4px;white-space:nowrap}
-.matrix-last-minute .mlm-time-action{font-size:11px;font-weight:600;text-align:right}
+.matrix-last-minute .mlm-time-action{font-family:Arial,sans-serif;font-size:11px;font-weight:600;text-align:right}
 .matrix-last-minute .mlm-copy-request{flex-shrink:0;border:0;background:transparent;color:#557473;max-width:47px;padding:6px 0;font-size:10px;line-height:1.3;text-decoration:underline;text-underline-offset:3px;min-height:44px}
 .matrix-last-minute .mlm-empty{padding:36px 28px 38px;text-align:center;background:var(--mlm-cream);border:1px solid #e4dfd5;border-radius:6px}
-.matrix-last-minute .mlm-empty-mark{width:43px;height:43px;border-radius:50%;display:flex;align-items:center;justify-content:center;margin:0 auto 15px;font-size:25px;background:#e7e8dc;color:#507c72}
+.matrix-last-minute .mlm-empty-mark{font-family:Arial,sans-serif;width:43px;height:43px;border-radius:50%;display:flex;align-items:center;justify-content:center;margin:0 auto 15px;font-size:25px;background:#e7e8dc;color:#507c72}
 .matrix-last-minute .mlm-empty h3{font-size:34px;margin-bottom:13px}
 .matrix-last-minute .mlm-empty p{max-width:570px;font-size:14px;margin:0 auto 22px;color:#446163}
 .matrix-last-minute .mlm-request-note{display:flex;align-items:center;gap:12px;margin-top:23px;font-size:12px;line-height:1.65;color:#597271}

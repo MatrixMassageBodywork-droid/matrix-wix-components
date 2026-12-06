@@ -1,0 +1,64 @@
+{
+  "status": "DESIGNED / STATIC CHECKED; live source unresolved; NOT INSTALLED / NOT PUBLISHED",
+  "config": {
+    "serviceName": "MATRIX Last-Minute Appointments",
+    "revision": "last-minute-review-3",
+    "tagName": "matrix-last-minute-page",
+    "elementId": "matrixLastMinutePage",
+    "rootClass": "matrix-last-minute",
+    "pageUrl": "https://www.matrixmassage.net/last-minute-appointments-salem-wi",
+    "seoTitle": "Last-Minute Appointments in Salem, WI | Matrix Massage & Bodywork",
+    "seoDescription": "Looking for a massage, facial, head spa or lash appointment within 24 hours? Check last-minute openings at Matrix in Salem, WI and text to request your time.",
+    "seoSource": "Proposed new-page specification; route and metadata require fresh Wix inventory verification before installation.",
+    "bodyFile": "body.html",
+    "cssFile": "style.css",
+    "expectedFaqCount": 4
+  },
+  "seo": {
+    "title": "Last-Minute Appointments in Salem, WI | Matrix Massage & Bodywork",
+    "description": "Looking for a massage, facial, head spa or lash appointment within 24 hours? Check last-minute openings at Matrix in Salem, WI and text to request your time.",
+    "canonical": "https://www.matrixmassage.net/last-minute-appointments-salem-wi",
+    "source": "Proposed new-page specification; route and metadata require fresh Wix inventory verification before installation."
+  },
+  "h1": "Last-Minute Appointments",
+  "faqCount": 4,
+  "links": [
+    "#mlm-openings",
+    "sms:+12629399325",
+    "sms:+12629399325",
+    "https://square.site/book/LGNQ4P8GPMSEQ/matrix-massage-bodywork-salem-wi",
+    "sms:+12629399325",
+    "https://square.site/book/LGNQ4P8GPMSEQ/matrix-massage-bodywork-salem-wi"
+  ],
+  "images": [
+    {
+      "src": "https://static.wixstatic.com/media/e4cc43_c35a32fb07bc4445bb822ed185350e25~mv2.jpg",
+      "alt": "Matrix Massage & Bodywork"
+    }
+  ],
+  "files": {
+    "style.css": "75464ecccacc1be474ae9822249ecaef4e0c5313d9734cc2bfda3415d411080b",
+    "faq-schema.json": "0c79e4fa40068495e5f41cad374c59b3cfbf47fffb3a34ed8b1fa79515caccd5",
+    "renderer.js": "3b424ff07c5077dc2a754f1be651a3441d3751eea539270678a0947b2baa2800",
+    "body.html": "829a1554a3b24b37f0c5a1c3612c91110803dcf130fa94f9ac56c72112c96375",
+    "preview.html": "ce06e64e9a73331ee469f56f64663d9b59c736a83d4a914dbbf321f499870ed9",
+    "changes-from-review-2.patch": "8592980275c3ea03448d831020a1afc199cd42262cb69f034fc0c26e8bb6f031",
+    "WIX_SEO_SNIPPET_CANDIDATE.js": "cb4babc6e202023c77dde6a1a7b7c76d9c38d2ee7368d68492ea81425f7fa82e"
+  },
+  "rendererBytes": 38895,
+  "proof": "Illustrative fixtures only; separate preview never belongs in production renderer.",
+  "validation": {
+    "staticBuilder": "PASS",
+    "rendererSyntax": "PASS",
+    "frontendRuntimeTests": 8,
+    "bootstrapTests": 4,
+    "crossModuleContractTests": 3,
+    "totalTestsPassed": 15,
+    "backendUnchangedNotRetested": true,
+    "review2BytePreserved": true,
+    "bodySeoFaqByteIdenticalToReview2": true,
+    "nativeReview3QA": "NOT TESTED",
+    "installed": false,
+    "published": false
+  }
+}

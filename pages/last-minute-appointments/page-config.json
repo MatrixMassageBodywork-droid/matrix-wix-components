@@ -1,6 +1,6 @@
 {
   "serviceName": "MATRIX Last-Minute Appointments",
-  "revision": "last-minute-review-2",
+  "revision": "last-minute-review-3",
   "tagName": "matrix-last-minute-page",
   "elementId": "matrixLastMinutePage",
   "rootClass": "matrix-last-minute",

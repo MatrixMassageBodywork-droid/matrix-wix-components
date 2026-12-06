@@ -1,14 +1,14 @@
-# MATRIX Last-Minute Appointments — frontend review 2
+# MATRIX Last-Minute Appointments — frontend review 3
 
 Status: DESIGNED / STATIC CHECKED / UNIT TESTED. NOT INSTALLED, NOT PUBLISHED. The live within-24-hour availability source remains a separate dependency. The proof is illustrative.
 
 ## Files to review
 
-- `review-2/preview.html`: self-contained noindex interactive proof. Includes clearly labelled examples, service filters, preview-only request dialog, empty state and connection-unavailable state. It never opens or sends a real SMS. Its sample clock is fixed to 9 a.m. Central on December 7, 2026. The displayed examples are not Square appointments.
-- `review-2/renderer.js`: candidate production custom element. No illustrative fixture, no provider/customer records, no credential and no assumed endpoint. Defaults to zero specific openings and a generic text-to-check link.
+- `review-3/preview.html`: self-contained noindex interactive proof. Includes clearly labelled examples, service filters, preview-only request dialog, empty state and connection-unavailable state. It never opens or sends a real SMS. Its sample clock is fixed to 9 a.m. Central on December 7, 2026. The displayed examples are not Square appointments.
+- `review-3/renderer.js`: candidate production custom element. No illustrative fixture, no provider/customer records, no credential and no assumed endpoint. Defaults to zero specific openings and a generic text-to-check link.
 - `body.html`, `style.css`, `runtime.js`, `page-config.json`: source. The regular online booking URL is from the live Square location-booking profile.
-- `review-2/WIX_SEO_SNIPPET_CANDIDATE.js`: merge candidate, not a replacement for unknown page code. Crawlable static copy excludes volatile example appointments.
-- `review-2/faq-schema.json`: four FAQs derived from visible copy, to merge once into native SEO only after inventory.
+- `review-3/WIX_SEO_SNIPPET_CANDIDATE.js`: merge candidate, not a replacement for unknown page code. Crawlable static copy excludes volatile example appointments.
+- `review-3/faq-schema.json`: four FAQs derived from visible copy, to merge once into native SEO only after inventory.
 - `runtime.test.cjs`: eight meaningful contract/privacy/time-boundary unit tests.
 - `assets/matrix-bodywork-approved.jpg`: exact existing approved logo; source blob SHA `c11494792ecce1e47a796b61f47c7319fb6a57d8`, existing repository path `pages/massage/deep-tissue/assets/matrix-bodywork-approved.jpg`. The production asset URL remains `https://static.wixstatic.com/media/e4cc43_c35a32fb07bc4445bb822ed185350e25~mv2.jpg`.
 
@@ -93,10 +93,24 @@ Required visual widths: 320, 390, 1280, 1440, 1920. Check no horizontal overflow
 
 ## Reproduction
 
-Run the installed skill builder into a new `build-static-review-2` directory, then run `build_dynamic.py` into a new `review-2` directory. Both intentionally refuse to overwrite an existing directory. For a further review, use a fresh revision directory. Root may apply a documented targeted patch to this uninstalled candidate and update the manifest.
+Run the installed skill builder into a new `build-static-review-3` directory, then run `build_dynamic.py` into a new `review-3` directory. Both intentionally refuse to overwrite an existing directory. For a further review, use a fresh revision directory. Root may apply a documented targeted patch to this uninstalled candidate and update the manifest.
 
 Do not install `preview.html` or its illustrative fixtures into Wix. Preserve the existing shared header/footer and all unrelated page code; the new menu entry is the only requested shared-navigation change.
 
 ## Review 2 correction
 
-Replaces review 1 as current candidate. Review 1 is preserved as history. Production no longer contains any provider-name literals: a neutral public allowlist is generated from `service-map.candidate.json`, retaining only key, label, family, duration and the existing seasonal expiry. No Square variation IDs, staff IDs, transition times or private membership are shipped in that allowlist. The request-copy heading is now “Choose a time. Send a text.” The schema ceiling is 1000 slots and the HTTP/attribute body ceiling is 512 KiB. Backend selection must fail closed if its response exceeds either agreed bound; it must never silently truncate an authoritative set.
+Review 2 replaced review 1; both remain preserved as history. Review 3 is now the current candidate. Production no longer contains any provider-name literals: a neutral public allowlist is generated from `service-map.candidate.json`, retaining only key, label, family, duration and the existing seasonal expiry. No Square variation IDs, staff IDs, transition times or private membership are shipped in that allowlist. The request-copy heading is now “Choose a time. Send a text.” The schema ceiling is 1000 slots and the HTTP/attribute body ceiling is 512 KiB. Backend selection must fail closed if its response exceeds either agreed bound; it must never silently truncate an authoritative set.
+
+## Review 3 targeted correction
+
+Current renderer: `review-3/renderer.js`. This correction is based on native Wix draft evidence from the root agent; it changes no visible copy, service allowlist, phone target, scheduling rules, body HTML, SEO snippet or FAQ schema. Review 2 stays immutable.
+
+1. The custom-element host selector adds `align-self:flex-start; min-height:0` while retaining `display:block; width:100%; height:auto`. This keeps the element itself from stretching to the height of Wix’s flex parent. No ancestor styles or native wrappers are modified. Root observed at native mobile width 320: body height 2974.5625 px, host height 3140 px, and a flex parent retaining the prior height. Review 3 must still be checked in that exact native context; the correction cannot by itself prove the external native section resized.
+2. The single UMD export branch now always also assigns the runtime to its browser-global reference. This fixes the locally reproduced CommonJS-wrapper visibility failure while preserving CommonJS exports for tests.
+3. The CTA icon spans, empty-state arrow and dynamic time-action label use `Arial,sans-serif` for their glyphs. Other typography is unchanged. This targets the observed missing upward-right arrow glyph in Wix.
+
+Validation after this correction: official static builder passed, renderer syntax passed, and all 15 frontend/bootstrap/cross-module contract tests passed. The four bootstrap checks cover the old wrapper reproduction, corrected plain and CommonJS execution, and byte preservation of body/SEO/FAQ. The eight runtime checks and three contract checks also passed. Backend files were unchanged and their separate unit suite was not rerun.
+
+Root reported review-2 draft verification at desktop width 1348: loaded renderer, one H1, approved logo natural width 2048, zero advertised times, five working service filters and four expanding/collapsing FAQs. Native mobile width was corrected to 320 at x=0, y=62. The draft main-menu entry was placed after Book Now. These are review-2/root observations, not proof of review-3 installation or production publication.
+
+Review-3 native desktop/mobile height, glyph, overflow and footer-flow QA remain required after root commits the exact source, verifies the immutable HTTPS bytes and switches the existing custom element to that source. No browser or live application was touched by this correction task.
