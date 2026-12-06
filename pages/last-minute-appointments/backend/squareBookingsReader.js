@@ -42,15 +42,14 @@ function normalizeBooking(b,locationId){
 }
 function buildQuery({locationId,nowMs,cursor,limit=100}){
  if(!VALID_BOOKING.test(locationId||''))throw Error('invalid location');
- const q=new URLSearchParams();
- q.set('location_id',locationId);
- // Square filters booking STARTS, not interval intersection. A full day
- // of lookback covers the maximum supported treatment and transitions.
- q.set('start_at_min',new Date(nowMs-DAY).toISOString());
- q.set('start_at_max',new Date(nowMs+DAY).toISOString());
- q.set('limit',String(limit));
- if(cursor)q.set('cursor',cursor);
- return '/v2/bookings?'+q.toString();
+ const pairs=[
+  ['location_id',locationId],
+  ['start_at_min',new Date(nowMs-DAY).toISOString()],
+  ['start_at_max',new Date(nowMs+DAY).toISOString()],
+  ['limit',String(limit)]
+ ];
+ if(cursor)pairs.push(['cursor',cursor]);
+ return '/v2/bookings?'+pairs.map(([k,v])=>encodeURIComponent(k)+'='+encodeURIComponent(v)).join('&');
 }
 export async function readSquareBookings({locationId,fetchJSON,nowMs=Date.now(),maxPages=25}){
  if(typeof fetchJSON!=='function'||!Number.isFinite(nowMs)||
