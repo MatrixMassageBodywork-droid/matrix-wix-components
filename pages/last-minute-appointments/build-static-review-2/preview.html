@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>MATRIX Last-Minute Appointments — Design Proof</title><style>html,body{margin:0;background:#f7f1e8}main{width:100%;max-width:none}matrix-last-minute-page{display:block;width:100%;height:auto;min-width:0}
+.matrix-last-minute{--mlm-cream:#f7f1e8;--mlm-paper:#fdfcf9;--mlm-ink:#123d40;--mlm-dark:#102e30;--mlm-accent:#087776;--mlm-aqua:#eaf5f1;--mlm-line:#d7ded7;color:var(--mlm-ink);background:var(--mlm-paper);font-family:Montserrat,Arial,sans-serif;font-size:16px;line-height:1.65;width:100%;overflow-wrap:break-word;box-sizing:border-box}
+.matrix-last-minute *,.matrix-last-minute *::before,.matrix-last-minute *::after{box-sizing:border-box}
+.matrix-last-minute [hidden]{display:none!important}
+.matrix-last-minute h1,.matrix-last-minute h2,.matrix-last-minute h3,.matrix-last-minute p{margin:0}
+.matrix-last-minute h1,.matrix-last-minute h2,.matrix-last-minute h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:400;line-height:1.12;text-wrap:balance}
+.matrix-last-minute h1{font-size:clamp(40px,4.2vw,64px);letter-spacing:-1.7px;max-width:900px;margin:0 auto}
+.matrix-last-minute h2{font-size:clamp(35px,3.3vw,49px);letter-spacing:-1.1px}
+.matrix-last-minute h3{font-size:28px;letter-spacing:-.45px}
+.matrix-last-minute a{color:inherit;text-underline-offset:4px}
+.matrix-last-minute button,.matrix-last-minute a{-webkit-tap-highlight-color:transparent}
+.matrix-last-minute button{font:inherit;cursor:pointer}
+.matrix-last-minute button:focus-visible,.matrix-last-minute a:focus-visible,.matrix-last-minute summary:focus-visible{outline:3px solid #ba7f40;outline-offset:5px}
+.matrix-last-minute .mlm-wrap{max-width:1220px;padding:0 40px;margin:0 auto;width:100%}
+.matrix-last-minute .mlm-narrow{max-width:980px}
+.matrix-last-minute .mlm-eyebrow{font-size:11px;font-weight:700;letter-spacing:2.25px;text-transform:uppercase;line-height:1.7;margin-bottom:12px}
+.matrix-last-minute .mlm-hero{padding:44px 0 50px;text-align:center;background:var(--mlm-cream);border-bottom:1px solid var(--mlm-line)}
+.matrix-last-minute .mlm-logo-frame{width:min(660px,100%);aspect-ratio:2/1;border:6px solid #111;background:#fff;margin:0 auto 30px;overflow:hidden}
+.matrix-last-minute .mlm-logo-frame img{display:block;width:100%;height:100%;object-fit:cover;object-position:center}
+.matrix-last-minute .mlm-lead{font-size:17px;line-height:1.75;max-width:690px;margin:20px auto 26px;color:#345759}
+.matrix-last-minute .mlm-button{display:inline-flex;align-items:center;justify-content:center;gap:18px;min-height:52px;padding:13px 24px;text-decoration:none;border:1px solid transparent;border-radius:4px;font-size:13px;font-weight:700;letter-spacing:.1px;transition:background .15s,color .15s}
+.matrix-last-minute .mlm-button-primary{background:var(--mlm-ink);color:#fff}
+.matrix-last-minute .mlm-button-primary:hover{background:var(--mlm-accent)}
+.matrix-last-minute .mlm-button span{font-size:19px;font-weight:400;line-height:1}
+.matrix-last-minute .mlm-hero-note{font-size:11px;letter-spacing:.35px;margin-top:13px;color:#4b6768}
+.matrix-last-minute .mlm-openings-section{padding:64px 0 54px}
+.matrix-last-minute .mlm-section-heading{display:flex;justify-content:space-between;align-items:flex-end;gap:28px;margin-bottom:30px}
+.matrix-last-minute .mlm-window-label{display:flex;align-items:center;gap:11px;padding-bottom:3px;flex-shrink:0;font-size:13px;font-weight:600;line-height:1.35}
+.matrix-last-minute .mlm-window-label small{font-size:11px;font-weight:400;color:#597172}
+.matrix-last-minute .mlm-clock{font-size:35px;font-weight:400;line-height:1;color:#477e7b}
+.matrix-last-minute .mlm-filter-list{display:flex;flex-wrap:wrap;gap:9px;border-bottom:1px solid var(--mlm-line);padding-bottom:22px}
+.matrix-last-minute .mlm-filter{min-height:44px;border:1px solid #ccd8d2;background:transparent;color:var(--mlm-ink);border-radius:24px;padding:10px 21px;font-size:12px;font-weight:600;white-space:nowrap}
+.matrix-last-minute .mlm-filter[aria-pressed=true]{color:#fff;background:var(--mlm-ink);border-color:var(--mlm-ink)}
+.matrix-last-minute .mlm-filter:hover{border-color:var(--mlm-accent)}
+.matrix-last-minute .mlm-feed-status{font-size:12px;color:#5a7373;padding:18px 0 22px;min-height:58px}
+.matrix-last-minute .mlm-slot-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.matrix-last-minute .mlm-card{border:1px solid var(--mlm-line);background:#fff;border-radius:7px;overflow:hidden;box-shadow:0 3px 12px rgba(18,61,64,.025)}
+.matrix-last-minute .mlm-card-top{padding:25px 26px 19px;border-bottom:1px solid #e6ebe5}
+.matrix-last-minute .mlm-card-category{display:flex;align-items:center;gap:8px;font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:1.65px;margin-bottom:11px}
+.matrix-last-minute .mlm-category-dot{width:7px;height:7px;display:inline-block;border-radius:50%;background:#6a9b8d}
+.matrix-last-minute .mlm-card-title{font-size:29px;margin-bottom:9px;min-height:33px}
+.matrix-last-minute .mlm-card-meta{font-size:12px;color:#536e6e;display:flex;flex-wrap:wrap;gap:8px}
+.matrix-last-minute .mlm-card-meta span+span::before{content:"·";display:inline;margin-right:8px;color:#8ba29c}
+.matrix-last-minute .mlm-card-times{padding:10px 26px 14px}
+.matrix-last-minute .mlm-time-row{display:flex;align-items:center;gap:12px;padding:10px 0;min-width:0}
+.matrix-last-minute .mlm-time-row+.mlm-time-row{border-top:1px solid #e6ebe5}
+.matrix-last-minute .mlm-slot-request{display:flex;align-items:center;justify-content:space-between;gap:12px;flex:1;min-width:0;min-height:49px;border:1px solid #c9dcd2;border-radius:4px;background:var(--mlm-aqua);padding:10px 14px;text-decoration:none}
+.matrix-last-minute .mlm-slot-request:hover{background:#dbeee5;border-color:#93b7a4}
+.matrix-last-minute .mlm-time{font-size:18px;font-weight:600;letter-spacing:-.4px;white-space:nowrap}
+.matrix-last-minute .mlm-time-action{font-size:11px;font-weight:600;text-align:right}
+.matrix-last-minute .mlm-copy-request{flex-shrink:0;border:0;background:transparent;color:#557473;max-width:47px;padding:6px 0;font-size:10px;line-height:1.3;text-decoration:underline;text-underline-offset:3px;min-height:44px}
+.matrix-last-minute .mlm-empty{padding:36px 28px 38px;text-align:center;background:var(--mlm-cream);border:1px solid #e4dfd5;border-radius:6px}
+.matrix-last-minute .mlm-empty-mark{width:43px;height:43px;border-radius:50%;display:flex;align-items:center;justify-content:center;margin:0 auto 15px;font-size:25px;background:#e7e8dc;color:#507c72}
+.matrix-last-minute .mlm-empty h3{font-size:34px;margin-bottom:13px}
+.matrix-last-minute .mlm-empty p{max-width:570px;font-size:14px;margin:0 auto 22px;color:#446163}
+.matrix-last-minute .mlm-request-note{display:flex;align-items:center;gap:12px;margin-top:23px;font-size:12px;line-height:1.65;color:#597271}
+.matrix-last-minute .mlm-request-note>span{font-size:24px;line-height:1;color:#6b9c91}
+.matrix-last-minute .mlm-how-section{background:var(--mlm-cream);padding:56px 0 48px;border-top:1px solid #e9e4da;border-bottom:1px solid #e9e4da}
+.matrix-last-minute .mlm-how-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:38px;margin-top:34px}
+.matrix-last-minute .mlm-step-number{font-family:Georgia,serif;font-size:31px;color:#79a195;line-height:1;display:block;margin-bottom:17px}
+.matrix-last-minute .mlm-how-step h3{font-size:27px;margin-bottom:12px}
+.matrix-last-minute .mlm-how-step p{font-size:13px;line-height:1.8;color:#4b6667;max-width:320px}
+.matrix-last-minute .mlm-desktop-help{display:flex;gap:16px;border-top:1px solid #dcded2;padding-top:25px;margin-top:35px;font-size:12px;line-height:1.8}
+.matrix-last-minute .mlm-desktop-help strong{white-space:nowrap;font-weight:700}
+.matrix-last-minute .mlm-faq-section{padding:62px 0 65px}
+.matrix-last-minute .mlm-faq-list{margin-top:28px;border-top:1px solid var(--mlm-line)}
+.matrix-last-minute .mlm-faq-list details{border-bottom:1px solid var(--mlm-line);padding:0}
+.matrix-last-minute .mlm-faq-list summary{cursor:pointer;padding:20px 30px 20px 0;list-style:none;position:relative;font-size:14px;font-weight:600;line-height:1.65}
+.matrix-last-minute .mlm-faq-list summary::-webkit-details-marker{display:none}
+.matrix-last-minute .mlm-faq-list summary::after{content:"+";position:absolute;right:2px;top:17px;font-size:24px;font-weight:400;color:#4e7d72}
+.matrix-last-minute .mlm-faq-list details[open] summary::after{content:"−"}
+.matrix-last-minute .mlm-faq-list details p{font-size:13px;color:#4b6667;line-height:1.8;padding:0 36px 20px 0;max-width:780px}
+.matrix-last-minute .mlm-faq-list details p+p{padding-top:0}
+.matrix-last-minute .mlm-close{padding:54px 0 52px;text-align:center;background:var(--mlm-dark);color:#fff}
+.matrix-last-minute .mlm-close>.mlm-wrap>p:not(.mlm-eyebrow){color:#c5d7d1;font-size:13px;margin:16px 0 24px}
+.matrix-last-minute .mlm-close .mlm-eyebrow{color:#b6d1c7}
+.matrix-last-minute .mlm-button-cream{background:var(--mlm-cream);color:var(--mlm-ink)}
+.matrix-last-minute .mlm-button-cream:hover{background:#fff}
+.matrix-last-minute .mlm-regular-link{display:block;width:fit-content;margin:20px auto 0;font-size:12px;color:#d6e4de}
+.matrix-last-minute .mlm-copy-notice{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);background:var(--mlm-dark);color:#fff;border:1px solid #6b9c91;border-radius:5px;padding:13px 21px;max-width:calc(100% - 32px);box-shadow:0 3px 16px #0003;font-size:12px;z-index:30;text-align:center}
+.matrix-last-minute .mlm-copy-dialog{width:min(560px,calc(100% - 32px));padding:27px;border:1px solid var(--mlm-ink);border-radius:7px;background:var(--mlm-paper);color:var(--mlm-ink)}
+.matrix-last-minute .mlm-copy-dialog::backdrop{background:#102e3099}
+.matrix-last-minute .mlm-copy-dialog h3{font-size:30px;margin-bottom:12px}
+.matrix-last-minute .mlm-copy-dialog p{font-size:13px;margin-bottom:16px}
+.matrix-last-minute .mlm-copy-dialog textarea{width:100%;display:block;border:1px solid var(--mlm-line);border-radius:4px;background:var(--mlm-aqua);color:var(--mlm-ink);font:14px/1.7 Arial,sans-serif;padding:14px;resize:vertical;margin-bottom:20px}
+@media(min-width:1600px){.matrix-last-minute .mlm-wrap{max-width:1300px}.matrix-last-minute .mlm-hero{padding-top:52px}}
+@media(max-width:760px){.matrix-last-minute .mlm-wrap{padding:0 24px}.matrix-last-minute .mlm-hero{padding:28px 0 35px}.matrix-last-minute .mlm-logo-frame{border-width:4px;margin-bottom:25px}.matrix-last-minute h1{font-size:44px;letter-spacing:-1.2px}.matrix-last-minute h2{font-size:37px}.matrix-last-minute .mlm-lead{font-size:15px;margin-top:17px;line-height:1.8}.matrix-last-minute .mlm-desktop-break{display:none}.matrix-last-minute .mlm-openings-section{padding:40px 0}.matrix-last-minute .mlm-section-heading{align-items:flex-start;gap:15px;margin-bottom:24px}.matrix-last-minute .mlm-window-label{font-size:11px;padding-top:5px}.matrix-last-minute .mlm-window-label small{font-size:10px}.matrix-last-minute .mlm-clock{font-size:28px}.matrix-last-minute .mlm-filter-list{gap:8px}.matrix-last-minute .mlm-filter{padding:10px 16px;font-size:11px}.matrix-last-minute .mlm-slot-grid{grid-template-columns:1fr;gap:17px}.matrix-last-minute .mlm-card-top{padding:22px 23px 18px}.matrix-last-minute .mlm-card-times{padding-left:23px;padding-right:23px}.matrix-last-minute .mlm-card-title{font-size:29px}.matrix-last-minute .mlm-how-section{padding:41px 0}.matrix-last-minute .mlm-how-grid{grid-template-columns:1fr;gap:28px;margin-top:30px}.matrix-last-minute .mlm-how-step{display:grid;grid-template-columns:42px 1fr;column-gap:14px}.matrix-last-minute .mlm-step-number{grid-row:1/3;font-size:27px;margin:4px 0 0}.matrix-last-minute .mlm-how-step h3{font-size:26px;margin-bottom:8px}.matrix-last-minute .mlm-how-step p{max-width:none}.matrix-last-minute .mlm-desktop-help{display:block;margin-top:29px;padding-top:22px}.matrix-last-minute .mlm-desktop-help strong{display:block;margin-bottom:5px}.matrix-last-minute .mlm-faq-section{padding:41px 0 45px}.matrix-last-minute .mlm-close{padding:43px 0}.matrix-last-minute .mlm-faq-list summary{font-size:13px}.matrix-last-minute .mlm-empty{padding:30px 20px}.matrix-last-minute .mlm-empty h3{font-size:31px}.matrix-last-minute .mlm-empty p{font-size:13px}}
+@media(max-width:400px){.matrix-last-minute .mlm-wrap{padding:0 19px}.matrix-last-minute h1{font-size:37px}.matrix-last-minute h2{font-size:32px}.matrix-last-minute .mlm-eyebrow{font-size:9px;letter-spacing:1.65px}.matrix-last-minute .mlm-section-heading{display:block}.matrix-last-minute .mlm-window-label{margin-top:17px}.matrix-last-minute .mlm-window-label br{display:none}.matrix-last-minute .mlm-window-label small{margin-left:8px}.matrix-last-minute .mlm-clock{font-size:22px}.matrix-last-minute .mlm-filter{padding:9px 14px}.matrix-last-minute .mlm-card-top{padding:21px 19px 17px}.matrix-last-minute .mlm-card-times{padding-left:19px;padding-right:19px}.matrix-last-minute .mlm-card-title{font-size:27px}.matrix-last-minute .mlm-slot-request{padding:9px 11px;gap:8px}.matrix-last-minute .mlm-time{font-size:16px}.matrix-last-minute .mlm-time-action{font-size:10px}.matrix-last-minute .mlm-copy-request{font-size:9px;max-width:37px}.matrix-last-minute .mlm-time-row{gap:9px}.matrix-last-minute .mlm-button{padding:12px 18px;font-size:12px;gap:12px}.matrix-last-minute .mlm-how-step{grid-template-columns:35px 1fr;column-gap:12px}}
+@media(prefers-reduced-motion:reduce){.matrix-last-minute *{scroll-behavior:auto!important;transition:none!important}}
+</style></head><body><main><div class="matrix-last-minute">
+  <section class="mlm-hero" aria-labelledby="mlm-title">
+    <div class="mlm-wrap">
+      <div class="mlm-logo-frame"><img src="https://static.wixstatic.com/media/e4cc43_c35a32fb07bc4445bb822ed185350e25~mv2.jpg" alt="Matrix Massage &amp; Bodywork" width="660" height="330" fetchpriority="high"></div>
+      <p class="mlm-eyebrow">A little time for you · Salem, Wisconsin</p>
+      <h1 id="mlm-title">Last-Minute Appointments</h1>
+      <p class="mlm-lead">A massage, a facial, a head spa escape or fresh lashes.<br class="mlm-desktop-break"> Find an opening in the next 24 hours and text us to request it.</p>
+      <a class="mlm-button mlm-button-primary" href="#mlm-openings">Find your appointment <span aria-hidden="true">↓</span></a>
+      <p class="mlm-hero-note">Text to request. We’ll reply to confirm.</p>
+    </div>
+  </section>
+
+  <section class="mlm-openings-section" id="mlm-openings" aria-labelledby="mlm-openings-title">
+    <div class="mlm-wrap">
+      <div class="mlm-section-heading">
+        <div><p class="mlm-eyebrow">Make room to feel good</p><h2 id="mlm-openings-title">Your next little escape.</h2></div>
+        <div class="mlm-window-label"><span class="mlm-clock" aria-hidden="true">◷</span><span>Next 24 hours<br><small>All times Central</small></span></div>
+      </div>
+      <div class="mlm-filter-list" role="group" aria-label="Filter appointments by service">
+        <button type="button" class="mlm-filter" data-family="all" aria-pressed="true">All services</button>
+        <button type="button" class="mlm-filter" data-family="massage" aria-pressed="false">Massage</button>
+        <button type="button" class="mlm-filter" data-family="facials" aria-pressed="false">Facials</button>
+        <button type="button" class="mlm-filter" data-family="head-spa" aria-pressed="false">Head Spa</button>
+        <button type="button" class="mlm-filter" data-family="lashes" aria-pressed="false">Lashes</button>
+      </div>
+      <p class="mlm-feed-status" role="status" aria-live="polite" data-feed-status>Text us to check the latest openings.</p>
+      <div class="mlm-slot-grid" data-slot-grid></div>
+      <div class="mlm-empty" data-empty-state>
+        <div class="mlm-empty-mark" aria-hidden="true">↗</div>
+        <h3 data-empty-title>Let’s find a time for you.</h3>
+        <p data-empty-copy>We can’t confirm specific openings here right now. Text us with the service you’d like and when you’re hoping to come in.</p>
+        <a class="mlm-button mlm-button-primary" data-general-text href="sms:+12629399325">Text to check availability <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="mlm-request-note"><span aria-hidden="true">✧</span><p>Sending a request doesn’t reserve the appointment. Your time is confirmed when you hear back from us.</p></div>
+    </div>
+  </section>
+
+  <section class="mlm-how-section" aria-labelledby="mlm-how-title">
+    <div class="mlm-wrap">
+      <p class="mlm-eyebrow">Simple, personal, direct</p>
+      <h2 id="mlm-how-title">Choose a time. Send a text.</h2>
+      <div class="mlm-how-grid">
+        <div class="mlm-how-step"><span class="mlm-step-number">01</span><h3>Choose your opening</h3><p>Find the service and time that fit your day. Each listed time is a separate option.</p></div>
+        <div class="mlm-how-step"><span class="mlm-step-number">02</span><h3>Send your text</h3><p>Tap a time to open a request in your text app. Review it, add your name and tap Send.</p></div>
+        <div class="mlm-how-step"><span class="mlm-step-number">03</span><h3>We’ll confirm with you</h3><p>We’ll reply about availability and finish arranging your appointment directly.</p></div>
+      </div>
+      <div class="mlm-desktop-help"><strong>Browsing on a computer?</strong><p>Use “Copy request” beside your preferred time, then text it to <a href="sms:+12629399325">262-939-9325</a> from your phone.</p></div>
+    </div>
+  </section>
+
+  <section class="mlm-faq-section" aria-labelledby="mlm-faq-title">
+    <div class="mlm-wrap mlm-narrow">
+      <p class="mlm-eyebrow">Before you request</p>
+      <h2 id="mlm-faq-title">A few helpful details.</h2>
+      <div class="mlm-faq-list">
+        <details><summary>Why do I need to text for a last-minute appointment?</summary><p>Our regular online booking closes 24 hours before an appointment. Texting lets us check whether a closer opening can work for you.</p></details>
+        <details><summary>Is the appointment booked when I tap a time?</summary><p>No. The button opens a text request for you to send. Please wait for our reply confirming the appointment before coming in.</p></details>
+        <details><summary>What if I don’t see the service or time I want?</summary><p>Text 262-939-9325 with the service you’re interested in and your preferred time. We’ll let you know what’s possible.</p></details>
+        <details><summary>Can I book further ahead?</summary><p>Yes. Use our regular online booking to see appointments beyond the last-minute window.</p><p><a href="https://square.site/book/LGNQ4P8GPMSEQ/matrix-massage-bodywork-salem-wi">View regular online booking <span aria-hidden="true">↗</span></a></p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="mlm-close" aria-labelledby="mlm-close-title">
+    <div class="mlm-wrap">
+      <p class="mlm-eyebrow">Matrix Massage &amp; Bodywork</p>
+      <h2 id="mlm-close-title">Good care. Close to home.</h2>
+      <p>24804 75th Street · Salem, WI 53168</p>
+      <a class="mlm-button mlm-button-cream" data-general-text href="sms:+12629399325">Text us at 262-939-9325 <span aria-hidden="true">↗</span></a>
+      <a class="mlm-regular-link" href="https://square.site/book/LGNQ4P8GPMSEQ/matrix-massage-bodywork-salem-wi">Planning ahead? Browse regular appointments →</a>
+    </div>
+  </section>
+  <div class="mlm-copy-notice" role="status" aria-live="polite" data-copy-notice hidden></div>
+</div>
+</main></body></html>

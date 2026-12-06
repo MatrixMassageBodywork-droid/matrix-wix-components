@@ -1,0 +1,75 @@
+{
+  "checkedAt": "2026-12-06T04:32:10.275Z",
+  "site": {
+    "id": "cdec8df6-d518-4859-9f1e-f06bf5346d41",
+    "publishedRevisionFromCurrentCheckpoint": 1485,
+    "publishTimeConfirmedInLiveHistory": "2026-12-05T20:38:00-06:00",
+    "latestSavedDraftObserved": 1490,
+    "latestSavedDraftTime": "2026-12-05T22:21:00-06:00",
+    "newPagePresent": false,
+    "productionChanged": false
+  },
+  "square": {
+    "locationId": "LGNQ4P8GPMSEQ",
+    "timezone": "America/Chicago",
+    "minimumBookingLeadSeconds": 86400,
+    "alignment": "HALF_HOURLY",
+    "bookableProviderCount": 3,
+    "catalogItemCount": 90,
+    "catalogPaginationComplete": true,
+    "queryWindow": {
+      "startAt": "2026-12-06T04:30:00Z",
+      "endAt": "2026-12-08T04:30:00Z"
+    },
+    "tests": [
+      {
+        "service": "Custom Therapeutic Massage",
+        "durationMinutes": 60,
+        "futureResultCount": 1,
+        "inside24HourResultCount": 0
+      },
+      {
+        "service": "Custom Facial",
+        "durationMinutes": 60,
+        "futureResultCount": 17,
+        "inside24HourResultCount": 0
+      },
+      {
+        "service": "Matrix Signature Head Spa",
+        "durationMinutes": 60,
+        "futureResultCount": 17,
+        "inside24HourResultCount": 0
+      },
+      {
+        "service": "Classic Lash Extensions | Full Set",
+        "durationMinutes": 60,
+        "futureResultCount": 6,
+        "inside24HourResultCount": 0
+      }
+    ],
+    "privateConnectorHeadSpaNextDayResultCount": 0,
+    "conclusion": "INCONCLUSIVE: empty next-24h response does not establish fully booked, true unavailability, or suppression by the 24-hour buyer policy.",
+    "calendarCoverageVerified": false,
+    "workingHourApiVerified": false,
+    "squareMutations": 0,
+    "customerRecordsRead": 0,
+    "bookingRecordsRead": 0
+  },
+  "browser": {
+    "connectedExtension": "Unavailable from originating iOS context",
+    "cloudWix": "Signed in; read-only current history and page inventory inspected",
+    "cloudSquare": "Sign-in required; no credentials requested or entered"
+  },
+  "boundaries": {
+    "existingTriggersChanged": 0,
+    "existingGatesChanged": 0,
+    "existingPricesChanged": 0,
+    "bookingsSubmitted": 0,
+    "messagesSent": 0
+  },
+  "references": [
+    "https://docs.google.com/document/d/1fvwEjXtE0TG03TVvnaMOmu7k09X5GRI6K0kMmmaLXR8/edit",
+    "https://docs.google.com/document/d/1l_hcYJ5XLW_e-214NYL7lURzuDpIqRtEbtv9rVhOqEg/edit"
+  ]
+}
+

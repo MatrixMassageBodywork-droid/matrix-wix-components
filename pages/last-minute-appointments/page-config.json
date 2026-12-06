@@ -1,0 +1,14 @@
+{
+  "serviceName": "MATRIX Last-Minute Appointments",
+  "revision": "last-minute-review-2",
+  "tagName": "matrix-last-minute-page",
+  "elementId": "matrixLastMinutePage",
+  "rootClass": "matrix-last-minute",
+  "pageUrl": "https://www.matrixmassage.net/last-minute-appointments-salem-wi",
+  "seoTitle": "Last-Minute Appointments in Salem, WI | Matrix Massage & Bodywork",
+  "seoDescription": "Looking for a massage, facial, head spa or lash appointment within 24 hours? Check last-minute openings at Matrix in Salem, WI and text to request your time.",
+  "seoSource": "Proposed new-page specification; route and metadata require fresh Wix inventory verification before installation.",
+  "bodyFile": "body.html",
+  "cssFile": "style.css",
+  "expectedFaqCount": 4
+}

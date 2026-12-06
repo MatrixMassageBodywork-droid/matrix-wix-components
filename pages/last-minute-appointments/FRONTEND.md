@@ -1,0 +1,102 @@
+# MATRIX Last-Minute Appointments — frontend review 2
+
+Status: DESIGNED / STATIC CHECKED / UNIT TESTED. NOT INSTALLED, NOT PUBLISHED. The live within-24-hour availability source remains a separate dependency. The proof is illustrative.
+
+## Files to review
+
+- `review-2/preview.html`: self-contained noindex interactive proof. Includes clearly labelled examples, service filters, preview-only request dialog, empty state and connection-unavailable state. It never opens or sends a real SMS. Its sample clock is fixed to 9 a.m. Central on December 7, 2026. The displayed examples are not Square appointments.
+- `review-2/renderer.js`: candidate production custom element. No illustrative fixture, no provider/customer records, no credential and no assumed endpoint. Defaults to zero specific openings and a generic text-to-check link.
+- `body.html`, `style.css`, `runtime.js`, `page-config.json`: source. The regular online booking URL is from the live Square location-booking profile.
+- `review-2/WIX_SEO_SNIPPET_CANDIDATE.js`: merge candidate, not a replacement for unknown page code. Crawlable static copy excludes volatile example appointments.
+- `review-2/faq-schema.json`: four FAQs derived from visible copy, to merge once into native SEO only after inventory.
+- `runtime.test.cjs`: eight meaningful contract/privacy/time-boundary unit tests.
+- `assets/matrix-bodywork-approved.jpg`: exact existing approved logo; source blob SHA `c11494792ecce1e47a796b61f47c7319fb6a57d8`, existing repository path `pages/massage/deep-tissue/assets/matrix-bodywork-approved.jpg`. The production asset URL remains `https://static.wixstatic.com/media/e4cc43_c35a32fb07bc4445bb822ed185350e25~mv2.jpg`.
+
+## Proposed identity
+
+- Menu label: **Last-Minute Appointments**.
+- Slug: `/last-minute-appointments-salem-wi` (proposed; inventory/conflict check required).
+- Custom element tag: `matrix-last-minute-page`.
+- Element ID: `matrixLastMinutePage`.
+- Public groups: Massage, Facials, Head Spa, Lashes. Provider names never appear in cards or request messages.
+- Recipient: `+12629399325` (business public text-to-book number).
+- Display timezone: `America/Chicago` regardless of a visitor’s device timezone.
+
+## Data contract
+
+Set the custom element’s `availability-data` attribute to JSON from the verified server-side adapter:
+
+```json
+{
+  "status": "ok",
+  "generatedAt": "2026-12-07T15:00:00Z",
+  "expiresAt": "2026-12-07T15:02:00Z",
+  "timezone": "America/Chicago",
+  "slots": [
+    {
+      "id": "opaque-public-slot-id",
+      "serviceKey": "facials-custom-facial-60",
+      "serviceName": "Custom Facial",
+      "family": "facials",
+      "durationMinutes": 60,
+      "startAt": "2026-12-07T17:15:00Z",
+      "requestDeadlineAt": "2026-12-07T17:15:00Z"
+    }
+  ]
+}
+```
+
+This is a contract example, not availability. Only documented envelope/slot keys are accepted. `requestDeadlineAt` is optional and defaults to the appointment start. The backend may supply an earlier business-approved request cutoff; a deadline later than the start is rejected. `status: unavailable` must have `slots: []`.
+
+The client rejects missing or malformed timestamps, the wrong timezone, extra provider/customer fields, a response generated more than five seconds into the client’s future, responses older than 120 seconds, lifetimes exceeding 120 seconds, more than 1000 slots, invalid service durations and service keys, labels, family or durations that do not match the 27-entry public service allowlist. Rendered strings use text nodes, not HTML interpolation. The authoritative server must still project a public allowlist and validate all calendar evidence; client checks cannot prove calendar correctness.
+
+The client hides starts at or before now, later than exactly now + 24 hours, or past their request deadline. It deduplicates identical service/start/duration combinations while keeping distinct service alternatives at the same time. One-second expiry checks remove times that become too late; an immediate click check also prevents using a stale button. Slot clicks never remove or hold availability and never create Square bookings.
+
+## Refresh integration
+
+The component emits `matrix-availability-refresh` on mount, every 60 seconds while the document is visible and when the page becomes visible again. The Wix page bridge should respond by getting a fresh sanitized envelope and setting `availability-data`. It must additionally load data on its own page-ready handler because the initial component event can precede event registration.
+
+Optional `feedUrl` JavaScript property accepts only an explicit HTTPS URL on the same origin. It fetches with no credentials, no cache and an eight-second timeout, parses at most 512 KiB of response text, then uses the same validation. There is no default endpoint and no direct Square access from the browser. For Wix, the page bridge/attribute path is the intended integration unless a verified public endpoint is chosen.
+
+Events:
+
+| Event | Meaning | Public detail |
+| --- | --- | --- |
+| `matrix-ready` | Candidate renderer mounted | `version` |
+| `matrix-availability-refresh` | Fresh envelope requested | Empty object |
+| `matrix-availability-resize` | Cards/FAQ state changed body height | `height` |
+| `matrix-appointment-request` | Customer activated a currently valid text link | `slotId`, `serviceKey`, `startAt` |
+
+`matrix-appointment-request` is not evidence of a sent text or confirmed booking. No analytics or message transmission are installed by this component.
+
+## Text requests and desktop fallback
+
+Each time button composes the specific service, duration, full Central date/time, a customer-name blank and a question asking whether the appointment remains available. The customer must tap Send in their own text app. Confirmation is provided by Matrix’s reply. The component never sends a message through a connector.
+
+Apple devices receive the commonly supported `sms:number&body=` URI; other devices receive `sms:number?body=`. Real iPhone/Android text-app behavior has NOT been tested here. Every time also has **Copy request**. If clipboard access is unavailable, a selectable request-text dialog appears; the business number remains visible.
+
+## QA performed and still required
+
+Performed:
+
+- Official skill builder static checks: one H1, unique IDs, safe static links, correct logo, scoped CSS, four visible FAQs, no production base64 assets.
+- Node syntax check for runtime and candidate renderer.
+- Eight Node unit tests: sanitizer and service SMS; private/unknown data rejection; stale/future/long-lifetime responses; exact24h/deadline boundaries; deduplication/family filtering; empty vs unavailable state; 648-slot capacity; mismatched service identity and seasonal cutoff.
+
+Not performed in this frontend task:
+
+- Visual/browser/DOM QA. Local Playwright package exists but both its bundled Chromium and the launcher’s underlying Chromium binary are missing. Parent agent may test using the separate authorized preview surface.
+- Native Wix installation, full-width dimensions, mobile branch, SEO save/readback, menu integration or publication.
+- Live Square availability, calendar completeness, refresh-on-booking/removal, device SMS or real messages.
+
+Required visual widths: 320, 390, 1280, 1440, 1920. Check no horizontal overflow, whole logo visible, no clipped buttons, one H1, filtering, all four FAQs, copy fallback, stale suppression and footer flow. Do not claim proof screenshots verify the live site.
+
+## Reproduction
+
+Run the installed skill builder into a new `build-static-review-2` directory, then run `build_dynamic.py` into a new `review-2` directory. Both intentionally refuse to overwrite an existing directory. For a further review, use a fresh revision directory. Root may apply a documented targeted patch to this uninstalled candidate and update the manifest.
+
+Do not install `preview.html` or its illustrative fixtures into Wix. Preserve the existing shared header/footer and all unrelated page code; the new menu entry is the only requested shared-navigation change.
+
+## Review 2 correction
+
+Replaces review 1 as current candidate. Review 1 is preserved as history. Production no longer contains any provider-name literals: a neutral public allowlist is generated from `service-map.candidate.json`, retaining only key, label, family, duration and the existing seasonal expiry. No Square variation IDs, staff IDs, transition times or private membership are shipped in that allowlist. The request-copy heading is now “Choose a time. Send a text.” The schema ceiling is 1000 slots and the HTTP/attribute body ceiling is 512 KiB. Backend selection must fail closed if its response exceeds either agreed bound; it must never silently truncate an authoritative set.
