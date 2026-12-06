@@ -54,7 +54,7 @@ function buildQuery({locationId,nowMs,cursor,limit=100}){
  if(cursor)pairs.push(['cursor',cursor]);
  return '/v2/bookings?'+pairs.map(([k,v])=>encodeURIComponent(k)+'='+encodeURIComponent(v)).join('&');
 }
-export async function readSquareBookings({locationId,fetchJSON,nowMs=Date.now(),maxPages=25}){
+export async function readSquareBookings({locationId,fetchJSON,nowMs=Date.now(),clock=()=>Date.now(),maxPages=25}){
  if(typeof fetchJSON!=='function'||!Number.isFinite(nowMs)||
    !Number.isInteger(maxPages)||maxPages<1||maxPages>100)throw Error('bad reader setup');
  let cursor=null, pages=0;const cursors=new Set(),all=new Map();
@@ -77,7 +77,8 @@ export async function readSquareBookings({locationId,fetchJSON,nowMs=Date.now(),
  }
  const busy=[...all.values()].flatMap(x=>x.occupancy);
  const segments=[...all.values()].flatMap(x=>x.segments);
- const completedAt=Date.now();
+ const completedAt=clock();
+ if(!Number.isFinite(completedAt))throw Error('read clock invalid');
  return {ordinaryBookingsComplete:true,checkedAt:new Date(completedAt).toISOString(),
    busy,segments,bookingsRead:all.size,pages};
 }
