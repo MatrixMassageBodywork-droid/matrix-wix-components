@@ -19,13 +19,13 @@ function whole(x,max=1440){
 function normalizeBooking(b,locationId){
  if(!b||typeof b!=='object'||b.location_id!==locationId||
     !VALID_BOOKING.test(b.id||''))throw Error('invalid booking identity');
- if(cancelled.has(b.status))return [];
+ if(cancelled.has(b.status))return {occupancy:[],segments:[]};
  if(!busyStatuses.has(b.status))throw Error('unrecognized booking status');
  if(!Array.isArray(b.appointment_segments)||b.appointment_segments.length===0||
     b.appointment_segments.length>20)throw Error('invalid segments');
  const start=parseTime(b.start_at);
  const transition=whole(b.transition_time_minutes,240);
- const occupancy=[];let t=start;
+ const occupancy=[],segments=[];let t=start;
  for(let i=0;i<b.appointment_segments.length;i++){
    const seg=b.appointment_segments[i];
    if(!seg||!VALID_BOOKING.test(seg.team_member_id||'')||
@@ -33,12 +33,15 @@ function normalizeBooking(b,locationId){
    const minutes=whole(seg.duration_minutes,480);
    if(minutes===0)throw Error('zero duration');
    const intermission=whole(seg.intermission_minutes,240);
-   const end=t+(minutes+intermission+(i===b.appointment_segments.length-1?transition:0))*MIN;
-   // Preserve privately only time and staff ID for conflict evaluation.
+   const after=intermission+(i===b.appointment_segments.length-1?transition:0);
+   const treatmentEnd=t+minutes*MIN,end=t+(minutes+after)*MIN;
    occupancy.push({providerKey:seg.team_member_id,startAt:new Date(t).toISOString(),endAt:new Date(end).toISOString(),kind:'booking'});
+   segments.push({providerKey:seg.team_member_id,variationId:seg.service_variation_id,
+      startAt:new Date(t).toISOString(),treatmentEndAt:new Date(treatmentEnd).toISOString(),
+      afterBufferMinutes:after});
    t=t+(minutes+intermission)*MIN;
  }
- return occupancy;
+ return {occupancy,segments};
 }
 function buildQuery({locationId,nowMs,cursor,limit=100}){
  if(!VALID_BOOKING.test(locationId||''))throw Error('invalid location');
@@ -61,19 +64,20 @@ export async function readSquareBookings({locationId,fetchJSON,nowMs=Date.now(),
    if(!response||typeof response!=='object'||!Array.isArray(response.bookings)||
       (Array.isArray(response.errors)&&response.errors.length))throw Error('booking read unavailable');
    for(const b of response.bookings){
-     const occupied=normalizeBooking(b,locationId);
+     const normalized=normalizeBooking(b,locationId);
      // Square may repeat a booking across pages; first complete identity wins.
      // Do not use its booking ID in public data.
      const k=b.id;
-     if(!all.has(k))all.set(k,occupied);
+     if(!all.has(k))all.set(k,normalized);
    }
    if(!response.cursor)break;
    if(typeof response.cursor!=='string'||response.cursor.length>65536||
       cursors.has(response.cursor))throw Error('booking cursor invalid');
    cursors.add(response.cursor);cursor=response.cursor;
  }
- const busy=[...all.values()].flat();
+ const busy=[...all.values()].flatMap(x=>x.occupancy);
+ const segments=[...all.values()].flatMap(x=>x.segments);
  const completedAt=Date.now();
  return {ordinaryBookingsComplete:true,checkedAt:new Date(completedAt).toISOString(),
-   busy,bookingsRead:all.size,pages};
+   busy,segments,bookingsRead:all.size,pages};
 }
