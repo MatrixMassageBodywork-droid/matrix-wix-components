@@ -18,7 +18,7 @@ export async function readSquareRoster({locationId,fetchJSON,maxPages=20}){
     ids.add(p.team_member_id);
   }
   const next=res.cursor;
-  if(next&&(!ID.test(next)||seen.has(next)))throw Error('roster cursor invalid');
+  if(next&&(typeof next!=='string'||next.length>65536||!next.length||seen.has(next)))throw Error('roster cursor invalid');
   if(next)seen.add(next);
   cursor=next||null;
  }while(cursor);
