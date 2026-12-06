@@ -37,15 +37,18 @@ function matrixR11SameSecret_(candidate, expected) {
 function matrixR11Stamp_(date) {
   return Utilities.formatDate(date, MATRIX_R11_ZONE, 'yyyy-MM-dd');
 }
-function matrixR11Range_(event) {
+function matrixR11Range_(event, from, through) {
   var start = event.getStartTime();
   var end = event.getEndTime();
   if (!(start instanceof Date) || !(end instanceof Date) ||
-      !(end.getTime() > start.getTime()) ||
-      end.getTime() - start.getTime() > 48 * 3600000) {
+      !(end.getTime() > start.getTime())) {
     throw new Error('invalid calendar interval');
   }
-  return { startAt: start.toISOString(), endAt: end.toISOString() };
+  var clippedStart = Math.max(start.getTime(), from.getTime());
+  var clippedEnd = Math.min(end.getTime(), through.getTime());
+  if (clippedEnd <= clippedStart) throw new Error('calendar interval out of range');
+  return { startAt: new Date(clippedStart).toISOString(),
+    endAt: new Date(clippedEnd).toISOString() };
 }
 function matrixR11ReadCalendar_(id, from, through, includeWork) {
   if (typeof id !== 'string' || !id || id.length > 256) {
@@ -67,13 +70,13 @@ function matrixR11ReadCalendar_(id, from, through, includeWork) {
     var title = includeWork ? String(event.getTitle() || '').trim() : '';
     if (includeWork && free && title === MATRIX_R11_HOURS_TITLE &&
         !event.isAllDayEvent()) {
-      work.push(matrixR11Range_(event));
+      work.push(matrixR11Range_(event, from, through));
     } else if (includeWork && free && title === MATRIX_R11_CLOSED_TITLE &&
                event.isAllDayEvent()) {
       // Enumerated recurring all-day closure instances.
       closed.push(matrixR11Stamp_(event.getAllDayStartDate()));
     } else if (!free) {
-      busy.push(matrixR11Range_(event));
+      busy.push(matrixR11Range_(event, from, through));
     }
     if (work.length + busy.length + closed.length > 1000) {
       throw new Error('calendar too large');
