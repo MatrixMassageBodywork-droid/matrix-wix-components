@@ -1,0 +1,31 @@
+--- review-3/style.css
++++ review-4/style.css
+@@ -49,7 +49,12 @@
+ .matrix-last-minute .mlm-time{font-size:18px;font-weight:600;letter-spacing:-.4px;white-space:nowrap}
+ .matrix-last-minute .mlm-time-action{font-family:Arial,sans-serif;font-size:11px;font-weight:600;text-align:right}
++.matrix-last-minute .mlm-button[href^="sms:"]>span,.matrix-last-minute .mlm-faq-list a>span,.matrix-last-minute .mlm-arrow{position:relative;display:inline-block;flex-shrink:0;width:14px;height:14px;font-size:0;line-height:0;vertical-align:middle}
++.matrix-last-minute .mlm-button[href^="sms:"]>span::before,.matrix-last-minute .mlm-faq-list a>span::before,.matrix-last-minute .mlm-arrow::before,.matrix-last-minute .mlm-empty-mark::before{content:"";position:absolute;left:calc(50% - 6px);top:calc(50% + 5px);width:15px;height:0;border-top:1.5px solid currentColor;transform:rotate(-45deg);transform-origin:left center}
++.matrix-last-minute .mlm-button[href^="sms:"]>span::after,.matrix-last-minute .mlm-faq-list a>span::after,.matrix-last-minute .mlm-arrow::after,.matrix-last-minute .mlm-empty-mark::after{content:"";position:absolute;right:calc(50% - 5px);top:calc(50% - 6px);width:8px;height:8px;border-top:1.5px solid currentColor;border-right:1.5px solid currentColor}
++.matrix-last-minute .mlm-time-action{display:inline-flex;align-items:center;gap:5px}
+ .matrix-last-minute .mlm-copy-request{flex-shrink:0;border:0;background:transparent;color:#557473;max-width:47px;padding:6px 0;font-size:10px;line-height:1.3;text-decoration:underline;text-underline-offset:3px;min-height:44px}
+ .matrix-last-minute .mlm-empty{padding:36px 28px 38px;text-align:center;background:var(--mlm-cream);border:1px solid #e4dfd5;border-radius:6px}
+ .matrix-last-minute .mlm-empty-mark{font-family:Arial,sans-serif;width:43px;height:43px;border-radius:50%;display:flex;align-items:center;justify-content:center;margin:0 auto 15px;font-size:25px;background:#e7e8dc;color:#507c72}
++.matrix-last-minute .mlm-empty-mark{position:relative;font-size:0;line-height:0}
+ .matrix-last-minute .mlm-empty h3{font-size:34px;margin-bottom:13px}
+ .matrix-last-minute .mlm-empty p{max-width:570px;font-size:14px;margin:0 auto 22px;color:#446163}
+
+--- review-3/runtime.js
++++ review-4/runtime.js
+@@ -117,5 +117,7 @@
+           const row=make('div','mlm-time-row'), link=make('a','mlm-slot-request');link.href=smsUri(buildMessage(slot),apple);
+           link.setAttribute('aria-label','Text to request '+slot.serviceName+', '+slot.durationMinutes+' minutes, '+localDate(slot.startAt)+' at '+localTime(slot.startAt)+' Central');
+-          link.append(make('span','mlm-time',localTime(slot.startAt)),make('span','mlm-time-action','Text to request ↗'));
++          const action=make('span','mlm-time-action','Text to request');
++          const arrow=make('span','mlm-arrow');arrow.setAttribute('aria-hidden','true');action.append(arrow);
++          link.append(make('span','mlm-time',localTime(slot.startAt)),action);
+           link.addEventListener('click',event=>{
+             if(!slotCurrent(slot)){event.preventDefault();render(true);refresh();showNotice('This opening needs a fresh availability check. Please choose a current time or text us.');return;}
+@@ -161,3 +163,2 @@
+   scope.MatrixLastMinuteRuntime=api;
+ })(typeof globalThis!=='undefined'?globalThis:this);
+-

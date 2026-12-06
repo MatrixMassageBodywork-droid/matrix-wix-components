@@ -3,7 +3,7 @@ from pathlib import Path
 import base64, hashlib, json, shutil
 
 ROOT=Path(__file__).resolve().parent
-OUT=ROOT/'review-3'
+OUT=ROOT/'review-4'
 if OUT.exists():
     raise SystemExit('Review directory exists; use a fresh revision or patch the current uninstalled review deliberately.')
 OUT.mkdir()
@@ -14,7 +14,7 @@ runtime=(ROOT/'runtime.js').read_text()
 logo=base64.b64decode((ROOT/'logo-reference.base64').read_text())
 (ROOT/'assets').mkdir(exist_ok=True)
 (ROOT/'assets'/'matrix-bodywork-approved.jpg').write_bytes(logo)
-renderer='''/* MATRIX Last-Minute Appointments — review 3. Backend evidence gate remains unresolved. */
+renderer='''/* MATRIX Last-Minute Appointments — review 4. Backend evidence gate remains unresolved. */
 __RUNTIME__
 (() => {
   const body=__BODY__, css=__CSS__;
@@ -26,7 +26,7 @@ __RUNTIME__
       this.style.display='block';this.style.height='auto';
       this._controller=MatrixLastMinuteRuntime.mount(this);
       this._readAvailability();
-      this.dispatchEvent(new CustomEvent('matrix-ready',{detail:{version:'last-minute-review-3'}}));
+      this.dispatchEvent(new CustomEvent('matrix-ready',{detail:{version:'last-minute-review-4'}}));
     }
     attributeChangedCallback(){if(this._controller)this._readAvailability();}
     disconnectedCallback(){if(this._controller){this._controller.dispose();this._controller=null;}}
@@ -38,7 +38,7 @@ __RUNTIME__
 '''.replace('__RUNTIME__',runtime).replace('__BODY__',json.dumps(body)).replace('__CSS__',json.dumps(css))
 (OUT/'renderer.js').write_text(renderer)
 for name in ['body.html','style.css','WIX_SEO_SNIPPET_CANDIDATE.js','faq-schema.json']:
-    shutil.copy2(ROOT/'build-static-review-3'/name,OUT/name)
+    shutil.copy2(ROOT/'build-static-review-4'/name,OUT/name)
 proofbody=body.replace('https://static.wixstatic.com/media/e4cc43_c35a32fb07bc4445bb822ed185350e25~mv2.jpg','data:image/jpeg;base64,'+base64.b64encode(logo).decode())
 proof='''<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>MATRIX Last-Minute Appointments — Interactive Design Proof</title>
@@ -67,7 +67,7 @@ document.querySelectorAll('[data-proof]').forEach(button=>button.addEventListene
 </script></body></html>
 '''.replace('__CSS__',css).replace('__BODY__',proofbody).replace('__RUNTIME__',runtime)
 (OUT/'preview.html').write_text(proof)
-manifest=json.loads((ROOT/'build-static-review-3'/'build-manifest.json').read_text())
+manifest=json.loads((ROOT/'build-static-review-4'/'build-manifest.json').read_text())
 manifest['status']='DESIGNED / STATIC CHECKED; live source unresolved; NOT INSTALLED / NOT PUBLISHED'
 manifest['files']={p.name:hashlib.sha256(p.read_bytes()).hexdigest() for p in OUT.iterdir() if p.is_file()}
 manifest['rendererBytes']=len(renderer.encode())

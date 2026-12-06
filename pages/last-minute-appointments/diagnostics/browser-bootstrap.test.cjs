@@ -7,7 +7,8 @@ const original=fs.readFileSync(path.join(__dirname,'../review-2/renderer.js'),'u
 const before='  else scope.MatrixLastMinuteRuntime=api;';
 const after='  scope.MatrixLastMinuteRuntime=api;';
 assert.equal(original.split(before).length-1,1,'Patch must match exactly once.');
-const candidate=fs.readFileSync(path.join(__dirname,'../review-3/renderer.js'),'utf8');
+const prior=fs.readFileSync(path.join(__dirname,'../review-3/renderer.js'),'utf8');
+const candidate=fs.readFileSync(path.join(__dirname,'../review-4/renderer.js'),'utf8');
 function execute(source,withModule){
   let registration;
   const context={HTMLElement:class{},customElements:{get:()=>undefined,define:(tag,C)=>{registration={tag,C};}},CustomEvent:class {constructor(type,options){this.type=type;this.detail=options.detail;}}};
@@ -36,10 +37,12 @@ for(const withModule of [false,true])test('one-line candidate mounts under '+(wi
   assert.equal(mounted,1);assert.equal(accepted,1);assert.ok(host.innerHTML.includes('Last-Minute Appointments'));
   host.disconnectedCallback();assert.equal(disposed,1);
 });
-test('review3 runtime changes only the single export-branch line; visible copy/SEO/FAQ are preserved',()=>{
+test('review4 runtime changes only decorative arrow markup; visible copy/SEO/FAQ are preserved',()=>{
   const runtimeBody=source=>source.slice(source.indexOf('/* MATRIX last-minute availability UI.'),source.indexOf('\n(() => {\n  const body='));
-  assert.equal(runtimeBody(candidate).replace(after,before),runtimeBody(original));
+  const oldArrow="          link.append(make('span','mlm-time',localTime(slot.startAt)),make('span','mlm-time-action','Text to request ↗'));";
+  const newArrow="          const action=make('span','mlm-time-action','Text to request');\n          const arrow=make('span','mlm-arrow');arrow.setAttribute('aria-hidden','true');action.append(arrow);\n          link.append(make('span','mlm-time',localTime(slot.startAt)),action);";
+  assert.equal(runtimeBody(candidate).replace(newArrow,oldArrow),runtimeBody(prior));
   for(const name of ['body.html','WIX_SEO_SNIPPET_CANDIDATE.js','faq-schema.json']){
-    assert.deepEqual(fs.readFileSync(path.join(__dirname,'../review-3',name)),fs.readFileSync(path.join(__dirname,'../review-2',name)),name+' must stay byte-identical');
+    assert.deepEqual(fs.readFileSync(path.join(__dirname,'../review-4',name)),fs.readFileSync(path.join(__dirname,'../review-3',name)),name+' must stay byte-identical');
   }
 });

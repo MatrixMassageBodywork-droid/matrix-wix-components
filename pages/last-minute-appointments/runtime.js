@@ -116,7 +116,9 @@
         group.forEach(slot=>{
           const row=make('div','mlm-time-row'), link=make('a','mlm-slot-request');link.href=smsUri(buildMessage(slot),apple);
           link.setAttribute('aria-label','Text to request '+slot.serviceName+', '+slot.durationMinutes+' minutes, '+localDate(slot.startAt)+' at '+localTime(slot.startAt)+' Central');
-          link.append(make('span','mlm-time',localTime(slot.startAt)),make('span','mlm-time-action','Text to request ↗'));
+          const action=make('span','mlm-time-action','Text to request');
+          const arrow=make('span','mlm-arrow');arrow.setAttribute('aria-hidden','true');action.append(arrow);
+          link.append(make('span','mlm-time',localTime(slot.startAt)),action);
           link.addEventListener('click',event=>{
             if(!slotCurrent(slot)){event.preventDefault();render(true);refresh();showNotice('This opening needs a fresh availability check. Please choose a current time or text us.');return;}
             if(options.onRequest){event.preventDefault();options.onRequest(buildMessage(slot),slot);}
