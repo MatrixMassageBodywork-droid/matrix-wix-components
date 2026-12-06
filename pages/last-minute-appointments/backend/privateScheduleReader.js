@@ -49,6 +49,28 @@ export function decodePrivateSchedule({rows,roster,nowMs=Date.now()}){
    afterBufferMinutes:row.afterBufferMinutes,eligibleProviderKeys:qualified});
  }
  if(!services.length)throw Error('no confirmed service map');
+ const recoveryRows=rows.filter(x=>x.kind==='recovery_control'&&x.enabled===true);
+ if(recoveryRows.length!==1)throw Error('recovery control missing');
+ const rec=recoveryRows[0];
+ if(rec.covered!==true||rec.roomOccupancyCovered!==true||
+   rec.ownerHandoffCovered!==true||!rosterSet.has(rec.ownerProviderKey))throw Error('recovery coverage incomplete');
+ if(!Number.isSafeInteger(rec.saunaTurnoverMinutes)||rec.saunaTurnoverMinutes<0||rec.saunaTurnoverMinutes>120||
+    !Number.isSafeInteger(rec.redLightTurnoverMinutes)||rec.redLightTurnoverMinutes<0||rec.redLightTurnoverMinutes>120)throw Error('recovery turnover unknown');
+ const recovery={
+   ownerProviderKey:rec.ownerProviderKey,
+   ownerMassageVariationIds:arrayJson(rec.ownerMassageVariationIdsJson,'owner massage variations'),
+   wellnessOpenIntervals:arrayJson(rec.wellnessOpenIntervalsJson,'wellness hours'),
+   knownOccupied:{
+     shared:arrayJson(rec.sharedBusyJson,'shared room conflicts'),
+     sauna:arrayJson(rec.saunaBusyJson,'sauna conflicts'),
+     'red-light':arrayJson(rec.redLightBusyJson,'red light conflicts')
+   },
+   options:{
+     sauna:{turnoverMinutes:rec.saunaTurnoverMinutes},
+     'red-light':{turnoverMinutes:rec.redLightTurnoverMinutes}
+   }
+ };
+ if(!recovery.ownerMassageVariationIds.length||recovery.ownerMassageVariationIds.some(k=>!ID.test(k)))throw Error('massage variation coverage unknown');
  return {timezone:ZONE,activePractitioners:roster,
-    providers:[...owners.values()],services};
+    providers:[...owners.values()],services,recovery};
 }
