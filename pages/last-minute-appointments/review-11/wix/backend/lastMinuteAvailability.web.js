@@ -19,7 +19,7 @@ import {buildLastMinuteFeed} from './lastMinuteCore.js';
 
 const LOCATION_ID='LGNQ4P8GPMSEQ'; // private backend-only
 const CONTROL_COLLECTION='MatrixLastMinutePrivateCoverage';
-const SECRET_NAME='MATRIX_SQUARE_LM_READ_ONLY_TOKEN';
+const SECRET_NAME='MATRIX_SQUARE_LM_PRODUCTION_PAT';
 const FEED_ENABLED=false; // RELEASE GATE: publish only after full QA/authorization.
 const GOOGLE_BRIDGE_URL_SECRET='MATRIX_R11_GOOGLE_BRIDGE_URL';
 const GOOGLE_BRIDGE_KEY_SECRET='MATRIX_R11_GOOGLE_BRIDGE_KEY';
