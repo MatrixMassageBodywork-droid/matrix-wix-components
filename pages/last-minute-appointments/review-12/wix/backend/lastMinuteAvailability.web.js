@@ -30,6 +30,17 @@ const GOOGLE_BRIDGE_URL_SECRET='MATRIX_R11_GOOGLE_BRIDGE_URL';
 const GOOGLE_BRIDGE_KEY_SECRET='MATRIX_R11_GOOGLE_BRIDGE_KEY';
 const ZONE='America/Chicago';
 const getSecretValue=elevate(secrets.getSecretValue);
+// Velo/SDK docs differ in getSecretValue response shape. Reject unknown forms.
+async function readSecretText(name) {
+ const response=await getSecretValue(name);
+ const value=typeof response==='string'?response:(
+   response&&typeof response==='object'&&
+   Object.prototype.hasOwnProperty.call(response,'value')?
+   response.value:null
+ );
+ if(typeof value!=='string'||value.length===0)throw Error('backend secret unavailable');
+ return value;
+}
 let active=null,cached=null,cachedAt=0;
 function unavailable(){
  const n=Date.now();
@@ -72,7 +83,7 @@ async function readControlRows(){
 }
 async function readGoogleBridge(){
  const [urlSecret,keySecret]=await Promise.all([
-   getSecretValue(GOOGLE_BRIDGE_URL_SECRET),getSecretValue(GOOGLE_BRIDGE_KEY_SECRET)
+   readSecretText(GOOGLE_BRIDGE_URL_SECRET),readSecretText(GOOGLE_BRIDGE_KEY_SECRET)
  ]);
  const url=urlSecret,key=keySecret;
  if(typeof url!=='string'||!/^https:\/\/script\.google\.com\/macros\/s\/[A-Za-z0-9_-]+\/exec$/.test(url)||
@@ -87,7 +98,7 @@ async function readGoogleBridge(){
  return data;
 }
 async function compute(){
- const secret=await getSecretValue(SECRET_NAME);
+ const secret=await readSecretText(SECRET_NAME);
  if(typeof secret!=='string'||secret.length<10)throw Error('Square seller authorization not configured');
  const squareGet=createSquareReadTransport({accessToken:secret,fetchImpl:wixFetch});
  return buildLastMinuteFeed({
@@ -125,7 +136,7 @@ export const getLastMinuteFeedForAdmin=webMethod(Permissions.Admin,async()=>{
 export const getLastMinutePreflightForAdmin=webMethod(Permissions.Admin,async()=>{
  let stage='square-secret',count=0,services=0,bookings=0;
  try{
-  const token=await getSecretValue(SECRET_NAME);
+  const token=await readSecretText(SECRET_NAME);
   if(typeof token!=='string'||token.length<10)throw Error('no token');
   const fetchJSON=createSquareReadTransport({accessToken:token,fetchImpl:wixFetch});
   stage='square-roster';
