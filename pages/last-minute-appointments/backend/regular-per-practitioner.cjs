@@ -63,20 +63,21 @@ function selectRegularPerPractitioner(snapshot, nowInput=Date.now()) {
       const all=candidateDays.get(day).sort((a,b)=>a.ms-b.ms||
         providerOrder.get(a.providerKey)-providerOrder.get(b.providerKey)||
         a.family.localeCompare(b.family)||a.serviceKey.localeCompare(b.serviceKey));
-      const pickedPublic=new Set(),pickedProviderClock=new Set(),clockTimes=[];
+      const pickedPublic=new Set(),pickedProviderClock=new Set(),clockTimesByFamily=new Map();
       for(let pass=0;pass<3;pass++){
         for(const providerKey of practitioners){
           const chosen=all.find(c=>{
             if(c.providerKey!==providerKey)return false;
             if(pickedPublic.has(c.family+'|'+c.startAt))return false;
             if(pickedProviderClock.has(providerKey+'|'+c.startAt))return false;
-            if(clockTimes.some(t=>t!==c.ms&&Math.abs(t-c.ms)<MIN_SPACING_MS))return false;
+            if((clockTimesByFamily.get(c.family)||[]).some(t=>t!==c.ms&&Math.abs(t-c.ms)<MIN_SPACING_MS))return false;
             return true;
           });
           if(!chosen)continue;
           pickedPublic.add(chosen.family+'|'+chosen.startAt);
           pickedProviderClock.add(providerKey+'|'+chosen.startAt);
-          if(!clockTimes.includes(chosen.ms))clockTimes.push(chosen.ms);
+          if(!clockTimesByFamily.has(chosen.family))clockTimesByFamily.set(chosen.family,[]);
+          if(!clockTimesByFamily.get(chosen.family).includes(chosen.ms))clockTimesByFamily.get(chosen.family).push(chosen.ms);
           // This is a service/category + start, not a provider booking or hold.
           selected.push({id:'lm_'+chosen.family.replace(/-/g,'_')+'_'+chosen.ms.toString(36),
             serviceKey:chosen.serviceKey,serviceName:chosen.serviceName,family:chosen.family,
