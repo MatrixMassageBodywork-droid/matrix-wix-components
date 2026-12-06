@@ -33,7 +33,7 @@ function normalizeBooking(b,locationId){
    const minutes=whole(seg.duration_minutes,480);
    if(minutes===0)throw Error('zero duration');
    const intermission=whole(seg.intermission_minutes,240);
-   const end=t+(minutes+(i===b.appointment_segments.length-1?transition:0))*MIN;
+   const end=t+(minutes+intermission+(i===b.appointment_segments.length-1?transition:0))*MIN;
    // Preserve privately only time and staff ID for conflict evaluation.
    occupancy.push({providerKey:seg.team_member_id,startAt:new Date(t).toISOString(),endAt:new Date(end).toISOString(),kind:'booking'});
    t=t+(minutes+intermission)*MIN;
