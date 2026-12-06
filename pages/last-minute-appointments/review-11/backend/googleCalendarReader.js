@@ -58,7 +58,11 @@ export function mergeLiveGoogleCoverage({rows,roster,bridge,nowMs=Date.now()}){
  if(providers.size!==roster.length||roster.some(key=>!providers.has(key)))throw Error('Google roster coverage incomplete');
  for(const resource of bridge.resources){
    if(!resource||typeof resource.name!=='string'||resources.has(resource.name))throw Error('duplicate resource');
-   resources.set(resource.name,ranges(resource.busy,'resource busy'));
+   resources.set(resource.name,{
+     busy:ranges(resource.busy,'resource busy'),
+     work:ranges(resource.work,'resource work'),
+     closedDates:resource.closedDates
+   });
  }
  if(!resources.has('recoveryRoom')||!resources.has('redLightPanel'))throw Error('recovery calendars incomplete');
  const policies=new Map();
@@ -95,10 +99,22 @@ export function mergeLiveGoogleCoverage({rows,roster,bridge,nowMs=Date.now()}){
  if(recoveryRows.length!==1)throw Error('recovery policy missing');
  const rec=recoveryRows[0];
  if(rec.roomOccupancyCovered!==true||rec.ownerHandoffCovered!==true)throw Error('recovery policy incomplete');
- const additions=[...resources.get('recoveryRoom'),...resources.get('redLightPanel')];
- const mergedRec={...rec,sharedBusyJson:JSON.stringify([
-   ...parseExisting(rec.sharedBusyJson,'private room blocks'),...additions
- ])};
+ const room=resources.get('recoveryRoom'),panel=resources.get('redLightPanel');
+ if(!Array.isArray(room.closedDates)||room.closedDates.length>30||
+    room.closedDates.some(d=>typeof d!=='string'||!DATE.test(d)))throw Error('recovery closures incomplete');
+ for(const date of days){
+   const workOnDay=room.work.filter(x=>touchesDate(x,date));
+   const closedExplicit=room.closedDates.includes(date);
+   if((!workOnDay.length&&!closedExplicit)||(workOnDay.length&&closedExplicit)){
+     throw Error('recovery operating window not verified');
+   }
+ }
+ const mergedRec={...rec,
+   wellnessOpenIntervalsJson:JSON.stringify(room.work),
+   sharedBusyJson:JSON.stringify([
+     ...parseExisting(rec.sharedBusyJson,'private room blocks'),...room.busy,...panel.busy
+   ])
+ };
  const rest=rows.filter(x=>x.kind!=='staff_day'&&x.kind!=='staff_policy'&&x.kind!=='recovery_control');
  return [...rest,...staffDays,mergedRec];
 }
