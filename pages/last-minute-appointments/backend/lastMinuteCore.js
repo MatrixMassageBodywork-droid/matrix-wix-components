@@ -10,25 +10,21 @@ import {decodePrivateSchedule} from './privateScheduleReader.js';
 import {generateRegularCandidates} from './regularCandidateGenerator.js';
 import {selectRegularPerPractitioner} from './regularPerPractitioner.js';
 import {suggestRecoveryRequests} from './recoveryRequests.js';
+import {PUBLIC_SERVICES} from './publicServiceRegistry.js';
 const ZONE='America/Chicago', MAX_AGE=90000;
-const PUBLIC={
- 'massage':['Massage','massage',60],
- 'facial':['Facial','facials',60],
- 'head-spa':['Head Spa','head-spa',60],
- 'lashes':['Lashes','lashes',60],
- 'sauna-30':['Infrared Sauna','sauna',30],
- 'red-light-30':['Full-Body Red Light','red-light',30]
-};
+
 function unavailable(nowMs){return {status:'unavailable',generatedAt:new Date(nowMs).toISOString(),
  expiresAt:new Date(nowMs+Math.min(MAX_AGE,30000)).toISOString(),timezone:ZONE,slots:[]};}
 function sanitize(slots,nowMs){
  if(!Array.isArray(slots)||slots.length>1000)throw Error('invalid public count');
  return slots.map(s=>{
-  if(!s||!Object.prototype.hasOwnProperty.call(PUBLIC,s.serviceKey))throw Error('public service not approved');
-  const [serviceName,family,durationMinutes]=PUBLIC[s.serviceKey];
+  if(!s||!Object.prototype.hasOwnProperty.call(PUBLIC_SERVICES,s.serviceKey))throw Error('public service not approved');
+  const spec=PUBLIC_SERVICES[s.serviceKey];
+  const {serviceName,family,durationMinutes}=spec;
   if(s.serviceName!==serviceName||s.family!==family||s.durationMinutes!==durationMinutes)throw Error('service binding mismatch');
   const start=Date.parse(s.startAt);
   if(!Number.isFinite(start)||start<=nowMs||start>nowMs+86400000)throw Error('out-of-horizon time');
+  if(spec.startsBefore&&start>=Date.parse(spec.startsBefore))throw Error('expired seasonal service');
   const deadline=Date.parse(s.requestDeadlineAt);
   if(!Number.isFinite(deadline)||deadline>start||deadline<=nowMs)throw Error('request deadline invalid');
   if(typeof s.id!=='string'||!/^[A-Za-z0-9_-]{6,96}$/.test(s.id))throw Error('public slot id');
