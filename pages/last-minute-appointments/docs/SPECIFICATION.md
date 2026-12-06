@@ -3,7 +3,7 @@
 **Project:** FACIAL WEB SEO PW  
 **Prepared:** December 5, 2026, America/Chicago  
 **Scope:** New everyday website page and its own main-menu item; read-only availability; customer-initiated text requests.  
-**Current delivery state:** Design and deterministic selector prepared. Actual within-24-hour availability source is **BLOCKED / NOT VERIFIED**. No production release is authorized by this document.
+**Current delivery state:** Review 4 page and menu are **SAVED / VERIFIED in native Wix Preview**, final observed saved revision **1502, December 5 at 11:12 p.m. Central**. Actual within-24-hour availability source remains **BLOCKED / NOT VERIFIED**. Production publication was **NOT PERFORMED**. See `docs/FINAL-RECEIPT.md` for the controlling evidence and exact source pin. Build manifests preserve their build-time status; the final receipt supersedes their pre-installation status.
 
 ## 1. Outcome and publication boundary
 
@@ -29,7 +29,7 @@ The project source list attached to this ChatGPT project is empty. Connected can
 | [AV165 source diagnosis](https://docs.google.com/document/d/1l_hcYJ5XLW_e-214NYL7lURzuDpIqRtEbtv9rVhOqEg/edit) | Earlier same-day Direct-Claim logic used owner-declared windows minus observed bookings. Personal events/non-booking blocks were not asserted; this is not full availability coverage. |
 | [MATRIX-neutral copy standard](https://drive.google.com/file/d/1PbMqtSxR7N7Y30PHJTndRWb3X38eAU3H/view) | New copy is service/Matrix-based. Later addendum preserves existing founder/About copy and genuine reviews; do not perform unrelated cleanup. |
 
-**Fresh root live check in this task:** Site History independently confirmed published **1485 at 8:38 p.m. Central** and later saved drafts, latest observed **1490 at 10:21 p.m. Central**. The page inventory/menu did not contain this last-minute page. These observations are a baseline, not permission to restore or publish unrelated drafts. Recheck immediately before mutations.
+**Starting baseline in this task:** Site History independently confirmed published **1485 at 8:38 p.m. Central** and later saved drafts, then **1490 at 10:21 p.m. Central**. The page was absent at that starting observation. It now exists as page **p8iyg**, with menu placement verified after BOOK NOW. Final history showed saved **1502 at 11:12 p.m. Central**; the Published filter still showed **8:38 p.m. Central** as its newest release. Never recreate the page or restore a revision merely to match an older checkpoint; preserve unrelated pending drafts.
 
 Protected identities:
 
@@ -139,12 +139,16 @@ Current candidate identities are supplied by `page-config.json` and the selected
 | Custom tag | `matrix-last-minute-page` |
 | Velo element ID | `matrixLastMinutePage` / `$w('#matrixLastMinutePage')` |
 | Data attribute | `availability-data` |
-| Proposed Wix-hosted renderer file | `public/custom-elements/matrixLastMinutePage.js` |
+| Installed renderer source | **Server URL** pinned to review 4 commit `447874d5de9ddf30ce82aa0fcc51be62545b7b5d`; exact URL below |
 | SEO title | Last-Minute Appointments in Salem, WI \| Matrix Massage & Bodywork |
 | SEO description | Looking for a massage, facial, head spa or lash appointment within 24 hours? Check last-minute openings at Matrix in Salem, WI and text to request your time. |
 | Canonical after approved release | `https://www.matrixmassage.net/last-minute-appointments-salem-wi` |
 
-No Wix page/section/native component ID or new publication revision is invented here. Capture those from actual creation/readback. If any proposed ID/path already exists, read it and stop for a scoped merge decision instead of overwriting it.
+Verified native identities: page **p8iyg**; section **comp-mxbcvwc1 / #section1**; custom element **comp-mxbcznea / #matrixLastMinutePage**. These already exist. Read them before any continuation and do not create duplicates.
+
+Exact installed source: `https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@447874d5de9ddf30ce82aa0fcc51be62545b7b5d/pages/last-minute-appointments/review-4/renderer.js`. HTTP 200, JavaScript content type, 40,187 bytes and SHA-256 `8d513435fd256aa5e988438c14c429eacf63c7d953d243f1418ab4763f9068f8` matched the reviewed local bytes. Native source URL and tag were reopened and read back after Save.
+
+The initial Velo-file binding produced `No getter registered for type customElementsPointer`; the supported Server URL source resolved it. `public/custom-elements/matrixLastMinutePage.js` remains a saved, unbound review-2 archival copy. Do not mistake it for the currently installed source or overwrite it as a continuation step.
 
 The production renderer contains no demo openings. The separate noindex proof may contain clearly labeled deterministic fixtures. Never install `preview.html`, copy its noindex head into production, or load a fixture into a live public attribute/feed.
 
@@ -157,7 +161,7 @@ The current runtime encodes the body into a `sms:+12629399325` URI; iOS uses the
 ## 7. Delivery files and runtime limits
 
 - `body.html`, `style.css`, `page-config.json`, `runtime.js`: authored frontend sources.
-- `review-1/renderer.js`, `review-1/WIX_SEO_SNIPPET_CANDIDATE.js`, `review-1/faq-schema.json`, `review-1/build-manifest.json`: current review candidate; use only the final review explicitly selected in the root receipt.
+- `review-4/renderer.js`, `review-4/WIX_SEO_SNIPPET_CANDIDATE.js`, `review-4/faq-schema.json`, `review-4/build-manifest.json`: selected final build. Reviews 1–3 are preserved history. Review-4 body, SEO snippet and FAQ are byte-identical to reviews 2–3; the later changes repair browser bootstrap, native host sizing and decorative arrows.
 - `backend/select-slots.mjs`: pure selector and private-snapshot normalization; **not** a Square adapter or a deployable Wix backend as-is. It currently imports `node:crypto` and needs a reviewed runtime-compatible integration before deployment.
 - `backend/select-slots.test.mjs`, `runtime.test.cjs`: deterministic local verification.
 - `docs/WORK.md`: bounded live execution and evidence steps.
@@ -174,4 +178,4 @@ Layout targets: actual CSS viewports **320, 390, 1280, 1440 and 1920 px**, with 
 
 Publish only after live-feed acceptance or an explicit owner-approved narrower release, exact reviewed revision approval, and reconciliation of unrelated saved drafts. After approved publication, independently verify the permanent route, menu, public feed, title/description/canonical/indexing and current source. A source commit, saved draft or preview is not publication.
 
-Receipts must separately state **DESIGNED / SAVED / VERIFIED / TESTED / PUBLISHED / BLOCKED / NOT TESTED**, actual source hashes, editor/public revisions, timestamps, data coverage and remaining dependency. Current honest result: the page design and selector can be reviewed; automatic live availability is not established.
+Receipts must separately state **DESIGNED / SAVED / VERIFIED / TESTED / PUBLISHED / BLOCKED / NOT TESTED**, actual source hashes, editor/public revisions, timestamps, data coverage and remaining dependency. Current result: the native page/menu draft and tested selector are saved and reviewable; automatic live availability is not established, and the page has not been published.
