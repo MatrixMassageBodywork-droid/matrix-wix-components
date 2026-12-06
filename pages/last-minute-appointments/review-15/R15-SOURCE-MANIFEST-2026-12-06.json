@@ -1,0 +1,122 @@
+{
+  "purpose": "MATRIX R15 request-only Square bookings + Google Sheets hours + optional personal Google Busy",
+  "status": "SOURCE SAVED / TEST FIXTURES PASSED / WIX NOT INSTALLED / GOOGLE WEB APP NOT DEPLOYED",
+  "sourceCommit": "954a4eab5e4b52175c1aa5e400fb847eceb7b75a",
+  "repo": "MatrixMassageBodywork-droid/matrix-wix-components",
+  "manifest": [
+    {
+      "path": "pages/last-minute-appointments/backend/squareReadTransport.js",
+      "blobSha": "7582190263b54ac85dccace32091f1f659049d78",
+      "characters": 1361
+    },
+    {
+      "path": "pages/last-minute-appointments/backend/squareRosterReader.js",
+      "blobSha": "f3de1a9162fda02e50ad8bc7511f672a0370a7f1",
+      "characters": 1410
+    },
+    {
+      "path": "pages/last-minute-appointments/backend/squareBookingsReader.js",
+      "blobSha": "7a76b1c91d14c24a55cbbc2aa6c0d84406c4c914",
+      "characters": 4566
+    },
+    {
+      "path": "pages/last-minute-appointments/backend/regularPerPractitioner.js",
+      "blobSha": "0d29ceaca238e70d458c8b3cf50bb523d4fcfa52",
+      "characters": 5434
+    },
+    {
+      "path": "pages/last-minute-appointments/backend/publicServiceRegistry.js",
+      "blobSha": "e67d904c477985611e9f1b4e0135973f26690d38",
+      "characters": 4355
+    },
+    {
+      "path": "pages/last-minute-appointments/review-13/backend/recoveryRequests.js",
+      "blobSha": "75dc1f53c5f28eeee87a1f067954d23abc04d036",
+      "characters": 4846
+    },
+    {
+      "path": "pages/last-minute-appointments/review-15/backend/regularCandidateGenerator.js",
+      "blobSha": "3d5d8d58a9812578712365411343af557fa10e02",
+      "characters": 5396
+    },
+    {
+      "path": "pages/last-minute-appointments/review-15/backend/sheetScheduleReader.js",
+      "blobSha": "41544f704d0e97592dad1efba7fd07a900653b89",
+      "characters": 7338
+    },
+    {
+      "path": "pages/last-minute-appointments/review-15/backend/serviceMap.js",
+      "blobSha": "10a3411e27858656d8aa57e0603bfbe9e7771fda",
+      "characters": 10035
+    },
+    {
+      "path": "pages/last-minute-appointments/review-15/backend/lastMinuteCore.js",
+      "blobSha": "0aef879209ad5026521bd91d0dc76f8bebbcc3ea",
+      "characters": 5595
+    },
+    {
+      "path": "pages/last-minute-appointments/review-15/wix/backend/lastMinuteAvailability.web.js",
+      "blobSha": "86ab4362b3feb517721f23b89ae7fbb8546a3125",
+      "characters": 4852
+    },
+    {
+      "path": "pages/last-minute-appointments/review-15/google-broker/Code.gs",
+      "blobSha": "13319f784516ee6542e5519641628ddeec1b9e95",
+      "characters": 7701
+    },
+    {
+      "path": "pages/last-minute-appointments/review-15/google-broker/appsscript.json",
+      "blobSha": "97f071817e9201f181bee36cf8be4334d6456096",
+      "characters": 228
+    },
+    {
+      "path": "pages/last-minute-appointments/review-15/google-broker/appsscript.optional-calendar.json",
+      "blobSha": "be692c54998cbca6169f4a85a9e87602e7143650",
+      "characters": 285
+    },
+    {
+      "path": "pages/last-minute-appointments/review-9/renderer.js",
+      "blobSha": "cf3c1afed9b31850d1b4d660cfd9cbfcdeaa73e6",
+      "characters": 46677
+    },
+    {
+      "path": "pages/last-minute-appointments/wix/page-code/REVIEW-10-AVAILABILITY-BINDING-CANDIDATE.js",
+      "blobSha": "7cb3bc061cf03ca992509e2cbd76692582e588ab",
+      "characters": 8443
+    }
+  ],
+  "googleSheet": {
+    "id": "1nfNrJ10KIW7rfwUxWGHL-uVHLSHp2S5vxwF1syqV8Yk",
+    "url": "https://docs.google.com/spreadsheets/d/1nfNrJ10KIW7rfwUxWGHL-uVHLSHp2S5vxwF1syqV8Yk/edit?usp=drivesdk",
+    "status": "CREATED/VERIFIED; all staff weekday hours UNSET"
+  },
+  "liveSite": {
+    "id": "cdec8df6-d518-4859-9f1e-f06bf5346d41",
+    "pageId": "p8iyg"
+  },
+  "dependencies": [
+    "User-approved production Square PAT stored Wix Secrets; full-account access despite read-only code",
+    "User-approved Google Apps Script web deployment under Matrix owner with high-entropy shared key; read-only code but full Sheets OAuth needed for standalone SpreadsheetApp.openById",
+    "Populate at least one staff/day in Google Sheet from verified Square Appointments schedule; unknown days remain UNSET",
+    "Owner approval before publishing a new Wix revision"
+  ],
+  "nonblocking": [
+    "Google personal Busy read unavailable or stale",
+    "Square-only Personal Events and recurring booking exceptions not reflected",
+    "Recovery Room weekly hours UNSET; sauna and red-light remain generic request buttons",
+    "Incomplete provider week; offer only validated dates/staff"
+  ],
+  "doNotTouch": [
+    "existing appointments",
+    "24h Square online booking cutoff",
+    "Square service prices, durations and transitions",
+    "existing calendar Import Only connections",
+    "existing 21 CMS collections and promo scripts/gates",
+    "Wix unrelated draft pages"
+  ],
+  "tests": [
+    "full R15 core fixtures: 3 practitioners -> 9 regular slots on one date; one unknown staff -> remaining 6; stale/missing Sheet -> unavailable; Google personal Busy missing -> regular slots stay",
+    "Google Apps Script code mock against native Sheet headers: status and schema pass, wrong key denies",
+    "Wix Velo source local syntax/admin preflight fixtures passed"
+  ]
+}
