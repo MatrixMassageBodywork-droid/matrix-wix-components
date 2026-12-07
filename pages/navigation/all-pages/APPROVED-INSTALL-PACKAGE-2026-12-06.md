@@ -1,7 +1,9 @@
 # Shared footer and All Pages directory — approved content package
 
 Date: December 6, 2026, America/Chicago.
-Status: PREPARED; NOT INSTALLED; NOT PUBLISHED; live visual QA NOT TESTED.
+Status: PUBLISHED / LIVE VERIFIED December 6, 2026, 8:40 PM America/Chicago.
+Current implementation and QA: [PUBLISHED-VERIFICATION-2026-12-06.md](PUBLISHED-VERIFICATION-2026-12-06.md).
+The preparation-time blocker and checklist below are historical; installation is complete. Native Wix link behavior and final layout are recorded in the verification file.
 User approved grouped footer and directory with “Please do it.”
 Two contextual lash links in existing blogs are already published and verified. Do not repeat those changes.
 
