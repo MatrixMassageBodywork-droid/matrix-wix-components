@@ -1,0 +1,591 @@
+{
+  "version": 1,
+  "date_chicago": "2026-12-08",
+  "prepared_at_utc": "2026-12-08T16:56:25.178702+00:00",
+  "status_at_preparation": "PREPARED / VERIFIED LOCALLY / NOT INSTALLED / NOT PUBLISHED",
+  "purpose": "Archive strictly URL-only candidates from verified current native code before live URL migration. Installation and publication have separate receipts.",
+  "scope": "Exact two absolute URL literals only. No layout, campaign, regex input, controller structure, index gate, or unrelated link changes.",
+  "replacements": [
+    {
+      "kind": "facials",
+      "old": "https://www.matrixmassage.net/spa-and-beauty-services-salem-wi/facials-salem-wi",
+      "new": "https://www.matrixmassage.net/custom-facials-salem-wi"
+    },
+    {
+      "kind": "lashes",
+      "old": "https://www.matrixmassage.net/spa-and-beauty-services-salem-wi/eyelash-extensions-salem-wi",
+      "new": "https://www.matrixmassage.net/eyelash-extensions-salem-wi"
+    }
+  ],
+  "summary": {
+    "captured_files": 13,
+    "modified_files": 11,
+    "unchanged_files": 2,
+    "facials_substitutions": 18,
+    "lashes_substitutions": 6
+  },
+  "files": [
+    {
+      "source_id": "ghmgt",
+      "name": "Home",
+      "before": {
+        "bytes": 24866,
+        "sha256": "8589dbf8de3ca89136bcfdffbaf978220aae0b1feed7d4feae55dbea14affd99",
+        "utf16_code_units": 24819,
+        "lf_count": 39,
+        "cr_count": 0,
+        "trailing_lf_count": 1
+      },
+      "after": {
+        "bytes": 24807,
+        "sha256": "baf33d423a2f49fdf191b97adae80682938f3b4e34be2fb26e9b2368c21710ba",
+        "utf16_code_units": 24760,
+        "lf_count": 39,
+        "cr_count": 0,
+        "trailing_lf_count": 1
+      },
+      "replacement_counts": {
+        "facials": 1,
+        "lashes": 1
+      },
+      "changed": true,
+      "qa": {
+        "only_approved_exact_url_literals_changed": true,
+        "all_other_original_byte_slices_preserved": true,
+        "line_endings_and_terminal_newlines_preserved": true,
+        "protected_literal_checks": {
+          "\"/facials-salem-wi\"": true,
+          "https://www.matrixmassage.net/waxing-salem-wi": true,
+          "https://www.matrixmassage.net/spa-and-beauty-services-salem-wi/waxing-salem-wi": true
+        }
+      },
+      "candidate_repository_path": "pages/navigation/service-url-cleanup-2026-12-08/native-code/home.ghmgt.candidate.js",
+      "installation_instruction": "Prepared exact candidate; requires native save and full readback. This source commit performs no installation.",
+      "published_1568_comparison": {
+        "exact_match": true,
+        "published_source_sha256": "8589dbf8de3ca89136bcfdffbaf978220aae0b1feed7d4feae55dbea14affd99",
+        "source_path_in_map": "public/pages/ghmgt.js"
+      }
+    },
+    {
+      "source_id": "ualp6",
+      "name": "Spa & Beauty",
+      "before": {
+        "bytes": 13330,
+        "sha256": "0edd6776aabcdd8a5cca1bf1d502f2df28a819d953a639ffbce3632936d0f51e",
+        "utf16_code_units": 13293,
+        "lf_count": 17,
+        "cr_count": 0,
+        "trailing_lf_count": 0
+      },
+      "after": {
+        "bytes": 13271,
+        "sha256": "33696d6d1bf0b5e046b90e930d9d856361b8d2c792ca4b31bc870e06d5559223",
+        "utf16_code_units": 13234,
+        "lf_count": 17,
+        "cr_count": 0,
+        "trailing_lf_count": 0
+      },
+      "replacement_counts": {
+        "facials": 1,
+        "lashes": 1
+      },
+      "changed": true,
+      "qa": {
+        "only_approved_exact_url_literals_changed": true,
+        "all_other_original_byte_slices_preserved": true,
+        "line_endings_and_terminal_newlines_preserved": true,
+        "protected_literal_checks": {
+          "\"/facials-salem-wi\"": true,
+          "https://www.matrixmassage.net/waxing-salem-wi": true,
+          "https://www.matrixmassage.net/spa-and-beauty-services-salem-wi/waxing-salem-wi": true
+        }
+      },
+      "candidate_repository_path": "pages/navigation/service-url-cleanup-2026-12-08/native-code/spa-beauty.ualp6.candidate.js",
+      "installation_instruction": "Prepared exact candidate; requires native save and full readback. This source commit performs no installation.",
+      "published_1568_comparison": {
+        "exact_match": true,
+        "published_source_sha256": "0edd6776aabcdd8a5cca1bf1d502f2df28a819d953a639ffbce3632936d0f51e",
+        "source_path_in_map": "public/pages/ualp6.js"
+      }
+    },
+    {
+      "source_id": "xkw6l",
+      "name": "Lash Extensions",
+      "before": {
+        "bytes": 19153,
+        "sha256": "2bed867f2b0f61e6c976998e05b20d73be608766df284003bc75a418c35223c0",
+        "utf16_code_units": 19153,
+        "lf_count": 6,
+        "cr_count": 0,
+        "trailing_lf_count": 1
+      },
+      "after": {
+        "bytes": 19127,
+        "sha256": "9d05991fe4b959afa3e390da62282111fd681d927ad1b80874b431cecc2171d8",
+        "utf16_code_units": 19127,
+        "lf_count": 6,
+        "cr_count": 0,
+        "trailing_lf_count": 1
+      },
+      "replacement_counts": {
+        "facials": 1,
+        "lashes": 0
+      },
+      "changed": true,
+      "qa": {
+        "only_approved_exact_url_literals_changed": true,
+        "all_other_original_byte_slices_preserved": true,
+        "line_endings_and_terminal_newlines_preserved": true,
+        "protected_literal_checks": {
+          "\"/facials-salem-wi\"": true,
+          "https://www.matrixmassage.net/waxing-salem-wi": true,
+          "https://www.matrixmassage.net/spa-and-beauty-services-salem-wi/waxing-salem-wi": true
+        }
+      },
+      "candidate_repository_path": "pages/navigation/service-url-cleanup-2026-12-08/native-code/lash-extensions.xkw6l.candidate.js",
+      "installation_instruction": "Prepared exact candidate; requires native save and full readback. This source commit performs no installation.",
+      "published_1568_comparison": {
+        "exact_match": true,
+        "published_source_sha256": "2bed867f2b0f61e6c976998e05b20d73be608766df284003bc75a418c35223c0",
+        "source_path_in_map": "public/pages/xkw6l.js"
+      }
+    },
+    {
+      "source_id": "rrxx1",
+      "name": "Facials",
+      "before": {
+        "bytes": 18391,
+        "sha256": "a532a2b967b5e675c3b8e1dfdbca7814bdeb02097239747d3adb4f3261b85d41",
+        "utf16_code_units": 18366,
+        "lf_count": 7,
+        "cr_count": 0,
+        "trailing_lf_count": 2
+      },
+      "after": {
+        "bytes": 18391,
+        "sha256": "a532a2b967b5e675c3b8e1dfdbca7814bdeb02097239747d3adb4f3261b85d41",
+        "utf16_code_units": 18366,
+        "lf_count": 7,
+        "cr_count": 0,
+        "trailing_lf_count": 2
+      },
+      "replacement_counts": {
+        "facials": 0,
+        "lashes": 0
+      },
+      "changed": false,
+      "qa": {
+        "only_approved_exact_url_literals_changed": true,
+        "all_other_original_byte_slices_preserved": true,
+        "line_endings_and_terminal_newlines_preserved": true,
+        "protected_literal_checks": {
+          "\"/facials-salem-wi\"": true,
+          "https://www.matrixmassage.net/waxing-salem-wi": true,
+          "https://www.matrixmassage.net/spa-and-beauty-services-salem-wi/waxing-salem-wi": true
+        }
+      },
+      "candidate_repository_path": null,
+      "installation_instruction": "NO CHANGE REQUIRED; do not paste or reinstall this source.",
+      "published_1568_comparison": {
+        "exact_match": true,
+        "published_source_sha256": "a532a2b967b5e675c3b8e1dfdbca7814bdeb02097239747d3adb4f3261b85d41",
+        "source_path_in_map": "public/pages/rrxx1.js"
+      }
+    },
+    {
+      "source_id": "t538a",
+      "name": "Gift Cards",
+      "before": {
+        "bytes": 14725,
+        "sha256": "17576996e6a876438ef9cd69f7f2290184b7340a92c429f90498e40e6f230e82",
+        "utf16_code_units": 14725,
+        "lf_count": 17,
+        "cr_count": 0,
+        "trailing_lf_count": 0
+      },
+      "after": {
+        "bytes": 14699,
+        "sha256": "3e8a0d9f184d4492dcabbba5597695171e809cd68707459de7a40fc0982b7d5c",
+        "utf16_code_units": 14699,
+        "lf_count": 17,
+        "cr_count": 0,
+        "trailing_lf_count": 0
+      },
+      "replacement_counts": {
+        "facials": 1,
+        "lashes": 0
+      },
+      "changed": true,
+      "qa": {
+        "only_approved_exact_url_literals_changed": true,
+        "all_other_original_byte_slices_preserved": true,
+        "line_endings_and_terminal_newlines_preserved": true,
+        "protected_literal_checks": {
+          "\"/facials-salem-wi\"": true,
+          "https://www.matrixmassage.net/waxing-salem-wi": true,
+          "https://www.matrixmassage.net/spa-and-beauty-services-salem-wi/waxing-salem-wi": true
+        }
+      },
+      "candidate_repository_path": "pages/navigation/service-url-cleanup-2026-12-08/native-code/gift-cards.t538a.candidate.js",
+      "installation_instruction": "Prepared exact candidate; requires native save and full readback. This source commit performs no installation.",
+      "published_1568_comparison": {
+        "exact_match": true,
+        "published_source_sha256": "17576996e6a876438ef9cd69f7f2290184b7340a92c429f90498e40e6f230e82",
+        "source_path_in_map": "public/pages/t538a.js"
+      }
+    },
+    {
+      "source_id": "dan8z",
+      "name": "Twin Lakes / Genoa City",
+      "before": {
+        "bytes": 18526,
+        "sha256": "910338bf96d16f30dce2149c0797afe78e66a70e79abdbf40ceefbf565071f0e",
+        "utf16_code_units": 18513,
+        "lf_count": 16,
+        "cr_count": 0,
+        "trailing_lf_count": 0
+      },
+      "after": {
+        "bytes": 18382,
+        "sha256": "a311cde381b5d14c7e90cd0e86315a5825c6a4d52d6d06a20c8cbe875591667d",
+        "utf16_code_units": 18369,
+        "lf_count": 16,
+        "cr_count": 0,
+        "trailing_lf_count": 0
+      },
+      "replacement_counts": {
+        "facials": 3,
+        "lashes": 2
+      },
+      "changed": true,
+      "qa": {
+        "only_approved_exact_url_literals_changed": true,
+        "all_other_original_byte_slices_preserved": true,
+        "line_endings_and_terminal_newlines_preserved": true,
+        "protected_literal_checks": {
+          "\"/facials-salem-wi\"": true,
+          "https://www.matrixmassage.net/waxing-salem-wi": true,
+          "https://www.matrixmassage.net/spa-and-beauty-services-salem-wi/waxing-salem-wi": true
+        }
+      },
+      "candidate_repository_path": "pages/navigation/service-url-cleanup-2026-12-08/native-code/twin-lakes-genoa-city.dan8z.candidate.js",
+      "installation_instruction": "Prepared exact candidate; requires native save and full readback. This source commit performs no installation.",
+      "published_1568_comparison": {
+        "exact_match": true,
+        "published_source_sha256": "910338bf96d16f30dce2149c0797afe78e66a70e79abdbf40ceefbf565071f0e",
+        "source_path_in_map": "public/pages/dan8z.js"
+      }
+    },
+    {
+      "source_id": "q3smg",
+      "name": "Bristol",
+      "before": {
+        "bytes": 18539,
+        "sha256": "07ef66970a50ed024c0404861df8005b36ec213dcf074e02970f26178444f558",
+        "utf16_code_units": 18530,
+        "lf_count": 16,
+        "cr_count": 0,
+        "trailing_lf_count": 0
+      },
+      "after": {
+        "bytes": 18395,
+        "sha256": "d029f89e56ca87d27ecd0b89d102bcdbce37ce6d7424174ed6e5a81c4fcde6c3",
+        "utf16_code_units": 18386,
+        "lf_count": 16,
+        "cr_count": 0,
+        "trailing_lf_count": 0
+      },
+      "replacement_counts": {
+        "facials": 3,
+        "lashes": 2
+      },
+      "changed": true,
+      "qa": {
+        "only_approved_exact_url_literals_changed": true,
+        "all_other_original_byte_slices_preserved": true,
+        "line_endings_and_terminal_newlines_preserved": true,
+        "protected_literal_checks": {
+          "\"/facials-salem-wi\"": true,
+          "https://www.matrixmassage.net/waxing-salem-wi": true,
+          "https://www.matrixmassage.net/spa-and-beauty-services-salem-wi/waxing-salem-wi": true
+        }
+      },
+      "candidate_repository_path": "pages/navigation/service-url-cleanup-2026-12-08/native-code/bristol.q3smg.candidate.js",
+      "installation_instruction": "Prepared exact candidate; requires native save and full readback. This source commit performs no installation.",
+      "published_1568_comparison": {
+        "exact_match": true,
+        "published_source_sha256": "07ef66970a50ed024c0404861df8005b36ec213dcf074e02970f26178444f558",
+        "source_path_in_map": "public/pages/q3smg.js"
+      }
+    },
+    {
+      "source_id": "l21lg",
+      "name": "Head Spa",
+      "before": {
+        "bytes": 15347,
+        "sha256": "8b0a1fbd188f1ddee74d598e36b45ddbb1af0a07459afb43aae260c405fd895b",
+        "utf16_code_units": 15347,
+        "lf_count": 6,
+        "cr_count": 0,
+        "trailing_lf_count": 1
+      },
+      "after": {
+        "bytes": 15295,
+        "sha256": "0e75ebcc6c2fc90e8941ca8ef3c2f449b7380ae8a76cdec0acbd30548818929e",
+        "utf16_code_units": 15295,
+        "lf_count": 6,
+        "cr_count": 0,
+        "trailing_lf_count": 1
+      },
+      "replacement_counts": {
+        "facials": 2,
+        "lashes": 0
+      },
+      "changed": true,
+      "qa": {
+        "only_approved_exact_url_literals_changed": true,
+        "all_other_original_byte_slices_preserved": true,
+        "line_endings_and_terminal_newlines_preserved": true,
+        "protected_literal_checks": {
+          "\"/facials-salem-wi\"": true,
+          "https://www.matrixmassage.net/waxing-salem-wi": true,
+          "https://www.matrixmassage.net/spa-and-beauty-services-salem-wi/waxing-salem-wi": true
+        }
+      },
+      "candidate_repository_path": "pages/navigation/service-url-cleanup-2026-12-08/native-code/head-spa.l21lg.candidate.js",
+      "installation_instruction": "Prepared exact candidate; requires native save and full readback. This source commit performs no installation.",
+      "published_1568_comparison": {
+        "exact_match": true,
+        "published_source_sha256": "8b0a1fbd188f1ddee74d598e36b45ddbb1af0a07459afb43aae260c405fd895b",
+        "source_path_in_map": "public/pages/l21lg.js"
+      }
+    },
+    {
+      "source_id": "ganam",
+      "name": "Waxing",
+      "before": {
+        "bytes": 11623,
+        "sha256": "d2259af95399a4a9e08c891af9634715d5a3950c640882d569ac92e8d3059996",
+        "utf16_code_units": 11623,
+        "lf_count": 4,
+        "cr_count": 0,
+        "trailing_lf_count": 1
+      },
+      "after": {
+        "bytes": 11597,
+        "sha256": "853f8c8a6834d7667519868b160c52b9cce89da9c89755877e644d9f358c4a2a",
+        "utf16_code_units": 11597,
+        "lf_count": 4,
+        "cr_count": 0,
+        "trailing_lf_count": 1
+      },
+      "replacement_counts": {
+        "facials": 1,
+        "lashes": 0
+      },
+      "changed": true,
+      "qa": {
+        "only_approved_exact_url_literals_changed": true,
+        "all_other_original_byte_slices_preserved": true,
+        "line_endings_and_terminal_newlines_preserved": true,
+        "protected_literal_checks": {
+          "\"/facials-salem-wi\"": true,
+          "https://www.matrixmassage.net/waxing-salem-wi": true,
+          "https://www.matrixmassage.net/spa-and-beauty-services-salem-wi/waxing-salem-wi": true
+        }
+      },
+      "candidate_repository_path": "pages/navigation/service-url-cleanup-2026-12-08/native-code/waxing.ganam.candidate.js",
+      "installation_instruction": "Prepared exact candidate; requires native save and full readback. This source commit performs no installation.",
+      "published_1568_comparison": {
+        "exact_match": true,
+        "published_source_sha256": "d2259af95399a4a9e08c891af9634715d5a3950c640882d569ac92e8d3059996",
+        "source_path_in_map": "public/pages/ganam.js"
+      }
+    },
+    {
+      "source_id": "masterPage",
+      "name": "Shared Master Page",
+      "before": {
+        "bytes": 2992,
+        "sha256": "57f1e43c4374ecb2e3148bcdb9f36ffbf9b3c4b7de09522b1d07de940d16125a",
+        "utf16_code_units": 2987,
+        "lf_count": 30,
+        "cr_count": 0,
+        "trailing_lf_count": 0
+      },
+      "after": {
+        "bytes": 2914,
+        "sha256": "83f3bdcae4b989d9775c58baf2864ced80decb997834e7747a2b4602d96ba09b",
+        "utf16_code_units": 2909,
+        "lf_count": 30,
+        "cr_count": 0,
+        "trailing_lf_count": 0
+      },
+      "replacement_counts": {
+        "facials": 3,
+        "lashes": 0
+      },
+      "changed": true,
+      "qa": {
+        "only_approved_exact_url_literals_changed": true,
+        "all_other_original_byte_slices_preserved": true,
+        "line_endings_and_terminal_newlines_preserved": true,
+        "protected_literal_checks": {
+          "\"/facials-salem-wi\"": true,
+          "https://www.matrixmassage.net/waxing-salem-wi": true,
+          "https://www.matrixmassage.net/spa-and-beauty-services-salem-wi/waxing-salem-wi": true,
+          "masterPage_all_replace_regex_inputs_exact": true
+        }
+      },
+      "candidate_repository_path": "pages/navigation/service-url-cleanup-2026-12-08/native-code/masterPage.candidate.js",
+      "installation_instruction": "Prepared exact candidate; requires native save and full readback. This source commit performs no installation.",
+      "published_1568_comparison": {
+        "exact_match": true,
+        "published_source_sha256": "57f1e43c4374ecb2e3148bcdb9f36ffbf9b3c4b7de09522b1d07de940d16125a",
+        "source_path_in_map": "public/pages/masterPage.js"
+      }
+    },
+    {
+      "source_id": "matrix-pathway-markup",
+      "name": "Public Pathway Markup Helper",
+      "before": {
+        "bytes": 12121,
+        "sha256": "adbebf22e01c81084c4b77111980496a0aaf2ff85e9c0b8804297eb44ddce9ec",
+        "utf16_code_units": 12117,
+        "lf_count": 127,
+        "cr_count": 0,
+        "trailing_lf_count": 1
+      },
+      "after": {
+        "bytes": 12095,
+        "sha256": "e0888d8506bc08ed4320d17e6a5f9fc280d845c02055a798c1dd20a52905e0ea",
+        "utf16_code_units": 12091,
+        "lf_count": 127,
+        "cr_count": 0,
+        "trailing_lf_count": 1
+      },
+      "replacement_counts": {
+        "facials": 1,
+        "lashes": 0
+      },
+      "changed": true,
+      "qa": {
+        "only_approved_exact_url_literals_changed": true,
+        "all_other_original_byte_slices_preserved": true,
+        "line_endings_and_terminal_newlines_preserved": true,
+        "protected_literal_checks": {
+          "\"/facials-salem-wi\"": true,
+          "https://www.matrixmassage.net/waxing-salem-wi": true,
+          "https://www.matrixmassage.net/spa-and-beauty-services-salem-wi/waxing-salem-wi": true
+        }
+      },
+      "candidate_repository_path": "pages/navigation/service-url-cleanup-2026-12-08/native-code/matrix-pathway-markup.candidate.js",
+      "installation_instruction": "Prepared exact candidate; requires native save and full readback. This source commit performs no installation.",
+      "published_1568_comparison": {
+        "exact_match": true,
+        "published_source_sha256": "adbebf22e01c81084c4b77111980496a0aaf2ff85e9c0b8804297eb44ddce9ec",
+        "source_path_in_map": "public/matrix-pathway-markup.js"
+      }
+    },
+    {
+      "source_id": "matrix-pathway-page",
+      "name": "Native Pathway Custom Element Renderer",
+      "before": {
+        "bytes": 24171,
+        "sha256": "2b60caaba98a9a42fe35f8a023c771370c5277c1cdca9deb4cf6acfdc9ef3543",
+        "utf16_code_units": 24165,
+        "lf_count": 185,
+        "cr_count": 0,
+        "trailing_lf_count": 1
+      },
+      "after": {
+        "bytes": 24145,
+        "sha256": "65e894f63116c6dbd412e4f4a5556351bbe79da5761039a5dc2a2462189dee7e",
+        "utf16_code_units": 24139,
+        "lf_count": 185,
+        "cr_count": 0,
+        "trailing_lf_count": 1
+      },
+      "replacement_counts": {
+        "facials": 1,
+        "lashes": 0
+      },
+      "changed": true,
+      "qa": {
+        "only_approved_exact_url_literals_changed": true,
+        "all_other_original_byte_slices_preserved": true,
+        "line_endings_and_terminal_newlines_preserved": true,
+        "protected_literal_checks": {
+          "\"/facials-salem-wi\"": true,
+          "https://www.matrixmassage.net/waxing-salem-wi": true,
+          "https://www.matrixmassage.net/spa-and-beauty-services-salem-wi/waxing-salem-wi": true
+        }
+      },
+      "candidate_repository_path": "pages/navigation/service-url-cleanup-2026-12-08/native-code/matrix-pathway-page.candidate.js",
+      "installation_instruction": "Prepared exact candidate; requires native save and full readback. This source commit performs no installation.",
+      "selected_source_configuration": {
+        "template_id": "cib8y",
+        "component_id": "comp-muptaijc",
+        "element_id": "#matrixPathwayPage",
+        "tag_name": "matrix-pathway-page",
+        "source_type": "Velo file",
+        "source_file": "public/custom-elements/matrix-pathway-page.js",
+        "verification": "Native Choose Source capture and full before-code exact match to approved November25 renderer hash.",
+        "approved_nov25_sha256": "2b60caaba98a9a42fe35f8a023c771370c5277c1cdca9deb4cf6acfdc9ef3543"
+      }
+    },
+    {
+      "source_id": "cib8y",
+      "name": "Dynamic Facial Pathway Controller",
+      "before": {
+        "bytes": 10948,
+        "sha256": "9eacf2e187ec350425e0614f204a1047f93e3a76c4d1b21b02184ea62d2055b8",
+        "utf16_code_units": 10946,
+        "lf_count": 212,
+        "cr_count": 0,
+        "trailing_lf_count": 1
+      },
+      "after": {
+        "bytes": 10948,
+        "sha256": "9eacf2e187ec350425e0614f204a1047f93e3a76c4d1b21b02184ea62d2055b8",
+        "utf16_code_units": 10946,
+        "lf_count": 212,
+        "cr_count": 0,
+        "trailing_lf_count": 1
+      },
+      "replacement_counts": {
+        "facials": 0,
+        "lashes": 0
+      },
+      "changed": false,
+      "qa": {
+        "only_approved_exact_url_literals_changed": true,
+        "all_other_original_byte_slices_preserved": true,
+        "line_endings_and_terminal_newlines_preserved": true,
+        "protected_literal_checks": {
+          "\"/facials-salem-wi\"": true,
+          "https://www.matrixmassage.net/waxing-salem-wi": true,
+          "https://www.matrixmassage.net/spa-and-beauty-services-salem-wi/waxing-salem-wi": true
+        }
+      },
+      "candidate_repository_path": null,
+      "installation_instruction": "NO CHANGE REQUIRED; do not paste or reinstall this source.",
+      "published_1568_comparison": {
+        "exact_match": true,
+        "published_source_sha256": "9eacf2e187ec350425e0614f204a1047f93e3a76c4d1b21b02184ea62d2055b8",
+        "source_path_in_map": "public/pages/cib8y.js"
+      }
+    }
+  ],
+  "before_source_evidence": "docs/website-architecture/audits/2026-12-08/execution/native-code/before-source-evidence.json",
+  "candidate_verification": "docs/website-architecture/audits/2026-12-08/execution/native-code/candidate-verification.json",
+  "source_authority_commit_before_this_save": "2b1e0b179ad9e897c0171a1916d3848c86b91f85",
+  "existing_delivery_branch_preserved": "delivery/service-url-cleanup-2026-12-08",
+  "existing_delivery_commit_preserved": "ae3dfc29a31c2b23518994d3559810b0038cae14",
+  "limitations": [
+    "The original 12 native sources were verified byte-for-byte against published revision 1568 source-map originals; the native pathway renderer was separately captured and matched to its approved November 25 hash.",
+    "This source save does not change Wix, renderer settings, redirects, the existing delivery branch, campaign flags, or publication state.",
+    "These source comparisons do not certify all other unpublished Wix layout, SEO, settings, or CMS changes."
+  ]
+}
