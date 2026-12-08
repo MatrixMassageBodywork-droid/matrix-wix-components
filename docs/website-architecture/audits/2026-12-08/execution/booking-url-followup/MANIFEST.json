@@ -1,0 +1,78 @@
+{
+  "status": "PREPARED / VERIFIED LOCALLY / NOT INSTALLED / NOT PUBLISHED",
+  "prepared_at_utc": "2026-12-08T17:57:23.564785+00:00",
+  "scope": "Two exact URL literal replacements in the current Booking lower renderer and its current Velo SEO mirror; no other source bytes changed.",
+  "page_id": "n58rv",
+  "page_url": "https://www.matrixmassage.net/book-appointments-salem-wi",
+  "component_id": "comp-mw6mfzf7",
+  "element_id": "#matrixBookingLower",
+  "custom_element_tag": "matrix-booking-lower",
+  "public_baseline_revision": "1610",
+  "baseline_selected_renderer": "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@04b011f300bcf56732f265c31da1a986c362109c/pages/booking/install-1/lower.js",
+  "baseline_native_bundle_url": "https://bundler-velo.parastorage.com/v_metaSiteId_cdec8df6-d518-4859-9f1e-f06bf5346d41/gridAppId_c3a2fb29-9153-4cf6-89e9-dfa6611b7357/filePath_public_delimiter_pages_delimiter_n58rv.js/fileType_js/compression_gzip/depToken_/bundlerRuntimeExperiments_bundlerTrafficToAws-typescriptListExportedFunctions/additionalOptions_?init-platform-api-provider=true&get-app-def-id-from-package-name=false&disable-yarn-pnp-mode=false",
+  "baseline_native_source_map_url": "https://bundler.wix-code.com/cdec8df6-d518-4859-9f1e-f06bf5346d41/undefined/c3a2fb29-9153-4cf6-89e9-dfa6611b7357/pages/n58rv.js.map",
+  "baseline_native_source_path": "public/pages/n58rv.js",
+  "native_current_matches_published_source_bytes": true,
+  "mappings": {
+    "https://www.matrixmassage.net/spa-and-beauty-services-salem-wi/facials-salem-wi": "https://www.matrixmassage.net/custom-facials-salem-wi",
+    "https://www.matrixmassage.net/spa-and-beauty-services-salem-wi/eyelash-extensions-salem-wi": "https://www.matrixmassage.net/eyelash-extensions-salem-wi"
+  },
+  "artifacts": [
+    {
+      "kind": "native",
+      "local_candidate": "n58rv.candidate.js",
+      "repository_path": "pages/navigation/service-url-cleanup-2026-12-08/native-code/booking.n58rv.candidate.js",
+      "before_bytes": 12073,
+      "after_bytes": 12014,
+      "before_sha256": "cdbfa5276353a8d7ef59bad938ee8dc0a0a5d6edd950d84b50dac2bb6ada9160",
+      "after_sha256": "47874f412dfc0f6a7b42eac5cac11830d673f8f1887007f59b55bac998544336",
+      "after_git_blob_sha": "c5a563aad66f9f804d11c255b73f5dba4f3d0fa3",
+      "replacement_counts": {
+        "https://www.matrixmassage.net/spa-and-beauty-services-salem-wi/facials-salem-wi": 1,
+        "https://www.matrixmassage.net/spa-and-beauty-services-salem-wi/eyelash-extensions-salem-wi": 1
+      }
+    },
+    {
+      "kind": "renderer",
+      "local_candidate": "booking-lower-renderer.js",
+      "repository_path": "pages/navigation/service-url-cleanup-2026-12-08/booking-lower-renderer.js",
+      "before_bytes": 13108,
+      "after_bytes": 13049,
+      "before_sha256": "1e7c0aa44515a9cd07d1152743df03ada4a7b1bb09fec3d7086e52915f34d9a8",
+      "after_sha256": "f00cdc3417c0673d3530dffbf139f5d07e04f8394b584b35705b95e757702be4",
+      "after_git_blob_sha": "032855597cffd9ec1756b6a7c6bfd8a894283786",
+      "replacement_counts": {
+        "https://www.matrixmassage.net/spa-and-beauty-services-salem-wi/facials-salem-wi": 1,
+        "https://www.matrixmassage.net/spa-and-beauty-services-salem-wi/eyelash-extensions-salem-wi": 1
+      }
+    }
+  ],
+  "checks": {
+    "node_module_syntax_all_four_sources": "PASS",
+    "exact_byte_substitution_only": "PASS",
+    "native_and_renderer_body_before": "IDENTICAL",
+    "native_and_renderer_body_after": "IDENTICAL",
+    "html_change_scope": "Exactly two anchor href attributes; text, tags, styling, attributes, targets and order preserved",
+    "schema_and_booking_upper": "Preserved byte-for-byte",
+    "renderer_relative_imports_or_fetches": false,
+    "all_other_source_bytes": "Preserved"
+  },
+  "html_href_changes": [
+    {
+      "event_index": 96,
+      "tag": "a",
+      "attribute": "href",
+      "before": "https://www.matrixmassage.net/spa-and-beauty-services-salem-wi/facials-salem-wi",
+      "after": "https://www.matrixmassage.net/custom-facials-salem-wi"
+    },
+    {
+      "event_index": 124,
+      "tag": "a",
+      "attribute": "href",
+      "before": "https://www.matrixmassage.net/spa-and-beauty-services-salem-wi/eyelash-extensions-salem-wi",
+      "after": "https://www.matrixmassage.net/eyelash-extensions-salem-wi"
+    }
+  ],
+  "delivery_plan": "Add only booking-lower-renderer.js to the existing artifact-only delivery branch using its current tree; preserve every existing blob and all existing live immutable source pins. Never merge delivery into main.",
+  "remaining_native_steps": "Install n58rv.candidate.js and repoint only #matrixBookingLower after immutable CDN verification; root performs native readback, preview and authorized targeted publish."
+}
