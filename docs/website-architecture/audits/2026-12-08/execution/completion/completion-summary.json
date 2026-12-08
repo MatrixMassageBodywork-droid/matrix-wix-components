@@ -1,0 +1,427 @@
+{
+  "status": "published_verified",
+  "page_records": [
+    {
+      "page_id": "rrxx1",
+      "display_name": "FACIALS",
+      "record_role": "migrated_page",
+      "stable_id_source": "wix_public_identity_and_saved_static_seo",
+      "url": {
+        "current_path": "/custom-facials-salem-wi",
+        "canonical_url": "https://www.matrixmassage.net/custom-facials-salem-wi",
+        "canonical_target_page_id": "rrxx1",
+        "http_status": 200,
+        "final_http_status": 200,
+        "verification": {
+          "status": "verified",
+          "verified_at_utc": "2026-12-08T18:20:36.103135+00:00",
+          "evidence_refs": [
+            "execution.2026-12-08.routes",
+            "execution.2026-12-08.public_qa"
+          ],
+          "scope": "Same stable Wix page identity; correct root route, self canonical, indexability and publication verified by the final release evidence."
+        }
+      },
+      "parents": {
+        "canonical_parent": {
+          "relation": "site_root_namespace",
+          "parent_page_id": null,
+          "status": "verified_url_structure",
+          "scope": "Canonical URL namespace, separate from navigation nesting.",
+          "evidence_refs": [
+            "execution.2026-12-08.routes"
+          ]
+        },
+        "navigation_parents": [],
+        "navigation_coverage": {
+          "checked_surface_ids": [],
+          "status": "not_inventoried_for_this_page",
+          "all_navigation_surfaces_audited": false
+        },
+        "seo_parent": {
+          "status": "verified_native_saved_readback",
+          "parent_page_id": "ghmgt",
+          "parent_label": "HOME",
+          "basis": "Full native route-settings readback shows Parent page (site hierarchy) HOME and the exact approved slug; homepage identity is ghmgt.",
+          "evidence_refs": [
+            "execution.2026-12-08.native_routes"
+          ]
+        }
+      },
+      "historical_alias_ids": [
+        "alias.execution20261208.rrxx1.1",
+        "alias.execution20261208.rrxx1.2",
+        "alias.execution20261208.rrxx1.3",
+        "alias.execution20261208.rrxx1.4",
+        "alias.execution20261208.rrxx1.5"
+      ],
+      "alias_inventory_complete_for_page": false,
+      "content_verification": {
+        "status": "scoped_url_migration_verified",
+        "scope": [
+          "Existing page identity and content preserved; exact URL-only source changes and observed booking links preserved. No homepage redesign, broad content approval or mobile/transaction testing is implied."
+        ],
+        "evidence_refs": [
+          "execution.2026-12-08.public_qa",
+          "execution.2026-12-08.native"
+        ]
+      },
+      "known_dependency_ids": [
+        "dep.audit20261208.renderer.ghmgt",
+        "dep.audit20261208.renderer.ualp6",
+        "dep.audit20261208.renderer.xkw6l",
+        "dep.audit20261208.renderer.t538a",
+        "dep.audit20261208.renderer.dan8z",
+        "dep.audit20261208.renderer.q3smg",
+        "dep.audit20261208.renderer.l21lg",
+        "dep.audit20261208.renderer.ganam",
+        "dep.audit20261208.velo.ghmgt",
+        "dep.audit20261208.velo.ualp6",
+        "dep.audit20261208.embed.efc38ff7-bf28-4170-8685-b2bff22bbe79",
+        "dep.audit20261208.embed.899e4006-7821-43c7-b98b-de8f9750ab15",
+        "dep.audit20261208.blog.557379a4-c222-445d-aa82-d5b073534fa2.2",
+        "dep.audit20261208.blog.1d9aa303-99fa-4a1d-ad07-dc65301a0a91.1",
+        "dep.audit20261208.blog.47c774b4-5466-4ca7-b8f3-604037e471ad.1",
+        "dep.audit20261208.blog.213286a4-f4f0-4934-b2c9-b92289fedeaf.1",
+        "dep.audit20261208.native_group.02",
+        "dep.audit20261208.native_group.03",
+        "dep.audit20261208.native_group.04",
+        "dep.audit20261208.native_group.05",
+        "dep.audit20261208.native_group.07",
+        "dep.audit20261208.native_group.10",
+        "dep.audit20261208.native_group.11",
+        "dep.audit20261208.native_group.13",
+        "dep.audit20261208.native_group.14",
+        "dep.audit20261208.native_group.16",
+        "dep.audit20261208.native_group.17",
+        "dep.audit20261208.cms.MatrixServices.facial-custom.1",
+        "dep.audit20261208.cms.MatrixSkinPathways.hydrate-restore.1",
+        "dep.audit20261208.cms.MatrixSkinPathways.brighten-smooth.1",
+        "dep.audit20261208.cms.MatrixSkinPathways.clear-balance.1",
+        "dep.audit20261208.cms.MatrixSkinPathways.calm-support.1",
+        "dep.audit20261208.cms.MatrixSkinPathways.age-defying-firm.1",
+        "dep.audit20261208.cms.MatrixSkinPathways.maintain-glow.1",
+        "dep.execution20261208.native.xkw6l",
+        "dep.execution20261208.native.t538a",
+        "dep.execution20261208.native.dan8z",
+        "dep.execution20261208.native.q3smg",
+        "dep.execution20261208.native.l21lg",
+        "dep.execution20261208.native.ganam",
+        "dep.execution20261208.native.masterPage",
+        "dep.execution20261208.native.matrix-pathway-markup",
+        "dep.execution20261208.native.matrix-pathway-page",
+        "dep.execution20261208.native.n58rv",
+        "dep.execution20261208.native.m8kla",
+        "dep.execution20261208.native.yzabl",
+        "dep.execution20261208.native.u8ajj",
+        "dep.execution20261208.native.bteto",
+        "dep.execution20261208.native.aeh8h",
+        "dep.execution20261208.native.hfzq0",
+        "dep.execution20261208.native.atrix-new-client-facial",
+        "dep.execution20261208.native.wix-default-custom-element",
+        "dep.execution20261208.renderer.n58rv",
+        "dep.execution20261208.renderer.yzabl",
+        "dep.execution20261208.renderer.bteto",
+        "dep.execution20261208.renderer.aeh8h",
+        "dep.execution20261208.renderer.hfzq0",
+        "dep.execution20261208.spa-owned-seo",
+        "dep.execution20261208.new-client-owned-seo",
+        "dep.execution20261208.dynamic-offer-config",
+        "dep.execution20261208.dynamic-offer-markup"
+      ],
+      "latest_audit_observation": {
+        "page_id": "rrxx1",
+        "current_path": "/custom-facials-salem-wi",
+        "public_canonical": "https://www.matrixmassage.net/custom-facials-salem-wi",
+        "public_http_first_status": 200,
+        "public_http_final_status": 200,
+        "observed_at_utc": "2026-12-08T18:20:36.103135+00:00",
+        "source_url": "https://www.matrixmassage.net/custom-facials-salem-wi",
+        "evidence_refs": [
+          "execution.2026-12-08.routes",
+          "execution.2026-12-08.public_qa"
+        ]
+      },
+      "proposed_migration_ids": [
+        "proposal.url.rrxx1.2026-12-08"
+      ],
+      "prior_url_observation": {
+        "current_path": "/spa-and-beauty-services-salem-wi/facials-salem-wi",
+        "canonical_url": "https://www.matrixmassage.net/spa-and-beauty-services-salem-wi/facials-salem-wi",
+        "canonical_target_page_id": "rrxx1",
+        "http_status": 200,
+        "final_http_status": 200,
+        "verification": {
+          "status": "verified_public_http_and_identity",
+          "verified_at_utc": "2026-12-08T14:22:48.646353+00:00",
+          "evidence_refs": [
+            "audit.2026-12-08.routes",
+            "audit.2026-12-08.identities"
+          ],
+          "scope": "Public HTTP route, canonical and published page identity only. Not browser rendering, Google indexing or saved editor draft verification."
+        }
+      },
+      "prior_parent_observation": {
+        "canonical_parent": {
+          "relation": "public_path_prefix",
+          "parent_page_id": "ualp6",
+          "status": "verified_public_url_namespace",
+          "scope": "Path namespace observation; not the native SEO-parent authoring setting.",
+          "evidence_refs": [
+            "audit.2026-12-08.routes",
+            "audit.2026-12-08.identities"
+          ]
+        },
+        "navigation_parents": [],
+        "navigation_coverage": {
+          "checked_surface_ids": [],
+          "status": "not_inventoried_for_this_page",
+          "all_navigation_surfaces_audited": false
+        },
+        "seo_parent": {
+          "status": "unresolved_authoring_setting",
+          "parent_page_id": null,
+          "basis": "Current native SEO-parent field was not read; URL depth and menu observations do not establish it."
+        }
+      },
+      "prior_audit_observation": {
+        "page_id": "rrxx1",
+        "public_identity": {
+          "id": "rrxx1",
+          "title": "FACIALS",
+          "pageFullPath": "spa-and-beauty-services-salem-wi/facials-salem-wi",
+          "tpaPageId": null,
+          "appDefinitionId": null,
+          "managingAppDefId": null,
+          "isPopup": false
+        },
+        "route_id": "route.210684eaa6c1fd",
+        "current_path": "/spa-and-beauty-services-salem-wi/facials-salem-wi",
+        "public_http_first_status": 200,
+        "public_http_final_status": 200,
+        "public_canonical": "https://www.matrixmassage.net/spa-and-beauty-services-salem-wi/facials-salem-wi",
+        "public_title": "Custom Facials in Salem, WI | Matrix Massage & Bodywork",
+        "public_robots_observation": "No directive observed in HTTP HTML",
+        "in_sitemap": true,
+        "observed_at_utc": "2026-12-08T14:22:48.646353+00:00",
+        "source_url": "https://www.matrixmassage.net/spa-and-beauty-services-salem-wi/facials-salem-wi",
+        "saved_native_seo_observation": {
+          "observed_at_utc": "2026-12-08T14:22:27.515Z",
+          "record_id": "STATIC_PAGE:rrxx1",
+          "item_type": "STATIC_PAGE",
+          "record_present": true,
+          "has_override": true,
+          "publish_status": "PUBLISH_STATUS_UNSPECIFIED",
+          "state_boundary": "Saved SEO record, not proof of publication or current editor draft contents.",
+          "title_field_present": true,
+          "title_equals_observed_public": true,
+          "canonical_field_present": true,
+          "canonical_equals_observed_public": true,
+          "unpublished_copy_or_schema_included": false
+        },
+        "evidence_refs": [
+          "audit.2026-12-08.routes",
+          "audit.2026-12-08.identities",
+          "audit.2026-12-08.saved_seo_summary"
+        ]
+      },
+      "alias_inventory_scope": "All seven known configured first-batch alias sources are recorded; unknown external aliases are not claimed covered."
+    },
+    {
+      "page_id": "xkw6l",
+      "display_name": "LASH EXTENSIONS",
+      "record_role": "migrated_page",
+      "stable_id_source": "wix_public_identity_and_saved_static_seo",
+      "url": {
+        "current_path": "/eyelash-extensions-salem-wi",
+        "canonical_url": "https://www.matrixmassage.net/eyelash-extensions-salem-wi",
+        "canonical_target_page_id": "xkw6l",
+        "http_status": 200,
+        "final_http_status": 200,
+        "verification": {
+          "status": "verified",
+          "verified_at_utc": "2026-12-08T18:20:36.103135+00:00",
+          "evidence_refs": [
+            "execution.2026-12-08.routes",
+            "execution.2026-12-08.public_qa"
+          ],
+          "scope": "Same stable Wix page identity; correct root route, self canonical, indexability and publication verified by the final release evidence."
+        }
+      },
+      "parents": {
+        "canonical_parent": {
+          "relation": "site_root_namespace",
+          "parent_page_id": null,
+          "status": "verified_url_structure",
+          "scope": "Canonical URL namespace, separate from navigation nesting.",
+          "evidence_refs": [
+            "execution.2026-12-08.routes"
+          ]
+        },
+        "navigation_parents": [],
+        "navigation_coverage": {
+          "checked_surface_ids": [],
+          "status": "not_inventoried_for_this_page",
+          "all_navigation_surfaces_audited": false
+        },
+        "seo_parent": {
+          "status": "verified_native_saved_readback",
+          "parent_page_id": "ghmgt",
+          "parent_label": "HOME",
+          "basis": "Full native route-settings readback shows Parent page (site hierarchy) HOME and the exact approved slug; homepage identity is ghmgt.",
+          "evidence_refs": [
+            "execution.2026-12-08.native_routes"
+          ]
+        }
+      },
+      "historical_alias_ids": [
+        "alias.execution20261208.xkw6l.6",
+        "alias.execution20261208.xkw6l.7"
+      ],
+      "alias_inventory_complete_for_page": false,
+      "content_verification": {
+        "status": "scoped_url_migration_verified",
+        "scope": [
+          "Existing page identity and content preserved; exact URL-only source changes and observed booking links preserved. No homepage redesign, broad content approval or mobile/transaction testing is implied."
+        ],
+        "evidence_refs": [
+          "execution.2026-12-08.public_qa",
+          "execution.2026-12-08.native"
+        ]
+      },
+      "known_dependency_ids": [
+        "dep.audit20261208.renderer.ghmgt",
+        "dep.audit20261208.renderer.ualp6",
+        "dep.audit20261208.renderer.xkw6l",
+        "dep.audit20261208.renderer.dan8z",
+        "dep.audit20261208.renderer.q3smg",
+        "dep.audit20261208.velo.ghmgt",
+        "dep.audit20261208.velo.ualp6",
+        "dep.audit20261208.embed.efc38ff7-bf28-4170-8685-b2bff22bbe79",
+        "dep.audit20261208.embed.899e4006-7821-43c7-b98b-de8f9750ab15",
+        "dep.audit20261208.embed.83b50ac0-dc04-411b-ac00-49d1cecd773f",
+        "dep.audit20261208.blog.557379a4-c222-445d-aa82-d5b073534fa2.1",
+        "dep.audit20261208.blog.8036d06c-eb96-4a28-9838-969cf8a9282e.1",
+        "dep.audit20261208.native_group.01",
+        "dep.audit20261208.native_group.06",
+        "dep.audit20261208.native_group.08",
+        "dep.audit20261208.native_group.09",
+        "dep.audit20261208.native_group.12",
+        "dep.audit20261208.native_group.15",
+        "dep.execution20261208.native.dan8z",
+        "dep.execution20261208.native.q3smg",
+        "dep.execution20261208.native.n58rv",
+        "dep.execution20261208.native.yzabl",
+        "dep.execution20261208.renderer.n58rv",
+        "dep.execution20261208.renderer.yzabl"
+      ],
+      "latest_audit_observation": {
+        "page_id": "xkw6l",
+        "current_path": "/eyelash-extensions-salem-wi",
+        "public_canonical": "https://www.matrixmassage.net/eyelash-extensions-salem-wi",
+        "public_http_first_status": 200,
+        "public_http_final_status": 200,
+        "observed_at_utc": "2026-12-08T18:20:36.103135+00:00",
+        "source_url": "https://www.matrixmassage.net/eyelash-extensions-salem-wi",
+        "evidence_refs": [
+          "execution.2026-12-08.routes",
+          "execution.2026-12-08.public_qa"
+        ]
+      },
+      "proposed_migration_ids": [
+        "proposal.url.xkw6l.2026-12-08"
+      ],
+      "prior_url_observation": {
+        "current_path": "/spa-and-beauty-services-salem-wi/eyelash-extensions-salem-wi",
+        "canonical_url": "https://www.matrixmassage.net/spa-and-beauty-services-salem-wi/eyelash-extensions-salem-wi",
+        "canonical_target_page_id": "xkw6l",
+        "http_status": 200,
+        "final_http_status": 200,
+        "verification": {
+          "status": "verified_public_http_and_identity",
+          "verified_at_utc": "2026-12-08T14:22:52.785465+00:00",
+          "evidence_refs": [
+            "audit.2026-12-08.routes",
+            "audit.2026-12-08.identities"
+          ],
+          "scope": "Public HTTP route, canonical and published page identity only. Not browser rendering, Google indexing or saved editor draft verification."
+        }
+      },
+      "prior_parent_observation": {
+        "canonical_parent": {
+          "relation": "public_path_prefix",
+          "parent_page_id": "ualp6",
+          "status": "verified_public_url_namespace",
+          "scope": "Path namespace observation; not the native SEO-parent authoring setting.",
+          "evidence_refs": [
+            "audit.2026-12-08.routes",
+            "audit.2026-12-08.identities"
+          ]
+        },
+        "navigation_parents": [],
+        "navigation_coverage": {
+          "checked_surface_ids": [],
+          "status": "not_inventoried_for_this_page",
+          "all_navigation_surfaces_audited": false
+        },
+        "seo_parent": {
+          "status": "unresolved_authoring_setting",
+          "parent_page_id": null,
+          "basis": "Current native SEO-parent field was not read; URL depth and menu observations do not establish it."
+        }
+      },
+      "prior_audit_observation": {
+        "page_id": "xkw6l",
+        "public_identity": {
+          "id": "xkw6l",
+          "title": "LASH EXTENSIONS",
+          "pageFullPath": "spa-and-beauty-services-salem-wi/eyelash-extensions-salem-wi",
+          "tpaPageId": null,
+          "appDefinitionId": null,
+          "managingAppDefId": null,
+          "isPopup": false
+        },
+        "route_id": "route.fac76d7a03e8c8",
+        "current_path": "/spa-and-beauty-services-salem-wi/eyelash-extensions-salem-wi",
+        "public_http_first_status": 200,
+        "public_http_final_status": 200,
+        "public_canonical": "https://www.matrixmassage.net/spa-and-beauty-services-salem-wi/eyelash-extensions-salem-wi",
+        "public_title": "Lash Extensions in Salem, WI | Matrix Massage & Bodywork",
+        "public_robots_observation": "No directive observed in HTTP HTML",
+        "in_sitemap": true,
+        "observed_at_utc": "2026-12-08T14:22:52.785465+00:00",
+        "source_url": "https://www.matrixmassage.net/spa-and-beauty-services-salem-wi/eyelash-extensions-salem-wi",
+        "saved_native_seo_observation": {
+          "observed_at_utc": "2026-12-08T14:22:27.515Z",
+          "record_id": "STATIC_PAGE:xkw6l",
+          "item_type": "STATIC_PAGE",
+          "record_present": true,
+          "has_override": true,
+          "publish_status": "PUBLISH_STATUS_UNSPECIFIED",
+          "state_boundary": "Saved SEO record, not proof of publication or current editor draft contents.",
+          "title_field_present": true,
+          "title_equals_observed_public": true,
+          "canonical_field_present": false,
+          "canonical_equals_observed_public": null,
+          "unpublished_copy_or_schema_included": false
+        },
+        "evidence_refs": [
+          "audit.2026-12-08.routes",
+          "audit.2026-12-08.identities",
+          "audit.2026-12-08.saved_seo_summary"
+        ]
+      },
+      "alias_inventory_scope": "All seven known configured first-batch alias sources are recorded; unknown external aliases are not claimed covered."
+    }
+  ],
+  "publication": {
+    "native_published_at_utc": "2026-12-08T18:16:30.230Z",
+    "published_local_datetime": "2026-12-08 12:16:30",
+    "timezone": "America/Chicago",
+    "public_site_revision": 1628,
+    "public_branch": null,
+    "scope": "Nine native source corrections, five renderer pins, staged flat-offer breadcrumb; no route changes in this follow-up."
+  },
+  "preserved_waxing_migration_id": "migration.waxing.2026-12-07",
+  "remaining_unexecuted_proposals": 9
+}

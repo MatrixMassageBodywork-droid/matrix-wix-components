@@ -1,0 +1,697 @@
+{
+  "status": "published_verified",
+  "native_sources": [
+    {
+      "source_id": "ghmgt",
+      "page_id": "ghmgt",
+      "changed": true,
+      "before_sha256": "8589dbf8de3ca89136bcfdffbaf978220aae0b1feed7d4feae55dbea14affd99",
+      "sha256": "baf33d423a2f49fdf191b97adae80682938f3b4e34be2fb26e9b2368c21710ba",
+      "bytes": 24807,
+      "repository_path": "pages/navigation/service-url-cleanup-2026-12-08/native-code/home.ghmgt.candidate.js",
+      "canonical_commit": "46ac31d5e4ed7bee78bb226c66b01491d50d875e",
+      "replacement_counts": {
+        "facials": 1,
+        "lashes": 1
+      },
+      "native_saved_readback_verified": true,
+      "unchanged_current_capture_verified": false,
+      "selected_native_source": null,
+      "status": "published_verified"
+    },
+    {
+      "source_id": "ualp6",
+      "page_id": "ualp6",
+      "changed": true,
+      "before_sha256": "0edd6776aabcdd8a5cca1bf1d502f2df28a819d953a639ffbce3632936d0f51e",
+      "sha256": "33696d6d1bf0b5e046b90e930d9d856361b8d2c792ca4b31bc870e06d5559223",
+      "bytes": 13271,
+      "repository_path": "pages/navigation/service-url-cleanup-2026-12-08/native-code/spa-beauty.ualp6.candidate.js",
+      "canonical_commit": "46ac31d5e4ed7bee78bb226c66b01491d50d875e",
+      "replacement_counts": {
+        "facials": 1,
+        "lashes": 1
+      },
+      "native_saved_readback_verified": true,
+      "unchanged_current_capture_verified": false,
+      "selected_native_source": null,
+      "status": "published_verified"
+    },
+    {
+      "source_id": "xkw6l",
+      "page_id": "xkw6l",
+      "changed": true,
+      "before_sha256": "2bed867f2b0f61e6c976998e05b20d73be608766df284003bc75a418c35223c0",
+      "sha256": "9d05991fe4b959afa3e390da62282111fd681d927ad1b80874b431cecc2171d8",
+      "bytes": 19127,
+      "repository_path": "pages/navigation/service-url-cleanup-2026-12-08/native-code/lash-extensions.xkw6l.candidate.js",
+      "canonical_commit": "46ac31d5e4ed7bee78bb226c66b01491d50d875e",
+      "replacement_counts": {
+        "facials": 1,
+        "lashes": 0
+      },
+      "native_saved_readback_verified": true,
+      "unchanged_current_capture_verified": false,
+      "selected_native_source": null,
+      "status": "published_verified"
+    },
+    {
+      "source_id": "rrxx1",
+      "page_id": "rrxx1",
+      "changed": false,
+      "before_sha256": "a532a2b967b5e675c3b8e1dfdbca7814bdeb02097239747d3adb4f3261b85d41",
+      "sha256": "a532a2b967b5e675c3b8e1dfdbca7814bdeb02097239747d3adb4f3261b85d41",
+      "bytes": 18391,
+      "repository_path": null,
+      "canonical_commit": "46ac31d5e4ed7bee78bb226c66b01491d50d875e",
+      "replacement_counts": {
+        "facials": 0,
+        "lashes": 0
+      },
+      "native_saved_readback_verified": false,
+      "unchanged_current_capture_verified": true,
+      "selected_native_source": null,
+      "status": "unchanged_verified_current_source"
+    },
+    {
+      "source_id": "t538a",
+      "page_id": "t538a",
+      "changed": true,
+      "before_sha256": "17576996e6a876438ef9cd69f7f2290184b7340a92c429f90498e40e6f230e82",
+      "sha256": "3e8a0d9f184d4492dcabbba5597695171e809cd68707459de7a40fc0982b7d5c",
+      "bytes": 14699,
+      "repository_path": "pages/navigation/service-url-cleanup-2026-12-08/native-code/gift-cards.t538a.candidate.js",
+      "canonical_commit": "46ac31d5e4ed7bee78bb226c66b01491d50d875e",
+      "replacement_counts": {
+        "facials": 1,
+        "lashes": 0
+      },
+      "native_saved_readback_verified": true,
+      "unchanged_current_capture_verified": false,
+      "selected_native_source": null,
+      "status": "published_verified"
+    },
+    {
+      "source_id": "dan8z",
+      "page_id": "dan8z",
+      "changed": true,
+      "before_sha256": "910338bf96d16f30dce2149c0797afe78e66a70e79abdbf40ceefbf565071f0e",
+      "sha256": "a311cde381b5d14c7e90cd0e86315a5825c6a4d52d6d06a20c8cbe875591667d",
+      "bytes": 18382,
+      "repository_path": "pages/navigation/service-url-cleanup-2026-12-08/native-code/twin-lakes-genoa-city.dan8z.candidate.js",
+      "canonical_commit": "46ac31d5e4ed7bee78bb226c66b01491d50d875e",
+      "replacement_counts": {
+        "facials": 3,
+        "lashes": 2
+      },
+      "native_saved_readback_verified": true,
+      "unchanged_current_capture_verified": false,
+      "selected_native_source": null,
+      "status": "published_verified"
+    },
+    {
+      "source_id": "q3smg",
+      "page_id": "q3smg",
+      "changed": true,
+      "before_sha256": "07ef66970a50ed024c0404861df8005b36ec213dcf074e02970f26178444f558",
+      "sha256": "d029f89e56ca87d27ecd0b89d102bcdbce37ce6d7424174ed6e5a81c4fcde6c3",
+      "bytes": 18395,
+      "repository_path": "pages/navigation/service-url-cleanup-2026-12-08/native-code/bristol.q3smg.candidate.js",
+      "canonical_commit": "46ac31d5e4ed7bee78bb226c66b01491d50d875e",
+      "replacement_counts": {
+        "facials": 3,
+        "lashes": 2
+      },
+      "native_saved_readback_verified": true,
+      "unchanged_current_capture_verified": false,
+      "selected_native_source": null,
+      "status": "published_verified"
+    },
+    {
+      "source_id": "l21lg",
+      "page_id": "l21lg",
+      "changed": true,
+      "before_sha256": "8b0a1fbd188f1ddee74d598e36b45ddbb1af0a07459afb43aae260c405fd895b",
+      "sha256": "0e75ebcc6c2fc90e8941ca8ef3c2f449b7380ae8a76cdec0acbd30548818929e",
+      "bytes": 15295,
+      "repository_path": "pages/navigation/service-url-cleanup-2026-12-08/native-code/head-spa.l21lg.candidate.js",
+      "canonical_commit": "46ac31d5e4ed7bee78bb226c66b01491d50d875e",
+      "replacement_counts": {
+        "facials": 2,
+        "lashes": 0
+      },
+      "native_saved_readback_verified": true,
+      "unchanged_current_capture_verified": false,
+      "selected_native_source": null,
+      "status": "published_verified"
+    },
+    {
+      "source_id": "ganam",
+      "page_id": "ganam",
+      "changed": true,
+      "before_sha256": "d2259af95399a4a9e08c891af9634715d5a3950c640882d569ac92e8d3059996",
+      "sha256": "853f8c8a6834d7667519868b160c52b9cce89da9c89755877e644d9f358c4a2a",
+      "bytes": 11597,
+      "repository_path": "pages/navigation/service-url-cleanup-2026-12-08/native-code/waxing.ganam.candidate.js",
+      "canonical_commit": "46ac31d5e4ed7bee78bb226c66b01491d50d875e",
+      "replacement_counts": {
+        "facials": 1,
+        "lashes": 0
+      },
+      "native_saved_readback_verified": true,
+      "unchanged_current_capture_verified": false,
+      "selected_native_source": null,
+      "status": "published_verified"
+    },
+    {
+      "source_id": "masterPage",
+      "page_id": null,
+      "changed": true,
+      "before_sha256": "57f1e43c4374ecb2e3148bcdb9f36ffbf9b3c4b7de09522b1d07de940d16125a",
+      "sha256": "83f3bdcae4b989d9775c58baf2864ced80decb997834e7747a2b4602d96ba09b",
+      "bytes": 2914,
+      "repository_path": "pages/navigation/service-url-cleanup-2026-12-08/native-code/masterPage.candidate.js",
+      "canonical_commit": "46ac31d5e4ed7bee78bb226c66b01491d50d875e",
+      "replacement_counts": {
+        "facials": 3,
+        "lashes": 0
+      },
+      "native_saved_readback_verified": true,
+      "unchanged_current_capture_verified": false,
+      "selected_native_source": null,
+      "status": "published_verified"
+    },
+    {
+      "source_id": "matrix-pathway-markup",
+      "page_id": "cib8y",
+      "changed": true,
+      "before_sha256": "adbebf22e01c81084c4b77111980496a0aaf2ff85e9c0b8804297eb44ddce9ec",
+      "sha256": "e0888d8506bc08ed4320d17e6a5f9fc280d845c02055a798c1dd20a52905e0ea",
+      "bytes": 12095,
+      "repository_path": "pages/navigation/service-url-cleanup-2026-12-08/native-code/matrix-pathway-markup.candidate.js",
+      "canonical_commit": "46ac31d5e4ed7bee78bb226c66b01491d50d875e",
+      "replacement_counts": {
+        "facials": 1,
+        "lashes": 0
+      },
+      "native_saved_readback_verified": true,
+      "unchanged_current_capture_verified": false,
+      "selected_native_source": null,
+      "status": "published_verified"
+    },
+    {
+      "source_id": "matrix-pathway-page",
+      "page_id": "cib8y",
+      "changed": true,
+      "before_sha256": "2b60caaba98a9a42fe35f8a023c771370c5277c1cdca9deb4cf6acfdc9ef3543",
+      "sha256": "65e894f63116c6dbd412e4f4a5556351bbe79da5761039a5dc2a2462189dee7e",
+      "bytes": 24145,
+      "repository_path": "pages/navigation/service-url-cleanup-2026-12-08/native-code/matrix-pathway-page.candidate.js",
+      "canonical_commit": "46ac31d5e4ed7bee78bb226c66b01491d50d875e",
+      "replacement_counts": {
+        "facials": 1,
+        "lashes": 0
+      },
+      "native_saved_readback_verified": true,
+      "unchanged_current_capture_verified": false,
+      "selected_native_source": "public/custom-elements/matrix-pathway-page.js",
+      "status": "published_verified"
+    },
+    {
+      "source_id": "cib8y",
+      "page_id": "cib8y",
+      "changed": false,
+      "before_sha256": "9eacf2e187ec350425e0614f204a1047f93e3a76c4d1b21b02184ea62d2055b8",
+      "sha256": "9eacf2e187ec350425e0614f204a1047f93e3a76c4d1b21b02184ea62d2055b8",
+      "bytes": 10948,
+      "repository_path": null,
+      "canonical_commit": "46ac31d5e4ed7bee78bb226c66b01491d50d875e",
+      "replacement_counts": {
+        "facials": 0,
+        "lashes": 0
+      },
+      "native_saved_readback_verified": false,
+      "unchanged_current_capture_verified": true,
+      "selected_native_source": null,
+      "status": "unchanged_verified_current_source"
+    },
+    {
+      "source_id": "n58rv",
+      "page_id": "n58rv",
+      "changed": true,
+      "before_sha256": "cdbfa5276353a8d7ef59bad938ee8dc0a0a5d6edd950d84b50dac2bb6ada9160",
+      "sha256": "47874f412dfc0f6a7b42eac5cac11830d673f8f1887007f59b55bac998544336",
+      "bytes": 12014,
+      "repository_path": "pages/navigation/service-url-cleanup-2026-12-08/native-code/booking.n58rv.candidate.js",
+      "canonical_commit": "ce9da67dd7d998ed935cda1185bcbda86af7c0b8",
+      "replacement_counts": {
+        "facials": 1,
+        "lashes": 1
+      },
+      "native_saved_readback_verified": true,
+      "selected_native_source": null,
+      "status": "published_verified",
+      "public_source_parity_limit": null
+    },
+    {
+      "source_id": "m8kla",
+      "page_id": "m8kla",
+      "changed": true,
+      "before_sha256": "90feddd274599e5d9e9933f1524b48ca97ea625e2e38d9d4b6567f4c55cbcdff",
+      "sha256": "fce43aac026a3572fc9d771a8c3c392a0af5d40408099c0466412dadf138007b",
+      "bytes": 8985,
+      "repository_path": "pages/navigation/service-url-cleanup-2026-12-08/native-code/new-client-facial.m8kla.candidate.js",
+      "canonical_commit": "9074785f15ae14a8043a1e32cccfec9c1aba5d06",
+      "replacement_counts": {
+        "facials": 2,
+        "lashes": 0
+      },
+      "native_saved_readback_verified": true,
+      "selected_native_source": null,
+      "status": "published_verified",
+      "public_source_parity_limit": null
+    },
+    {
+      "source_id": "yzabl",
+      "page_id": "yzabl",
+      "changed": true,
+      "before_sha256": "b5df18b0784030469f68745ad4b2458241c5681552176466b75426ab93f5a394",
+      "sha256": "7ae8ae90dede595de7c5b69f75bb14bd926429bc619df0a91e713c2e8e449e98",
+      "bytes": 13980,
+      "repository_path": "pages/navigation/service-url-cleanup-2026-12-08/native-code/about.yzabl.candidate.js",
+      "canonical_commit": "9074785f15ae14a8043a1e32cccfec9c1aba5d06",
+      "replacement_counts": {
+        "facials": 2,
+        "lashes": 1
+      },
+      "native_saved_readback_verified": true,
+      "selected_native_source": null,
+      "status": "published_verified",
+      "public_source_parity_limit": null
+    },
+    {
+      "source_id": "u8ajj",
+      "page_id": "u8ajj",
+      "changed": true,
+      "before_sha256": "1b7079aeb2ebd08b96d6bbff347bdfaeba78ae241309d2dc24894e550732e9ed",
+      "sha256": "5be06b6b56fecec9c80438c7486e415137f981b0783cf99cd336db55ebc93f7c",
+      "bytes": 6430,
+      "repository_path": "pages/navigation/service-url-cleanup-2026-12-08/native-code/luxe-lift.u8ajj.candidate.js",
+      "canonical_commit": "9074785f15ae14a8043a1e32cccfec9c1aba5d06",
+      "replacement_counts": {
+        "facials": 1,
+        "lashes": 0
+      },
+      "native_saved_readback_verified": true,
+      "selected_native_source": null,
+      "status": "published_verified",
+      "public_source_parity_limit": null
+    },
+    {
+      "source_id": "bteto",
+      "page_id": "bteto",
+      "changed": true,
+      "before_sha256": "ac9e8c93fffbc334ef759dbaaccab2eaa6d0f84b7761fc97d17450d8c6330387",
+      "sha256": "5fb2c7b8025213b1475ed2a3ceaffc30a112ea9bbb62b7703f309f2929c6e907",
+      "bytes": 17348,
+      "repository_path": "pages/navigation/service-url-cleanup-2026-12-08/native-code/red-light.bteto.candidate.js",
+      "canonical_commit": "9074785f15ae14a8043a1e32cccfec9c1aba5d06",
+      "replacement_counts": {
+        "facials": 2,
+        "lashes": 0
+      },
+      "native_saved_readback_verified": true,
+      "selected_native_source": null,
+      "status": "published_verified",
+      "public_source_parity_limit": null
+    },
+    {
+      "source_id": "aeh8h",
+      "page_id": "aeh8h",
+      "changed": true,
+      "before_sha256": "b19a0da8cd2943d69dd956f43e9ee8fcd653a87f868a10baa61d8534063b8ed3",
+      "sha256": "031c44975f553dd9c78059998cbe4197c0d3481ce0e82152b40011aceb787ef2",
+      "bytes": 25855,
+      "repository_path": "pages/navigation/service-url-cleanup-2026-12-08/native-code/supplements.aeh8h.candidate.js",
+      "canonical_commit": "9074785f15ae14a8043a1e32cccfec9c1aba5d06",
+      "replacement_counts": {
+        "facials": 1,
+        "lashes": 0
+      },
+      "native_saved_readback_verified": true,
+      "selected_native_source": null,
+      "status": "published_verified",
+      "public_source_parity_limit": null
+    },
+    {
+      "source_id": "hfzq0",
+      "page_id": "hfzq0",
+      "changed": true,
+      "before_sha256": "34b69ed14bafa6591d88e55c08e120e14e4180ed8100da56c65242b6e49edd86",
+      "sha256": "7d65426fc931669554c827e1b19f5d89188cbd3e510c7f6d4bd6ccd6ab28dcc4",
+      "bytes": 13492,
+      "repository_path": "pages/navigation/service-url-cleanup-2026-12-08/native-code/wellness.hfzq0.candidate.js",
+      "canonical_commit": "9074785f15ae14a8043a1e32cccfec9c1aba5d06",
+      "replacement_counts": {
+        "facials": 1,
+        "lashes": 0
+      },
+      "native_saved_readback_verified": true,
+      "selected_native_source": null,
+      "status": "published_verified",
+      "public_source_parity_limit": null
+    },
+    {
+      "source_id": "atrix-new-client-facial",
+      "page_id": "m8kla",
+      "changed": true,
+      "before_sha256": "747481bb5cee7f9f71976e6aaebaf5b1b6b7cdf875f52453528956ebf1f6044a",
+      "sha256": "d486a75b0a3fd59912ef2f2a87dffa2d61a479336687117c4c70f5d839ffff67",
+      "bytes": 26043,
+      "repository_path": "pages/navigation/service-url-cleanup-2026-12-08/native-code/atrix-new-client-facial.candidate.js",
+      "canonical_commit": "9074785f15ae14a8043a1e32cccfec9c1aba5d06",
+      "replacement_counts": {
+        "facials": 1,
+        "lashes": 0
+      },
+      "native_saved_readback_verified": true,
+      "selected_native_source": "public/custom-elements/atrix-new-client-facial.js",
+      "status": "published_verified",
+      "public_source_parity_limit": "NOT AVAILABLE: no observed public runtime script/source-map URL. Do not claim published renderer byte parity."
+    },
+    {
+      "source_id": "wix-default-custom-element",
+      "page_id": "u8ajj",
+      "changed": true,
+      "before_sha256": "a709bb0248480a7d525177604430b403ab87346f3d63672a9efa5a1bcd19bafd",
+      "sha256": "83c846714a131e1584c406bbf5bdf2a923972e3ad1bec5b49293a74d9cfb4f3d",
+      "bytes": 71384,
+      "repository_path": "pages/navigation/service-url-cleanup-2026-12-08/native-code/wix-default-custom-element.candidate.js",
+      "canonical_commit": "9074785f15ae14a8043a1e32cccfec9c1aba5d06",
+      "replacement_counts": {
+        "facials": 1,
+        "lashes": 0
+      },
+      "native_saved_readback_verified": true,
+      "selected_native_source": "public/custom-elements/wix-default-custom-element.js",
+      "status": "published_verified",
+      "public_source_parity_limit": "NOT AVAILABLE: no observed public runtime script/source-map URL. Do not claim published renderer byte parity."
+    }
+  ],
+  "external_renderers": [
+    {
+      "page_id": "ghmgt",
+      "component_id": "comp-mw5v2dtc",
+      "tag_name": "matrix-home-page",
+      "source_url": "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@ae3dfc29a31c2b23518994d3559810b0038cae14/pages/navigation/service-url-cleanup-2026-12-08/home-renderer.js",
+      "repository_path": "pages/navigation/service-url-cleanup-2026-12-08/home-renderer.js",
+      "delivery_commit": "ae3dfc29a31c2b23518994d3559810b0038cae14",
+      "canonical_commit": "2b1e0b179ad9e897c0171a1916d3848c86b91f85",
+      "sha256": "6f9813dded6dd2e9a40546e55255ecc480214bbeae86d1a5a5b80da673a08fb4",
+      "bytes": 37788,
+      "prior_source": {
+        "immutable_commit": "1e2402295c71f6fe63f02bf343ad1f7aa93a677c",
+        "repository_path": "pages/navigation/waxing-url-pilot-2026-12-07/home-renderer.js",
+        "source_url": "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@1e2402295c71f6fe63f02bf343ad1f7aa93a677c/pages/navigation/waxing-url-pilot-2026-12-07/home-renderer.js",
+        "sha256": "c9a3d4603e5b16f0e2108163338e954c30a3d7650cb7e7a45433b220eebd3b45",
+        "bytes": 37847,
+        "configuration_and_public_cdn_bytes_verified": true
+      },
+      "status": "published_verified",
+      "cdn_bytes_verified": true,
+      "native_selected_source_readback_verified": true
+    },
+    {
+      "page_id": "ualp6",
+      "component_id": "comp-mw4g7nbh",
+      "tag_name": "matrix-spa-main",
+      "source_url": "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@ae3dfc29a31c2b23518994d3559810b0038cae14/pages/navigation/service-url-cleanup-2026-12-08/spa-beauty-renderer.js",
+      "repository_path": "pages/navigation/service-url-cleanup-2026-12-08/spa-beauty-renderer.js",
+      "delivery_commit": "ae3dfc29a31c2b23518994d3559810b0038cae14",
+      "canonical_commit": "2b1e0b179ad9e897c0171a1916d3848c86b91f85",
+      "sha256": "d1821af93fa5102637bdab1662a42ce5c362a3d4cbce3eab40be81b9864ccd23",
+      "bytes": 24170,
+      "prior_source": {
+        "immutable_commit": "1e2402295c71f6fe63f02bf343ad1f7aa93a677c",
+        "repository_path": "pages/navigation/waxing-url-pilot-2026-12-07/spa-renderer.js",
+        "source_url": "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@1e2402295c71f6fe63f02bf343ad1f7aa93a677c/pages/navigation/waxing-url-pilot-2026-12-07/spa-renderer.js",
+        "sha256": "24b1d2dcb198783597172453c4aa9f3f8e3613cc4fa737c19c29fdb4c0115483",
+        "bytes": 24229,
+        "configuration_and_public_cdn_bytes_verified": true
+      },
+      "status": "published_verified",
+      "cdn_bytes_verified": true,
+      "native_selected_source_readback_verified": true
+    },
+    {
+      "page_id": "xkw6l",
+      "component_id": "comp-mw5qnw5n",
+      "tag_name": "matrix-lash-extensions",
+      "source_url": "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@ae3dfc29a31c2b23518994d3559810b0038cae14/pages/navigation/service-url-cleanup-2026-12-08/lash-extensions-renderer.js",
+      "repository_path": "pages/navigation/service-url-cleanup-2026-12-08/lash-extensions-renderer.js",
+      "delivery_commit": "ae3dfc29a31c2b23518994d3559810b0038cae14",
+      "canonical_commit": "2b1e0b179ad9e897c0171a1916d3848c86b91f85",
+      "sha256": "7c85bcbe0d3894aa85ba4a6471f89d60d8e6615e896db3485f24593a6ee2aaec",
+      "bytes": 33266,
+      "prior_source": {
+        "immutable_commit": "1f712bfde12d174ab391ffc6d2c99ce7a186565e",
+        "repository_path": "pages/spa-beauty/lash-extensions/seo-r3-2026-11-25/renderer.js",
+        "source_url": "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@1f712bfde12d174ab391ffc6d2c99ce7a186565e/pages/spa-beauty/lash-extensions/seo-r3-2026-11-25/renderer.js",
+        "sha256": "1c7daaa56b49134e768e52fe81fe16b80645e703dfca80dddf3b391473c60872",
+        "bytes": 33292,
+        "configuration_and_public_cdn_bytes_verified": true
+      },
+      "status": "published_verified",
+      "cdn_bytes_verified": true,
+      "native_selected_source_readback_verified": true
+    },
+    {
+      "page_id": "t538a",
+      "component_id": "comp-mw59f0pm",
+      "tag_name": "matrix-gift-cards",
+      "source_url": "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@ae3dfc29a31c2b23518994d3559810b0038cae14/pages/navigation/service-url-cleanup-2026-12-08/gift-cards-renderer.js",
+      "repository_path": "pages/navigation/service-url-cleanup-2026-12-08/gift-cards-renderer.js",
+      "delivery_commit": "ae3dfc29a31c2b23518994d3559810b0038cae14",
+      "canonical_commit": "2b1e0b179ad9e897c0171a1916d3848c86b91f85",
+      "sha256": "39c9692800417fb8d9dc620134818b9756d9c0431bf5b854ee799cbb7ff49cf4",
+      "bytes": 25338,
+      "prior_source": {
+        "immutable_commit": "0b75f27400c2149b99c51c2e9a1218ad8b3bfe16",
+        "repository_path": "pages/gift-cards/image-update-2026-11-30/renderer.js",
+        "source_url": "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@0b75f27400c2149b99c51c2e9a1218ad8b3bfe16/pages/gift-cards/image-update-2026-11-30/renderer.js",
+        "sha256": "66ba35b811e185d84cfc292ff833ed725d7d43ef7439c58ef846d51251cbf4dd",
+        "bytes": 25364,
+        "configuration_and_public_cdn_bytes_verified": true
+      },
+      "status": "published_verified",
+      "cdn_bytes_verified": true,
+      "native_selected_source_readback_verified": true
+    },
+    {
+      "page_id": "dan8z",
+      "component_id": "comp-mw5lt8t0",
+      "tag_name": "matrix-twin-lakes-spa",
+      "source_url": "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@ae3dfc29a31c2b23518994d3559810b0038cae14/pages/navigation/service-url-cleanup-2026-12-08/twin-lakes-genoa-city-renderer.js",
+      "repository_path": "pages/navigation/service-url-cleanup-2026-12-08/twin-lakes-genoa-city-renderer.js",
+      "delivery_commit": "ae3dfc29a31c2b23518994d3559810b0038cae14",
+      "canonical_commit": "2b1e0b179ad9e897c0171a1916d3848c86b91f85",
+      "sha256": "373217807d19f36f16a12803867425ced53b4d2433ecf6858561570baf2ff13e",
+      "bytes": 31589,
+      "prior_source": {
+        "immutable_commit": "0b75f27400c2149b99c51c2e9a1218ad8b3bfe16",
+        "repository_path": "pages/regional/twin-lakes-genoa-city/image-update-2026-11-30/renderer.js",
+        "source_url": "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@0b75f27400c2149b99c51c2e9a1218ad8b3bfe16/pages/regional/twin-lakes-genoa-city/image-update-2026-11-30/renderer.js",
+        "sha256": "c369fc4df71fb5f8aa24aa16cdbf717e291b08483e88ffbfd19c702dc86a4018",
+        "bytes": 31733,
+        "configuration_and_public_cdn_bytes_verified": true
+      },
+      "status": "published_verified",
+      "cdn_bytes_verified": true,
+      "native_selected_source_readback_verified": true
+    },
+    {
+      "page_id": "q3smg",
+      "component_id": "comp-mw5l8z0x",
+      "tag_name": "matrix-bristol-spa",
+      "source_url": "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@ae3dfc29a31c2b23518994d3559810b0038cae14/pages/navigation/service-url-cleanup-2026-12-08/bristol-renderer.js",
+      "repository_path": "pages/navigation/service-url-cleanup-2026-12-08/bristol-renderer.js",
+      "delivery_commit": "ae3dfc29a31c2b23518994d3559810b0038cae14",
+      "canonical_commit": "2b1e0b179ad9e897c0171a1916d3848c86b91f85",
+      "sha256": "d655149a7e88ec7dabaf60c06455b987c49b12854ee5d6bd8bec3695e744880e",
+      "bytes": 29433,
+      "prior_source": {
+        "immutable_commit": "e0a12d1366a3f6a9e70eee179fa348da90a60874",
+        "repository_path": "checkpoints/seo-approved-drafts-2026-11-12/links/candidates/bristol-renderer.js",
+        "source_url": "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@e0a12d1366a3f6a9e70eee179fa348da90a60874/checkpoints/seo-approved-drafts-2026-11-12/links/candidates/bristol-renderer.js",
+        "sha256": "5f01ba67b3351e286fc6b78516e91618894b2fc3a818efae43d02c3179aa0e02",
+        "bytes": 29577,
+        "configuration_and_public_cdn_bytes_verified": true
+      },
+      "status": "published_verified",
+      "cdn_bytes_verified": true,
+      "native_selected_source_readback_verified": true
+    },
+    {
+      "page_id": "l21lg",
+      "component_id": "comp-mw5557gz",
+      "tag_name": "matrix-head-spa-review",
+      "source_url": "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@ae3dfc29a31c2b23518994d3559810b0038cae14/pages/navigation/service-url-cleanup-2026-12-08/head-spa-renderer.js",
+      "repository_path": "pages/navigation/service-url-cleanup-2026-12-08/head-spa-renderer.js",
+      "delivery_commit": "ae3dfc29a31c2b23518994d3559810b0038cae14",
+      "canonical_commit": "2b1e0b179ad9e897c0171a1916d3848c86b91f85",
+      "sha256": "85d72aa88b6f935d356dcc32830230a776efa2b15bf79f8fa21714a5e836a075",
+      "bytes": 29808,
+      "prior_source": {
+        "immutable_commit": "811a4009d73a279df0d2d51d1f7885d5b26061f1",
+        "repository_path": "pages/spa-beauty/head-spa/seo-b1-2026-11-13/renderer.js",
+        "source_url": "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@811a4009d73a279df0d2d51d1f7885d5b26061f1/pages/spa-beauty/head-spa/seo-b1-2026-11-13/renderer.js",
+        "sha256": "9ccec6b5ad343e0cab3f7869217e70f2cfc16c3e71f0131ff056c5ce8b750f23",
+        "bytes": 29860,
+        "configuration_and_public_cdn_bytes_verified": true
+      },
+      "status": "published_verified",
+      "cdn_bytes_verified": true,
+      "native_selected_source_readback_verified": true
+    },
+    {
+      "page_id": "ganam",
+      "component_id": "comp-mw55g08u",
+      "tag_name": "matrix-waxing-review",
+      "source_url": "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@ae3dfc29a31c2b23518994d3559810b0038cae14/pages/navigation/service-url-cleanup-2026-12-08/waxing-renderer.js",
+      "repository_path": "pages/navigation/service-url-cleanup-2026-12-08/waxing-renderer.js",
+      "delivery_commit": "ae3dfc29a31c2b23518994d3559810b0038cae14",
+      "canonical_commit": "2b1e0b179ad9e897c0171a1916d3848c86b91f85",
+      "sha256": "1e28700a032dd5db561dae601dbf7be6b27d6a9c5c061372a4b4cf026572076a",
+      "bytes": 25607,
+      "prior_source": {
+        "immutable_commit": "143a56d2eb86306386085d2cb4a57cc5967f06b8",
+        "repository_path": "pages/spa-beauty/waxing/review-2/renderer.js",
+        "source_url": "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@143a56d2eb86306386085d2cb4a57cc5967f06b8/pages/spa-beauty/waxing/review-2/renderer.js",
+        "sha256": "ec2f5c2786ea4b20e80c07844ae10a1fc08ad941a13ec5a3566017099220df60",
+        "bytes": 25633,
+        "configuration_and_public_cdn_bytes_verified": true
+      },
+      "status": "published_verified",
+      "cdn_bytes_verified": true,
+      "native_selected_source_readback_verified": true
+    },
+    {
+      "page_id": "n58rv",
+      "component_id": "comp-mw6mfzf7",
+      "tag_name": "matrix-booking-lower",
+      "source_url": "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@4ec17f172a53b58c9073d9be78b431e3c36ddbdb/pages/navigation/service-url-cleanup-2026-12-08/booking-lower-renderer.js",
+      "repository_path": "pages/navigation/service-url-cleanup-2026-12-08/booking-lower-renderer.js",
+      "delivery_commit": "4ec17f172a53b58c9073d9be78b431e3c36ddbdb",
+      "canonical_commit": "ce9da67dd7d998ed935cda1185bcbda86af7c0b8",
+      "sha256": "f00cdc3417c0673d3530dffbf139f5d07e04f8394b584b35705b95e757702be4",
+      "bytes": 13049,
+      "prior_source": {
+        "source_url": "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@04b011f300bcf56732f265c31da1a986c362109c/pages/booking/install-1/lower.js",
+        "sha256": "1e7c0aa44515a9cd07d1152743df03ada4a7b1bb09fec3d7086e52915f34d9a8",
+        "bytes": 13108
+      },
+      "status": "published_verified",
+      "cdn_bytes_verified": true,
+      "native_selected_source_readback_verified": true
+    },
+    {
+      "page_id": "yzabl",
+      "component_id": "comp-mwdp0wlp",
+      "tag_name": "matrix-about-page",
+      "source_url": "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@2a6935401f8484dfdabfb37dc5963c2b231a2144/pages/navigation/service-url-cleanup-2026-12-08/about-renderer.js",
+      "repository_path": "pages/navigation/service-url-cleanup-2026-12-08/about-renderer.js",
+      "delivery_commit": "2a6935401f8484dfdabfb37dc5963c2b231a2144",
+      "canonical_commit": "9074785f15ae14a8043a1e32cccfec9c1aba5d06",
+      "sha256": "b3f134ee2df14857c86bef7297e9bee0c6f1f117dc1349558832546f7d8e4408",
+      "bytes": 27360,
+      "prior_source": {
+        "source_url": "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@bf6fc01d51baf3ec797af57f17716860df7754e7/pages/about/review-3/renderer.js",
+        "sha256": "83b74e29fb4ce88d946109fdb86edfad148d6df7c31ca3f3955ce80a1b325e20",
+        "bytes": 27445
+      },
+      "status": "published_verified",
+      "cdn_bytes_verified": true,
+      "native_selected_source_readback_verified": true
+    },
+    {
+      "page_id": "bteto",
+      "component_id": "comp-mw9v8l80",
+      "tag_name": "matrix-red-light-service",
+      "source_url": "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@2a6935401f8484dfdabfb37dc5963c2b231a2144/pages/navigation/service-url-cleanup-2026-12-08/red-light-renderer.js",
+      "repository_path": "pages/navigation/service-url-cleanup-2026-12-08/red-light-renderer.js",
+      "delivery_commit": "2a6935401f8484dfdabfb37dc5963c2b231a2144",
+      "canonical_commit": "9074785f15ae14a8043a1e32cccfec9c1aba5d06",
+      "sha256": "7e95647a4c91b71bc2976e7159f7719c6aee6e1f456750506a07a3e16ab37f1d",
+      "bytes": 29002,
+      "prior_source": {
+        "source_url": "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@3a3c41dbf775322b6e520065e77967b92300a78a/pages/wellness/red-light-quiz/revision-13/seo-release-2026-11-11/service/renderer.js",
+        "sha256": "86118199f72f9feb630c68d0234e8d077daf1fe99318a66d0fc8ef96c7690313",
+        "bytes": 29054
+      },
+      "status": "published_verified",
+      "cdn_bytes_verified": true,
+      "native_selected_source_readback_verified": true
+    },
+    {
+      "page_id": "aeh8h",
+      "component_id": "comp-mwhxvav5",
+      "tag_name": "matrix-supplements-page",
+      "source_url": "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@2a6935401f8484dfdabfb37dc5963c2b231a2144/pages/navigation/service-url-cleanup-2026-12-08/supplements-renderer.js",
+      "repository_path": "pages/navigation/service-url-cleanup-2026-12-08/supplements-renderer.js",
+      "delivery_commit": "2a6935401f8484dfdabfb37dc5963c2b231a2144",
+      "canonical_commit": "9074785f15ae14a8043a1e32cccfec9c1aba5d06",
+      "sha256": "bed7451ae9e2458ba69a9b83bcfd845a7f71f012c00f465459c41af56f91937a",
+      "bytes": 67999,
+      "prior_source": {
+        "source_url": "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@cfc57297f7619c301fa21ecfc3bd6f1199c39e91/pages/wellness/supplements/review-15-featured-only-dispensary/renderer-v51-natural-text-flow.js",
+        "sha256": "346cd000c8c194123fd15aad59e3f7736bc8ada7160ab5c7c9b459894ebb34b0",
+        "bytes": 68025
+      },
+      "status": "published_verified",
+      "cdn_bytes_verified": true,
+      "native_selected_source_readback_verified": true
+    },
+    {
+      "page_id": "hfzq0",
+      "component_id": "comp-mwe2v0h5",
+      "tag_name": "matrix-wellness-page",
+      "source_url": "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@2a6935401f8484dfdabfb37dc5963c2b231a2144/pages/navigation/service-url-cleanup-2026-12-08/wellness-renderer.js",
+      "repository_path": "pages/navigation/service-url-cleanup-2026-12-08/wellness-renderer.js",
+      "delivery_commit": "2a6935401f8484dfdabfb37dc5963c2b231a2144",
+      "canonical_commit": "9074785f15ae14a8043a1e32cccfec9c1aba5d06",
+      "sha256": "d9f6c23e1639e99d2ddf5a0192abb673dfb0c68bfbb08b434eaefa5b2e51f7e1",
+      "bytes": 22975,
+      "prior_source": {
+        "source_url": "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@eaac30097ff251d67dbb1507a9449feb5618e409/pages/wellness/main/review-2/renderer.js",
+        "sha256": "d8ab1c6327ed0d69eb58f7c0fd4a7f1a1cca815268764751dca46869a56cbeb8",
+        "bytes": 23001
+      },
+      "status": "published_verified",
+      "cdn_bytes_verified": true,
+      "native_selected_source_readback_verified": true
+    }
+  ],
+  "counts": {
+    "native_captures": 22,
+    "native_changed": 20,
+    "native_unchanged": 2,
+    "external_renderer_pins_changed": 13
+  },
+  "scope_limit": "Known scoped source inventory for the two-route migration; not a claim that all site code or every possible external reference was audited. Native custom-element public-runtime byte equality is not claimed without observed runtime source evidence.",
+  "evidence_refs": [
+    "execution.2026-12-08.sources",
+    "execution.2026-12-08.native",
+    "execution.2026-12-08.public_qa"
+  ],
+  "verified_unchanged_external_renderers": [
+    {
+      "page_id": "rrxx1",
+      "component_id": "comp-mupsnbvb",
+      "tag_name": "matrix-facials-review",
+      "source_url": "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@0b75f27400c2149b99c51c2e9a1218ad8b3bfe16/pages/spa-beauty/facials/image-update-2026-11-30/renderer.js",
+      "sha256": "3e6c61d5e089c9d99ddb02a1b93305052e2dcda7f16c77766e16d5b37747fd58",
+      "status": "unchanged_verified_selected_source_and_cdn_bytes"
+    }
+  ],
+  "public_original_source_hash_comparison_count": 19
+}

@@ -1,0 +1,357 @@
+{
+  "status": "published_verified",
+  "mappings": [
+    {
+      "alias_id": "alias.execution20261208.rrxx1.1",
+      "target_page_id": "rrxx1",
+      "from_path": "/spa-and-beauty-services-salem-wi/facials-salem-wi",
+      "from_url": "https://www.matrixmassage.net/spa-and-beauty-services-salem-wi/facials-salem-wi",
+      "to_path": "/custom-facials-salem-wi",
+      "to_url": "https://www.matrixmassage.net/custom-facials-salem-wi",
+      "provider_rule_id": "e0edd02d-1664-45aa-b066-02de9572b89d",
+      "provider_rule_source": "PAGE_SLUG_RENAME",
+      "group_redirect": false,
+      "created_at_utc": "2026-12-08T17:37:03.349Z",
+      "status": "published_verified",
+      "verification": {
+        "status": "verified",
+        "verified_at_utc": "2026-12-08T18:20:36.103135+00:00",
+        "evidence_refs": [
+          "execution.2026-12-08.redirects",
+          "execution.2026-12-08.public_qa"
+        ],
+        "scope": "Exact configured rule and one-hop301-to200 public behavior for this known alias."
+      },
+      "fresh_request_behavior": {
+        "redirect_status": 301,
+        "redirect_hops": 1,
+        "final_status": 200,
+        "final_destination_correct": true
+      },
+      "plain_url_behavior": {
+        "redirect_hops": 1,
+        "final_status": 200,
+        "final_destination_correct": true
+      }
+    },
+    {
+      "alias_id": "alias.execution20261208.rrxx1.2",
+      "target_page_id": "rrxx1",
+      "from_path": "/spa-and-beauty-services-salem-wi/facials-salem-wi-1",
+      "from_url": "https://www.matrixmassage.net/spa-and-beauty-services-salem-wi/facials-salem-wi-1",
+      "to_path": "/custom-facials-salem-wi",
+      "to_url": "https://www.matrixmassage.net/custom-facials-salem-wi",
+      "provider_rule_id": "2998f584-0f10-441e-ada1-315e216c248c",
+      "provider_rule_source": "REDIRECTOR",
+      "group_redirect": false,
+      "created_at_utc": "2026-12-08T17:44:01.163Z",
+      "status": "published_verified",
+      "verification": {
+        "status": "verified",
+        "verified_at_utc": "2026-12-08T18:20:36.103135+00:00",
+        "evidence_refs": [
+          "execution.2026-12-08.redirects",
+          "execution.2026-12-08.public_qa"
+        ],
+        "scope": "Exact configured rule and one-hop301-to200 public behavior for this known alias."
+      },
+      "fresh_request_behavior": {
+        "redirect_status": 301,
+        "redirect_hops": 1,
+        "final_status": 200,
+        "final_destination_correct": true
+      },
+      "plain_url_behavior": {
+        "redirect_hops": 1,
+        "final_status": 200,
+        "final_destination_correct": true
+      }
+    },
+    {
+      "alias_id": "alias.execution20261208.rrxx1.3",
+      "target_page_id": "rrxx1",
+      "from_path": "/facials-salem-wi/facials-salem-wi-1",
+      "from_url": "https://www.matrixmassage.net/facials-salem-wi/facials-salem-wi-1",
+      "to_path": "/custom-facials-salem-wi",
+      "to_url": "https://www.matrixmassage.net/custom-facials-salem-wi",
+      "provider_rule_id": "497204cf-e4bf-42f1-bf5e-e38228e5e97f",
+      "provider_rule_source": "REDIRECTOR",
+      "group_redirect": false,
+      "created_at_utc": "2026-12-08T17:44:01.163Z",
+      "status": "published_verified",
+      "verification": {
+        "status": "verified",
+        "verified_at_utc": "2026-12-08T18:20:36.103135+00:00",
+        "evidence_refs": [
+          "execution.2026-12-08.redirects",
+          "execution.2026-12-08.public_qa"
+        ],
+        "scope": "Exact configured rule and one-hop301-to200 public behavior for this known alias."
+      },
+      "fresh_request_behavior": {
+        "redirect_status": 301,
+        "redirect_hops": 1,
+        "final_status": 200,
+        "final_destination_correct": true
+      },
+      "plain_url_behavior": {
+        "redirect_hops": 1,
+        "final_status": 200,
+        "final_destination_correct": true
+      }
+    },
+    {
+      "alias_id": "alias.execution20261208.rrxx1.4",
+      "target_page_id": "rrxx1",
+      "from_path": "/copy-of-deep-tissue-massage",
+      "from_url": "https://www.matrixmassage.net/copy-of-deep-tissue-massage",
+      "to_path": "/custom-facials-salem-wi",
+      "to_url": "https://www.matrixmassage.net/custom-facials-salem-wi",
+      "provider_rule_id": "0102f7a0-fb08-4c31-8260-707a34e2590e",
+      "provider_rule_source": "REDIRECTOR",
+      "group_redirect": false,
+      "created_at_utc": "2026-12-08T17:44:01.163Z",
+      "status": "published_verified",
+      "verification": {
+        "status": "verified",
+        "verified_at_utc": "2026-12-08T18:20:36.103135+00:00",
+        "evidence_refs": [
+          "execution.2026-12-08.redirects",
+          "execution.2026-12-08.public_qa"
+        ],
+        "scope": "Exact configured rule and one-hop301-to200 public behavior for this known alias."
+      },
+      "fresh_request_behavior": {
+        "redirect_status": 301,
+        "redirect_hops": 1,
+        "final_status": 200,
+        "final_destination_correct": true
+      },
+      "plain_url_behavior": {
+        "redirect_hops": 1,
+        "final_status": 200,
+        "final_destination_correct": true
+      }
+    },
+    {
+      "alias_id": "alias.execution20261208.rrxx1.5",
+      "target_page_id": "rrxx1",
+      "from_path": "/facials-salem-wi/facials-salem-wi",
+      "from_url": "https://www.matrixmassage.net/facials-salem-wi/facials-salem-wi",
+      "to_path": "/custom-facials-salem-wi",
+      "to_url": "https://www.matrixmassage.net/custom-facials-salem-wi",
+      "provider_rule_id": "31054ce5-7a48-4d9f-8476-45f16ea78a5c",
+      "provider_rule_source": "REDIRECTOR",
+      "group_redirect": false,
+      "created_at_utc": "2026-12-08T17:44:00.724Z",
+      "status": "published_verified",
+      "verification": {
+        "status": "verified",
+        "verified_at_utc": "2026-12-08T18:20:36.103135+00:00",
+        "evidence_refs": [
+          "execution.2026-12-08.redirects",
+          "execution.2026-12-08.public_qa"
+        ],
+        "scope": "Exact configured rule and fresh request are direct301-to200. Cached plain URL currently uses two301 hops to the correct final200; accepted cache exception is disclosed, without another publication."
+      },
+      "fresh_request_behavior": {
+        "redirect_status": 301,
+        "redirect_hops": 1,
+        "final_status": 200,
+        "final_destination_correct": true
+      },
+      "plain_url_behavior": {
+        "redirect_hops": 2,
+        "final_status": 200,
+        "final_destination_correct": true
+      },
+      "cache_exception": {
+        "url": "https://www.matrixmassage.net/facials-salem-wi/facials-salem-wi",
+        "plain_chain": [
+          {
+            "url": "https://www.matrixmassage.net/facials-salem-wi/facials-salem-wi",
+            "status": 301,
+            "location": "https://www.matrixmassage.net/spa-and-beauty-services-salem-wi/facials-salem-wi",
+            "x_robots_tag": null
+          },
+          {
+            "url": "https://www.matrixmassage.net/spa-and-beauty-services-salem-wi/facials-salem-wi",
+            "status": 301,
+            "location": "https://www.matrixmassage.net/custom-facials-salem-wi",
+            "x_robots_tag": null
+          },
+          {
+            "url": "https://www.matrixmassage.net/custom-facials-salem-wi",
+            "status": 200,
+            "location": null,
+            "x_robots_tag": null
+          }
+        ],
+        "final_destination_correct": true,
+        "fresh_request_direct_301_verified": true,
+        "cache_status": "HIT",
+        "cached_response_age_seconds": 14201,
+        "cache_header_observed_at": "Tue, 08 Dec 2026 18:21:14 GMT",
+        "disposition": "Documented CDN-cache exception. Existing plain alias reaches the correct new HTTP200 page. Current configured route and fresh response are direct301. No mutation or republish required."
+      }
+    },
+    {
+      "alias_id": "alias.execution20261208.xkw6l.6",
+      "target_page_id": "xkw6l",
+      "from_path": "/spa-and-beauty-services-salem-wi/eyelash-extensions-salem-wi",
+      "from_url": "https://www.matrixmassage.net/spa-and-beauty-services-salem-wi/eyelash-extensions-salem-wi",
+      "to_path": "/eyelash-extensions-salem-wi",
+      "to_url": "https://www.matrixmassage.net/eyelash-extensions-salem-wi",
+      "provider_rule_id": "e8f1eff9-1c8e-4d12-b556-fad4860463ff",
+      "provider_rule_source": "PAGE_SLUG_RENAME",
+      "group_redirect": false,
+      "created_at_utc": "2026-12-08T17:37:03.251Z",
+      "status": "published_verified",
+      "verification": {
+        "status": "verified",
+        "verified_at_utc": "2026-12-08T18:20:36.103135+00:00",
+        "evidence_refs": [
+          "execution.2026-12-08.redirects",
+          "execution.2026-12-08.public_qa"
+        ],
+        "scope": "Exact configured rule and one-hop301-to200 public behavior for this known alias."
+      },
+      "fresh_request_behavior": {
+        "redirect_status": 301,
+        "redirect_hops": 1,
+        "final_status": 200,
+        "final_destination_correct": true
+      },
+      "plain_url_behavior": {
+        "redirect_hops": 1,
+        "final_status": 200,
+        "final_destination_correct": true
+      }
+    },
+    {
+      "alias_id": "alias.execution20261208.xkw6l.7",
+      "target_page_id": "xkw6l",
+      "from_path": "/facials-salem-wi/eyelash-extensions-salem-wi",
+      "from_url": "https://www.matrixmassage.net/facials-salem-wi/eyelash-extensions-salem-wi",
+      "to_path": "/eyelash-extensions-salem-wi",
+      "to_url": "https://www.matrixmassage.net/eyelash-extensions-salem-wi",
+      "provider_rule_id": "34c22a58-50b0-4a23-b50b-f364adf0eaa7",
+      "provider_rule_source": "REDIRECTOR",
+      "group_redirect": false,
+      "created_at_utc": "2026-12-08T17:44:00.724Z",
+      "status": "published_verified",
+      "verification": {
+        "status": "verified",
+        "verified_at_utc": "2026-12-08T18:20:36.103135+00:00",
+        "evidence_refs": [
+          "execution.2026-12-08.redirects",
+          "execution.2026-12-08.public_qa"
+        ],
+        "scope": "Exact configured rule and fresh request are direct301-to200. Cached plain URL currently uses two301 hops to the correct final200; accepted cache exception is disclosed, without another publication."
+      },
+      "fresh_request_behavior": {
+        "redirect_status": 301,
+        "redirect_hops": 1,
+        "final_status": 200,
+        "final_destination_correct": true
+      },
+      "plain_url_behavior": {
+        "redirect_hops": 2,
+        "final_status": 200,
+        "final_destination_correct": true
+      },
+      "cache_exception": {
+        "url": "https://www.matrixmassage.net/facials-salem-wi/eyelash-extensions-salem-wi",
+        "plain_chain": [
+          {
+            "url": "https://www.matrixmassage.net/facials-salem-wi/eyelash-extensions-salem-wi",
+            "status": 301,
+            "location": "https://www.matrixmassage.net/spa-and-beauty-services-salem-wi/eyelash-extensions-salem-wi",
+            "x_robots_tag": null
+          },
+          {
+            "url": "https://www.matrixmassage.net/spa-and-beauty-services-salem-wi/eyelash-extensions-salem-wi",
+            "status": 301,
+            "location": "https://www.matrixmassage.net/eyelash-extensions-salem-wi",
+            "x_robots_tag": null
+          },
+          {
+            "url": "https://www.matrixmassage.net/eyelash-extensions-salem-wi",
+            "status": 200,
+            "location": null,
+            "x_robots_tag": null
+          }
+        ],
+        "final_destination_correct": true,
+        "fresh_request_direct_301_verified": true,
+        "cache_status": "HIT",
+        "cached_response_age_seconds": 14201,
+        "cache_header_observed_at": "Tue, 08 Dec 2026 18:21:14 GMT",
+        "disposition": "Documented CDN-cache exception. Existing plain alias reaches the correct new HTTP200 page. Current configured route and fresh response are direct301. No mutation or republish required."
+      }
+    }
+  ],
+  "configured_rule_count": 29,
+  "protected_broad_facials_and_waxing_rules_preserved": true,
+  "protected_chains_verified": 22,
+  "plain_url_cache_exceptions": [
+    {
+      "url": "https://www.matrixmassage.net/facials-salem-wi/facials-salem-wi",
+      "plain_chain": [
+        {
+          "url": "https://www.matrixmassage.net/facials-salem-wi/facials-salem-wi",
+          "status": 301,
+          "location": "https://www.matrixmassage.net/spa-and-beauty-services-salem-wi/facials-salem-wi",
+          "x_robots_tag": null
+        },
+        {
+          "url": "https://www.matrixmassage.net/spa-and-beauty-services-salem-wi/facials-salem-wi",
+          "status": 301,
+          "location": "https://www.matrixmassage.net/custom-facials-salem-wi",
+          "x_robots_tag": null
+        },
+        {
+          "url": "https://www.matrixmassage.net/custom-facials-salem-wi",
+          "status": 200,
+          "location": null,
+          "x_robots_tag": null
+        }
+      ],
+      "final_destination_correct": true,
+      "fresh_request_direct_301_verified": true,
+      "cache_status": "HIT",
+      "cached_response_age_seconds": 14201,
+      "cache_header_observed_at": "Tue, 08 Dec 2026 18:21:14 GMT",
+      "disposition": "Documented CDN-cache exception. Existing plain alias reaches the correct new HTTP200 page. Current configured route and fresh response are direct301. No mutation or republish required."
+    },
+    {
+      "url": "https://www.matrixmassage.net/facials-salem-wi/eyelash-extensions-salem-wi",
+      "plain_chain": [
+        {
+          "url": "https://www.matrixmassage.net/facials-salem-wi/eyelash-extensions-salem-wi",
+          "status": 301,
+          "location": "https://www.matrixmassage.net/spa-and-beauty-services-salem-wi/eyelash-extensions-salem-wi",
+          "x_robots_tag": null
+        },
+        {
+          "url": "https://www.matrixmassage.net/spa-and-beauty-services-salem-wi/eyelash-extensions-salem-wi",
+          "status": 301,
+          "location": "https://www.matrixmassage.net/eyelash-extensions-salem-wi",
+          "x_robots_tag": null
+        },
+        {
+          "url": "https://www.matrixmassage.net/eyelash-extensions-salem-wi",
+          "status": 200,
+          "location": null,
+          "x_robots_tag": null
+        }
+      ],
+      "final_destination_correct": true,
+      "fresh_request_direct_301_verified": true,
+      "cache_status": "HIT",
+      "cached_response_age_seconds": 14201,
+      "cache_header_observed_at": "Tue, 08 Dec 2026 18:21:14 GMT",
+      "disposition": "Documented CDN-cache exception. Existing plain alias reaches the correct new HTTP200 page. Current configured route and fresh response are direct301. No mutation or republish required."
+    }
+  ]
+}
