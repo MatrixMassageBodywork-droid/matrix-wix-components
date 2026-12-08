@@ -1,3 +1,5 @@
+> Historical release record for version 1.0.0. Current version: [Matrix Page Builder 1.1.0 — Website Architecture & SEO Migration](matrix-page-builder-1.1.0/RELEASE.md). The original record is retained below.
+
 # Matrix Page Builder 1.0.0 — November 5, 2026
 
 Status: CREATED / SAVED / SOURCE READBACK VERIFIED / LOCAL TESTED.

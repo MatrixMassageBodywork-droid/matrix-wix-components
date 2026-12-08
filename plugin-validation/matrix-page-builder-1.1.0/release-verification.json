@@ -1,0 +1,49 @@
+{
+  "source": {
+    "commit": "d65379115b9bf97bc1a97cfab56eefa74c2b5cde",
+    "branch": "d65379115b9bf97bc1a97cfab56eefa74c2b5cde",
+    "tree_truncated": false,
+    "files_verified": 31,
+    "changed_file_mismatches": [],
+    "unrelated_file_changes": []
+  },
+  "plugin": {
+    "plugin_id": "plugins_6aed3b9be3d081919d02e6ff0fd90390",
+    "version": "1.1.0",
+    "release_id": "pluginrel_6b178da6987c819189b387129fadbb92",
+    "file_count": 23,
+    "exact_mismatches": [],
+    "scope": "USER",
+    "discoverability": "PRIVATE",
+    "host_snapshot_version": "1.0.1",
+    "host_snapshot_refreshed": false,
+    "exact_source_files_verified": 22,
+    "compatibility_manifest": {
+      "path": ".codex-plugin/plugin.json",
+      "semantic_equal": true,
+      "normalization": "Service regenerated equivalent JSON with Unicode escaping and final-newline normalization; parsed values and presentation match exactly."
+    },
+    "verified": true
+  },
+  "plugin_update": {
+    "plugin_id": "plugins_6aed3b9be3d081919d02e6ff0fd90390",
+    "name": "matrix-page-builder",
+    "description": "Create and repeat Matrix Wix service pages with approved clinical luxury design, distinct imagery, SEO preservation, GitHub versioning, proofs and verified publication.",
+    "version": "1.1.0",
+    "current_release_id": "pluginrel_6b178da6987c819189b387129fadbb92",
+    "scope": "USER",
+    "discoverability": "PRIVATE",
+    "plugin_url": "https://chatgpt.com/plugins/plugins_6aed3b9be3d081919d02e6ff0fd90390",
+    "release_id": "pluginrel_6b178da6987c819189b387129fadbb92",
+    "latest_release_id": "pluginrel_6b178da6987c819189b387129fadbb92",
+    "status": "updated"
+  },
+  "control_document_id": "1QiA21SUgBnbfzf-6HcxS4pmQM-zInum9tP5O12REWp0",
+  "control_document_url": "https://docs.google.com/document/d/1QiA21SUgBnbfzf-6HcxS4pmQM-zInum9tP5O12REWp0/edit",
+  "verified_at_utc": "2026-12-08T04:56:28Z",
+  "control_document_readback": {
+    "id": "1QiA21SUgBnbfzf-6HcxS4pmQM-zInum9tP5O12REWp0",
+    "revision": "AIABs59F8YPEgTm7Vi4rQNa_EPvqTMSavECiX1ekTW7EjAEIVIJRC16N2fFqB8sST1_85_Ty3h9uINrwsqwi7YZeLzNROhqVKo9f-cPxWl0",
+    "content_matches": true
+  }
+}
