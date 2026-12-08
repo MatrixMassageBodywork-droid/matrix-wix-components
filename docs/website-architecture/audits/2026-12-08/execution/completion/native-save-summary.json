@@ -1,9 +1,0 @@
-{
-  "status": "SAVED / EXACT READBACK VERIFIED",
-  "native_source_count": 22,
-  "changed_source_count": 20,
-  "unchanged_source_count": 2,
-  "external_source_selections": 13,
-  "line_endings_and_all_non_url_bytes_preserved": true,
-  "native_custom_element_public_runtime_byte_parity": "Not claimed where no runtime source URL was observed."
-}

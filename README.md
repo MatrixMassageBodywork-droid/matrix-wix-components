@@ -1,40 +1,13 @@
-# Matrix Website Source Archive
+# Matrix menu and booking-link repair delivery artifacts
 
-Canonical portable source archive for the Matrix Massage & Bodywork website.
+**ARTIFACT-ONLY BRANCH — DO NOT MERGE INTO MAIN.**
 
-## Source-of-truth rule
+Status: **PREPARED / NOT INSTALLED / NOT PUBLISHED**.
 
-- **GitHub is the canonical code archive.**
-- **Wix Velo is the current deployment runtime.**
-- Every custom page/component should be committed here before or alongside Wix installation.
-- Keep working code framework-light and portable where practical so a future WordPress migration does not require rebuilding from scratch.
-- Preserve history through Git commits; do not overwrite or delete uncertain prior versions just for organization.
-- Never store passwords, API keys, access tokens, or other credentials in this repository.
+This deliberately small tree holds five reviewed renderer files and their manifest for immutable CDN delivery. It is not the complete Matrix website source archive. Main remains the canonical source archive, observed at `163c48a0359ac9f97ef41ae608146bffc4160178` when prepared.
 
-## Deployment sequence
+The renderer baselines were freshly selected by published Wix revision1631. Their exact source URLs, before/after SHA256, component IDs and scoped edit counts are recorded in `pages/navigation/menu-link-repairs-2026-12-08/DELIVERY-MANIFEST.json`.
 
-1. Prepare/update the page source in GitHub.
-2. Copy the exact approved renderer into the matching Wix Velo custom-element file.
-3. Preserve the existing Wix page URL, SEO, header/footer, and page identity.
-4. Test on a 0% Wix Test Site.
-5. Verify desktop and mobile.
-6. Publish only after approval.
-7. Verify production, including a hard refresh if Wix serves a stale cached asset.
+Existing asset references remain absolute and pinned to their existing commits. These files have no relative module or local asset dependency. No image copy is required in this delivery tree.
 
-## Repository structure
-
-```text
-pages/
-  massage/
-    main/
-    deep-tissue/
-    swedish/
-    manual-lymphatic-drainage/
-    prenatal/
-    facial-head-massage/
-  spa-beauty/
-  wellness/
-  regional/
-```
-
-The older root-level Massage files are intentionally retained as historical implementation artifacts. The organized `pages/` tree is the forward-looking canonical structure.
+Creating this branch changes no Wix source selection or live page. Main, older delivery branches, existing immutable pins, Head Spa and Bristol are preserved. Installation and publication require separate verified receipts.

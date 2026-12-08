@@ -1,0 +1,271 @@
+{
+  "schema_version": 1,
+  "artifact_type": "immutable-renderer-delivery",
+  "branch": "delivery/menu-link-repairs-2026-12-08",
+  "status": "PREPARED / NOT INSTALLED / NOT PUBLISHED",
+  "baseline_revision": 1631,
+  "main_head_at_preparation": "163c48a0359ac9f97ef41ae608146bffc4160178",
+  "do_not_merge_into_main": true,
+  "main_is_canonical_source_archive": true,
+  "renderer_count": 5,
+  "renderers": [
+    {
+      "file": "facials-renderer.js",
+      "repo_path": "pages/navigation/menu-link-repairs-2026-12-08/facials-renderer.js",
+      "page_id": "rrxx1",
+      "selector": "#matrixServicePage",
+      "component_id": "comp-mupsnbvb",
+      "tag_name": "matrix-facials-review",
+      "selected_before_url": "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@0b75f27400c2149b99c51c2e9a1218ad8b3bfe16/pages/spa-beauty/facials/image-update-2026-11-30/renderer.js",
+      "before_sha256": "3e6c61d5e089c9d99ddb02a1b93305052e2dcda7f16c77766e16d5b37747fd58",
+      "candidate_sha256": "530c970a73ff22d32f8f3b0b331542caa5669a39c108b8e83b9122cd13a681dd",
+      "candidate_git_blob_sha": "1676d387373a947f614ab91289a02579c18f1a20",
+      "candidate_bytes": 32384,
+      "changes": [
+        {
+          "kind": "booking-url: Circadia Dream Facial",
+          "before": "https://book.squareup.com/appointments/m9m6r64pq02ode/location/LGNQ4P8GPMSEQ/services/5TMAAL7UNW75SMC6XG7R53QA",
+          "after": "https://book.squareup.com/appointments/m9m6r64pq02ode/location/LGNQ4P8GPMSEQ/services/F2P3TMJKS6RY5DBECXXJKJLI",
+          "count": 1
+        },
+        {
+          "kind": "booking-url: Circadia Luxe Lift Facial",
+          "before": "https://book.squareup.com/appointments/m9m6r64pq02ode/location/LGNQ4P8GPMSEQ/services/WBRKBJ3WLEKZEMRTZ52M26Q6",
+          "after": "https://book.squareup.com/appointments/m9m6r64pq02ode/location/LGNQ4P8GPMSEQ/services/F2P3TMJKS6RY5DBECXXJKJLI",
+          "count": 1
+        },
+        {
+          "kind": "booking-url: Dermaplane Refresh",
+          "before": "https://book.squareup.com/appointments/m9m6r64pq02ode/location/LGNQ4P8GPMSEQ/services/CGKJNHLBH7D6F7VGTHDLC6D2",
+          "after": "https://book.squareup.com/appointments/m9m6r64pq02ode/location/LGNQ4P8GPMSEQ/services/WV4GXSEU2NPPQ7DXYX3CSDUA",
+          "count": 1
+        },
+        {
+          "kind": "booking-url: Facial & Head/Scalp Massage",
+          "before": "https://book.squareup.com/appointments/m9m6r64pq02ode/location/LGNQ4P8GPMSEQ/services/XWPHF2HC3LRMMRBBQ2DYM4LL",
+          "after": "sms:+12629399325",
+          "count": 1
+        },
+        {
+          "kind": "booking-url: Luxe Dermaplane Facial",
+          "before": "https://book.squareup.com/appointments/m9m6r64pq02ode/location/LGNQ4P8GPMSEQ/services/N5DNZHDNLTMTYU24DMAOQCYH",
+          "after": "https://book.squareup.com/appointments/m9m6r64pq02ode/location/LGNQ4P8GPMSEQ/services/WV4GXSEU2NPPQ7DXYX3CSDUA",
+          "count": 1
+        },
+        {
+          "kind": "booking-url: Matrix Head Spa + Hydrating Glow Facial",
+          "before": "https://book.squareup.com/appointments/m9m6r64pq02ode/location/LGNQ4P8GPMSEQ/services/ANHVUNL2SFY2ETFWNCU5WNJS",
+          "after": "sms:+12629399325",
+          "count": 1
+        },
+        {
+          "kind": "inquiry-label",
+          "before": "Book face &amp; scalp massage",
+          "after": "Text to ask about face &amp; scalp massage",
+          "count": 1
+        },
+        {
+          "kind": "inquiry-label",
+          "before": "Book Head Spa + Hydrating Glow Facial",
+          "after": "Text to ask about Head Spa + Hydrating Glow Facial",
+          "count": 1
+        },
+        {
+          "kind": "luxe-lift-duration",
+          "before": "75 MINUTES · $150</p><h3>Circadia Luxe Lift Facial",
+          "after": "90 MINUTES · $150</p><h3>Circadia Luxe Lift Facial",
+          "count": 1
+        }
+      ],
+      "status": "PREPARED / NOT INSTALLED / NOT PUBLISHED",
+      "relative_module_imports": [],
+      "asset_dependency_policy": "Existing absolute source pins retained; in-page fragments retained; no local asset files needed."
+    },
+    {
+      "file": "spa-renderer.js",
+      "repo_path": "pages/navigation/menu-link-repairs-2026-12-08/spa-renderer.js",
+      "page_id": "ualp6",
+      "selector": "#matrixSpaMain",
+      "component_id": "comp-mw4g7nbh",
+      "tag_name": "matrix-spa-main",
+      "selected_before_url": "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@ae3dfc29a31c2b23518994d3559810b0038cae14/pages/navigation/service-url-cleanup-2026-12-08/spa-beauty-renderer.js",
+      "before_sha256": "d1821af93fa5102637bdab1662a42ce5c362a3d4cbce3eab40be81b9864ccd23",
+      "candidate_sha256": "2181fc19c525303cffcf4082af8e954f700a60a521bdce0cdf21b4aac5362f7c",
+      "candidate_git_blob_sha": "84aa3ea8a2065fb8ecbc2ae384753ddb273d6017",
+      "candidate_bytes": 23994,
+      "changes": [
+        {
+          "kind": "booking-url: Facial & Head/Scalp Massage",
+          "before": "https://book.squareup.com/appointments/m9m6r64pq02ode/location/LGNQ4P8GPMSEQ/services/XWPHF2HC3LRMMRBBQ2DYM4LL",
+          "after": "sms:+12629399325",
+          "count": 1
+        },
+        {
+          "kind": "booking-url: Hybrid Lash Extensions | Full Set",
+          "before": "https://book.squareup.com/appointments/m9m6r64pq02ode/location/LGNQ4P8GPMSEQ/services/KGPGPGY2THJJRWGXP22WJPTZ",
+          "after": "https://book.squareup.com/appointments/m9m6r64pq02ode/location/LGNQ4P8GPMSEQ/services/AHZUYXVN3SZNP3PGGFKXDNZZ",
+          "count": 1
+        },
+        {
+          "kind": "booking-url: Matrix Head Spa + Hydrating Glow Facial",
+          "before": "https://book.squareup.com/appointments/m9m6r64pq02ode/location/LGNQ4P8GPMSEQ/services/ANHVUNL2SFY2ETFWNCU5WNJS",
+          "after": "sms:+12629399325",
+          "count": 1
+        },
+        {
+          "kind": "booking-url: Volume Lash Extensions | Full Set",
+          "before": "https://book.squareup.com/appointments/m9m6r64pq02ode/location/LGNQ4P8GPMSEQ/services/JS7RTFPI4HOWHCZRGZ6NUXCN",
+          "after": "https://book.squareup.com/appointments/m9m6r64pq02ode/location/LGNQ4P8GPMSEQ/services/AHZUYXVN3SZNP3PGGFKXDNZZ",
+          "count": 1
+        },
+        {
+          "kind": "inquiry-label",
+          "before": "Facial &amp; scalp massage \\u2197",
+          "after": "Text to ask about facial &amp; scalp massage",
+          "count": 1
+        },
+        {
+          "kind": "inquiry-label",
+          "before": "EXPLORE THE COMBINED RITUAL",
+          "after": "TEXT TO ASK ABOUT THIS COMBO",
+          "count": 1
+        }
+      ],
+      "status": "PREPARED / NOT INSTALLED / NOT PUBLISHED",
+      "relative_module_imports": [],
+      "asset_dependency_policy": "Existing absolute source pins retained; in-page fragments retained; no local asset files needed."
+    },
+    {
+      "file": "lashes-renderer.js",
+      "repo_path": "pages/navigation/menu-link-repairs-2026-12-08/lashes-renderer.js",
+      "page_id": "xkw6l",
+      "selector": "#matrixLashExtensions",
+      "component_id": "comp-mw5qnw5n",
+      "tag_name": "matrix-lash-extensions",
+      "selected_before_url": "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@ae3dfc29a31c2b23518994d3559810b0038cae14/pages/navigation/service-url-cleanup-2026-12-08/lash-extensions-renderer.js",
+      "before_sha256": "7c85bcbe0d3894aa85ba4a6471f89d60d8e6615e896db3485f24593a6ee2aaec",
+      "candidate_sha256": "8566b7b4dfddb0bd2690e87cdb38c8f049c2c3b2fffa3adbfc55e629423ffbee",
+      "candidate_git_blob_sha": "10d1be68b1878001e08dbbdb55e0503f01fc6a21",
+      "candidate_bytes": 33220,
+      "changes": [
+        {
+          "kind": "booking-url: Classic Lash Extensions | 2-Week Fill",
+          "before": "https://book.squareup.com/appointments/m9m6r64pq02ode/location/LGNQ4P8GPMSEQ/services/GMBTB3SYBZZS2B6U4MA5GHVU",
+          "after": "https://book.squareup.com/appointments/m9m6r64pq02ode/location/LGNQ4P8GPMSEQ/services/Y7YTEMSJSMYJQLC6TWX5JHDW",
+          "count": 1
+        },
+        {
+          "kind": "booking-url: Classic Lash Extensions | 3-Week Fill",
+          "before": "https://book.squareup.com/appointments/m9m6r64pq02ode/location/LGNQ4P8GPMSEQ/services/ZMAXNNHQBBMZRQBFDXFRW2SJ",
+          "after": "https://book.squareup.com/appointments/m9m6r64pq02ode/location/LGNQ4P8GPMSEQ/services/Y7YTEMSJSMYJQLC6TWX5JHDW",
+          "count": 1
+        },
+        {
+          "kind": "booking-url: Hybrid Lash Extensions | 1-Week Fill",
+          "before": "https://book.squareup.com/appointments/m9m6r64pq02ode/location/LGNQ4P8GPMSEQ/services/XJDZPUFYUOT3LIKMIDG2OYW2",
+          "after": "https://book.squareup.com/appointments/m9m6r64pq02ode/location/LGNQ4P8GPMSEQ/services/Y7YTEMSJSMYJQLC6TWX5JHDW",
+          "count": 1
+        },
+        {
+          "kind": "booking-url: Hybrid Lash Extensions | 2-Week Fill",
+          "before": "https://book.squareup.com/appointments/m9m6r64pq02ode/location/LGNQ4P8GPMSEQ/services/SLTZ7HZW5YDRM5LAL6AYYQ6D",
+          "after": "https://book.squareup.com/appointments/m9m6r64pq02ode/location/LGNQ4P8GPMSEQ/services/Y7YTEMSJSMYJQLC6TWX5JHDW",
+          "count": 1
+        },
+        {
+          "kind": "booking-url: Hybrid Lash Extensions | 3-Week Fill",
+          "before": "https://book.squareup.com/appointments/m9m6r64pq02ode/location/LGNQ4P8GPMSEQ/services/KXDLPSHD6A3TRMXPQPWCZUPD",
+          "after": "https://book.squareup.com/appointments/m9m6r64pq02ode/location/LGNQ4P8GPMSEQ/services/Y7YTEMSJSMYJQLC6TWX5JHDW",
+          "count": 1
+        },
+        {
+          "kind": "booking-url: Hybrid Lash Extensions | Full Set",
+          "before": "https://book.squareup.com/appointments/m9m6r64pq02ode/location/LGNQ4P8GPMSEQ/services/KGPGPGY2THJJRWGXP22WJPTZ",
+          "after": "https://book.squareup.com/appointments/m9m6r64pq02ode/location/LGNQ4P8GPMSEQ/services/AHZUYXVN3SZNP3PGGFKXDNZZ",
+          "count": 2
+        },
+        {
+          "kind": "booking-url: Volume Lash Extensions | 1-Week Fill",
+          "before": "https://book.squareup.com/appointments/m9m6r64pq02ode/location/LGNQ4P8GPMSEQ/services/CGWFEXHSJ2DHRKZBLY6PCDXZ",
+          "after": "https://book.squareup.com/appointments/m9m6r64pq02ode/location/LGNQ4P8GPMSEQ/services/Y7YTEMSJSMYJQLC6TWX5JHDW",
+          "count": 1
+        },
+        {
+          "kind": "booking-url: Volume Lash Extensions | 2-Week Fill",
+          "before": "https://book.squareup.com/appointments/m9m6r64pq02ode/location/LGNQ4P8GPMSEQ/services/XEI2TFU7WOIVVGX4T42SEY5C",
+          "after": "https://book.squareup.com/appointments/m9m6r64pq02ode/location/LGNQ4P8GPMSEQ/services/Y7YTEMSJSMYJQLC6TWX5JHDW",
+          "count": 1
+        },
+        {
+          "kind": "booking-url: Volume Lash Extensions | 3-Week Fill",
+          "before": "https://book.squareup.com/appointments/m9m6r64pq02ode/location/LGNQ4P8GPMSEQ/services/BTGYEPIK3T7DIJ4JCD4GVGST",
+          "after": "https://book.squareup.com/appointments/m9m6r64pq02ode/location/LGNQ4P8GPMSEQ/services/Y7YTEMSJSMYJQLC6TWX5JHDW",
+          "count": 1
+        },
+        {
+          "kind": "booking-url: Volume Lash Extensions | Full Set",
+          "before": "https://book.squareup.com/appointments/m9m6r64pq02ode/location/LGNQ4P8GPMSEQ/services/JS7RTFPI4HOWHCZRGZ6NUXCN",
+          "after": "https://book.squareup.com/appointments/m9m6r64pq02ode/location/LGNQ4P8GPMSEQ/services/AHZUYXVN3SZNP3PGGFKXDNZZ",
+          "count": 2
+        },
+        {
+          "kind": "waxing-canonical-url",
+          "before": "https://www.matrixmassage.net/spa-and-beauty-services-salem-wi/hair-removal-waxing-salem-wi",
+          "after": "https://www.matrixmassage.net/waxing-salem-wi",
+          "count": 1
+        }
+      ],
+      "status": "PREPARED / NOT INSTALLED / NOT PUBLISHED",
+      "relative_module_imports": [],
+      "asset_dependency_policy": "Existing absolute source pins retained; in-page fragments retained; no local asset files needed."
+    },
+    {
+      "file": "about-renderer.js",
+      "repo_path": "pages/navigation/menu-link-repairs-2026-12-08/about-renderer.js",
+      "page_id": "yzabl",
+      "selector": "#matrixAboutPage",
+      "component_id": "comp-mwdp0wlp",
+      "tag_name": "matrix-about-page",
+      "selected_before_url": "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@2a6935401f8484dfdabfb37dc5963c2b231a2144/pages/navigation/service-url-cleanup-2026-12-08/about-renderer.js",
+      "before_sha256": "b3f134ee2df14857c86bef7297e9bee0c6f1f117dc1349558832546f7d8e4408",
+      "candidate_sha256": "cc96a06105e9184343839e13d36211441a5c3b2c3c59db088008928ad2b22034",
+      "candidate_git_blob_sha": "7626179b0bdf49f987ba526415c2182a5d83b6e2",
+      "candidate_bytes": 27314,
+      "changes": [
+        {
+          "kind": "waxing-canonical-url",
+          "before": "https://www.matrixmassage.net/spa-and-beauty-services-salem-wi/hair-removal-waxing-salem-wi",
+          "after": "https://www.matrixmassage.net/waxing-salem-wi",
+          "count": 1
+        }
+      ],
+      "status": "PREPARED / NOT INSTALLED / NOT PUBLISHED",
+      "relative_module_imports": [],
+      "asset_dependency_policy": "Existing absolute source pins retained; in-page fragments retained; no local asset files needed."
+    },
+    {
+      "file": "booking-lower-renderer.js",
+      "repo_path": "pages/navigation/menu-link-repairs-2026-12-08/booking-lower-renderer.js",
+      "page_id": "n58rv",
+      "selector": "#matrixBookingLower",
+      "component_id": "comp-mw6mfzf7",
+      "tag_name": "matrix-booking-lower",
+      "selected_before_url": "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@4ec17f172a53b58c9073d9be78b431e3c36ddbdb/pages/navigation/service-url-cleanup-2026-12-08/booking-lower-renderer.js",
+      "before_sha256": "f00cdc3417c0673d3530dffbf139f5d07e04f8394b584b35705b95e757702be4",
+      "candidate_sha256": "5190344b63700bffc134554f864cfa97ead74e6212956b492def4ea14600ab17",
+      "candidate_git_blob_sha": "27767eb6a0df55d02712291a7c81a5cc094e3fa0",
+      "candidate_bytes": 13003,
+      "changes": [
+        {
+          "kind": "waxing-canonical-url",
+          "before": "https://www.matrixmassage.net/spa-and-beauty-services-salem-wi/hair-removal-waxing-salem-wi",
+          "after": "https://www.matrixmassage.net/waxing-salem-wi",
+          "count": 1
+        }
+      ],
+      "status": "PREPARED / NOT INSTALLED / NOT PUBLISHED",
+      "relative_module_imports": [],
+      "asset_dependency_policy": "Existing absolute source pins retained; in-page fragments retained; no local asset files needed."
+    }
+  ]
+}
