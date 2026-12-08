@@ -1,0 +1,139 @@
+{
+  "status": "BUILT / STATIC CHECKED; NATIVE DRAFT AND VISUAL QA PENDING; NOT PUBLISHED",
+  "config": {
+    "serviceName": "Matrix Home",
+    "revision": "home-redesign-2026-12-08-r1",
+    "tagName": "matrix-home-page",
+    "elementId": "matrixHomePage",
+    "rootClass": "matrix-home",
+    "pageUrl": "https://www.matrixmassage.net/",
+    "seoTitle": "Japanese Head Spa, Facials & Massage in Salem, WI | Matrix",
+    "seoDescription": "Clinical luxury spa in Salem, WI: Japanese Head Spa with in-house scalp infusions, custom facials, red light, infrared sauna, lymphatic drainage and massage.",
+    "seoSource": "Fresh published1660 native metadata read December8 2026; preserve without edits",
+    "bodyFile": "body.html",
+    "cssFile": "style.css",
+    "expectedFaqCount": 11
+  },
+  "seo": {
+    "title": "Japanese Head Spa, Facials & Massage in Salem, WI | Matrix",
+    "description": "Clinical luxury spa in Salem, WI: Japanese Head Spa with in-house scalp infusions, custom facials, red light, infrared sauna, lymphatic drainage and massage.",
+    "canonical": "https://www.matrixmassage.net/",
+    "source": "Fresh published1660 native metadata read December8 2026; preserve without edits"
+  },
+  "h1": "Japanese Head Spa, Facials & Massage in Salem, WI",
+  "faqCount": 11,
+  "links": [
+    "https://book.squareup.com/appointments/m9m6r64pq02ode/location/LGNQ4P8GPMSEQ/services",
+    "#hm-services",
+    "https://www.matrixmassage.net/last-minute-appointments-salem-wi",
+    "https://www.matrixmassage.net/japanese-head-spa-salem-wi",
+    "https://www.matrixmassage.net/japanese-head-spa-salem-wi",
+    "https://book.squareup.com/appointments/m9m6r64pq02ode/location/LGNQ4P8GPMSEQ/services/JBJI7MD5EU2QM3E4MQXE5TSK",
+    "https://www.matrixmassage.net/custom-facials-salem-wi",
+    "https://www.matrixmassage.net/custom-facials-salem-wi",
+    "https://book.squareup.com/appointments/m9m6r64pq02ode/location/LGNQ4P8GPMSEQ/services/IUTRINR4YWTL7ULZ3QVEK4QG",
+    "https://www.matrixmassage.net/eyelash-extensions-salem-wi",
+    "https://www.matrixmassage.net/eyelash-extensions-salem-wi",
+    "https://book.squareup.com/appointments/m9m6r64pq02ode/location/LGNQ4P8GPMSEQ/services/AHZUYXVN3SZNP3PGGFKXDNZZ",
+    "https://www.matrixmassage.net/wellness-biotech-services-salem-wi",
+    "https://www.matrixmassage.net/wellness-biotech-services-salem-wi",
+    "https://book.squareup.com/appointments/m9m6r64pq02ode/location/LGNQ4P8GPMSEQ/services",
+    "https://www.matrixmassage.net/massage-therapy-services-salem-wi",
+    "https://www.matrixmassage.net/massage-therapy-services-salem-wi",
+    "https://book.squareup.com/appointments/m9m6r64pq02ode/location/LGNQ4P8GPMSEQ/services/D6WBEWYNPLZ5ET3YB4APHMVT",
+    "https://www.matrixmassage.net/waxing-salem-wi",
+    "https://www.matrixmassage.net/waxing-salem-wi",
+    "https://book.squareup.com/appointments/m9m6r64pq02ode/location/LGNQ4P8GPMSEQ/services/PZR2CBQCWBF3RUKLT5S4JUTI",
+    "https://www.matrixmassage.net/deep-tissue-massage-salem-wi",
+    "https://www.matrixmassage.net/swedish-massage-salem-wi",
+    "https://www.matrixmassage.net/manual-lymphatic-drainage-massage-salem-wi",
+    "https://www.matrixmassage.net/massage-therapy-services-salem-wi",
+    "https://www.matrixmassage.net/spa-and-beauty-services-salem-wi",
+    "https://book.squareup.com/appointments/m9m6r64pq02ode/location/LGNQ4P8GPMSEQ/services/GJ7PY2ONLPOVK4JIYCIWJGG4",
+    "https://www.matrixmassage.net/offers/new-client-facial-deal-salem-wi",
+    "https://app.squareup.com/gift/MLJ7B3VJVPBSS/order",
+    "https://www.matrixmassage.net/massage-spa-gift-cards-salem-wi",
+    "sms:+12629399325",
+    "https://www.matrixmassage.net/about-5#ma-visit",
+    "https://www.matrixmassage.net/about-5",
+    "https://www.matrixmassage.net/spa-services-near-paddock-lake-wi",
+    "https://www.matrixmassage.net/japanese-head-spa-near-bristol-wi",
+    "https://www.matrixmassage.net/massage-near-union-grove-wi",
+    "https://www.matrixmassage.net/massage-near-pleasant-prairie-wi",
+    "https://www.matrixmassage.net/facials-near-antioch-il",
+    "https://maps.google.com/maps?cid=13922054554836148682",
+    "https://maps.google.com/maps?cid=13922054554836148682",
+    "sms:+12629399325",
+    "https://book.squareup.com/appointments/m9m6r64pq02ode/location/LGNQ4P8GPMSEQ/services"
+  ],
+  "images": [
+    {
+      "src": "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@6707c3cadc068d9c4bd20d34fb83a23dfb1c288a/pages/home/performance-2026-11-09/head-spa-960.webp",
+      "alt": ""
+    },
+    {
+      "src": "https://static.wixstatic.com/media/e4cc43_db2ed2a5c37a46af95e61c5735dd360f~mv2.jpg",
+      "alt": ""
+    },
+    {
+      "src": "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@6707c3cadc068d9c4bd20d34fb83a23dfb1c288a/pages/home/performance-2026-11-09/room-1200.webp",
+      "alt": ""
+    },
+    {
+      "src": "https://static.wixstatic.com/media/11062b_2413040bb0e142369d76f3878b966792~mv2.jpeg/v1/fit/w_1280,h_1280,q_60/brand-water.webp",
+      "alt": ""
+    },
+    {
+      "src": "https://static.wixstatic.com/media/e4cc43_c35a32fb07bc4445bb822ed185350e25~mv2.jpg/v1/fit/w_660,h_660/matrix-logo.webp",
+      "alt": "Matrix Massage & Bodywork"
+    },
+    {
+      "src": "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@6707c3cadc068d9c4bd20d34fb83a23dfb1c288a/pages/home/performance-2026-11-09/head-spa-720.webp",
+      "alt": "Japanese Head Spa waterfall rinse at Matrix in Salem"
+    },
+    {
+      "src": "https://static.wixstatic.com/media/e4cc43_f112c91dabaf413ea182eda711c97cb8~mv2.jpg",
+      "alt": "Facial skincare treatment at Matrix Massage & Bodywork"
+    },
+    {
+      "src": "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@6707c3cadc068d9c4bd20d34fb83a23dfb1c288a/pages/home/performance-2026-11-09/lashes-720.webp",
+      "alt": "Classic lash extension photographs from the Matrix portfolio"
+    },
+    {
+      "src": "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@6887941cca74686958c6c7379fc7565288a57043/pages/home/performance-2026-11-09/therapy-720.webp",
+      "alt": "Illustrative red light therapy session beneath a light panel"
+    },
+    {
+      "src": "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@6707c3cadc068d9c4bd20d34fb83a23dfb1c288a/pages/home/performance-2026-11-09/massage-720.webp",
+      "alt": "Massage therapy at Matrix in Salem"
+    },
+    {
+      "src": "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@6707c3cadc068d9c4bd20d34fb83a23dfb1c288a/pages/home/performance-2026-11-09/waxing-720.webp",
+      "alt": "Illustrative wax preparation with a wooden applicator"
+    },
+    {
+      "src": "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@6707c3cadc068d9c4bd20d34fb83a23dfb1c288a/pages/home/performance-2026-11-09/room-1200.webp",
+      "alt": "Inside a Matrix treatment room in Salem, Wisconsin"
+    }
+  ],
+  "files": {
+    "renderer.js": "5d204e40c2f27811ceaf73cdd9daf1ce71648c6e184bc771705a3b054ca8ecba",
+    "critical-home.css": "b0e1b8fc95a9ab13a6b20072edf5193e76c8817ce39c940c812f25388a88116e",
+    "body.html": "76b7a8ccc761b6bb601e59d6db04ab16c09d1edf43d758bfa273855ab7df205d",
+    "Home.ghmgt.js": "5430cf9ac685a765a053f91dd51356819a0fc35a372e8245d9a8ce50bff9da7c",
+    "build-interactive.py": "7af50cf88b3fd9946d66f6b6c7815311f2645e6202da3d93beda46505bd0d5c9",
+    "style.css": "f0cf63d9a218ce99056d230671d4509921155c649c3e3f1e930b3ca86ec67d99",
+    "page-config.json": "212a2f3b4e64e5e428cd759871bc06f693ba0a079076b48342019e414933f1bd",
+    "custom-embed-critical.html": "42dde4bd40c97c177837eceabb9eae853eea389c795538bcfa75fc679da1bcbb",
+    "home-interactions.test.cjs": "d41ac3d227bb3e0041d1e2f196114f1deee6e0a6d40da2d51295ed15dd6a49d9",
+    "home-interactions.js": "584b8914e71e909b82eff487e1d338525528287f1623b50eb9312003f7bf8fd3",
+    "static-build-manifest.json": "8d2c5da8ac5c3fb04a007abfd4f0a2e842a22b5d78b36ec753f487b8f978441b",
+    "RUNTIME-CONTRACT-AND-QA.md": "8e378af714e4ae9db937e9ac5ab5b742f3b8886a0c792566124e4a2df60805b5",
+    "RUNTIME-QA-RECEIPT.json": "2a4637fd5fb1e6c583d1ee96ea6b76d306894c5dc6c20379191818d467ac0ea0",
+    "runtime-test-output.txt": "353d7c68542f3dad933aca75e26376b26fb82f3f605b18e720f75cc05624992a",
+    "preview.html": "ace62c5961bce50a0cc114a2b2722566d8a454e46baceef984cea3241665090d"
+  },
+  "rendererBytes": 69932,
+  "runtimeExtension": "Self-contained motion controls, water shader, native rail, expiring Google review attribute bridge",
+  "reviewContent": "No review data persisted in source. Native24-hour feed required."
+}

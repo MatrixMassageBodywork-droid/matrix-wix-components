@@ -1,0 +1,21 @@
+✔ all43 records remain reachable, including five rating-only entries, with no invented quotation (13.698989ms)
+✔ review width follows the component at899/900 rather than wide host window (6.698553ms)
+✔ review text is inert, fields are whitelisted, profile URLs exact and excerpts bounded (2.024959ms)
+✔ empty invalid data has no fake ratings/cards and disables rotation (3.411238ms)
+✔ reviews fade on10-second cadence; automatic announcements off, manual polite (8.092303ms)
+✔ focus permanently stops reviews until explicit Play; hover alone resumes (5.551926ms)
+✔ pointer Pause remains Pause despite focusin ordering (2.498475ms)
+✔ services advance, stop on focus and support keyboard/manual native scrolling (3.21562ms)
+✔ reduced motion starts all systems paused and avoids GPU; preference changes do not auto-restart (4.966786ms)
+✔ offscreen and hidden-document states suspend without restarting a persistent pause (5.355477ms)
+✔ WebGL failure leaves the static water/photo fallback intact (2.384568ms)
+✔ GPU draws are capped, dimensions bounded, offscreen paused, resources cleaned (3.340634ms)
+✔ destroy is idempotent; no listeners/timers/observers/late data remain active (8.760957ms)
+ℹ tests 13
+ℹ suites 0
+ℹ pass 13
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 202.471577

@@ -1,0 +1,106 @@
+{
+  "status": "PREPARED_OFFLINE_VERIFIED_NATIVE_NOT_TESTED_NOT_INSTALLED_NOT_PUBLISHED",
+  "preparedAtUtc": "2026-12-08T21:31:41.433437+00:00",
+  "project": "NEW - Matrix Web Design/Redesign",
+  "publishedBaselineRevision": 1660,
+  "sourceCheckpoint": "a90810198a6aa5f6f588015ea1b2e09e724e5a89",
+  "reviewRead": {
+    "capturedAtUtc": "2026-12-08T21:19:51.865Z",
+    "method": "Wix GBP ListReviews read-only",
+    "connectionStatus": "VALID",
+    "matchingLocationCount": 1,
+    "reviewCount": 43,
+    "distinctReviewIdCount": 43,
+    "writtenCommentCount": 38,
+    "ratingOnlyCount": 5,
+    "averageRating": 5,
+    "totalReviewCount": 43,
+    "hasNext": false,
+    "profileUrl": "https://maps.google.com/maps?cid=13922054554836148682",
+    "individualReviewPermalinksReturned": false,
+    "rawResponseSha256": "e4c2c175d7bd224ae5f6d7eaee841b984f74f90e69494be8f14ac7b8395bc20c",
+    "projectedProofSha256": "870556fafea7ca76f238886fcd8cf1b03301ff8528ea0fadf64dbd6316eb1ea7"
+  },
+  "candidate": {
+    "nativePath": "backend/matrixGoogleReviews.web.js",
+    "artifact": "candidate/matrixGoogleReviews.web.js",
+    "sha256": "5acaaf7066b79efc743d16daf9534dc8a201dfe99845b9a973e6f52f4204dfa4",
+    "bytes": 4767,
+    "export": "getGoogleReviewCards",
+    "arguments": 0,
+    "permission": "Anyone",
+    "cacheTtlSeconds": 86400,
+    "cacheTag": "matrix-home-google-review-cards-v1",
+    "locationChoice": "fixed backend constant; no caller argument",
+    "pagination": {
+      "pageSize": 50,
+      "maximumPages": 20
+    }
+  },
+  "packages": [
+    {
+      "name": "@wix/gbp",
+      "registryLatestAtResearch": "1.0.44",
+      "nativeInstalledStatus": "NOT_READ_BACK"
+    },
+    {
+      "name": "@wix/essentials",
+      "registryLatestAtResearch": "1.0.15",
+      "nativeInstalledStatus": "NOT_READ_BACK"
+    }
+  ],
+  "nativeModule": "wix-web-module",
+  "nativeSdkElevationStatus": "NOT_TESTED",
+  "anonymousAccessStatus": "NOT_TESTED",
+  "runtimeCachingStatus": "NOT_TESTED",
+  "frontendContract": {
+    "method": "initMatrixHome(root).setReviews(records)",
+    "argumentType": "array",
+    "fields": [
+      "name",
+      "stars",
+      "excerpt",
+      "hasComment",
+      "sourceUrl"
+    ],
+    "mapping": {
+      "name": "author",
+      "stars": "rating",
+      "excerpt": "excerpt",
+      "hasComment": "!ratingOnly",
+      "sourceUrl": "sourceUrl"
+    },
+    "requiresUnexpiredEnvelope": true,
+    "expiresAfterSeconds": 86400,
+    "safeFailure": "empty state with verified Google profile link; no stored review fallback",
+    "allCommentCardsLabel": "Google review excerpt",
+    "ratingOnlyCards": "actual stars; no invented comment"
+  },
+  "offlineVerification": {
+    "receipt": "BACKEND-OFFLINE-CONTRACT-RECEIPT.json",
+    "sha256": "b95c6cd3fc6abe58c47b4d980112ac6940ae262f62739a31fb2f79d56c8c2a96",
+    "passingChecks": 13,
+    "limitations": [
+      "SDK, elevation and webMethod are mocked.",
+      "Native package resolution, bound authorization, anonymous runtime and cache remain unverified."
+    ]
+  },
+  "retention": {
+    "publicGitReviewContent": false,
+    "sheetReviewContent": false,
+    "durableArchiveReviewContent": false,
+    "temporaryPrivateResearchOnly": true,
+    "latestRemoveOrRefreshByUtc": "2027-01-07T21:19:51.865Z",
+    "note": "Do not archive the whole reviews directory. Use only the explicit durable artifact allowlist."
+  },
+  "durableArtifactAllowlist": [
+    "candidate/matrixGoogleReviews.web.js",
+    "REVIEW-FEED-CONTRACT.md",
+    "BACKEND-OFFLINE-CONTRACT-RECEIPT.json",
+    "REVIEW-FEED-MANIFEST.json",
+    "OFFICIAL-SOURCE-INDEX.json"
+  ],
+  "websiteMutationsPerformed": false,
+  "googleMutationsPerformed": false,
+  "newAccountsOrPaidWidgets": false
+}

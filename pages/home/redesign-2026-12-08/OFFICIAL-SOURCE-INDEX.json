@@ -1,0 +1,96 @@
+{
+  "preparedAtUtc": "2026-12-08T21:32:00.551068+00:00",
+  "note": "Primary sources only. Native installed inventory and execution are not proven by documentation or npm registry. Parent must reopen retrieved web source before citing it in a user-facing answer.",
+  "sources": [
+    {
+      "id": "list-reviews",
+      "url": "https://dev.wix.com/docs/api-reference/business-management/google-business-profile/gbplocation-v1/list-reviews?apiView=SDK",
+      "supports": [
+        "@wix/gbp locations.listReviews(locationId, options)",
+        "Review/metrics/paging shape",
+        "Google limit 50",
+        "Manage SEO Settings admin permission"
+      ]
+    },
+    {
+      "id": "sdk-packages",
+      "url": "https://dev.wix.com/docs/api-reference/articles/sdk-setup-and-usage/install-sdk-packages",
+      "retrievalRef": "turn687081164search0",
+      "supports": [
+        "SDK package installation required before import",
+        "Wix site editor uses package manager"
+      ]
+    },
+    {
+      "id": "site-elevation",
+      "url": "https://dev.wix.com/docs/develop-websites-sdk/code-your-site/authorization/elevate-api-call-permissions",
+      "supports": [
+        "Backend auth.elevate usage in Wix sites",
+        "Restrict elevated public method inputs"
+      ]
+    },
+    {
+      "id": "auth",
+      "url": "https://dev.wix.com/docs/sdk/core-modules/essentials/auth",
+      "supports": [
+        "auth import from @wix/essentials",
+        "elevate accepts SDK source function",
+        "Backend only"
+      ]
+    },
+    {
+      "id": "web-method",
+      "url": "https://dev.wix.com/docs/velo/apis/wix-web-module/introduction",
+      "retrievalRef": "turn941552810view1",
+      "supports": [
+        "Native .web.js",
+        "Permissions.Anyone",
+        "Frontend import of web method"
+      ]
+    },
+    {
+      "id": "web-cache",
+      "url": "https://dev.wix.com/docs/develop-websites/articles/best-practices/caching/implement-web-method-caching",
+      "retrievalRef": "turn941552810view2",
+      "supports": [
+        "webMethod cache options",
+        "Required tags",
+        "TTL seconds"
+      ]
+    },
+    {
+      "id": "google-policy",
+      "url": "https://developers.google.com/my-business/content/policies",
+      "retrievalRef": "turn517259703search0",
+      "supports": [
+        "Limited temporary storage of Google API content",
+        "Maximum 30 calendar day cache retention",
+        "Other content-use restrictions remain applicable"
+      ]
+    },
+    {
+      "id": "connected-gbp-recipe",
+      "url": "https://dev.wix.com/docs/api-reference/business-management/google-business-profile/skills/reply-to-google-reviews-and-add-photos-to-a-google-business-profile",
+      "supports": [
+        "Connection and location prerequisite",
+        "Documented review retrieval REST route"
+      ]
+    },
+    {
+      "id": "gbp-package",
+      "url": "https://registry.npmjs.org/@wix/gbp",
+      "supports": [
+        "Public package exists",
+        "Latest at research 1.0.44"
+      ]
+    },
+    {
+      "id": "essentials-package",
+      "url": "https://registry.npmjs.org/@wix/essentials",
+      "supports": [
+        "Public package exists",
+        "Latest at research 1.0.15"
+      ]
+    }
+  ]
+}

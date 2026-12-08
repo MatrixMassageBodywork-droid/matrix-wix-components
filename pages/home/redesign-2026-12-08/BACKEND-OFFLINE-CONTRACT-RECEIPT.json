@@ -1,0 +1,26 @@
+{
+  "status": "OFFLINE_CONTRACT_VERIFIED_NOT_NATIVE_TESTED",
+  "verifiedAtUtc": "2026-12-08T21:27:35.084Z",
+  "sourceSha256": "5acaaf7066b79efc743d16daf9534dc8a201dfe99845b9a973e6f52f4204dfa4",
+  "sourceBytes": 4767,
+  "checks": {
+    "authentic_fixture_all43_retained": true,
+    "five_rating_only_entries_have_no_quote": true,
+    "same_name_reviews_not_merged": true,
+    "every_excerpt_is_exact_prefix_and_at_most25words": true,
+    "original_names_ratings_dates_preserved": true,
+    "public_output_has_no_private_ids_or_replies": true,
+    "known_profile_url_only": true,
+    "fixed_location_first_request": true,
+    "explicit_anyone_cache_tag_and24h_ttl": true,
+    "caller_arguments_rejected_before_elevation": true,
+    "internal_pagination_and_id_dedup": true,
+    "upstream_failure_exposes_no_raw_error": true,
+    "repeated_cursor_fails_closed": true
+  },
+  "limitations": [
+    "SDK calls, elevation, webMethod permissions and cache execution are mocks here.",
+    "Native package resolution and anonymous frontend execution must pass before publication.",
+    "No website/Google/CMS/Square mutation or publication was performed."
+  ]
+}
