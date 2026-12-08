@@ -1,0 +1,261 @@
+{
+  "observed_at_utc": "2026-12-08T14:22:27.515Z",
+  "count": 25,
+  "status": "supported_saved_redirect_rule_snapshot",
+  "rules": [
+    {
+      "from": "/services-3",
+      "to": "/massage-therapy-salem-wi",
+      "options": {
+        "groupRedirect": false
+      },
+      "source": "PAGE_SLUG_RENAME",
+      "id": "991b3767-d218-460f-8d95-e5fa13a9a455",
+      "createdDate": "2025-07-17T01:41:13.420Z"
+    },
+    {
+      "from": "/copy-of-spa-beauty-services",
+      "to": "/wellness-biotech-services-salem-wi",
+      "options": {
+        "groupRedirect": false
+      },
+      "source": "PAGE_SLUG_RENAME",
+      "id": "0afb7d62-c0e8-4e87-a602-1971d3e75100",
+      "createdDate": "2026-05-28T22:51:07.738Z"
+    },
+    {
+      "from": "/book-massage-nail-appointments-salem-wi",
+      "to": "/book-appointments-salem-wi",
+      "options": {
+        "groupRedirect": false
+      },
+      "source": "PAGE_SLUG_RENAME",
+      "id": "d7166d62-29dc-46d6-9c1d-174a4fcdceea",
+      "createdDate": "2025-08-25T11:35:32.044Z"
+    },
+    {
+      "from": "/facials-salem-wi/head-spa-salem-wi",
+      "to": "/spa-and-beauty-services-salem-wi/head-spa-salem-wi",
+      "options": {
+        "groupRedirect": false
+      },
+      "source": "PAGE_SLUG_RENAME",
+      "id": "dbc1fca8-e7cd-4d35-bd93-7d45350a1680",
+      "createdDate": "2026-06-09T14:13:11.493Z"
+    },
+    {
+      "from": "/facials-salem-wi",
+      "to": "/spa-and-beauty-services-salem-wi/",
+      "options": {
+        "groupRedirect": true
+      },
+      "source": "REDIRECTOR",
+      "id": "720d7dce-eeaa-459a-b7b2-4a05df2d1d71",
+      "createdDate": "2026-06-09T14:12:24.598Z"
+    },
+    {
+      "from": "/spa-and-beauty-services-salem-wi/head-spa-salem-wi",
+      "to": "/japanese-head-spa-salem-wi",
+      "options": {
+        "groupRedirect": false
+      },
+      "source": "REDIRECTOR",
+      "id": "25d9d8c2-5c1a-4491-84c1-3cec9ddd29ef",
+      "createdDate": "2026-09-29T20:35:53.937Z"
+    },
+    {
+      "from": "/facials-salem-wi/hair-removal-waxing-salem-wi",
+      "to": "/waxing-salem-wi",
+      "options": {
+        "groupRedirect": false
+      },
+      "source": "PAGE_SLUG_RENAME",
+      "id": "6208f0b1-10d0-47c8-b080-feed002d928e",
+      "createdDate": "2026-12-08T04:16:13.838Z"
+    },
+    {
+      "from": "/blog",
+      "to": "/",
+      "options": {
+        "groupRedirect": false
+      },
+      "source": "REDIRECTOR",
+      "id": "cf1aa9a8-7059-4a11-9355-a2f1cc7e1c7b",
+      "createdDate": "2024-09-25T17:00:23.560Z"
+    },
+    {
+      "from": "/copy-of-head-spa",
+      "to": "/waxing-salem-wi",
+      "options": {
+        "groupRedirect": false
+      },
+      "source": "PAGE_SLUG_RENAME",
+      "id": "f6c6429f-cc7d-4b56-97ff-63b4116b5790",
+      "createdDate": "2026-12-08T04:16:13.838Z"
+    },
+    {
+      "from": "/spa-and-beauty-services-salem-wi/facials-salem-wi-1",
+      "to": "/spa-and-beauty-services-salem-wi/facials-salem-wi",
+      "options": {
+        "groupRedirect": false
+      },
+      "source": "PAGE_SLUG_RENAME",
+      "id": "3e0e1f9b-9acd-45e9-bc23-23446e96cdaf",
+      "createdDate": "2026-06-09T14:13:43.185Z"
+    },
+    {
+      "from": "/general-1",
+      "to": "/",
+      "options": {
+        "groupRedirect": false
+      },
+      "source": "PAGE_SLUG_RENAME",
+      "id": "7c1f2b6c-677e-47b1-aa6d-b1adff22da64",
+      "createdDate": "2025-05-24T01:05:28.361Z"
+    },
+    {
+      "from": "/spa-and-beauty-services-salem-wi/hair-removal-waxing-salem-wi",
+      "to": "/waxing-salem-wi",
+      "options": {
+        "groupRedirect": false
+      },
+      "source": "PAGE_SLUG_RENAME",
+      "id": "359521ce-b106-4f76-854c-0502a404f4a1",
+      "createdDate": "2026-12-08T04:14:47.687Z"
+    },
+    {
+      "from": "/oldblog",
+      "to": "/salem-wi-blog",
+      "options": {
+        "groupRedirect": false
+      },
+      "source": "PAGE_SLUG_RENAME",
+      "id": "831b846e-1bec-4c57-a452-45d52bf36d10",
+      "createdDate": "2025-08-14T20:04:51.274Z"
+    },
+    {
+      "from": "/facials-salem-wi/anti-aging-acne-facial-guide-salem-wi",
+      "to": "/anti-aging-acne-facial-guide-salem-wi",
+      "options": {
+        "groupRedirect": false
+      },
+      "source": "PAGE_SLUG_RENAME",
+      "id": "94ed0461-76ea-4383-ade6-051d64930fb6",
+      "createdDate": "2026-05-28T23:44:07.187Z"
+    },
+    {
+      "from": "/facials-salem-wi/facials-salem-wi-1",
+      "to": "/spa-and-beauty-services-salem-wi/facials-salem-wi-1",
+      "options": {
+        "groupRedirect": false
+      },
+      "source": "PAGE_SLUG_RENAME",
+      "id": "6133dc65-e289-4954-9220-f06dd8f62b0d",
+      "createdDate": "2026-06-09T14:13:11.525Z"
+    },
+    {
+      "from": "/massage-therapy-salem-wi",
+      "to": "/all-services-listings",
+      "options": {
+        "groupRedirect": false
+      },
+      "source": "PAGE_SLUG_RENAME",
+      "id": "74cdaf7f-c9f4-4426-8b27-e3b69fd73892",
+      "createdDate": "2026-03-19T02:10:19.182Z"
+    },
+    {
+      "from": "/work-with-us",
+      "to": "/massage-therapist-jobs-salem-wi",
+      "options": {
+        "groupRedirect": false
+      },
+      "source": "PAGE_SLUG_RENAME",
+      "id": "ad613478-dac4-4bc3-b8e3-10429640233d",
+      "createdDate": "2026-05-27T21:48:52.492Z"
+    },
+    {
+      "from": "/all-services-listings",
+      "to": "/massage-therapy-services-salem-wi",
+      "options": {
+        "groupRedirect": false
+      },
+      "source": "PAGE_SLUG_RENAME",
+      "id": "13615299-fff5-48ca-a1f8-8e9937866de1",
+      "createdDate": "2026-05-28T22:51:07.767Z"
+    },
+    {
+      "from": "/copy-of-facials",
+      "to": "/facials-salem-wi/head-spa-salem-wi",
+      "options": {
+        "groupRedirect": false
+      },
+      "source": "PAGE_SLUG_RENAME",
+      "id": "c4b81182-d924-45cb-9e9c-a83e42cc8999",
+      "createdDate": "2026-05-28T21:41:39.397Z"
+    },
+    {
+      "from": "/copy-of-massage-therapy-services",
+      "to": "/facials-salem-wi",
+      "options": {
+        "groupRedirect": false
+      },
+      "source": "PAGE_SLUG_RENAME",
+      "id": "c73f366b-79f5-4cba-9922-9f96ba1c5b66",
+      "createdDate": "2026-03-26T23:22:31.804Z"
+    },
+    {
+      "from": "/facials-salem-wi-skin-reset",
+      "to": "/facials-salem-wi/anti-aging-acne-facial-guide-salem-wi",
+      "options": {
+        "groupRedirect": false
+      },
+      "source": "PAGE_SLUG_RENAME",
+      "id": "58e3afd0-2da1-455c-aeb6-dedb82ff91dd",
+      "createdDate": "2026-05-28T21:41:39.326Z"
+    },
+    {
+      "from": "/skin-reset-blueprint",
+      "to": "/skin-reset-blueprint-salem-wi",
+      "options": {
+        "groupRedirect": false
+      },
+      "source": "PAGE_SLUG_RENAME",
+      "id": "ab7beccd-05d5-4588-95f1-597bb3690cae",
+      "createdDate": "2026-09-20T20:33:03.813Z"
+    },
+    {
+      "from": "/copy-of-deep-tissue-massage",
+      "to": "/facials-salem-wi/facials-salem-wi-1",
+      "options": {
+        "groupRedirect": false
+      },
+      "source": "PAGE_SLUG_RENAME",
+      "id": "55603ad0-473b-435e-9a3e-7456bba4ba02",
+      "createdDate": "2026-05-28T21:41:39.333Z"
+    },
+    {
+      "from": "/copy-of-wellness-services",
+      "to": "/red-light-therapy-salem-wi",
+      "options": {
+        "groupRedirect": false
+      },
+      "source": "PAGE_SLUG_RENAME",
+      "id": "acc34c06-bff3-4e44-bcf8-ba2fdf55a6e4",
+      "createdDate": "2025-08-06T19:27:01.477Z"
+    },
+    {
+      "from": "/anti-aging-acne-facial-guide-salem-wi",
+      "to": "/skin-reset-blueprint",
+      "options": {
+        "groupRedirect": false
+      },
+      "source": "PAGE_SLUG_RENAME",
+      "id": "d10a883a-e1a9-470d-ac29-00420071e524",
+      "createdDate": "2026-05-28T23:46:04.258Z"
+    }
+  ],
+  "http_behavior_status": "separately observed by public redirect audit; not all precedence or language combinations certified",
+  "evidence_refs": [
+    "audit.2026-12-08.redirects"
+  ]
+}

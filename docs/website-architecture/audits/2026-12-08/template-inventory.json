@@ -1,0 +1,33 @@
+{
+  "audit_id": "audit.2026-12-08",
+  "count": 3,
+  "templates": [
+    {
+      "id": "cib8y",
+      "title": "Matrix Skin Pathways (Item)",
+      "pageFullPath": "matrix-skin-pathways-item",
+      "tpaPageId": null,
+      "appDefinitionId": "dataBinding",
+      "managingAppDefId": "dataBinding",
+      "isPopup": false
+    },
+    {
+      "id": "i3hqi",
+      "title": "Matrix Landing Pages (Item)",
+      "pageFullPath": "matrix-landing-pages-item",
+      "tpaPageId": null,
+      "appDefinitionId": "dataBinding",
+      "managingAppDefId": "dataBinding",
+      "isPopup": false
+    },
+    {
+      "id": "z5d9f",
+      "title": "Post",
+      "pageFullPath": "post",
+      "tpaPageId": "post",
+      "appDefinitionId": "14bcded7-0066-7c35-14d7-466cb3f09103",
+      "managingAppDefId": "14bcded7-0066-7c35-14d7-466cb3f09103",
+      "isPopup": false
+    }
+  ]
+}

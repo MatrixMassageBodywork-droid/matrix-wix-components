@@ -1,0 +1,759 @@
+{
+  "status": "PASS",
+  "scope": "Registry integrity, references, preservation and public-safety checks only; not live migration validation.",
+  "checks_passed": 188,
+  "checks": [
+    {
+      "name": "schema_version_preserved",
+      "passed": true
+    },
+    {
+      "name": "preserved_scope",
+      "passed": true
+    },
+    {
+      "name": "preserved_runtime_centralization",
+      "passed": true
+    },
+    {
+      "name": "preserved_schema_contract",
+      "passed": true
+    },
+    {
+      "name": "preserved_latest_verified_checkpoint",
+      "passed": true
+    },
+    {
+      "name": "preserved_historical_aliases",
+      "passed": true
+    },
+    {
+      "name": "preserved_migration_history",
+      "passed": true
+    },
+    {
+      "name": "preserved_monitoring",
+      "passed": true
+    },
+    {
+      "name": "preserved_canonical_registry_location",
+      "passed": true
+    },
+    {
+      "name": "original_dependencies_preserved",
+      "passed": true
+    },
+    {
+      "name": "original_evidence_preserved",
+      "passed": true
+    },
+    {
+      "name": "original_shared_surfaces_preserved",
+      "passed": true
+    },
+    {
+      "name": "retained_pilot_page_ganam_page_id",
+      "passed": true
+    },
+    {
+      "name": "retained_pilot_page_ganam_display_name",
+      "passed": true
+    },
+    {
+      "name": "retained_pilot_page_ganam_record_role",
+      "passed": true
+    },
+    {
+      "name": "retained_pilot_page_ganam_stable_id_source",
+      "passed": true
+    },
+    {
+      "name": "retained_pilot_page_ganam_url",
+      "passed": true
+    },
+    {
+      "name": "retained_pilot_page_ganam_parents",
+      "passed": true
+    },
+    {
+      "name": "retained_pilot_page_ganam_historical_alias_ids",
+      "passed": true
+    },
+    {
+      "name": "retained_pilot_page_ganam_alias_inventory_complete_for_page",
+      "passed": true
+    },
+    {
+      "name": "retained_pilot_page_ganam_content_verification",
+      "passed": true
+    },
+    {
+      "name": "retained_pilot_dependency_ids_ganam",
+      "passed": true
+    },
+    {
+      "name": "retained_pilot_page_ganam_alias_coverage_note",
+      "passed": true
+    },
+    {
+      "name": "retained_pilot_page_ghmgt_page_id",
+      "passed": true
+    },
+    {
+      "name": "retained_pilot_page_ghmgt_display_name",
+      "passed": true
+    },
+    {
+      "name": "retained_pilot_page_ghmgt_record_role",
+      "passed": true
+    },
+    {
+      "name": "retained_pilot_page_ghmgt_stable_id_source",
+      "passed": true
+    },
+    {
+      "name": "retained_pilot_page_ghmgt_url",
+      "passed": true
+    },
+    {
+      "name": "retained_pilot_page_ghmgt_parents",
+      "passed": true
+    },
+    {
+      "name": "retained_pilot_page_ghmgt_historical_alias_ids",
+      "passed": true
+    },
+    {
+      "name": "retained_pilot_page_ghmgt_alias_inventory_complete_for_page",
+      "passed": true
+    },
+    {
+      "name": "retained_pilot_page_ghmgt_content_verification",
+      "passed": true
+    },
+    {
+      "name": "retained_pilot_dependency_ids_ghmgt",
+      "passed": true
+    },
+    {
+      "name": "retained_pilot_page_ghmgt_alias_coverage_note",
+      "passed": true
+    },
+    {
+      "name": "retained_pilot_page_ualp6_page_id",
+      "passed": true
+    },
+    {
+      "name": "retained_pilot_page_ualp6_display_name",
+      "passed": true
+    },
+    {
+      "name": "retained_pilot_page_ualp6_record_role",
+      "passed": true
+    },
+    {
+      "name": "retained_pilot_page_ualp6_stable_id_source",
+      "passed": true
+    },
+    {
+      "name": "retained_pilot_page_ualp6_url",
+      "passed": true
+    },
+    {
+      "name": "retained_pilot_page_ualp6_parents",
+      "passed": true
+    },
+    {
+      "name": "retained_pilot_page_ualp6_historical_alias_ids",
+      "passed": true
+    },
+    {
+      "name": "retained_pilot_page_ualp6_alias_inventory_complete_for_page",
+      "passed": true
+    },
+    {
+      "name": "retained_pilot_page_ualp6_content_verification",
+      "passed": true
+    },
+    {
+      "name": "retained_pilot_dependency_ids_ualp6",
+      "passed": true
+    },
+    {
+      "name": "retained_pilot_page_ualp6_alias_coverage_note",
+      "passed": true
+    },
+    {
+      "name": "retained_pilot_page_o4xqo_page_id",
+      "passed": true
+    },
+    {
+      "name": "retained_pilot_page_o4xqo_display_name",
+      "passed": true
+    },
+    {
+      "name": "retained_pilot_page_o4xqo_record_role",
+      "passed": true
+    },
+    {
+      "name": "retained_pilot_page_o4xqo_stable_id_source",
+      "passed": true
+    },
+    {
+      "name": "retained_pilot_page_o4xqo_url",
+      "passed": true
+    },
+    {
+      "name": "retained_pilot_page_o4xqo_parents",
+      "passed": true
+    },
+    {
+      "name": "retained_pilot_page_o4xqo_historical_alias_ids",
+      "passed": true
+    },
+    {
+      "name": "retained_pilot_page_o4xqo_alias_inventory_complete_for_page",
+      "passed": true
+    },
+    {
+      "name": "retained_pilot_page_o4xqo_content_verification",
+      "passed": true
+    },
+    {
+      "name": "retained_pilot_dependency_ids_o4xqo",
+      "passed": true
+    },
+    {
+      "name": "retained_pilot_page_o4xqo_alias_coverage_note",
+      "passed": true
+    },
+    {
+      "name": "retained_pilot_page_i4qul_page_id",
+      "passed": true
+    },
+    {
+      "name": "retained_pilot_page_i4qul_display_name",
+      "passed": true
+    },
+    {
+      "name": "retained_pilot_page_i4qul_record_role",
+      "passed": true
+    },
+    {
+      "name": "retained_pilot_page_i4qul_stable_id_source",
+      "passed": true
+    },
+    {
+      "name": "retained_pilot_page_i4qul_url",
+      "passed": true
+    },
+    {
+      "name": "retained_pilot_page_i4qul_parents",
+      "passed": true
+    },
+    {
+      "name": "retained_pilot_page_i4qul_historical_alias_ids",
+      "passed": true
+    },
+    {
+      "name": "retained_pilot_page_i4qul_alias_inventory_complete_for_page",
+      "passed": true
+    },
+    {
+      "name": "retained_pilot_page_i4qul_content_verification",
+      "passed": true
+    },
+    {
+      "name": "retained_pilot_dependency_ids_i4qul",
+      "passed": true
+    },
+    {
+      "name": "retained_pilot_page_i4qul_alias_coverage_note",
+      "passed": true
+    },
+    {
+      "name": "42_unique_page_records",
+      "passed": true
+    },
+    {
+      "name": "3_templates_and_disjoint_identities",
+      "passed": true
+    },
+    {
+      "name": "86_unique_route_rows",
+      "passed": true
+    },
+    {
+      "name": "11_proposals",
+      "passed": true
+    },
+    {
+      "name": "first_batch_targets_correct",
+      "passed": true
+    },
+    {
+      "name": "dependency_ids_unique",
+      "passed": true
+    },
+    {
+      "name": "evidence_ids_unique",
+      "passed": true
+    },
+    {
+      "name": "dependency_references_ganam",
+      "passed": true
+    },
+    {
+      "name": "dependency_references_ghmgt",
+      "passed": true
+    },
+    {
+      "name": "dependency_references_ualp6",
+      "passed": true
+    },
+    {
+      "name": "dependency_references_o4xqo",
+      "passed": true
+    },
+    {
+      "name": "dependency_references_i4qul",
+      "passed": true
+    },
+    {
+      "name": "dependency_references_aeh8h",
+      "passed": true
+    },
+    {
+      "name": "dependency_references_anvbe",
+      "passed": true
+    },
+    {
+      "name": "dependency_references_bteto",
+      "passed": true
+    },
+    {
+      "name": "dependency_references_cib7o",
+      "passed": true
+    },
+    {
+      "name": "dependency_references_cnpma",
+      "passed": true
+    },
+    {
+      "name": "dependency_references_dan8z",
+      "passed": true
+    },
+    {
+      "name": "dependency_references_e8l5a",
+      "passed": true
+    },
+    {
+      "name": "dependency_references_hfzq0",
+      "passed": true
+    },
+    {
+      "name": "dependency_references_ihmd5",
+      "passed": true
+    },
+    {
+      "name": "dependency_references_jsb0e",
+      "passed": true
+    },
+    {
+      "name": "dependency_references_krgo2",
+      "passed": true
+    },
+    {
+      "name": "dependency_references_ktmcr",
+      "passed": true
+    },
+    {
+      "name": "dependency_references_l014i",
+      "passed": true
+    },
+    {
+      "name": "dependency_references_l21lg",
+      "passed": true
+    },
+    {
+      "name": "dependency_references_lb1iq",
+      "passed": true
+    },
+    {
+      "name": "dependency_references_lidzc",
+      "passed": true
+    },
+    {
+      "name": "dependency_references_ltyp8",
+      "passed": true
+    },
+    {
+      "name": "dependency_references_ly65x",
+      "passed": true
+    },
+    {
+      "name": "dependency_references_m8kla",
+      "passed": true
+    },
+    {
+      "name": "dependency_references_n58rv",
+      "passed": true
+    },
+    {
+      "name": "dependency_references_nbp0p",
+      "passed": true
+    },
+    {
+      "name": "dependency_references_nf4iw",
+      "passed": true
+    },
+    {
+      "name": "dependency_references_p8iyg",
+      "passed": true
+    },
+    {
+      "name": "dependency_references_plsho",
+      "passed": true
+    },
+    {
+      "name": "dependency_references_q3smg",
+      "passed": true
+    },
+    {
+      "name": "dependency_references_q62fb",
+      "passed": true
+    },
+    {
+      "name": "dependency_references_rrxx1",
+      "passed": true
+    },
+    {
+      "name": "dependency_references_siiqt",
+      "passed": true
+    },
+    {
+      "name": "dependency_references_t538a",
+      "passed": true
+    },
+    {
+      "name": "dependency_references_u8ajj",
+      "passed": true
+    },
+    {
+      "name": "dependency_references_uem10",
+      "passed": true
+    },
+    {
+      "name": "dependency_references_whn9x",
+      "passed": true
+    },
+    {
+      "name": "dependency_references_wx6vr",
+      "passed": true
+    },
+    {
+      "name": "dependency_references_xkw6l",
+      "passed": true
+    },
+    {
+      "name": "dependency_references_xv7va",
+      "passed": true
+    },
+    {
+      "name": "dependency_references_yol1i",
+      "passed": true
+    },
+    {
+      "name": "dependency_references_yzabl",
+      "passed": true
+    },
+    {
+      "name": "dependency_page_references_dep.header.waxing",
+      "passed": true
+    },
+    {
+      "name": "dependency_page_references_dep.footer.waxing",
+      "passed": true
+    },
+    {
+      "name": "dependency_page_references_dep.directory.waxing",
+      "passed": true
+    },
+    {
+      "name": "dependency_page_references_dep.paddock.waxing",
+      "passed": true
+    },
+    {
+      "name": "dependency_page_references_dep.home.renderer",
+      "passed": true
+    },
+    {
+      "name": "dependency_page_references_dep.home.seo_mirror",
+      "passed": true
+    },
+    {
+      "name": "dependency_page_references_dep.spa.renderer",
+      "passed": true
+    },
+    {
+      "name": "dependency_page_references_dep.spa.seo_mirror",
+      "passed": true
+    },
+    {
+      "name": "dependency_page_references_dep.home.startup_part1",
+      "passed": true
+    },
+    {
+      "name": "dependency_page_references_dep.waxing.canonical",
+      "passed": true
+    },
+    {
+      "name": "dependency_page_references_dep.waxing.og_url",
+      "passed": true
+    },
+    {
+      "name": "dependency_page_references_dep.waxing.geo_schema",
+      "passed": true
+    },
+    {
+      "name": "dependency_page_references_dep.waxing.pages_sitemap",
+      "passed": true
+    },
+    {
+      "name": "dependency_page_references_dep.audit20261208.renderer.ghmgt",
+      "passed": true
+    },
+    {
+      "name": "dependency_page_references_dep.audit20261208.renderer.ualp6",
+      "passed": true
+    },
+    {
+      "name": "dependency_page_references_dep.audit20261208.renderer.xkw6l",
+      "passed": true
+    },
+    {
+      "name": "dependency_page_references_dep.audit20261208.renderer.t538a",
+      "passed": true
+    },
+    {
+      "name": "dependency_page_references_dep.audit20261208.renderer.dan8z",
+      "passed": true
+    },
+    {
+      "name": "dependency_page_references_dep.audit20261208.renderer.q3smg",
+      "passed": true
+    },
+    {
+      "name": "dependency_page_references_dep.audit20261208.renderer.l21lg",
+      "passed": true
+    },
+    {
+      "name": "dependency_page_references_dep.audit20261208.renderer.ganam",
+      "passed": true
+    },
+    {
+      "name": "dependency_page_references_dep.audit20261208.velo.ghmgt",
+      "passed": true
+    },
+    {
+      "name": "dependency_page_references_dep.audit20261208.velo.ualp6",
+      "passed": true
+    },
+    {
+      "name": "dependency_page_references_dep.audit20261208.embed.efc38ff7-bf28-4170-8685-b2bff22bbe79",
+      "passed": true
+    },
+    {
+      "name": "dependency_page_references_dep.audit20261208.embed.899e4006-7821-43c7-b98b-de8f9750ab15",
+      "passed": true
+    },
+    {
+      "name": "dependency_page_references_dep.audit20261208.embed.83b50ac0-dc04-411b-ac00-49d1cecd773f",
+      "passed": true
+    },
+    {
+      "name": "dependency_page_references_dep.audit20261208.blog.557379a4-c222-445d-aa82-d5b073534fa2.1",
+      "passed": true
+    },
+    {
+      "name": "dependency_page_references_dep.audit20261208.blog.557379a4-c222-445d-aa82-d5b073534fa2.2",
+      "passed": true
+    },
+    {
+      "name": "dependency_page_references_dep.audit20261208.blog.1d9aa303-99fa-4a1d-ad07-dc65301a0a91.1",
+      "passed": true
+    },
+    {
+      "name": "dependency_page_references_dep.audit20261208.blog.8036d06c-eb96-4a28-9838-969cf8a9282e.1",
+      "passed": true
+    },
+    {
+      "name": "dependency_page_references_dep.audit20261208.blog.47c774b4-5466-4ca7-b8f3-604037e471ad.1",
+      "passed": true
+    },
+    {
+      "name": "dependency_page_references_dep.audit20261208.blog.213286a4-f4f0-4934-b2c9-b92289fedeaf.1",
+      "passed": true
+    },
+    {
+      "name": "dependency_page_references_dep.audit20261208.native_group.01",
+      "passed": true
+    },
+    {
+      "name": "dependency_page_references_dep.audit20261208.native_group.02",
+      "passed": true
+    },
+    {
+      "name": "dependency_page_references_dep.audit20261208.native_group.03",
+      "passed": true
+    },
+    {
+      "name": "dependency_page_references_dep.audit20261208.native_group.04",
+      "passed": true
+    },
+    {
+      "name": "dependency_page_references_dep.audit20261208.native_group.05",
+      "passed": true
+    },
+    {
+      "name": "dependency_page_references_dep.audit20261208.native_group.06",
+      "passed": true
+    },
+    {
+      "name": "dependency_page_references_dep.audit20261208.native_group.07",
+      "passed": true
+    },
+    {
+      "name": "dependency_page_references_dep.audit20261208.native_group.08",
+      "passed": true
+    },
+    {
+      "name": "dependency_page_references_dep.audit20261208.native_group.09",
+      "passed": true
+    },
+    {
+      "name": "dependency_page_references_dep.audit20261208.native_group.10",
+      "passed": true
+    },
+    {
+      "name": "dependency_page_references_dep.audit20261208.native_group.11",
+      "passed": true
+    },
+    {
+      "name": "dependency_page_references_dep.audit20261208.native_group.12",
+      "passed": true
+    },
+    {
+      "name": "dependency_page_references_dep.audit20261208.native_group.13",
+      "passed": true
+    },
+    {
+      "name": "dependency_page_references_dep.audit20261208.native_group.14",
+      "passed": true
+    },
+    {
+      "name": "dependency_page_references_dep.audit20261208.native_group.15",
+      "passed": true
+    },
+    {
+      "name": "dependency_page_references_dep.audit20261208.native_group.16",
+      "passed": true
+    },
+    {
+      "name": "dependency_page_references_dep.audit20261208.native_group.17",
+      "passed": true
+    },
+    {
+      "name": "dependency_page_references_dep.audit20261208.cms.MatrixServices.facial-custom.1",
+      "passed": true
+    },
+    {
+      "name": "dependency_page_references_dep.audit20261208.cms.MatrixSkinPathways.hydrate-restore.1",
+      "passed": true
+    },
+    {
+      "name": "dependency_page_references_dep.audit20261208.cms.MatrixSkinPathways.brighten-smooth.1",
+      "passed": true
+    },
+    {
+      "name": "dependency_page_references_dep.audit20261208.cms.MatrixSkinPathways.clear-balance.1",
+      "passed": true
+    },
+    {
+      "name": "dependency_page_references_dep.audit20261208.cms.MatrixSkinPathways.calm-support.1",
+      "passed": true
+    },
+    {
+      "name": "dependency_page_references_dep.audit20261208.cms.MatrixSkinPathways.age-defying-firm.1",
+      "passed": true
+    },
+    {
+      "name": "dependency_page_references_dep.audit20261208.cms.MatrixSkinPathways.maintain-glow.1",
+      "passed": true
+    },
+    {
+      "name": "all_evidence_refs_resolve",
+      "passed": true
+    },
+    {
+      "name": "blog_fields_not_double_counted",
+      "passed": true
+    },
+    {
+      "name": "no_runtime_registry_consumers_introduced",
+      "passed": true
+    },
+    {
+      "name": "latest_release_still_waxing",
+      "passed": true
+    },
+    {
+      "name": "all_proposals_unreleased",
+      "passed": true
+    },
+    {
+      "name": "public_safe_no_raw_script",
+      "passed": true
+    },
+    {
+      "name": "public_safe_no_raw_html",
+      "passed": true
+    },
+    {
+      "name": "public_safe_no_authorization",
+      "passed": true
+    },
+    {
+      "name": "public_safe_no_cookie_header",
+      "passed": true
+    },
+    {
+      "name": "public_safe_no_signed_download_url",
+      "passed": true
+    },
+    {
+      "name": "public_safe_no_full_rich_content",
+      "passed": true
+    },
+    {
+      "name": "public_safe_no_private_draft_inventory",
+      "passed": true
+    },
+    {
+      "name": "public_safe_no_local_private_path",
+      "passed": true
+    },
+    {
+      "name": "nine_current_native_page_code_readbacks_explicit",
+      "passed": true
+    },
+    {
+      "name": "facials_masterpage_and_pathways_readbacks_explicit",
+      "passed": true
+    },
+    {
+      "name": "all_native_source_requirements_remain_unverified_read_only",
+      "passed": true
+    }
+  ]
+}

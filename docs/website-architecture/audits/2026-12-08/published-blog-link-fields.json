@@ -1,0 +1,230 @@
+{
+  "audit_id": "audit.2026-12-08",
+  "published_posts_scanned": 24,
+  "affected_published_posts": 5,
+  "url_fields": [
+    {
+      "dependency_id": "dep.audit20261208.blog.557379a4-c222-445d-aa82-d5b073534fa2.1",
+      "owner_page_id": "z5d9f",
+      "owner_blog_post_id": "557379a4-c222-445d-aa82-d5b073534fa2",
+      "target_page_id": "xkw6l",
+      "target_page_ids": [
+        "xkw6l"
+      ],
+      "surface": "published_blog_rich_content",
+      "binding_type": "published_post_link_url_field",
+      "location": {
+        "post_id": "557379a4-c222-445d-aa82-d5b073534fa2",
+        "post_url": "https://www.matrixmassage.net/post/facials-near-me-salem-kenosha-antioch",
+        "title": "Searching for Facials Near Me? Let's Talk About What Your Skin Actually Needs.",
+        "rich_content_json_path": "$.nodes[83].nodes[1].textData.decorations[0].linkData.link.url",
+        "last_published_at_utc": "2026-12-07T02:07:14.334Z"
+      },
+      "current_target_url": "https://www.matrixmassage.net/spa-and-beauty-services-salem-wi/eyelash-extensions-salem-wi",
+      "proposed_target_url": "https://www.matrixmassage.net/eyelash-extensions-salem-wi",
+      "occurrence_count": 1,
+      "write_boundary": "Published post changes require the supported draft/publish workflow; inspect current draft/concurrent content before applying only this URL field.",
+      "preserve": [
+        "published prose",
+        "byline",
+        "all other rich-content nodes and fields"
+      ],
+      "verification": {
+        "status": "published_post_url_field_verified",
+        "verified_at_utc": "2026-12-08T14:29:02.394Z",
+        "evidence_refs": [
+          "audit.2026-12-08.blog_links"
+        ],
+        "scope": "Published post URL field only. No unpublished draft content included or approved for replacement."
+      },
+      "centrally_bound_to_registry": false,
+      "migration_state": "proposed_not_installed"
+    },
+    {
+      "dependency_id": "dep.audit20261208.blog.557379a4-c222-445d-aa82-d5b073534fa2.2",
+      "owner_page_id": "z5d9f",
+      "owner_blog_post_id": "557379a4-c222-445d-aa82-d5b073534fa2",
+      "target_page_id": "rrxx1",
+      "target_page_ids": [
+        "rrxx1"
+      ],
+      "surface": "published_blog_rich_content",
+      "binding_type": "published_post_link_url_field",
+      "location": {
+        "post_id": "557379a4-c222-445d-aa82-d5b073534fa2",
+        "post_url": "https://www.matrixmassage.net/post/facials-near-me-salem-kenosha-antioch",
+        "title": "Searching for Facials Near Me? Let's Talk About What Your Skin Actually Needs.",
+        "rich_content_json_path": "$.nodes[90].nodes[0].textData.decorations[0].linkData.link.url",
+        "last_published_at_utc": "2026-12-07T02:07:14.334Z"
+      },
+      "current_target_url": "https://www.matrixmassage.net/spa-and-beauty-services-salem-wi/facials-salem-wi",
+      "proposed_target_url": "https://www.matrixmassage.net/custom-facials-salem-wi",
+      "occurrence_count": 1,
+      "write_boundary": "Published post changes require the supported draft/publish workflow; inspect current draft/concurrent content before applying only this URL field.",
+      "preserve": [
+        "published prose",
+        "byline",
+        "all other rich-content nodes and fields"
+      ],
+      "verification": {
+        "status": "published_post_url_field_verified",
+        "verified_at_utc": "2026-12-08T14:29:02.394Z",
+        "evidence_refs": [
+          "audit.2026-12-08.blog_links"
+        ],
+        "scope": "Published post URL field only. No unpublished draft content included or approved for replacement."
+      },
+      "centrally_bound_to_registry": false,
+      "migration_state": "proposed_not_installed"
+    },
+    {
+      "dependency_id": "dep.audit20261208.blog.1d9aa303-99fa-4a1d-ad07-dc65301a0a91.1",
+      "owner_page_id": "z5d9f",
+      "owner_blog_post_id": "1d9aa303-99fa-4a1d-ad07-dc65301a0a91",
+      "target_page_id": "rrxx1",
+      "target_page_ids": [
+        "rrxx1"
+      ],
+      "surface": "published_blog_rich_content",
+      "binding_type": "published_post_link_url_field",
+      "location": {
+        "post_id": "1d9aa303-99fa-4a1d-ad07-dc65301a0a91",
+        "post_url": "https://www.matrixmassage.net/post/how-to-minimize-large-pores-salem-wi",
+        "title": "Why Your Pores Still Look Large After Cleansing—and What Facials Can Actually Do",
+        "rich_content_json_path": "$.nodes[17].nodes[1].textData.decorations[1].linkData.link.url",
+        "last_published_at_utc": "2026-11-07T12:01:32.208Z"
+      },
+      "current_target_url": "https://www.matrixmassage.net/spa-and-beauty-services-salem-wi/facials-salem-wi",
+      "proposed_target_url": "https://www.matrixmassage.net/custom-facials-salem-wi",
+      "occurrence_count": 1,
+      "write_boundary": "Published post changes require the supported draft/publish workflow; inspect current draft/concurrent content before applying only this URL field.",
+      "preserve": [
+        "published prose",
+        "byline",
+        "all other rich-content nodes and fields"
+      ],
+      "verification": {
+        "status": "published_post_url_field_verified",
+        "verified_at_utc": "2026-12-08T14:29:02.394Z",
+        "evidence_refs": [
+          "audit.2026-12-08.blog_links"
+        ],
+        "scope": "Published post URL field only. No unpublished draft content included or approved for replacement."
+      },
+      "centrally_bound_to_registry": false,
+      "migration_state": "proposed_not_installed"
+    },
+    {
+      "dependency_id": "dep.audit20261208.blog.8036d06c-eb96-4a28-9838-969cf8a9282e.1",
+      "owner_page_id": "z5d9f",
+      "owner_blog_post_id": "8036d06c-eb96-4a28-9838-969cf8a9282e",
+      "target_page_id": "xkw6l",
+      "target_page_ids": [
+        "xkw6l"
+      ],
+      "surface": "published_blog_rich_content",
+      "binding_type": "published_post_link_url_field",
+      "location": {
+        "post_id": "8036d06c-eb96-4a28-9838-969cf8a9282e",
+        "post_url": "https://www.matrixmassage.net/post/massage-wellness-services-salem-near-pleasant-prairie",
+        "title": "Matrix Massage & Bodywork: Your Local Wellness Destination in Salem, WI",
+        "rich_content_json_path": "$.nodes[6].nodes[1].textData.decorations[0].linkData.link.url",
+        "last_published_at_utc": "2026-12-07T02:07:14.334Z"
+      },
+      "current_target_url": "https://www.matrixmassage.net/spa-and-beauty-services-salem-wi/eyelash-extensions-salem-wi",
+      "proposed_target_url": "https://www.matrixmassage.net/eyelash-extensions-salem-wi",
+      "occurrence_count": 1,
+      "write_boundary": "Published post changes require the supported draft/publish workflow; inspect current draft/concurrent content before applying only this URL field.",
+      "preserve": [
+        "published prose",
+        "byline",
+        "all other rich-content nodes and fields"
+      ],
+      "verification": {
+        "status": "published_post_url_field_verified",
+        "verified_at_utc": "2026-12-08T14:29:02.394Z",
+        "evidence_refs": [
+          "audit.2026-12-08.blog_links"
+        ],
+        "scope": "Published post URL field only. No unpublished draft content included or approved for replacement."
+      },
+      "centrally_bound_to_registry": false,
+      "migration_state": "proposed_not_installed"
+    },
+    {
+      "dependency_id": "dep.audit20261208.blog.47c774b4-5466-4ca7-b8f3-604037e471ad.1",
+      "owner_page_id": "z5d9f",
+      "owner_blog_post_id": "47c774b4-5466-4ca7-b8f3-604037e471ad",
+      "target_page_id": "rrxx1",
+      "target_page_ids": [
+        "rrxx1"
+      ],
+      "surface": "published_blog_rich_content",
+      "binding_type": "published_post_link_url_field",
+      "location": {
+        "post_id": "47c774b4-5466-4ca7-b8f3-604037e471ad",
+        "post_url": "https://www.matrixmassage.net/post/red-light-therapy-hashimotos",
+        "title": "Red Light and Hashimoto’s: What the Research Actually Studied",
+        "rich_content_json_path": "$.nodes[24].nodes[1].textData.decorations[0].linkData.link.url",
+        "last_published_at_utc": "2026-11-13T19:19:51.160Z"
+      },
+      "current_target_url": "https://www.matrixmassage.net/spa-and-beauty-services-salem-wi/facials-salem-wi",
+      "proposed_target_url": "https://www.matrixmassage.net/custom-facials-salem-wi",
+      "occurrence_count": 1,
+      "write_boundary": "Published post changes require the supported draft/publish workflow; inspect current draft/concurrent content before applying only this URL field.",
+      "preserve": [
+        "published prose",
+        "byline",
+        "all other rich-content nodes and fields"
+      ],
+      "verification": {
+        "status": "published_post_url_field_verified",
+        "verified_at_utc": "2026-12-08T14:29:02.394Z",
+        "evidence_refs": [
+          "audit.2026-12-08.blog_links"
+        ],
+        "scope": "Published post URL field only. No unpublished draft content included or approved for replacement."
+      },
+      "centrally_bound_to_registry": false,
+      "migration_state": "proposed_not_installed"
+    },
+    {
+      "dependency_id": "dep.audit20261208.blog.213286a4-f4f0-4934-b2c9-b92289fedeaf.1",
+      "owner_page_id": "z5d9f",
+      "owner_blog_post_id": "213286a4-f4f0-4934-b2c9-b92289fedeaf",
+      "target_page_id": "rrxx1",
+      "target_page_ids": [
+        "rrxx1"
+      ],
+      "surface": "published_blog_rich_content",
+      "binding_type": "published_post_link_url_field",
+      "location": {
+        "post_id": "213286a4-f4f0-4934-b2c9-b92289fedeaf",
+        "post_url": "https://www.matrixmassage.net/post/top-10-reasons-mixing-nir-red-light-is-essential-for-anti-aging-muscle-recovery-skin-health",
+        "title": "Red and Near-Infrared Light: Ten Useful Questions Before a Session",
+        "rich_content_json_path": "$.nodes[40].nodes[3].textData.decorations[0].linkData.link.url",
+        "last_published_at_utc": "2026-11-13T19:19:59.353Z"
+      },
+      "current_target_url": "https://www.matrixmassage.net/spa-and-beauty-services-salem-wi/facials-salem-wi",
+      "proposed_target_url": "https://www.matrixmassage.net/custom-facials-salem-wi",
+      "occurrence_count": 1,
+      "write_boundary": "Published post changes require the supported draft/publish workflow; inspect current draft/concurrent content before applying only this URL field.",
+      "preserve": [
+        "published prose",
+        "byline",
+        "all other rich-content nodes and fields"
+      ],
+      "verification": {
+        "status": "published_post_url_field_verified",
+        "verified_at_utc": "2026-12-08T14:29:02.394Z",
+        "evidence_refs": [
+          "audit.2026-12-08.blog_links"
+        ],
+        "scope": "Published post URL field only. No unpublished draft content included or approved for replacement."
+      },
+      "centrally_bound_to_registry": false,
+      "migration_state": "proposed_not_installed"
+    }
+  ],
+  "unpublished_draft_content_included": false
+}

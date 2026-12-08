@@ -1,0 +1,12 @@
+{
+  "audit_id": "audit.2026-12-08",
+  "source_kind": "existing operational promotions and website-link workbook",
+  "read_status": "audited_read_only",
+  "known_url_dependencies_identified": true,
+  "private_workbook_content_included": false,
+  "private_campaign_payloads_included": false,
+  "write_status": "unchanged",
+  "central_hyperlink_manager_status": "STAGED_NOT_CONNECTED",
+  "runtime_registry_consumer": false,
+  "scope_note": "Known source-link inventory is audited. No workbook content, campaign values or historical/private payloads are copied into the public package. Staged hyperlink management is not an active centralized runtime."
+}

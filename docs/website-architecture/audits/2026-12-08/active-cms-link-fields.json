@@ -1,0 +1,266 @@
+{
+  "audit_id": "audit.2026-12-08",
+  "active_url_field_count": 7,
+  "records": [
+    {
+      "dependency_id": "dep.audit20261208.cms.MatrixServices.facial-custom.1",
+      "owner_page_id": null,
+      "owner_cms_item_id": "facial-custom",
+      "target_page_id": "rrxx1",
+      "target_page_ids": [
+        "rrxx1"
+      ],
+      "surface": "active_cms_url_field",
+      "binding_type": "cms_url_field",
+      "location": {
+        "collection_id": "MatrixServices",
+        "item_id": "facial-custom",
+        "field_path": "$.learnMoreUrl",
+        "active_flag": true
+      },
+      "current_target_url": "https://www.matrixmassage.net/spa-and-beauty-services-salem-wi/facials-salem-wi",
+      "proposed_target_url": "https://www.matrixmassage.net/custom-facials-salem-wi",
+      "occurrence_count": 1,
+      "write_boundary": "Persisted CMS writes may affect live consumers without a site publish. Require correct destination readiness and a current item revision/readback before exact-field update.",
+      "controller_source_verified": false,
+      "preserve": [
+        "active flag",
+        "all other fields",
+        "all other JSON graph values"
+      ],
+      "verification": {
+        "status": "saved_active_cms_field_verified",
+        "verified_at_utc": "2026-12-08T14:36:43.482Z",
+        "evidence_refs": [
+          "audit.2026-12-08.cms_links"
+        ],
+        "scope": "Active item flag and exact saved URL field only; full current controller, serialization and browser rendering remain separate checks."
+      },
+      "centrally_bound_to_registry": false,
+      "migration_state": "proposed_not_installed"
+    },
+    {
+      "dependency_id": "dep.audit20261208.cms.MatrixSkinPathways.hydrate-restore.1",
+      "owner_page_id": "cib8y",
+      "owner_cms_item_id": "hydrate-restore",
+      "target_page_id": "rrxx1",
+      "target_page_ids": [
+        "rrxx1"
+      ],
+      "surface": "active_cms_url_field",
+      "binding_type": "json_string_nested_url",
+      "location": {
+        "collection_id": "MatrixSkinPathways",
+        "item_id": "hydrate-restore",
+        "field_path": "$.structuredDataJson::json.@graph[1].itemListElement[1].item",
+        "active_flag": true
+      },
+      "current_target_url": "https://www.matrixmassage.net/spa-and-beauty-services-salem-wi/facials-salem-wi",
+      "proposed_target_url": "https://www.matrixmassage.net/custom-facials-salem-wi",
+      "occurrence_count": 1,
+      "write_boundary": "Persisted CMS writes may affect live consumers without a site publish. Require correct destination readiness and a current item revision/readback before exact-field update.",
+      "controller_source_verified": false,
+      "preserve": [
+        "active flag",
+        "all other fields",
+        "all other JSON graph values"
+      ],
+      "verification": {
+        "status": "saved_active_cms_field_verified",
+        "verified_at_utc": "2026-12-08T14:36:43.482Z",
+        "evidence_refs": [
+          "audit.2026-12-08.cms_links"
+        ],
+        "scope": "Active item flag and exact saved URL field only; full current controller, serialization and browser rendering remain separate checks."
+      },
+      "centrally_bound_to_registry": false,
+      "migration_state": "proposed_not_installed"
+    },
+    {
+      "dependency_id": "dep.audit20261208.cms.MatrixSkinPathways.brighten-smooth.1",
+      "owner_page_id": "cib8y",
+      "owner_cms_item_id": "brighten-smooth",
+      "target_page_id": "rrxx1",
+      "target_page_ids": [
+        "rrxx1"
+      ],
+      "surface": "active_cms_url_field",
+      "binding_type": "json_string_nested_url",
+      "location": {
+        "collection_id": "MatrixSkinPathways",
+        "item_id": "brighten-smooth",
+        "field_path": "$.structuredDataJson::json.@graph[1].itemListElement[1].item",
+        "active_flag": true
+      },
+      "current_target_url": "https://www.matrixmassage.net/spa-and-beauty-services-salem-wi/facials-salem-wi",
+      "proposed_target_url": "https://www.matrixmassage.net/custom-facials-salem-wi",
+      "occurrence_count": 1,
+      "write_boundary": "Persisted CMS writes may affect live consumers without a site publish. Require correct destination readiness and a current item revision/readback before exact-field update.",
+      "controller_source_verified": false,
+      "preserve": [
+        "active flag",
+        "all other fields",
+        "all other JSON graph values"
+      ],
+      "verification": {
+        "status": "saved_active_cms_field_verified",
+        "verified_at_utc": "2026-12-08T14:36:43.482Z",
+        "evidence_refs": [
+          "audit.2026-12-08.cms_links"
+        ],
+        "scope": "Active item flag and exact saved URL field only; full current controller, serialization and browser rendering remain separate checks."
+      },
+      "centrally_bound_to_registry": false,
+      "migration_state": "proposed_not_installed"
+    },
+    {
+      "dependency_id": "dep.audit20261208.cms.MatrixSkinPathways.clear-balance.1",
+      "owner_page_id": "cib8y",
+      "owner_cms_item_id": "clear-balance",
+      "target_page_id": "rrxx1",
+      "target_page_ids": [
+        "rrxx1"
+      ],
+      "surface": "active_cms_url_field",
+      "binding_type": "json_string_nested_url",
+      "location": {
+        "collection_id": "MatrixSkinPathways",
+        "item_id": "clear-balance",
+        "field_path": "$.structuredDataJson::json.@graph[1].itemListElement[1].item",
+        "active_flag": true
+      },
+      "current_target_url": "https://www.matrixmassage.net/spa-and-beauty-services-salem-wi/facials-salem-wi",
+      "proposed_target_url": "https://www.matrixmassage.net/custom-facials-salem-wi",
+      "occurrence_count": 1,
+      "write_boundary": "Persisted CMS writes may affect live consumers without a site publish. Require correct destination readiness and a current item revision/readback before exact-field update.",
+      "controller_source_verified": false,
+      "preserve": [
+        "active flag",
+        "all other fields",
+        "all other JSON graph values"
+      ],
+      "verification": {
+        "status": "saved_active_cms_field_verified",
+        "verified_at_utc": "2026-12-08T14:36:43.482Z",
+        "evidence_refs": [
+          "audit.2026-12-08.cms_links"
+        ],
+        "scope": "Active item flag and exact saved URL field only; full current controller, serialization and browser rendering remain separate checks."
+      },
+      "centrally_bound_to_registry": false,
+      "migration_state": "proposed_not_installed"
+    },
+    {
+      "dependency_id": "dep.audit20261208.cms.MatrixSkinPathways.calm-support.1",
+      "owner_page_id": "cib8y",
+      "owner_cms_item_id": "calm-support",
+      "target_page_id": "rrxx1",
+      "target_page_ids": [
+        "rrxx1"
+      ],
+      "surface": "active_cms_url_field",
+      "binding_type": "json_string_nested_url",
+      "location": {
+        "collection_id": "MatrixSkinPathways",
+        "item_id": "calm-support",
+        "field_path": "$.structuredDataJson::json.@graph[1].itemListElement[1].item",
+        "active_flag": true
+      },
+      "current_target_url": "https://www.matrixmassage.net/spa-and-beauty-services-salem-wi/facials-salem-wi",
+      "proposed_target_url": "https://www.matrixmassage.net/custom-facials-salem-wi",
+      "occurrence_count": 1,
+      "write_boundary": "Persisted CMS writes may affect live consumers without a site publish. Require correct destination readiness and a current item revision/readback before exact-field update.",
+      "controller_source_verified": false,
+      "preserve": [
+        "active flag",
+        "all other fields",
+        "all other JSON graph values"
+      ],
+      "verification": {
+        "status": "saved_active_cms_field_verified",
+        "verified_at_utc": "2026-12-08T14:36:43.482Z",
+        "evidence_refs": [
+          "audit.2026-12-08.cms_links"
+        ],
+        "scope": "Active item flag and exact saved URL field only; full current controller, serialization and browser rendering remain separate checks."
+      },
+      "centrally_bound_to_registry": false,
+      "migration_state": "proposed_not_installed"
+    },
+    {
+      "dependency_id": "dep.audit20261208.cms.MatrixSkinPathways.age-defying-firm.1",
+      "owner_page_id": "cib8y",
+      "owner_cms_item_id": "age-defying-firm",
+      "target_page_id": "rrxx1",
+      "target_page_ids": [
+        "rrxx1"
+      ],
+      "surface": "active_cms_url_field",
+      "binding_type": "json_string_nested_url",
+      "location": {
+        "collection_id": "MatrixSkinPathways",
+        "item_id": "age-defying-firm",
+        "field_path": "$.structuredDataJson::json.@graph[1].itemListElement[1].item",
+        "active_flag": true
+      },
+      "current_target_url": "https://www.matrixmassage.net/spa-and-beauty-services-salem-wi/facials-salem-wi",
+      "proposed_target_url": "https://www.matrixmassage.net/custom-facials-salem-wi",
+      "occurrence_count": 1,
+      "write_boundary": "Persisted CMS writes may affect live consumers without a site publish. Require correct destination readiness and a current item revision/readback before exact-field update.",
+      "controller_source_verified": false,
+      "preserve": [
+        "active flag",
+        "all other fields",
+        "all other JSON graph values"
+      ],
+      "verification": {
+        "status": "saved_active_cms_field_verified",
+        "verified_at_utc": "2026-12-08T14:36:43.482Z",
+        "evidence_refs": [
+          "audit.2026-12-08.cms_links"
+        ],
+        "scope": "Active item flag and exact saved URL field only; full current controller, serialization and browser rendering remain separate checks."
+      },
+      "centrally_bound_to_registry": false,
+      "migration_state": "proposed_not_installed"
+    },
+    {
+      "dependency_id": "dep.audit20261208.cms.MatrixSkinPathways.maintain-glow.1",
+      "owner_page_id": "cib8y",
+      "owner_cms_item_id": "maintain-glow",
+      "target_page_id": "rrxx1",
+      "target_page_ids": [
+        "rrxx1"
+      ],
+      "surface": "active_cms_url_field",
+      "binding_type": "json_string_nested_url",
+      "location": {
+        "collection_id": "MatrixSkinPathways",
+        "item_id": "maintain-glow",
+        "field_path": "$.structuredDataJson::json.@graph[1].itemListElement[1].item",
+        "active_flag": true
+      },
+      "current_target_url": "https://www.matrixmassage.net/spa-and-beauty-services-salem-wi/facials-salem-wi",
+      "proposed_target_url": "https://www.matrixmassage.net/custom-facials-salem-wi",
+      "occurrence_count": 1,
+      "write_boundary": "Persisted CMS writes may affect live consumers without a site publish. Require correct destination readiness and a current item revision/readback before exact-field update.",
+      "controller_source_verified": false,
+      "preserve": [
+        "active flag",
+        "all other fields",
+        "all other JSON graph values"
+      ],
+      "verification": {
+        "status": "saved_active_cms_field_verified",
+        "verified_at_utc": "2026-12-08T14:36:43.482Z",
+        "evidence_refs": [
+          "audit.2026-12-08.cms_links"
+        ],
+        "scope": "Active item flag and exact saved URL field only; full current controller, serialization and browser rendering remain separate checks."
+      },
+      "centrally_bound_to_registry": false,
+      "migration_state": "proposed_not_installed"
+    }
+  ],
+  "inactive_historical_campaign_content_included": false
+}

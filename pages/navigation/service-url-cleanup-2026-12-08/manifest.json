@@ -1,0 +1,272 @@
+{
+  "status": "PREPARED / NOT INSTALLED",
+  "scope": "Eight existing public renderers; Facials and Lashes destination URL literals only. Existing page identities, content, CSS, imagery, booking URLs, handlers and all other source bytes preserved.",
+  "site_id": "cdec8df6-d518-4859-9f1e-f06bf5346d41",
+  "site_origin": "https://www.matrixmassage.net",
+  "prepared_date_local": "2026-12-08",
+  "timezone": "America/Chicago",
+  "target_urls": {
+    "facials": "https://www.matrixmassage.net/custom-facials-salem-wi",
+    "lashes": "https://www.matrixmassage.net/eyelash-extensions-salem-wi"
+  },
+  "renderer_count": 8,
+  "replacement_counts": {
+    "facials": 13,
+    "lashes": 6
+  },
+  "website_mutations": 0,
+  "native_selected_source_updates": 0,
+  "publication_status": "NOT INSTALLED / NOT PUBLISHED",
+  "files": [
+    {
+      "page_id": "ghmgt",
+      "component_id": "comp-mw5v2dtc",
+      "tag_name": "matrix-home-page",
+      "candidate_repository_path": "pages/navigation/service-url-cleanup-2026-12-08/home-renderer.js",
+      "selected_baseline": {
+        "immutable_commit": "1e2402295c71f6fe63f02bf343ad1f7aa93a677c",
+        "repository_path": "pages/navigation/waxing-url-pilot-2026-12-07/home-renderer.js",
+        "source_url": "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@1e2402295c71f6fe63f02bf343ad1f7aa93a677c/pages/navigation/waxing-url-pilot-2026-12-07/home-renderer.js",
+        "sha256": "c9a3d4603e5b16f0e2108163338e954c30a3d7650cb7e7a45433b220eebd3b45",
+        "bytes": 37847,
+        "configuration_and_public_cdn_bytes_verified": true
+      },
+      "candidate": {
+        "sha256": "6f9813dded6dd2e9a40546e55255ecc480214bbeae86d1a5a5b80da673a08fb4",
+        "bytes": 37788,
+        "status": "PREPARED / NOT INSTALLED"
+      },
+      "replacements": [
+        {
+          "old": "https://www.matrixmassage.net/spa-and-beauty-services-salem-wi/facials-salem-wi",
+          "proposed": "https://www.matrixmassage.net/custom-facials-salem-wi",
+          "occurrence_count": 1
+        },
+        {
+          "old": "https://www.matrixmassage.net/spa-and-beauty-services-salem-wi/eyelash-extensions-salem-wi",
+          "proposed": "https://www.matrixmassage.net/eyelash-extensions-salem-wi",
+          "occurrence_count": 1
+        }
+      ],
+      "preservation_check": "PASS — inverse URL-only replacements restore the exact baseline bytes, including original line endings.",
+      "required_before_installation": "Require the current selected baseline pin/source hash and saved native draft to still match; apply no unrelated code or page changes."
+    },
+    {
+      "page_id": "ualp6",
+      "component_id": "comp-mw4g7nbh",
+      "tag_name": "matrix-spa-main",
+      "candidate_repository_path": "pages/navigation/service-url-cleanup-2026-12-08/spa-beauty-renderer.js",
+      "selected_baseline": {
+        "immutable_commit": "1e2402295c71f6fe63f02bf343ad1f7aa93a677c",
+        "repository_path": "pages/navigation/waxing-url-pilot-2026-12-07/spa-renderer.js",
+        "source_url": "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@1e2402295c71f6fe63f02bf343ad1f7aa93a677c/pages/navigation/waxing-url-pilot-2026-12-07/spa-renderer.js",
+        "sha256": "24b1d2dcb198783597172453c4aa9f3f8e3613cc4fa737c19c29fdb4c0115483",
+        "bytes": 24229,
+        "configuration_and_public_cdn_bytes_verified": true
+      },
+      "candidate": {
+        "sha256": "d1821af93fa5102637bdab1662a42ce5c362a3d4cbce3eab40be81b9864ccd23",
+        "bytes": 24170,
+        "status": "PREPARED / NOT INSTALLED"
+      },
+      "replacements": [
+        {
+          "old": "https://www.matrixmassage.net/spa-and-beauty-services-salem-wi/facials-salem-wi",
+          "proposed": "https://www.matrixmassage.net/custom-facials-salem-wi",
+          "occurrence_count": 1
+        },
+        {
+          "old": "https://www.matrixmassage.net/spa-and-beauty-services-salem-wi/eyelash-extensions-salem-wi",
+          "proposed": "https://www.matrixmassage.net/eyelash-extensions-salem-wi",
+          "occurrence_count": 1
+        }
+      ],
+      "preservation_check": "PASS — inverse URL-only replacements restore the exact baseline bytes, including original line endings.",
+      "required_before_installation": "Require the current selected baseline pin/source hash and saved native draft to still match; apply no unrelated code or page changes."
+    },
+    {
+      "page_id": "xkw6l",
+      "component_id": "comp-mw5qnw5n",
+      "tag_name": "matrix-lash-extensions",
+      "candidate_repository_path": "pages/navigation/service-url-cleanup-2026-12-08/lash-extensions-renderer.js",
+      "selected_baseline": {
+        "immutable_commit": "1f712bfde12d174ab391ffc6d2c99ce7a186565e",
+        "repository_path": "pages/spa-beauty/lash-extensions/seo-r3-2026-11-25/renderer.js",
+        "source_url": "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@1f712bfde12d174ab391ffc6d2c99ce7a186565e/pages/spa-beauty/lash-extensions/seo-r3-2026-11-25/renderer.js",
+        "sha256": "1c7daaa56b49134e768e52fe81fe16b80645e703dfca80dddf3b391473c60872",
+        "bytes": 33292,
+        "configuration_and_public_cdn_bytes_verified": true
+      },
+      "candidate": {
+        "sha256": "7c85bcbe0d3894aa85ba4a6471f89d60d8e6615e896db3485f24593a6ee2aaec",
+        "bytes": 33266,
+        "status": "PREPARED / NOT INSTALLED"
+      },
+      "replacements": [
+        {
+          "old": "https://www.matrixmassage.net/spa-and-beauty-services-salem-wi/facials-salem-wi",
+          "proposed": "https://www.matrixmassage.net/custom-facials-salem-wi",
+          "occurrence_count": 1
+        }
+      ],
+      "preservation_check": "PASS — inverse URL-only replacements restore the exact baseline bytes, including original line endings.",
+      "required_before_installation": "Require the current selected baseline pin/source hash and saved native draft to still match; apply no unrelated code or page changes."
+    },
+    {
+      "page_id": "t538a",
+      "component_id": "comp-mw59f0pm",
+      "tag_name": "matrix-gift-cards",
+      "candidate_repository_path": "pages/navigation/service-url-cleanup-2026-12-08/gift-cards-renderer.js",
+      "selected_baseline": {
+        "immutable_commit": "0b75f27400c2149b99c51c2e9a1218ad8b3bfe16",
+        "repository_path": "pages/gift-cards/image-update-2026-11-30/renderer.js",
+        "source_url": "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@0b75f27400c2149b99c51c2e9a1218ad8b3bfe16/pages/gift-cards/image-update-2026-11-30/renderer.js",
+        "sha256": "66ba35b811e185d84cfc292ff833ed725d7d43ef7439c58ef846d51251cbf4dd",
+        "bytes": 25364,
+        "configuration_and_public_cdn_bytes_verified": true
+      },
+      "candidate": {
+        "sha256": "39c9692800417fb8d9dc620134818b9756d9c0431bf5b854ee799cbb7ff49cf4",
+        "bytes": 25338,
+        "status": "PREPARED / NOT INSTALLED"
+      },
+      "replacements": [
+        {
+          "old": "https://www.matrixmassage.net/spa-and-beauty-services-salem-wi/facials-salem-wi",
+          "proposed": "https://www.matrixmassage.net/custom-facials-salem-wi",
+          "occurrence_count": 1
+        }
+      ],
+      "preservation_check": "PASS — inverse URL-only replacements restore the exact baseline bytes, including original line endings.",
+      "required_before_installation": "Require the current selected baseline pin/source hash and saved native draft to still match; apply no unrelated code or page changes."
+    },
+    {
+      "page_id": "dan8z",
+      "component_id": "comp-mw5lt8t0",
+      "tag_name": "matrix-twin-lakes-spa",
+      "candidate_repository_path": "pages/navigation/service-url-cleanup-2026-12-08/twin-lakes-genoa-city-renderer.js",
+      "selected_baseline": {
+        "immutable_commit": "0b75f27400c2149b99c51c2e9a1218ad8b3bfe16",
+        "repository_path": "pages/regional/twin-lakes-genoa-city/image-update-2026-11-30/renderer.js",
+        "source_url": "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@0b75f27400c2149b99c51c2e9a1218ad8b3bfe16/pages/regional/twin-lakes-genoa-city/image-update-2026-11-30/renderer.js",
+        "sha256": "c369fc4df71fb5f8aa24aa16cdbf717e291b08483e88ffbfd19c702dc86a4018",
+        "bytes": 31733,
+        "configuration_and_public_cdn_bytes_verified": true
+      },
+      "candidate": {
+        "sha256": "373217807d19f36f16a12803867425ced53b4d2433ecf6858561570baf2ff13e",
+        "bytes": 31589,
+        "status": "PREPARED / NOT INSTALLED"
+      },
+      "replacements": [
+        {
+          "old": "https://www.matrixmassage.net/spa-and-beauty-services-salem-wi/facials-salem-wi",
+          "proposed": "https://www.matrixmassage.net/custom-facials-salem-wi",
+          "occurrence_count": 3
+        },
+        {
+          "old": "https://www.matrixmassage.net/spa-and-beauty-services-salem-wi/eyelash-extensions-salem-wi",
+          "proposed": "https://www.matrixmassage.net/eyelash-extensions-salem-wi",
+          "occurrence_count": 2
+        }
+      ],
+      "preservation_check": "PASS — inverse URL-only replacements restore the exact baseline bytes, including original line endings.",
+      "required_before_installation": "Require the current selected baseline pin/source hash and saved native draft to still match; apply no unrelated code or page changes."
+    },
+    {
+      "page_id": "q3smg",
+      "component_id": "comp-mw5l8z0x",
+      "tag_name": "matrix-bristol-spa",
+      "candidate_repository_path": "pages/navigation/service-url-cleanup-2026-12-08/bristol-renderer.js",
+      "selected_baseline": {
+        "immutable_commit": "e0a12d1366a3f6a9e70eee179fa348da90a60874",
+        "repository_path": "checkpoints/seo-approved-drafts-2026-11-12/links/candidates/bristol-renderer.js",
+        "source_url": "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@e0a12d1366a3f6a9e70eee179fa348da90a60874/checkpoints/seo-approved-drafts-2026-11-12/links/candidates/bristol-renderer.js",
+        "sha256": "5f01ba67b3351e286fc6b78516e91618894b2fc3a818efae43d02c3179aa0e02",
+        "bytes": 29577,
+        "configuration_and_public_cdn_bytes_verified": true
+      },
+      "candidate": {
+        "sha256": "d655149a7e88ec7dabaf60c06455b987c49b12854ee5d6bd8bec3695e744880e",
+        "bytes": 29433,
+        "status": "PREPARED / NOT INSTALLED"
+      },
+      "replacements": [
+        {
+          "old": "https://www.matrixmassage.net/spa-and-beauty-services-salem-wi/facials-salem-wi",
+          "proposed": "https://www.matrixmassage.net/custom-facials-salem-wi",
+          "occurrence_count": 3
+        },
+        {
+          "old": "https://www.matrixmassage.net/spa-and-beauty-services-salem-wi/eyelash-extensions-salem-wi",
+          "proposed": "https://www.matrixmassage.net/eyelash-extensions-salem-wi",
+          "occurrence_count": 2
+        }
+      ],
+      "preservation_check": "PASS — inverse URL-only replacements restore the exact baseline bytes, including original line endings.",
+      "required_before_installation": "Require the current selected baseline pin/source hash and saved native draft to still match; apply no unrelated code or page changes."
+    },
+    {
+      "page_id": "l21lg",
+      "component_id": "comp-mw5557gz",
+      "tag_name": "matrix-head-spa-review",
+      "candidate_repository_path": "pages/navigation/service-url-cleanup-2026-12-08/head-spa-renderer.js",
+      "selected_baseline": {
+        "immutable_commit": "811a4009d73a279df0d2d51d1f7885d5b26061f1",
+        "repository_path": "pages/spa-beauty/head-spa/seo-b1-2026-11-13/renderer.js",
+        "source_url": "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@811a4009d73a279df0d2d51d1f7885d5b26061f1/pages/spa-beauty/head-spa/seo-b1-2026-11-13/renderer.js",
+        "sha256": "9ccec6b5ad343e0cab3f7869217e70f2cfc16c3e71f0131ff056c5ce8b750f23",
+        "bytes": 29860,
+        "configuration_and_public_cdn_bytes_verified": true
+      },
+      "candidate": {
+        "sha256": "85d72aa88b6f935d356dcc32830230a776efa2b15bf79f8fa21714a5e836a075",
+        "bytes": 29808,
+        "status": "PREPARED / NOT INSTALLED"
+      },
+      "replacements": [
+        {
+          "old": "https://www.matrixmassage.net/spa-and-beauty-services-salem-wi/facials-salem-wi",
+          "proposed": "https://www.matrixmassage.net/custom-facials-salem-wi",
+          "occurrence_count": 2
+        }
+      ],
+      "preservation_check": "PASS — inverse URL-only replacements restore the exact baseline bytes, including original line endings.",
+      "required_before_installation": "Require the current selected baseline pin/source hash and saved native draft to still match; apply no unrelated code or page changes."
+    },
+    {
+      "page_id": "ganam",
+      "component_id": "comp-mw55g08u",
+      "tag_name": "matrix-waxing-review",
+      "candidate_repository_path": "pages/navigation/service-url-cleanup-2026-12-08/waxing-renderer.js",
+      "selected_baseline": {
+        "immutable_commit": "143a56d2eb86306386085d2cb4a57cc5967f06b8",
+        "repository_path": "pages/spa-beauty/waxing/review-2/renderer.js",
+        "source_url": "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@143a56d2eb86306386085d2cb4a57cc5967f06b8/pages/spa-beauty/waxing/review-2/renderer.js",
+        "sha256": "ec2f5c2786ea4b20e80c07844ae10a1fc08ad941a13ec5a3566017099220df60",
+        "bytes": 25633,
+        "configuration_and_public_cdn_bytes_verified": true
+      },
+      "candidate": {
+        "sha256": "1e28700a032dd5db561dae601dbf7be6b27d6a9c5c061372a4b4cf026572076a",
+        "bytes": 25607,
+        "status": "PREPARED / NOT INSTALLED"
+      },
+      "replacements": [
+        {
+          "old": "https://www.matrixmassage.net/spa-and-beauty-services-salem-wi/facials-salem-wi",
+          "proposed": "https://www.matrixmassage.net/custom-facials-salem-wi",
+          "occurrence_count": 1
+        }
+      ],
+      "preservation_check": "PASS — inverse URL-only replacements restore the exact baseline bytes, including original line endings.",
+      "required_before_installation": "Require the current selected baseline pin/source hash and saved native draft to still match; apply no unrelated code or page changes."
+    }
+  ],
+  "limits": [
+    "Source archival does not repoint an existing immutable Wix source.",
+    "New destination readiness, native saved-draft readback and publication scope remain required.",
+    "No complete Velo files, browser payloads, private analytics, draft content or operational workbook data are included.",
+    "Current browser-loaded scripts and rendered post-migration anchors require separate live verification."
+  ]
+}
