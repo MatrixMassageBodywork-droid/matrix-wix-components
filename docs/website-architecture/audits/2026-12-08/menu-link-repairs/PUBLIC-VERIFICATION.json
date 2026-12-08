@@ -1,0 +1,92 @@
+{
+  "status": "ACCEPTED",
+  "latest_public_revision": 1660,
+  "public_branch": null,
+  "verified_at_utc": "2026-12-08T20:42:53.439799+00:00",
+  "release_scope": "Slim native header, verified booking-link repairs, Careers social-link corrections, single article link correction, shared CMS service corrections and one footer Contact & Visit anchor.",
+  "accepted_stages": [
+    {
+      "revision": 1657,
+      "scope": "Complete bounded release suite plus precise CMS follow-up",
+      "passed_checks": 19,
+      "failed_checks": [],
+      "ordinary_and_fresh_cms_responses_verified": 6,
+      "receipt": "PUBLIC-QA-ACCEPTED-1657.json",
+      "sha256": "2e5b6ebef42105a9812efeb8b3a70424c16ddb33a1010afd39e329b719726dd4"
+    },
+    {
+      "revision": 1660,
+      "scope": "Home ordinary and fresh responses; exact published master; one Contact & Visit footer anchor; preserved other footer links, header/logo metadata and Home renderer selection",
+      "passed_checks": 6,
+      "failed_checks": [],
+      "receipt": "CONTACT-FOOTER-PUBLIC-RECEIPT.json",
+      "sha256": "36cc2b74ffec38c1443f73b0b457018320ae1ed1aee850ae98a11cba0b2181ec"
+    }
+  ],
+  "final_master_sha256": "ad54d06f8272c1949c2191c4563ef350401ed4cef61b5a5292fcb510fd7532c8",
+  "final_footer": {
+    "label": "Contact & Visit",
+    "href": "https://www.matrixmassage.net/about-5#ma-visit",
+    "target": "_self",
+    "existing_footer_anchors_preserved": 22,
+    "total_footer_anchors": 23,
+    "primary_and_regional_styles_preserved": true
+  },
+  "preserved_release_guards": [
+    "All13 scoped routes passed status, page identity, canonical and revision checks at1657.",
+    "All29 existing redirect chains preserved; three ordinary legacy service URLs direct301 to short roots.",
+    "Five changed renderer pins and bytes exact; four other captured renderer pins preserved; seven modified Velo originals exact.",
+    "Head Spa and Bristol1631 sources preserved.",
+    "All16 retired booking IDs absent from scoped published sources and service content after the verified CMS correction.",
+    "Careers application URLs preserved; no application submission.",
+    "Ordinary article response contains the corrected massage URL."
+  ],
+  "browser_qa": {
+    "method": "Root-owned actual live UI clicks; receipts independently read and matched to expected URL/section/Home result.",
+    "contact_anchor_click": "PASS",
+    "contact_url": "https://www.matrixmassage.net/about-5#ma-visit",
+    "contact_section_id": "ma-visit",
+    "contact_section_top_css_px": 79.734375,
+    "header_height_css_px": 80,
+    "section_contents": "Studio address, directions, text link and social links present.",
+    "logo_click": "PASS",
+    "logo_destination": "https://www.matrixmassage.net/",
+    "expected_home_heading_count": 1,
+    "evidence": [
+      {
+        "artifact": "live-contact-anchor.json",
+        "sha256": "2e7af293f1cb1b85037ed824f30b40f7390fc5b6f1257a5cc90f40eb481a9e81"
+      },
+      {
+        "artifact": "live-contact-anchor.txt",
+        "sha256": "ca983b974c948699828660ff31b84ac37c4d1a44f6220040b3b115cc8f693a38"
+      },
+      {
+        "artifact": "live-contact-anchor.png",
+        "sha256": "a76491d092dc8a5f6fe242300f29306f24fd97e0512d526743fc7902b5ced481"
+      },
+      {
+        "artifact": "live-logo-home.json",
+        "sha256": "35ff00a12cf95db3e4dac310770edf22655e8ba0c8e5cccee99b25bddc4bafaf"
+      },
+      {
+        "artifact": "live-final-home.png",
+        "sha256": "025ca9d471a7e479bc8b6a3e0fd6ed5177ed75087a3893473f1ad59a837ace79"
+      }
+    ]
+  },
+  "no_further_public_checks_required_for_this_scope": true,
+  "limits": [
+    "The1660 publication changed only the footer Contact anchor; the complete1657 suite was not unnecessarily repeated.",
+    "Unverified Shop categories, memberships, external-profile edits, remaining proposed URL migrations and the homepage redesign are outside this completed release.",
+    "No Square catalog/customer mutation, booking, payment or application submission occurred in this verification."
+  ],
+  "reviewed_at_utc": "2026-12-08T20:43:45.986054+00:00",
+  "public_http_receipt": {
+    "artifact": "RELEASE-PUBLIC-ACCEPTANCE-1660.json",
+    "sha256": "1d2d383315f5ce4e5b7bd1a25fe50e3cf4399abea33500dea6ab329a8545842f"
+  },
+  "reviewed_receipt_status": "ACCEPTED_RELEASE_PUBLIC_AND_FINAL_BROWSER_QA",
+  "reviewed_receipt_sha256": "f4e491dce74cf3d9c71787ad7e0a67acefa5cf919df19cbe32f2f971fe07e3d1",
+  "reviewed_receipt_name": "RELEASE-ACCEPTANCE-1660.json"
+}

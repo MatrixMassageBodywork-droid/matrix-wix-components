@@ -1,0 +1,666 @@
+{
+  "release_id": "release.menu-link-repairs.2026-12-08.1660",
+  "baseline_commit": "163c48a0359ac9f97ef41ae608146bffc4160178",
+  "protected_sections_unchanged": [
+    "pages",
+    "historical_aliases",
+    "migration_history",
+    "latest_verified_checkpoint",
+    "latest_audit",
+    "observed_route_inventory",
+    "observed_templates",
+    "observed_redirect_inventory",
+    "proposed_migrations",
+    "verified_checkpoint_history",
+    "audit_history",
+    "observed_redirect_inventory_history",
+    "shared_surfaces"
+  ],
+  "renderer_pointer_count": 5,
+  "existing_native_pointer_count": 8,
+  "dependency_records_updated": [
+    "dep.audit20261208.renderer.ualp6",
+    "dep.audit20261208.renderer.xkw6l",
+    "dep.audit20261208.velo.ualp6",
+    "dep.execution20261208.native.xkw6l",
+    "dep.execution20261208.native.masterPage",
+    "dep.execution20261208.native.matrix-pathway-markup",
+    "dep.execution20261208.native.matrix-pathway-page",
+    "dep.execution20261208.native.n58rv",
+    "dep.execution20261208.native.yzabl",
+    "dep.execution20261208.renderer.n58rv",
+    "dep.execution20261208.renderer.yzabl"
+  ],
+  "historical_record_retention": "Original registry is retained by Git parent commit; existing migration histories, URL fields and dates remain intact. Facials moved from prior unchanged-source bucket into external_renderers.",
+  "changes": [
+    {
+      "path": "/dependencies/14/current_source_sha256",
+      "before": "d1821af93fa5102637bdab1662a42ce5c362a3d4cbce3eab40be81b9864ccd23",
+      "after": "2181fc19c525303cffcf4082af8e954f700a60a521bdce0cdf21b4aac5362f7c"
+    },
+    {
+      "path": "/dependencies/14/location/source_url",
+      "before": "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@ae3dfc29a31c2b23518994d3559810b0038cae14/pages/navigation/service-url-cleanup-2026-12-08/spa-beauty-renderer.js",
+      "after": "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@6e229c0616e089a4b28a27d9bba52868e54d9682/pages/navigation/menu-link-repairs-2026-12-08/spa-renderer.js"
+    },
+    {
+      "path": "/dependencies/14/location/repository_path",
+      "before": "pages/navigation/service-url-cleanup-2026-12-08/spa-beauty-renderer.js",
+      "after": "pages/navigation/menu-link-repairs-2026-12-08/spa-renderer.js"
+    },
+    {
+      "path": "/dependencies/14/location/immutable_commit",
+      "before": "ae3dfc29a31c2b23518994d3559810b0038cae14",
+      "after": "6e229c0616e089a4b28a27d9bba52868e54d9682"
+    },
+    {
+      "path": "/dependencies/14/latest_source_refresh",
+      "added": {
+        "release_id": "release.menu-link-repairs.2026-12-08.1660",
+        "repository_manifest": "pages/navigation/menu-link-repairs-2026-12-08/RELEASE-MANIFEST.json",
+        "wix_revision": 1660,
+        "source_sha256": "2181fc19c525303cffcf4082af8e954f700a60a521bdce0cdf21b4aac5362f7c",
+        "scope": "Current selected source only; original migration counts, comparisons and verification below remain historical."
+      }
+    },
+    {
+      "path": "/dependencies/14/current_source_bytes",
+      "before": 24170,
+      "after": 23994
+    },
+    {
+      "path": "/dependencies/15/current_source_sha256",
+      "before": "7c85bcbe0d3894aa85ba4a6471f89d60d8e6615e896db3485f24593a6ee2aaec",
+      "after": "8566b7b4dfddb0bd2690e87cdb38c8f049c2c3b2fffa3adbfc55e629423ffbee"
+    },
+    {
+      "path": "/dependencies/15/location/source_url",
+      "before": "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@ae3dfc29a31c2b23518994d3559810b0038cae14/pages/navigation/service-url-cleanup-2026-12-08/lash-extensions-renderer.js",
+      "after": "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@6e229c0616e089a4b28a27d9bba52868e54d9682/pages/navigation/menu-link-repairs-2026-12-08/lashes-renderer.js"
+    },
+    {
+      "path": "/dependencies/15/location/repository_path",
+      "before": "pages/navigation/service-url-cleanup-2026-12-08/lash-extensions-renderer.js",
+      "after": "pages/navigation/menu-link-repairs-2026-12-08/lashes-renderer.js"
+    },
+    {
+      "path": "/dependencies/15/location/immutable_commit",
+      "before": "ae3dfc29a31c2b23518994d3559810b0038cae14",
+      "after": "6e229c0616e089a4b28a27d9bba52868e54d9682"
+    },
+    {
+      "path": "/dependencies/15/latest_source_refresh",
+      "added": {
+        "release_id": "release.menu-link-repairs.2026-12-08.1660",
+        "repository_manifest": "pages/navigation/menu-link-repairs-2026-12-08/RELEASE-MANIFEST.json",
+        "wix_revision": 1660,
+        "source_sha256": "8566b7b4dfddb0bd2690e87cdb38c8f049c2c3b2fffa3adbfc55e629423ffbee",
+        "scope": "Current selected source only; original migration counts, comparisons and verification below remain historical."
+      }
+    },
+    {
+      "path": "/dependencies/15/current_source_bytes",
+      "before": 33266,
+      "after": 33220
+    },
+    {
+      "path": "/dependencies/22/canonical_source_commit",
+      "before": "46ac31d5e4ed7bee78bb226c66b01491d50d875e",
+      "after": null
+    },
+    {
+      "path": "/dependencies/22/current_source_sha256",
+      "before": "33696d6d1bf0b5e046b90e930d9d856361b8d2c792ca4b31bc870e06d5559223",
+      "after": "d815316f6b1b0d9c3fe250ceb427103078a96a699a9a4bad5f01ebe37939982e"
+    },
+    {
+      "path": "/dependencies/22/latest_source_refresh",
+      "added": {
+        "release_id": "release.menu-link-repairs.2026-12-08.1660",
+        "repository_manifest": "pages/navigation/menu-link-repairs-2026-12-08/RELEASE-MANIFEST.json",
+        "wix_revision": 1660,
+        "source_sha256": "d815316f6b1b0d9c3fe250ceb427103078a96a699a9a4bad5f01ebe37939982e",
+        "scope": "Current selected source only; original migration counts, comparisons and verification below remain historical."
+      }
+    },
+    {
+      "path": "/dependencies/22/canonical_source_reference",
+      "added": "Git commit containing this registry and current_repository_path"
+    },
+    {
+      "path": "/dependencies/22/current_repository_path",
+      "before": "pages/navigation/service-url-cleanup-2026-12-08/native-code/spa-beauty.ualp6.candidate.js",
+      "after": "pages/navigation/menu-link-repairs-2026-12-08/native-code/ualp6.js"
+    },
+    {
+      "path": "/dependencies/56/current_source_sha256",
+      "before": "9d05991fe4b959afa3e390da62282111fd681d927ad1b80874b431cecc2171d8",
+      "after": "2569c55fb9214d49952da0f80c89c2596c31474fb855da21c3fc73a45f37a6fe"
+    },
+    {
+      "path": "/dependencies/56/location/canonical_source_reference",
+      "added": "Git commit containing this registry and repository_path"
+    },
+    {
+      "path": "/dependencies/56/location/canonical_commit",
+      "before": "46ac31d5e4ed7bee78bb226c66b01491d50d875e",
+      "after": null
+    },
+    {
+      "path": "/dependencies/56/location/repository_path",
+      "before": "pages/navigation/service-url-cleanup-2026-12-08/native-code/lash-extensions.xkw6l.candidate.js",
+      "after": "pages/navigation/menu-link-repairs-2026-12-08/native-code/xkw6l.js"
+    },
+    {
+      "path": "/dependencies/56/latest_source_refresh",
+      "added": {
+        "release_id": "release.menu-link-repairs.2026-12-08.1660",
+        "repository_manifest": "pages/navigation/menu-link-repairs-2026-12-08/RELEASE-MANIFEST.json",
+        "wix_revision": 1660,
+        "source_sha256": "2569c55fb9214d49952da0f80c89c2596c31474fb855da21c3fc73a45f37a6fe",
+        "scope": "Current selected source only; original migration counts, comparisons and verification below remain historical."
+      }
+    },
+    {
+      "path": "/dependencies/62/current_source_sha256",
+      "before": "83f3bdcae4b989d9775c58baf2864ced80decb997834e7747a2b4602d96ba09b",
+      "after": "ad54d06f8272c1949c2191c4563ef350401ed4cef61b5a5292fcb510fd7532c8"
+    },
+    {
+      "path": "/dependencies/62/location/canonical_source_reference",
+      "added": "Git commit containing this registry and repository_path"
+    },
+    {
+      "path": "/dependencies/62/location/canonical_commit",
+      "before": "46ac31d5e4ed7bee78bb226c66b01491d50d875e",
+      "after": null
+    },
+    {
+      "path": "/dependencies/62/location/repository_path",
+      "before": "pages/navigation/service-url-cleanup-2026-12-08/native-code/masterPage.candidate.js",
+      "after": "pages/navigation/menu-link-repairs-2026-12-08/native-code/masterPage.js"
+    },
+    {
+      "path": "/dependencies/62/latest_source_refresh",
+      "added": {
+        "release_id": "release.menu-link-repairs.2026-12-08.1660",
+        "repository_manifest": "pages/navigation/menu-link-repairs-2026-12-08/RELEASE-MANIFEST.json",
+        "wix_revision": 1660,
+        "source_sha256": "ad54d06f8272c1949c2191c4563ef350401ed4cef61b5a5292fcb510fd7532c8",
+        "scope": "Current selected source only; original migration counts, comparisons and verification below remain historical."
+      }
+    },
+    {
+      "path": "/dependencies/63/current_source_sha256",
+      "before": "e0888d8506bc08ed4320d17e6a5f9fc280d845c02055a798c1dd20a52905e0ea",
+      "after": "2f5bd75765c9b3342bf6356b609068dbb0e8b0b3368e6d5b2e42c53d3ea50c7c"
+    },
+    {
+      "path": "/dependencies/63/location/canonical_source_reference",
+      "added": "Git commit containing this registry and repository_path"
+    },
+    {
+      "path": "/dependencies/63/location/canonical_commit",
+      "before": "46ac31d5e4ed7bee78bb226c66b01491d50d875e",
+      "after": null
+    },
+    {
+      "path": "/dependencies/63/location/repository_path",
+      "before": "pages/navigation/service-url-cleanup-2026-12-08/native-code/matrix-pathway-markup.candidate.js",
+      "after": "pages/navigation/menu-link-repairs-2026-12-08/native-code/matrix-pathway-markup.js"
+    },
+    {
+      "path": "/dependencies/63/latest_source_refresh",
+      "added": {
+        "release_id": "release.menu-link-repairs.2026-12-08.1660",
+        "repository_manifest": "pages/navigation/menu-link-repairs-2026-12-08/RELEASE-MANIFEST.json",
+        "wix_revision": 1660,
+        "source_sha256": "2f5bd75765c9b3342bf6356b609068dbb0e8b0b3368e6d5b2e42c53d3ea50c7c",
+        "scope": "Current selected source only; original migration counts, comparisons and verification below remain historical."
+      }
+    },
+    {
+      "path": "/dependencies/64/current_source_sha256",
+      "before": "65e894f63116c6dbd412e4f4a5556351bbe79da5761039a5dc2a2462189dee7e",
+      "after": "9e71af3613ad1a00cb780fc45f936e0f08c13a111c541fe658e4c52a216de723"
+    },
+    {
+      "path": "/dependencies/64/location/canonical_source_reference",
+      "added": "Git commit containing this registry and repository_path"
+    },
+    {
+      "path": "/dependencies/64/location/canonical_commit",
+      "before": "46ac31d5e4ed7bee78bb226c66b01491d50d875e",
+      "after": null
+    },
+    {
+      "path": "/dependencies/64/location/repository_path",
+      "before": "pages/navigation/service-url-cleanup-2026-12-08/native-code/matrix-pathway-page.candidate.js",
+      "after": "pages/navigation/menu-link-repairs-2026-12-08/native-code/matrix-pathway-page.js"
+    },
+    {
+      "path": "/dependencies/64/latest_source_refresh",
+      "added": {
+        "release_id": "release.menu-link-repairs.2026-12-08.1660",
+        "repository_manifest": "pages/navigation/menu-link-repairs-2026-12-08/RELEASE-MANIFEST.json",
+        "wix_revision": 1660,
+        "source_sha256": "9e71af3613ad1a00cb780fc45f936e0f08c13a111c541fe658e4c52a216de723",
+        "scope": "Current selected source only; original migration counts, comparisons and verification below remain historical."
+      }
+    },
+    {
+      "path": "/dependencies/65/current_source_sha256",
+      "before": "47874f412dfc0f6a7b42eac5cac11830d673f8f1887007f59b55bac998544336",
+      "after": "880a90846726c11f434a7f6664831ba4ac1aa34bd24d635480613f4e83138ec6"
+    },
+    {
+      "path": "/dependencies/65/location/canonical_source_reference",
+      "added": "Git commit containing this registry and repository_path"
+    },
+    {
+      "path": "/dependencies/65/location/canonical_commit",
+      "before": "ce9da67dd7d998ed935cda1185bcbda86af7c0b8",
+      "after": null
+    },
+    {
+      "path": "/dependencies/65/location/repository_path",
+      "before": "pages/navigation/service-url-cleanup-2026-12-08/native-code/booking.n58rv.candidate.js",
+      "after": "pages/navigation/menu-link-repairs-2026-12-08/native-code/n58rv.js"
+    },
+    {
+      "path": "/dependencies/65/latest_source_refresh",
+      "added": {
+        "release_id": "release.menu-link-repairs.2026-12-08.1660",
+        "repository_manifest": "pages/navigation/menu-link-repairs-2026-12-08/RELEASE-MANIFEST.json",
+        "wix_revision": 1660,
+        "source_sha256": "880a90846726c11f434a7f6664831ba4ac1aa34bd24d635480613f4e83138ec6",
+        "scope": "Current selected source only; original migration counts, comparisons and verification below remain historical."
+      }
+    },
+    {
+      "path": "/dependencies/67/current_source_sha256",
+      "before": "7ae8ae90dede595de7c5b69f75bb14bd926429bc619df0a91e713c2e8e449e98",
+      "after": "0a280b741c7e1fe5fe8e1942316d961b52662a447d77be8a17c424311c30e388"
+    },
+    {
+      "path": "/dependencies/67/location/canonical_source_reference",
+      "added": "Git commit containing this registry and repository_path"
+    },
+    {
+      "path": "/dependencies/67/location/canonical_commit",
+      "before": "9074785f15ae14a8043a1e32cccfec9c1aba5d06",
+      "after": null
+    },
+    {
+      "path": "/dependencies/67/location/repository_path",
+      "before": "pages/navigation/service-url-cleanup-2026-12-08/native-code/about.yzabl.candidate.js",
+      "after": "pages/navigation/menu-link-repairs-2026-12-08/native-code/yzabl.js"
+    },
+    {
+      "path": "/dependencies/67/latest_source_refresh",
+      "added": {
+        "release_id": "release.menu-link-repairs.2026-12-08.1660",
+        "repository_manifest": "pages/navigation/menu-link-repairs-2026-12-08/RELEASE-MANIFEST.json",
+        "wix_revision": 1660,
+        "source_sha256": "0a280b741c7e1fe5fe8e1942316d961b52662a447d77be8a17c424311c30e388",
+        "scope": "Current selected source only; original migration counts, comparisons and verification below remain historical."
+      }
+    },
+    {
+      "path": "/dependencies/74/current_source_sha256",
+      "before": "f00cdc3417c0673d3530dffbf139f5d07e04f8394b584b35705b95e757702be4",
+      "after": "5190344b63700bffc134554f864cfa97ead74e6212956b492def4ea14600ab17"
+    },
+    {
+      "path": "/dependencies/74/current_source_bytes",
+      "before": 13049,
+      "after": 13003
+    },
+    {
+      "path": "/dependencies/74/location/source_url",
+      "before": "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@4ec17f172a53b58c9073d9be78b431e3c36ddbdb/pages/navigation/service-url-cleanup-2026-12-08/booking-lower-renderer.js",
+      "after": "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@6e229c0616e089a4b28a27d9bba52868e54d9682/pages/navigation/menu-link-repairs-2026-12-08/booking-lower-renderer.js"
+    },
+    {
+      "path": "/dependencies/74/location/repository_path",
+      "before": "pages/navigation/service-url-cleanup-2026-12-08/booking-lower-renderer.js",
+      "after": "pages/navigation/menu-link-repairs-2026-12-08/booking-lower-renderer.js"
+    },
+    {
+      "path": "/dependencies/74/location/immutable_commit",
+      "before": "4ec17f172a53b58c9073d9be78b431e3c36ddbdb",
+      "after": "6e229c0616e089a4b28a27d9bba52868e54d9682"
+    },
+    {
+      "path": "/dependencies/74/latest_source_refresh",
+      "added": {
+        "release_id": "release.menu-link-repairs.2026-12-08.1660",
+        "repository_manifest": "pages/navigation/menu-link-repairs-2026-12-08/RELEASE-MANIFEST.json",
+        "wix_revision": 1660,
+        "source_sha256": "5190344b63700bffc134554f864cfa97ead74e6212956b492def4ea14600ab17",
+        "scope": "Current selected source only; original migration counts, comparisons and verification below remain historical."
+      }
+    },
+    {
+      "path": "/dependencies/75/current_source_sha256",
+      "before": "b3f134ee2df14857c86bef7297e9bee0c6f1f117dc1349558832546f7d8e4408",
+      "after": "cc96a06105e9184343839e13d36211441a5c3b2c3c59db088008928ad2b22034"
+    },
+    {
+      "path": "/dependencies/75/current_source_bytes",
+      "before": 27360,
+      "after": 27314
+    },
+    {
+      "path": "/dependencies/75/location/source_url",
+      "before": "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@2a6935401f8484dfdabfb37dc5963c2b231a2144/pages/navigation/service-url-cleanup-2026-12-08/about-renderer.js",
+      "after": "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@6e229c0616e089a4b28a27d9bba52868e54d9682/pages/navigation/menu-link-repairs-2026-12-08/about-renderer.js"
+    },
+    {
+      "path": "/dependencies/75/location/repository_path",
+      "before": "pages/navigation/service-url-cleanup-2026-12-08/about-renderer.js",
+      "after": "pages/navigation/menu-link-repairs-2026-12-08/about-renderer.js"
+    },
+    {
+      "path": "/dependencies/75/location/immutable_commit",
+      "before": "2a6935401f8484dfdabfb37dc5963c2b231a2144",
+      "after": "6e229c0616e089a4b28a27d9bba52868e54d9682"
+    },
+    {
+      "path": "/dependencies/75/latest_source_refresh",
+      "added": {
+        "release_id": "release.menu-link-repairs.2026-12-08.1660",
+        "repository_manifest": "pages/navigation/menu-link-repairs-2026-12-08/RELEASE-MANIFEST.json",
+        "wix_revision": 1660,
+        "source_sha256": "cc96a06105e9184343839e13d36211441a5c3b2c3c59db088008928ad2b22034",
+        "scope": "Current selected source only; original migration counts, comparisons and verification below remain historical."
+      }
+    },
+    {
+      "path": "/installed_source_inventory/external_renderers",
+      "before_count": 13,
+      "after_count": 14,
+      "change": "Scoped appended/moved entries; see release source inventory."
+    },
+    {
+      "path": "/installed_source_inventory/native_sources/1/canonical_source_reference",
+      "added": "Git commit containing this registry and repository_path"
+    },
+    {
+      "path": "/installed_source_inventory/native_sources/1/canonical_commit",
+      "before": "46ac31d5e4ed7bee78bb226c66b01491d50d875e",
+      "after": null
+    },
+    {
+      "path": "/installed_source_inventory/native_sources/1/sha256",
+      "before": "33696d6d1bf0b5e046b90e930d9d856361b8d2c792ca4b31bc870e06d5559223",
+      "after": "d815316f6b1b0d9c3fe250ceb427103078a96a699a9a4bad5f01ebe37939982e"
+    },
+    {
+      "path": "/installed_source_inventory/native_sources/1/repository_path",
+      "before": "pages/navigation/service-url-cleanup-2026-12-08/native-code/spa-beauty.ualp6.candidate.js",
+      "after": "pages/navigation/menu-link-repairs-2026-12-08/native-code/ualp6.js"
+    },
+    {
+      "path": "/installed_source_inventory/native_sources/1/bytes",
+      "before": 13271,
+      "after": 13098
+    },
+    {
+      "path": "/installed_source_inventory/native_sources/1/latest_source_refresh",
+      "added": "release.menu-link-repairs.2026-12-08.1660"
+    },
+    {
+      "path": "/installed_source_inventory/native_sources/2/canonical_source_reference",
+      "added": "Git commit containing this registry and repository_path"
+    },
+    {
+      "path": "/installed_source_inventory/native_sources/2/canonical_commit",
+      "before": "46ac31d5e4ed7bee78bb226c66b01491d50d875e",
+      "after": null
+    },
+    {
+      "path": "/installed_source_inventory/native_sources/2/sha256",
+      "before": "9d05991fe4b959afa3e390da62282111fd681d927ad1b80874b431cecc2171d8",
+      "after": "2569c55fb9214d49952da0f80c89c2596c31474fb855da21c3fc73a45f37a6fe"
+    },
+    {
+      "path": "/installed_source_inventory/native_sources/2/repository_path",
+      "before": "pages/navigation/service-url-cleanup-2026-12-08/native-code/lash-extensions.xkw6l.candidate.js",
+      "after": "pages/navigation/menu-link-repairs-2026-12-08/native-code/xkw6l.js"
+    },
+    {
+      "path": "/installed_source_inventory/native_sources/2/bytes",
+      "before": 19127,
+      "after": 19081
+    },
+    {
+      "path": "/installed_source_inventory/native_sources/2/latest_source_refresh",
+      "added": "release.menu-link-repairs.2026-12-08.1660"
+    },
+    {
+      "path": "/installed_source_inventory/native_sources/3/canonical_source_reference",
+      "added": "Git commit containing this registry and repository_path"
+    },
+    {
+      "path": "/installed_source_inventory/native_sources/3/native_saved_readback_verified",
+      "before": false,
+      "after": true
+    },
+    {
+      "path": "/installed_source_inventory/native_sources/3/canonical_commit",
+      "before": "46ac31d5e4ed7bee78bb226c66b01491d50d875e",
+      "after": null
+    },
+    {
+      "path": "/installed_source_inventory/native_sources/3/status",
+      "before": "unchanged_verified_current_source",
+      "after": "published_verified"
+    },
+    {
+      "path": "/installed_source_inventory/native_sources/3/sha256",
+      "before": "a532a2b967b5e675c3b8e1dfdbca7814bdeb02097239747d3adb4f3261b85d41",
+      "after": "06e6b870ae3e319cb63eac78ef1744df7b2316bbcef3886be6d29c2267c9fade"
+    },
+    {
+      "path": "/installed_source_inventory/native_sources/3/repository_path",
+      "before": null,
+      "after": "pages/navigation/menu-link-repairs-2026-12-08/native-code/rrxx1.js"
+    },
+    {
+      "path": "/installed_source_inventory/native_sources/3/bytes",
+      "before": 18391,
+      "after": 18229
+    },
+    {
+      "path": "/installed_source_inventory/native_sources/3/latest_source_refresh",
+      "added": "release.menu-link-repairs.2026-12-08.1660"
+    },
+    {
+      "path": "/installed_source_inventory/native_sources/9/canonical_source_reference",
+      "added": "Git commit containing this registry and repository_path"
+    },
+    {
+      "path": "/installed_source_inventory/native_sources/9/canonical_commit",
+      "before": "46ac31d5e4ed7bee78bb226c66b01491d50d875e",
+      "after": null
+    },
+    {
+      "path": "/installed_source_inventory/native_sources/9/sha256",
+      "before": "83f3bdcae4b989d9775c58baf2864ced80decb997834e7747a2b4602d96ba09b",
+      "after": "ad54d06f8272c1949c2191c4563ef350401ed4cef61b5a5292fcb510fd7532c8"
+    },
+    {
+      "path": "/installed_source_inventory/native_sources/9/repository_path",
+      "before": "pages/navigation/service-url-cleanup-2026-12-08/native-code/masterPage.candidate.js",
+      "after": "pages/navigation/menu-link-repairs-2026-12-08/native-code/masterPage.js"
+    },
+    {
+      "path": "/installed_source_inventory/native_sources/9/bytes",
+      "before": 2914,
+      "after": 10463
+    },
+    {
+      "path": "/installed_source_inventory/native_sources/9/latest_source_refresh",
+      "added": "release.menu-link-repairs.2026-12-08.1660"
+    },
+    {
+      "path": "/installed_source_inventory/native_sources/10/canonical_source_reference",
+      "added": "Git commit containing this registry and repository_path"
+    },
+    {
+      "path": "/installed_source_inventory/native_sources/10/canonical_commit",
+      "before": "46ac31d5e4ed7bee78bb226c66b01491d50d875e",
+      "after": null
+    },
+    {
+      "path": "/installed_source_inventory/native_sources/10/sha256",
+      "before": "e0888d8506bc08ed4320d17e6a5f9fc280d845c02055a798c1dd20a52905e0ea",
+      "after": "2f5bd75765c9b3342bf6356b609068dbb0e8b0b3368e6d5b2e42c53d3ea50c7c"
+    },
+    {
+      "path": "/installed_source_inventory/native_sources/10/repository_path",
+      "before": "pages/navigation/service-url-cleanup-2026-12-08/native-code/matrix-pathway-markup.candidate.js",
+      "after": "pages/navigation/menu-link-repairs-2026-12-08/native-code/matrix-pathway-markup.js"
+    },
+    {
+      "path": "/installed_source_inventory/native_sources/10/latest_source_refresh",
+      "added": "release.menu-link-repairs.2026-12-08.1660"
+    },
+    {
+      "path": "/installed_source_inventory/native_sources/11/canonical_source_reference",
+      "added": "Git commit containing this registry and repository_path"
+    },
+    {
+      "path": "/installed_source_inventory/native_sources/11/canonical_commit",
+      "before": "46ac31d5e4ed7bee78bb226c66b01491d50d875e",
+      "after": null
+    },
+    {
+      "path": "/installed_source_inventory/native_sources/11/sha256",
+      "before": "65e894f63116c6dbd412e4f4a5556351bbe79da5761039a5dc2a2462189dee7e",
+      "after": "9e71af3613ad1a00cb780fc45f936e0f08c13a111c541fe658e4c52a216de723"
+    },
+    {
+      "path": "/installed_source_inventory/native_sources/11/repository_path",
+      "before": "pages/navigation/service-url-cleanup-2026-12-08/native-code/matrix-pathway-page.candidate.js",
+      "after": "pages/navigation/menu-link-repairs-2026-12-08/native-code/matrix-pathway-page.js"
+    },
+    {
+      "path": "/installed_source_inventory/native_sources/11/latest_source_refresh",
+      "added": "release.menu-link-repairs.2026-12-08.1660"
+    },
+    {
+      "path": "/installed_source_inventory/native_sources/13/canonical_source_reference",
+      "added": "Git commit containing this registry and repository_path"
+    },
+    {
+      "path": "/installed_source_inventory/native_sources/13/canonical_commit",
+      "before": "ce9da67dd7d998ed935cda1185bcbda86af7c0b8",
+      "after": null
+    },
+    {
+      "path": "/installed_source_inventory/native_sources/13/sha256",
+      "before": "47874f412dfc0f6a7b42eac5cac11830d673f8f1887007f59b55bac998544336",
+      "after": "880a90846726c11f434a7f6664831ba4ac1aa34bd24d635480613f4e83138ec6"
+    },
+    {
+      "path": "/installed_source_inventory/native_sources/13/repository_path",
+      "before": "pages/navigation/service-url-cleanup-2026-12-08/native-code/booking.n58rv.candidate.js",
+      "after": "pages/navigation/menu-link-repairs-2026-12-08/native-code/n58rv.js"
+    },
+    {
+      "path": "/installed_source_inventory/native_sources/13/bytes",
+      "before": 12014,
+      "after": 11968
+    },
+    {
+      "path": "/installed_source_inventory/native_sources/13/latest_source_refresh",
+      "added": "release.menu-link-repairs.2026-12-08.1660"
+    },
+    {
+      "path": "/installed_source_inventory/native_sources/15/canonical_source_reference",
+      "added": "Git commit containing this registry and repository_path"
+    },
+    {
+      "path": "/installed_source_inventory/native_sources/15/canonical_commit",
+      "before": "9074785f15ae14a8043a1e32cccfec9c1aba5d06",
+      "after": null
+    },
+    {
+      "path": "/installed_source_inventory/native_sources/15/sha256",
+      "before": "7ae8ae90dede595de7c5b69f75bb14bd926429bc619df0a91e713c2e8e449e98",
+      "after": "0a280b741c7e1fe5fe8e1942316d961b52662a447d77be8a17c424311c30e388"
+    },
+    {
+      "path": "/installed_source_inventory/native_sources/15/repository_path",
+      "before": "pages/navigation/service-url-cleanup-2026-12-08/native-code/about.yzabl.candidate.js",
+      "after": "pages/navigation/menu-link-repairs-2026-12-08/native-code/yzabl.js"
+    },
+    {
+      "path": "/installed_source_inventory/native_sources/15/bytes",
+      "before": 13980,
+      "after": 13934
+    },
+    {
+      "path": "/installed_source_inventory/native_sources/15/latest_source_refresh",
+      "added": "release.menu-link-repairs.2026-12-08.1660"
+    },
+    {
+      "path": "/installed_source_inventory/latest_source_refresh",
+      "added": {
+        "release_id": "release.menu-link-repairs.2026-12-08.1660",
+        "wix_revision": 1660,
+        "renderer_pointer_count": 5,
+        "existing_native_pointer_count": 8,
+        "new_native_source_in_release_manifest": "public/matrix-pathway-content.js",
+        "repository_manifest": "pages/navigation/menu-link-repairs-2026-12-08/RELEASE-MANIFEST.json",
+        "scope": "Only the named current source fields refreshed. Existing inventory counts and replacement counts describe the prior URL-migration execution; other records retain their own verification dates."
+      }
+    },
+    {
+      "path": "/installed_source_inventory/verified_unchanged_external_renderers",
+      "before_count": 1,
+      "after_count": 0,
+      "change": "Scoped appended/moved entries; see release source inventory."
+    },
+    {
+      "path": "/evidence_index",
+      "before_count": 44,
+      "after_count": 46,
+      "change": "Scoped appended/moved entries; see release source inventory."
+    },
+    {
+      "path": "/runtime_source_refresh_history",
+      "added": [
+        {
+          "release_id": "release.menu-link-repairs.2026-12-08.1660",
+          "wix_revision": 1660,
+          "published_local_datetime": "2026-12-08 14:41",
+          "timezone": "America/Chicago",
+          "status": "PUBLISHED / SOURCE VERIFIED / NATIVE UI VERIFIED / PUBLIC VERIFIED",
+          "renderer_page_ids": [
+            "rrxx1",
+            "ualp6",
+            "xkw6l",
+            "yzabl",
+            "n58rv"
+          ],
+          "existing_native_source_ids": [
+            "ualp6",
+            "xkw6l",
+            "rrxx1",
+            "masterPage",
+            "matrix-pathway-markup",
+            "matrix-pathway-page",
+            "n58rv",
+            "yzabl"
+          ],
+          "source_manifest_path": "pages/navigation/menu-link-repairs-2026-12-08/RELEASE-MANIFEST.json",
+          "public_verification_path": "docs/website-architecture/audits/2026-12-08/menu-link-repairs/PUBLIC-VERIFICATION.json",
+          "scope": "Shared header and booking/link repairs. No website route, redirect, proposal or historical migration outcome changed."
+        }
+      ]
+    }
+  ]
+}

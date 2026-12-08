@@ -1,0 +1,253 @@
+{
+  "release_id": "release.menu-link-repairs.2026-12-08.1660",
+  "status": "PUBLISHED / SOURCE VERIFIED / NATIVE UI VERIFIED / PUBLIC VERIFIED",
+  "source_repair_scope": "13 source files with exact approved replacements; separate shared header source.",
+  "source_verification": {
+    "repair_exact_replacement_predicate_all_pass": true,
+    "all_13_repair_files_syntax_pass": true,
+    "all_9_native_saved_source_readbacks_exact": true,
+    "all_5_native_renderer_pin_readbacks_exact": true,
+    "visible_body_and_native_seo_parity": [
+      {
+        "renderer": "facials-renderer.js",
+        "native_page": "rrxx1.js",
+        "before_equal": true,
+        "candidate_equal": true
+      },
+      {
+        "renderer": "spa-renderer.js",
+        "native_page": "ualp6.js",
+        "before_equal": true,
+        "candidate_equal": true
+      },
+      {
+        "renderer": "lashes-renderer.js",
+        "native_page": "xkw6l.js",
+        "before_equal": true,
+        "candidate_equal": true
+      },
+      {
+        "renderer": "about-renderer.js",
+        "native_page": "yzabl.js",
+        "before_equal": true,
+        "candidate_equal": true
+      },
+      {
+        "renderer": "booking-lower-renderer.js",
+        "native_page": "n58rv.js",
+        "before_equal": true,
+        "candidate_equal": true
+      }
+    ],
+    "header_menu_checks_before_contact_append": {
+      "status": "PASS",
+      "scope": "Local syntax and exact menu-data preservation; native Preview interaction remains required.",
+      "candidate_sha256": "32ee446999612648ae0d71bfca24c4c9b6bb7691cd45b9dba5548e55493c7232",
+      "changed_scope": "Only two mobile root labels; all desktop data and all destination-bearing items preserved",
+      "desktop_root_count": 5,
+      "desktop_depth": 3,
+      "mobile_root_count": 8,
+      "mobile_depth": 2,
+      "mobile_labels": [
+        "Massage & Bodywork",
+        "Facials & Skin Care",
+        "Spa & Recovery",
+        "Beauty & Aesthetics",
+        "Health & Wellness",
+        "Shop",
+        "Gift Cards & Packages",
+        "Book Now"
+      ],
+      "service_category_leaf_counts": [
+        {
+          "id": "group-massage",
+          "count": 4
+        },
+        {
+          "id": "group-facials",
+          "count": 4
+        },
+        {
+          "id": "group-relaxation",
+          "count": 5
+        },
+        {
+          "id": "group-beauty",
+          "count": 2
+        }
+      ],
+      "all_link_ids_labels_urls_targets_preserved": true,
+      "all_terminal_items_real_links": true,
+      "no_custom_click_handler": true,
+      "footer_html_outputs_preserved": true,
+      "native_preview": "Previous179ce accordion functionality passed; shortened-label visual readback pending"
+    },
+    "contact_append_source_checks": {
+      "status": "PASS",
+      "scope": "Source-only single-anchor append relative to published1657; replaces rejected unpublished SMS candidate.",
+      "current_native_before_sha256": "ac75eac9325f11a245d1f3ca556c1d8f9730b081345766f41d3a75dae10639e1",
+      "published_before_sha256": "32ee446999612648ae0d71bfca24c4c9b6bb7691cd45b9dba5548e55493c7232",
+      "candidate_sha256": "ad54d06f8272c1949c2191c4563ef350401ed4cef61b5a5292fcb510fd7532c8",
+      "candidate_bytes": 10463,
+      "header_all_bytes_preserved": true,
+      "published_source_recovered_by_removing_exact_new_anchor": true,
+      "original_three_service_links_and_14px_styles_preserved": true,
+      "added_anchor_count": 1,
+      "label": "Contact & Visit",
+      "label_html": "Contact &amp; Visit",
+      "href": "https://www.matrixmassage.net/about-5#ma-visit",
+      "native_and_public_qa": "PENDING",
+      "failed_sms_candidate_preserved": "/workspace/scratch/9d6c89fce15e/menu_2026-12-08/navigation/superseded/20261208T203737Z/masterPage.pending-shop.candidate.js",
+      "validator_evidence": "Observed Wix native Text.html UnsupportedLinkTypeError for sms. HTTPS uses existing supported link form; https://dev.wix.com/docs/velo/velo-only-apis/$w/text/html documents subset HTML assignment."
+    }
+  },
+  "native_ui_verification": {
+    "publication_revision": 1660,
+    "desktop_five_roots_compact_flyout_pass": true,
+    "mobile_eight_roots_and_two_short_labels_fit": true,
+    "mobile_service_categories_expand_counts": [
+      4,
+      4,
+      5,
+      2
+    ],
+    "mobile_book_now_two_children_pass": true,
+    "mobile_health_thirteen_children_scroll_and_close_pass": true,
+    "header_native_sha256": "ad54d06f8272c1949c2191c4563ef350401ed4cef61b5a5292fcb510fd7532c8",
+    "root_observed_reports": "Final native Preview and public header interaction reported by root; original screenshots/UI snapshots remain in canonical project evidence archive."
+  },
+  "public_acceptance": {
+    "status": "ACCEPTED",
+    "latest_public_revision": 1660,
+    "public_branch": null,
+    "verified_at_utc": "2026-12-08T20:42:53.439799+00:00",
+    "release_scope": "Slim native header, verified booking-link repairs, Careers social-link corrections, single article link correction, shared CMS service corrections and one footer Contact & Visit anchor.",
+    "accepted_stages": [
+      {
+        "revision": 1657,
+        "scope": "Complete bounded release suite plus precise CMS follow-up",
+        "passed_checks": 19,
+        "failed_checks": [],
+        "ordinary_and_fresh_cms_responses_verified": 6,
+        "receipt": "PUBLIC-QA-ACCEPTED-1657.json",
+        "sha256": "2e5b6ebef42105a9812efeb8b3a70424c16ddb33a1010afd39e329b719726dd4"
+      },
+      {
+        "revision": 1660,
+        "scope": "Home ordinary and fresh responses; exact published master; one Contact & Visit footer anchor; preserved other footer links, header/logo metadata and Home renderer selection",
+        "passed_checks": 6,
+        "failed_checks": [],
+        "receipt": "CONTACT-FOOTER-PUBLIC-RECEIPT.json",
+        "sha256": "36cc2b74ffec38c1443f73b0b457018320ae1ed1aee850ae98a11cba0b2181ec"
+      }
+    ],
+    "final_master_sha256": "ad54d06f8272c1949c2191c4563ef350401ed4cef61b5a5292fcb510fd7532c8",
+    "final_footer": {
+      "label": "Contact & Visit",
+      "href": "https://www.matrixmassage.net/about-5#ma-visit",
+      "target": "_self",
+      "existing_footer_anchors_preserved": 22,
+      "total_footer_anchors": 23,
+      "primary_and_regional_styles_preserved": true
+    },
+    "preserved_release_guards": [
+      "All13 scoped routes passed status, page identity, canonical and revision checks at1657.",
+      "All29 existing redirect chains preserved; three ordinary legacy service URLs direct301 to short roots.",
+      "Five changed renderer pins and bytes exact; four other captured renderer pins preserved; seven modified Velo originals exact.",
+      "Head Spa and Bristol1631 sources preserved.",
+      "All16 retired booking IDs absent from scoped published sources and service content after the verified CMS correction.",
+      "Careers application URLs preserved; no application submission.",
+      "Ordinary article response contains the corrected massage URL."
+    ],
+    "browser_qa": {
+      "method": "Root-owned actual live UI clicks; receipts independently read and matched to expected URL/section/Home result.",
+      "contact_anchor_click": "PASS",
+      "contact_url": "https://www.matrixmassage.net/about-5#ma-visit",
+      "contact_section_id": "ma-visit",
+      "contact_section_top_css_px": 79.734375,
+      "header_height_css_px": 80,
+      "section_contents": "Studio address, directions, text link and social links present.",
+      "logo_click": "PASS",
+      "logo_destination": "https://www.matrixmassage.net/",
+      "expected_home_heading_count": 1,
+      "evidence": [
+        {
+          "artifact": "live-contact-anchor.json",
+          "sha256": "2e7af293f1cb1b85037ed824f30b40f7390fc5b6f1257a5cc90f40eb481a9e81"
+        },
+        {
+          "artifact": "live-contact-anchor.txt",
+          "sha256": "ca983b974c948699828660ff31b84ac37c4d1a44f6220040b3b115cc8f693a38"
+        },
+        {
+          "artifact": "live-contact-anchor.png",
+          "sha256": "a76491d092dc8a5f6fe242300f29306f24fd97e0512d526743fc7902b5ced481"
+        },
+        {
+          "artifact": "live-logo-home.json",
+          "sha256": "35ff00a12cf95db3e4dac310770edf22655e8ba0c8e5cccee99b25bddc4bafaf"
+        },
+        {
+          "artifact": "live-final-home.png",
+          "sha256": "025ca9d471a7e479bc8b6a3e0fd6ed5177ed75087a3893473f1ad59a837ace79"
+        }
+      ]
+    },
+    "no_further_public_checks_required_for_this_scope": true,
+    "limits": [
+      "The1660 publication changed only the footer Contact anchor; the complete1657 suite was not unnecessarily repeated.",
+      "Unverified Shop categories, memberships, external-profile edits, remaining proposed URL migrations and the homepage redesign are outside this completed release.",
+      "No Square catalog/customer mutation, booking, payment or application submission occurred in this verification."
+    ],
+    "reviewed_at_utc": "2026-12-08T20:43:45.986054+00:00",
+    "public_http_receipt": {
+      "artifact": "RELEASE-PUBLIC-ACCEPTANCE-1660.json",
+      "sha256": "1d2d383315f5ce4e5b7bd1a25fe50e3cf4399abea33500dea6ab329a8545842f"
+    },
+    "reviewed_receipt_status": "ACCEPTED_RELEASE_PUBLIC_AND_FINAL_BROWSER_QA",
+    "reviewed_receipt_sha256": "f4e491dce74cf3d9c71787ad7e0a67acefa5cf919df19cbe32f2f971fe07e3d1",
+    "reviewed_receipt_name": "RELEASE-ACCEPTANCE-1660.json"
+  },
+  "protected_source_sha256": [
+    {
+      "name": "renderer-0.js",
+      "family": "head-spa",
+      "sha256": "ee99a5b35b93edffa3442b975c712271f4f75581ef39c65af35480e6659d00b8"
+    },
+    {
+      "name": "renderer-0.js",
+      "family": "bristol",
+      "sha256": "d655149a7e88ec7dabaf60c06455b987c49b12854ee5d6bd8bec3695e744880e"
+    },
+    {
+      "name": "l21lg.9.l21lg.js",
+      "family": "code",
+      "sha256": "1c1fc7a290a71cb41b87775cd8dc0c82c23465c53ce37ec4df46e39b0d0ad4ab"
+    },
+    {
+      "name": "q3smg.1.q3smg.js",
+      "family": "code",
+      "sha256": "d029f89e56ca87d27ecd0b89d102bcdbce37ce6d7424174ed6e5a81c4fcde6c3"
+    },
+    {
+      "name": "renderer-0.js",
+      "family": "booking",
+      "sha256": "4ab47c98fdb565e679bc8a936b0d6872dffdf1d1c867be3e2697d3da3f18d8a9"
+    },
+    {
+      "name": "renderer-0.js",
+      "family": "home",
+      "sha256": "6f9813dded6dd2e9a40546e55255ecc480214bbeae86d1a5a5b80da673a08fb4"
+    },
+    {
+      "name": "ghmgt.9.ghmgt.js",
+      "family": "code",
+      "sha256": "baf33d423a2f49fdf191b97adae80682938f3b4e34be2fb26e9b2368c21710ba"
+    }
+  ],
+  "limits": [
+    "Native custom-element source bytes are verified through exact native readback; a public bundle URL has not been invented.",
+    "No booking/payment/form submission, Google indexing or ranking claim.",
+    "No raw browser models, cookies, auth headers, Square private catalog or operational Sheet data are included."
+  ]
+}
