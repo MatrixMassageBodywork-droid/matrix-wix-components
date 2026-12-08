@@ -1,0 +1,98 @@
+{
+  "status": "PUBLISHED_REFERENCE_STATUS_SAVED_AND_VERIFIED",
+  "verifiedAtUtc": "2026-12-08T22:51:49.518547+00:00",
+  "spreadsheetId": "1-DYTaszxSVyB5q4cCQxQaDNeEVuVkEa3bmxyhpVzoUg",
+  "tabs": [
+    {
+      "title": "Home Content",
+      "sheetId": 731260607,
+      "url": "https://docs.google.com/spreadsheets/d/1-DYTaszxSVyB5q4cCQxQaDNeEVuVkEa3bmxyhpVzoUg/edit#gid=731260607",
+      "range": "'Home Content'!A1:H130"
+    },
+    {
+      "title": "Home Reviews",
+      "sheetId": 731260608,
+      "url": "https://docs.google.com/spreadsheets/d/1-DYTaszxSVyB5q4cCQxQaDNeEVuVkEa3bmxyhpVzoUg/edit#gid=731260608",
+      "range": "'Home Reviews'!A1:H27"
+    }
+  ],
+  "websiteStatus": "PUBLISHED / LIVE DESKTOP VERIFIED / MOBILE PREVIEW VERIFIED",
+  "ownerApproved": true,
+  "ownerVisualReviewPending": false,
+  "publishedRevision": 1672,
+  "publishedAtCentral": "December 8, 2026, 4:40 p.m. Central",
+  "sourceCommit": "2c0a0e740677d3e3ce5edefb19e0ecb4a63669c3",
+  "rendererSha256": "b0601a93624ef722b86783cd4e02b2af726e049a8209654b7a2c71516d742efc",
+  "controllerSha256": "7dfd2cadf7aefbde1c3cbefa1a8fa228522f801536d471138c5318623bb5159b",
+  "backendSha256": "7b0b4100793f8ffbb4287ca60551998238ff5374c069a842c7d75f40fb94f4b1",
+  "mutationInvocations": 1,
+  "requests": 21,
+  "changedCells": 168,
+  "priorPreviewPayloadRepeated": false,
+  "verification": {
+    "exactAll168TargetValues": true,
+    "allInspectedNonTargetCellsExact": true,
+    "pendingEditsPreserved": true,
+    "allCellFormattingNotesValidationAndLinksExactOutsideIntendedValues": true,
+    "all24TabPropertiesAndOrderExact": true,
+    "sourceCommitAndRendererUrlCellsUnchanged": true,
+    "controlsB2B3False": true,
+    "all100CampaignEnableCellsFalse": true,
+    "homeIndexUnchangedNotConnected": true,
+    "noAddSheet": true,
+    "noOperationalWriter": true,
+    "noGoogleReviewContentNamesOrIds": true,
+    "noOwnerApprovalPendingOrNotPublishedStringsInTwoTabs": true
+  },
+  "publishedAcceptance": {
+    "sourceSeoLinkEmbedChecks": {
+      "passed": 16,
+      "total": 16
+    },
+    "liveDesktopWidth": 1348,
+    "overflow": false,
+    "hostSectionRootHeight": 3784.875,
+    "footerGap": 0,
+    "expandedFaqHeight": 3824.265625,
+    "expandedFaqFooterGap": 0,
+    "publicPageReviewCount": 43,
+    "written": 38,
+    "ratingOnly": 5,
+    "visibleDesktop": 3,
+    "manualReviewAdvanceAndPauseVerified": true,
+    "automaticRotationObserved": true,
+    "waterCssFallbackMovingAndPauseVerified": true,
+    "webglAvailable": false,
+    "navigationAndSingleRuntimeAfterReturnsVerified": true,
+    "mobilePreviewWidth": 320,
+    "mobilePreviewVerified": true
+  },
+  "documentedLimits": {
+    "actualPublicMobileViewportTested": false,
+    "physicalSwipeTested": false,
+    "liveOsReducedMotionTested": false,
+    "isolatedIncognitoSessionTested": false,
+    "full24HourPublicCacheCycleObserved": false,
+    "webglShaderTested": false
+  },
+  "publicFeedPending": false,
+  "publishedHeightFooterCheckPending": false,
+  "siteOrEmbedMutationPerformedByThisSheetTask": false,
+  "gitMutationPerformed": false,
+  "qaReceiptHashes": {
+    "NATIVE-PUBLICATION-RECEIPT.json": "154b548487917eea596708f8c6723bffa82ee33c6a68f647608419391ca52b32",
+    "POSTPUBLISH-AGGREGATE-RECEIPT.json": "14226459a54a20a3f38cb90a31d20483db3a9ba026adb5572d5804027aa991c5",
+    "PUBLIC-BROWSER-QA-RECEIPT.json": "b7dadd99af4b08a46a5608011e6655974a328021c94a053f6ba10f4065c86d9b"
+  },
+  "evidenceHashes": {
+    "prewrite-metadata.json": "bbe9b931d5ace10048b02ef6cd52cb47d32f48c2e6a1c6bc18737498c843c13f",
+    "prewrite-cells.json": "8b07ac1d10f3593d4d9dc6c5248302da5bb01fe987919f84e71177c16ff43473",
+    "PUBLISHED-STATUS.tool-arguments.json": "21484a2870bb7713a77ca64881cf5db6ca10997ab6380aba03feb1380ece636c",
+    "PUBLISHED-STATUS.changes.json": "a70fb6bfd7314ae77d1a4c84f39cf6ff4fa30a18011041874fcb381fd19955b4",
+    "PUBLISHED-STATUS.prewrite-guard.json": "f01220d4edd9152285176d9447488f5c348c85861b3fb766499e3b291d665d49",
+    "write-result.json": "0620494f0e63d4677db313435864ecf748ef5c2d39824428a64e09d2f91040ef",
+    "postwrite-metadata.json": "5afdd67368298326cd906af87bb97ff792a5276db3aa35ee711060a4e9132896",
+    "postwrite-cells.json": "76e98234bd0c09bcd2209c584f62d8e1709f3caac40316e8d77d3b8bf9a8ad0c"
+  },
+  "repeatInstruction": "Already applied and verified. Do not repeat this21-request payload or the prior16-request Preview payload. Read current status and fresh cells before any later change."
+}

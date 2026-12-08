@@ -1,0 +1,81 @@
+{
+  "status": "THREE_EMBEDS_SAVED_VERIFIED_PUBLIC_QA_PENDING",
+  "sourceCommit": "2c0a0e740677d3e3ce5edefb19e0ecb4a63669c3",
+  "nativePublishedRevision": 1672,
+  "rendererUrl": "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@2c0a0e740677d3e3ce5edefb19e0ecb4a63669c3/pages/home/redesign-2026-12-08/renderer.js",
+  "mutationCount": 3,
+  "results": [
+    {
+      "id": "f222d34c-8cac-4b08-af23-5b47c7451c20",
+      "beforeRevision": "3",
+      "afterRevision": "4",
+      "htmlExact": true,
+      "settingsAndHomeScopeExact": true,
+      "responseExact": true,
+      "persistenceResolvedAfterTransportError": false,
+      "mutationError": null,
+      "expectedHtmlSha256": "9a06f506cc51b72c49e5998b30612cbc9544f0ac073781a80be7b99641429667"
+    },
+    {
+      "id": "34f066d2-340b-4755-b4b3-3b537b1db21c",
+      "beforeRevision": "8",
+      "afterRevision": "9",
+      "htmlExact": true,
+      "settingsAndHomeScopeExact": true,
+      "responseExact": true,
+      "persistenceResolvedAfterTransportError": false,
+      "mutationError": null,
+      "expectedHtmlSha256": "680ada2d53769151c0b6ab8080e754c2cf2e6acdae452144f85193fdc9458379"
+    },
+    {
+      "id": "efc38ff7-bf28-4170-8685-b2bff22bbe79",
+      "beforeRevision": "4",
+      "afterRevision": "5",
+      "htmlExact": true,
+      "settingsAndHomeScopeExact": true,
+      "responseExact": true,
+      "persistenceResolvedAfterTransportError": false,
+      "mutationError": null,
+      "expectedHtmlSha256": "93adaf74addab00580a8057740ad8af3d450e447c180ac84a6a775522a3c9f86"
+    }
+  ],
+  "finalVerification": [
+    {
+      "id": "34f066d2-340b-4755-b4b3-3b537b1db21c",
+      "verified": true,
+      "revision": "9",
+      "protected": false
+    },
+    {
+      "id": "efc38ff7-bf28-4170-8685-b2bff22bbe79",
+      "verified": true,
+      "revision": "5",
+      "protected": false
+    },
+    {
+      "id": "f222d34c-8cac-4b08-af23-5b47c7451c20",
+      "verified": true,
+      "revision": "4",
+      "protected": false
+    },
+    {
+      "id": "237ff6f1-7211-4ef0-acb3-eaa4cb199573",
+      "verified": true,
+      "revision": "1",
+      "protected": true
+    },
+    {
+      "id": "899e4006-7821-43c7-b98b-de8f9750ab15",
+      "verified": true,
+      "revision": "3",
+      "protected": true
+    },
+    {
+      "id": "83b50ac0-dc04-411b-ac00-49d1cecd773f",
+      "verified": true,
+      "revision": "2",
+      "protected": true
+    }
+  ],
+  "publishedBrowserQaPerformedByThisFunction": false
+}

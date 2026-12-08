@@ -1,0 +1,122 @@
+{
+  "status": "PUBLIC_DESKTOP_PASSED_MOBILE_PREVIEW_PASSED_LIVE_MOBILE_NOT_TESTED",
+  "publishedRevision": 1672,
+  "sourceCommit": "2c0a0e740677d3e3ce5edefb19e0ecb4a63669c3",
+  "publicUrl": "https://www.matrixmassage.net/",
+  "checkedAtUtc": "2026-12-08T22:47:24.662Z",
+  "desktopInitial": {
+    "brokenLoadedImages": 0,
+    "canvas": "<canvas class=\"hm-water-canvas\" data-water-canvas=\"\" aria-hidden=\"true\" hidden=\"\"></canvas>",
+    "faq": 11,
+    "footer": {
+      "bottom": 4458.375,
+      "height": 593.5,
+      "top": 3864.875,
+      "width": 1348
+    },
+    "footerGap": 0,
+    "footerLinkSizes": [
+      "10px",
+      "10.5px"
+    ],
+    "h1": 1,
+    "host": {
+      "bottom": 3864.875,
+      "height": 3784.875,
+      "top": 80,
+      "width": 1348
+    },
+    "pageScrollWidth": 1348,
+    "reviewCount": 43,
+    "root": {
+      "bottom": 3864.875,
+      "height": 3784.875,
+      "top": 80,
+      "width": 1348
+    },
+    "rootOpenTag": "<div class=\"matrix-home\" data-home-version=\"home-redesign-2026-12-08-r1\"",
+    "rootScrollWidth": 1348,
+    "section": {
+      "bottom": 3864.875,
+      "height": 3784.875,
+      "top": 80,
+      "width": 1348
+    },
+    "viewport": 1348,
+    "visibleReviews": 3,
+    "waterStyle": {
+      "opacity": "0.240023",
+      "transform": "matrix(1.08, -0.00376776, 0.00376776, 1.08, -24.2547, -7.55899)"
+    }
+  },
+  "desktopAfterNavigation": {
+    "brokenLoadedImages": 0,
+    "faq": 11,
+    "footerGap": 0,
+    "h1": 1,
+    "hostHeight": 3784.875,
+    "hostMinHeight": "0px",
+    "reviewCount": 43,
+    "rootHeight": 3784.875,
+    "runtimeRoots": 1,
+    "scrollWidth": 1348,
+    "sectionHeight": 3784.875,
+    "viewport": 1348,
+    "visibleReviews": 3,
+    "writtenReviews": 38
+  },
+  "faqExpansion": {
+    "passed": true,
+    "closedHeight": 3784.875,
+    "expandedHeight": 3824.265625,
+    "openCount": 1,
+    "footerGapClosed": 0,
+    "footerGapExpanded": 0
+  },
+  "water": {
+    "state": "fallback",
+    "reason": "no-context",
+    "transformChanged": true,
+    "pauseStable": true,
+    "photosObserved": [
+      "studio",
+      "facial"
+    ],
+    "webglShaderTested": false
+  },
+  "reviews": {
+    "publicPageLoaded": 43,
+    "written": 38,
+    "ratingOnly": 5,
+    "visible": 3,
+    "autoObservedFrom": "Reviews 7–9 of 43",
+    "autoObservedTo": "Reviews 19–21 of 43",
+    "manualFrom": "Reviews 1–3 of 43",
+    "manualTo": "Reviews 4–6 of 43",
+    "pauseAfterManual": true,
+    "isolatedIncognitoSession": false
+  },
+  "services": {
+    "manualBefore": 86,
+    "manualAfter": 736,
+    "pauseAfterManual": true
+  },
+  "navigation": {
+    "headSpa": "https://www.matrixmassage.net/japanese-head-spa-salem-wi",
+    "booking": "https://www.matrixmassage.net/book-appointments-salem-wi",
+    "contact": "https://www.matrixmassage.net/about-5#ma-visit",
+    "logoReturnsHome": true,
+    "singleRuntimeAfterReturns": true
+  },
+  "mobile": {
+    "nativePreviewWidth": 320,
+    "nativePreviewPassed": true,
+    "liveMobileViewportTested": false,
+    "reason": "Current cloud-browser API exposes no supported viewport/device-emulation operation; no physical phone is connected."
+  },
+  "remainingLimitations": [
+    "Actual live mobile viewport, physical swipe and OS reduced-motion interaction not tested in this session.",
+    "WebGL unavailable in this browser; moving CSS water fallback was verified."
+  ],
+  "rawReviewContentIncluded": false
+}

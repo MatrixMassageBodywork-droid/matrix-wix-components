@@ -1,0 +1,211 @@
+{
+  "status": "READ_ONLY_PUBLIC_ACCEPTANCE_PASSED",
+  "verifiedAtUtc": "2026-12-08T22:46:53.093659+00:00",
+  "publishedRevision": 1672,
+  "sourceCommit": "2c0a0e740677d3e3ce5edefb19e0ecb4a63669c3",
+  "checks": {
+    "freshHomeRevision1672": true,
+    "ordinaryHomeRevision1672": true,
+    "bothHomeSeoPreserved": true,
+    "oldStartupAbsent": true,
+    "approvedController": true,
+    "protectedMasterSource": true,
+    "approvedRendererSelected": true,
+    "approvedRendererBytes": true,
+    "exactBodyMirror": true,
+    "elevenUnchangedFaqs": true,
+    "oneH1InApprovedBody": true,
+    "retainedHomeLinks": true,
+    "sixServiceDestinations": true,
+    "allSixEmbedEntitiesExact": true,
+    "threeSharedFootersPreserved": true,
+    "protectedMasterExecutableAndAllMappedSourcesExact": true
+  },
+  "code": {
+    "controllerSha256": "7dfd2cadf7aefbde1c3cbefa1a8fa228522f801536d471138c5318623bb5159b",
+    "masterSourceSha256": "ad54d06f8272c1949c2191c4563ef350401ed4cef61b5a5292fcb510fd7532c8",
+    "masterBundleSha256": "fbdd6067a4c80db0e5ce99ba6b6fcf0db17881da53d5aac1e682465d23355abb",
+    "masterBundleExactBaseline": false,
+    "selectedRendererUrls": [
+      "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@2c0a0e740677d3e3ce5edefb19e0ecb4a63669c3/pages/home/redesign-2026-12-08/renderer.js"
+    ],
+    "rendererSha256": "b0601a93624ef722b86783cd4e02b2af726e049a8209654b7a2c71516d742efc",
+    "rendererBytes": 71610,
+    "bodyFaqCount": 11,
+    "bodyH1Count": 1,
+    "reviewPayloadEmbeddedInPublicSource": false
+  },
+  "homeSeo": {
+    "title": "Japanese Head Spa, Facials & Massage in Salem, WI | Matrix",
+    "description": "Clinical luxury spa in Salem, WI: Japanese Head Spa with in-house scalp infusions, custom facials, red light, infrared sauna, lymphatic drainage and massage.",
+    "canonical": "https://www.matrixmassage.net/",
+    "robots": null,
+    "jsonLdCount": 3,
+    "jsonLdTypes": [
+      "FAQPage",
+      "LocalBusiness",
+      "WebSite"
+    ],
+    "jsonLdSha256": "2140978845295935c8ea287168590ff87c2ff8a81735b63225a5c80368c84454"
+  },
+  "serviceDestinations": [
+    {
+      "url": "https://www.matrixmassage.net/japanese-head-spa-salem-wi",
+      "status": 200,
+      "finalUrl": "https://www.matrixmassage.net/japanese-head-spa-salem-wi",
+      "pageId": "l21lg",
+      "expectedPageId": "l21lg",
+      "canonical": "https://www.matrixmassage.net/japanese-head-spa-salem-wi",
+      "siteRevisionObserved": 1672,
+      "identityAndCanonicalPreserved": true,
+      "linkedFromApprovedHome": true,
+      "checkedAtUtc": "2026-12-08T22:46:51.537674+00:00"
+    },
+    {
+      "url": "https://www.matrixmassage.net/custom-facials-salem-wi",
+      "status": 200,
+      "finalUrl": "https://www.matrixmassage.net/custom-facials-salem-wi",
+      "pageId": "rrxx1",
+      "expectedPageId": "rrxx1",
+      "canonical": "https://www.matrixmassage.net/custom-facials-salem-wi",
+      "siteRevisionObserved": 1672,
+      "identityAndCanonicalPreserved": true,
+      "linkedFromApprovedHome": true,
+      "checkedAtUtc": "2026-12-08T22:46:52.551723+00:00"
+    },
+    {
+      "url": "https://www.matrixmassage.net/eyelash-extensions-salem-wi",
+      "status": 200,
+      "finalUrl": "https://www.matrixmassage.net/eyelash-extensions-salem-wi",
+      "pageId": "xkw6l",
+      "expectedPageId": "xkw6l",
+      "canonical": "https://www.matrixmassage.net/eyelash-extensions-salem-wi",
+      "siteRevisionObserved": 1672,
+      "identityAndCanonicalPreserved": true,
+      "linkedFromApprovedHome": true,
+      "checkedAtUtc": "2026-12-08T22:46:52.904200+00:00"
+    },
+    {
+      "url": "https://www.matrixmassage.net/wellness-biotech-services-salem-wi",
+      "status": 200,
+      "finalUrl": "https://www.matrixmassage.net/wellness-biotech-services-salem-wi",
+      "pageId": "hfzq0",
+      "expectedPageId": "hfzq0",
+      "canonical": "https://www.matrixmassage.net/wellness-biotech-services-salem-wi",
+      "siteRevisionObserved": 1672,
+      "identityAndCanonicalPreserved": true,
+      "linkedFromApprovedHome": true,
+      "checkedAtUtc": "2026-12-08T22:46:52.887657+00:00"
+    },
+    {
+      "url": "https://www.matrixmassage.net/massage-therapy-services-salem-wi",
+      "status": 200,
+      "finalUrl": "https://www.matrixmassage.net/massage-therapy-services-salem-wi",
+      "pageId": "anvbe",
+      "expectedPageId": "anvbe",
+      "canonical": "https://www.matrixmassage.net/massage-therapy-services-salem-wi",
+      "siteRevisionObserved": 1672,
+      "identityAndCanonicalPreserved": true,
+      "linkedFromApprovedHome": true,
+      "checkedAtUtc": "2026-12-08T22:46:53.059916+00:00"
+    },
+    {
+      "url": "https://www.matrixmassage.net/waxing-salem-wi",
+      "status": 200,
+      "finalUrl": "https://www.matrixmassage.net/waxing-salem-wi",
+      "pageId": "ganam",
+      "expectedPageId": "ganam",
+      "canonical": "https://www.matrixmassage.net/waxing-salem-wi",
+      "siteRevisionObserved": 1672,
+      "identityAndCanonicalPreserved": true,
+      "linkedFromApprovedHome": true,
+      "checkedAtUtc": "2026-12-08T22:46:52.583136+00:00"
+    }
+  ],
+  "embeds": [
+    {
+      "id": "34f066d2-340b-4755-b4b3-3b537b1db21c",
+      "httpStatus": 200,
+      "revision": "9",
+      "expectedRevision": "9",
+      "htmlExactEqual": true,
+      "htmlSha256": "680ada2d53769151c0b6ab8080e754c2cf2e6acdae452144f85193fdc9458379",
+      "allFieldsExactEqual": true
+    },
+    {
+      "id": "efc38ff7-bf28-4170-8685-b2bff22bbe79",
+      "httpStatus": 200,
+      "revision": "5",
+      "expectedRevision": "5",
+      "htmlExactEqual": true,
+      "htmlSha256": "93adaf74addab00580a8057740ad8af3d450e447c180ac84a6a775522a3c9f86",
+      "allFieldsExactEqual": true
+    },
+    {
+      "id": "f222d34c-8cac-4b08-af23-5b47c7451c20",
+      "httpStatus": 200,
+      "revision": "4",
+      "expectedRevision": "4",
+      "htmlExactEqual": true,
+      "htmlSha256": "9a06f506cc51b72c49e5998b30612cbc9544f0ac073781a80be7b99641429667",
+      "allFieldsExactEqual": true
+    },
+    {
+      "id": "237ff6f1-7211-4ef0-acb3-eaa4cb199573",
+      "httpStatus": 200,
+      "revision": "1",
+      "expectedRevision": "1",
+      "htmlExactEqual": true,
+      "htmlSha256": "71576c8bf98dde15018c593265756f323de61dfe6c25d5e1b84900b465e23dd3",
+      "allFieldsExactEqual": true
+    },
+    {
+      "id": "899e4006-7821-43c7-b98b-de8f9750ab15",
+      "httpStatus": 200,
+      "revision": "3",
+      "expectedRevision": "3",
+      "htmlExactEqual": true,
+      "htmlSha256": "6dcd9fc2895afae39c307f32f5320a9fbe01a6049c6ff5f2f78a64c0bf8c3d86",
+      "allFieldsExactEqual": true
+    },
+    {
+      "id": "83b50ac0-dc04-411b-ac00-49d1cecd773f",
+      "httpStatus": 200,
+      "revision": "2",
+      "expectedRevision": "2",
+      "htmlExactEqual": true,
+      "htmlSha256": "dfbfb1a2bb7845017af38f5b2135af67414d9fb21bb25a40b09727ab382d159e",
+      "allFieldsExactEqual": true
+    }
+  ],
+  "receipts": [
+    {
+      "artifact": "PUBLIC-SOURCE-SEO-LINKS-RECEIPT.json",
+      "sha256": "9d88c909ad2a8da352dad4307907962375bba548ade7556fa002eebf197a376e"
+    },
+    {
+      "artifact": "SIX-EMBEDS-AFTER-RECEIPT.json",
+      "sha256": "4b6e68fe51c8ef6b1cee5dd20805c4e7349ac4a24f61b162b9821927d37e38cb"
+    },
+    {
+      "artifact": "MASTER-COMPILED-DIFFERENCE-RECEIPT.json",
+      "sha256": "19df1b07886efb736b68e12f9788a568831728ce929a4bb5248895182e3759b8"
+    }
+  ],
+  "scope": "Focused read-only public Home source, SEO, selected renderer, preserved master, six linked service destinations, and six custom embeds.",
+  "limitations": [
+    "This source/HTTP acceptance does not establish hydrated controls, anonymous reviews, desktop/mobile layout, or computed height; root owns those browser checks.",
+    "Backend implementation and installed SDKs require native readback, already captured separately.",
+    "No raw Google review content, customer data, authentication material, page HTML, or source-map content is included."
+  ],
+  "mutations": false,
+  "masterCompiledDifference": {
+    "classification": "SOURCE_MAP_URL_COMMENT_ONLY",
+    "allEightMappedSourceContentsExact": true,
+    "executableExactAfterRemovingSourceMapComment": true,
+    "beforeBytes": 9522,
+    "afterBytes": 9522,
+    "description": "Only the build-specific sourceMappingURL comment changed; all compiled executable text and all 8 mapped source contents are exact baseline."
+  },
+  "finalComparisonCompletedAtUtc": "2026-12-08T22:48:03.237299+00:00"
+}

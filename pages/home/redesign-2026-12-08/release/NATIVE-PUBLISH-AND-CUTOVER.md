@@ -1,3 +1,9 @@
+# Completed release — current live revision1672
+
+**PUBLISHED / LIVE DESKTOP VERIFIED / MOBILE PREVIEW VERIFIED.** The owner approved the exact displayed design and requested publication. One native Publish and all three prepared embed updates completed. See `RELEASE-CURRENT-STATUS.json`, `../published-qa/PUBLIC-BROWSER-QA-RECEIPT.json` and `../published-qa/POSTPUBLISH-AGGREGATE-RECEIPT.json` for current evidence and limits. Do not repeat the steps below; they are the historical execution specification. The runtime remains pinned to2c0a0e740677d3e3ce5edefb19e0ecb4a63669c3.
+
+---
+
 # Homepage release execution — prepared, not executed
 
 ## Current authority and boundary

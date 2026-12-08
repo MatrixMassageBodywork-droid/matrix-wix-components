@@ -1,0 +1,19 @@
+{
+  "status": "PUBLISHED / LIVE DESKTOP VERIFIED / MOBILE PREVIEW VERIFIED",
+  "publishedRevision": 1672,
+  "publishedAtLocal": "2026-12-08 16:40 America/Chicago",
+  "sourceCommit": "2c0a0e740677d3e3ce5edefb19e0ecb4a63669c3",
+  "ownerApproval": "I like it. Publish it",
+  "publicationCompleted": true,
+  "embedCutoverCompleted": true,
+  "repeatProhibited": true,
+  "documentationUrl": "https://docs.google.com/document/d/1e_VVVqv6EXf8ywfjn6ta6gXPqwtZ0REgheG_RzZLdkU/edit",
+  "publicBrowserReceipt": "../published-qa/PUBLIC-BROWSER-QA-RECEIPT.json",
+  "sourceReceipt": "../published-qa/POSTPUBLISH-AGGREGATE-RECEIPT.json",
+  "notTested": [
+    "Actual public mobile viewport and physical swipe",
+    "OS-level reduced-motion preference",
+    "WebGL shader (moving CSS fallback verified)",
+    "Separately isolated incognito session (public-page reviews loaded)"
+  ]
+}

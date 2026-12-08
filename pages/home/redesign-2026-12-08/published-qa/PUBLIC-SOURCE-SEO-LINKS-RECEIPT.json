@@ -1,0 +1,214 @@
+{
+  "status": "PUBLIC_SOURCE_SEO_LINKS_VERIFIED",
+  "verifiedAtUtc": "2026-12-08T22:46:53.093659+00:00",
+  "expectedRevision": 1672,
+  "sourceCommit": "2c0a0e740677d3e3ce5edefb19e0ecb4a63669c3",
+  "checks": {
+    "freshHomeRevision1672": true,
+    "ordinaryHomeRevision1672": true,
+    "bothHomeSeoPreserved": true,
+    "oldStartupAbsent": true,
+    "approvedController": true,
+    "protectedMasterSource": true,
+    "approvedRendererSelected": true,
+    "approvedRendererBytes": true,
+    "exactBodyMirror": true,
+    "elevenUnchangedFaqs": true,
+    "oneH1InApprovedBody": true,
+    "retainedHomeLinks": true,
+    "sixServiceDestinations": true
+  },
+  "home": [
+    {
+      "url": "https://www.matrixmassage.net/",
+      "finalUrl": "https://www.matrixmassage.net/",
+      "status": 200,
+      "checkedAtUtc": "2026-12-08T22:46:36.617920+00:00",
+      "contentType": "text/html; charset=UTF-8",
+      "sha256": "7a84fa46655f230617b997abf60cbb42d332b250f0e80605c2bd8f87d88aa9a5",
+      "bytes": 948884,
+      "cache": {
+        "Date": "Tue, 08 Dec 2026 22:46:36 GMT",
+        "Age": "289",
+        "CF-Cache-Status": "HIT",
+        "Cache-Control": "public,max-age=0,must-revalidate"
+      },
+      "siteRevision": 1672,
+      "pageId": "ghmgt",
+      "title": "Japanese Head Spa, Facials & Massage in Salem, WI | Matrix",
+      "description": "Clinical luxury spa in Salem, WI: Japanese Head Spa with in-house scalp infusions, custom facials, red light, infrared sauna, lymphatic drainage and massage.",
+      "canonical": "https://www.matrixmassage.net/",
+      "robots": null,
+      "expectedRevision": 1672,
+      "expectedRevisionPresent": true,
+      "approvedRendererUrlPresentInHtml": true,
+      "oldStartupRegistrationPresent": false,
+      "seoPreserved": {
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "robots": true,
+        "jsonLdExactValues": true
+      },
+      "jsonLdCount": 3,
+      "jsonLdTypes": [
+        "FAQPage",
+        "LocalBusiness",
+        "WebSite"
+      ],
+      "jsonLdSha256": "2140978845295935c8ea287168590ff87c2ff8a81735b63225a5c80368c84454",
+      "rawPublicH1Count": 1,
+      "rawPublicFaqCount": 0
+    },
+    {
+      "url": "https://www.matrixmassage.net/?matrix_published_qa=20261208T224631",
+      "finalUrl": "https://www.matrixmassage.net/?matrix_published_qa=20261208T224631",
+      "status": 200,
+      "checkedAtUtc": "2026-12-08T22:46:37.498779+00:00",
+      "contentType": "text/html; charset=UTF-8",
+      "sha256": "282ee52b3332c4bf9483fbcf6a11392d61799aab1532035571808bc50943ee13",
+      "bytes": 949140,
+      "cache": {
+        "Date": "Tue, 08 Dec 2026 22:46:37 GMT",
+        "Age": null,
+        "CF-Cache-Status": "MISS",
+        "Cache-Control": "public,max-age=0,must-revalidate"
+      },
+      "siteRevision": 1672,
+      "pageId": "ghmgt",
+      "title": "Japanese Head Spa, Facials & Massage in Salem, WI | Matrix",
+      "description": "Clinical luxury spa in Salem, WI: Japanese Head Spa with in-house scalp infusions, custom facials, red light, infrared sauna, lymphatic drainage and massage.",
+      "canonical": "https://www.matrixmassage.net/",
+      "robots": null,
+      "expectedRevision": 1672,
+      "expectedRevisionPresent": true,
+      "approvedRendererUrlPresentInHtml": true,
+      "oldStartupRegistrationPresent": false,
+      "seoPreserved": {
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "robots": true,
+        "jsonLdExactValues": true
+      },
+      "jsonLdCount": 3,
+      "jsonLdTypes": [
+        "FAQPage",
+        "LocalBusiness",
+        "WebSite"
+      ],
+      "jsonLdSha256": "2140978845295935c8ea287168590ff87c2ff8a81735b63225a5c80368c84454",
+      "rawPublicH1Count": 1,
+      "rawPublicFaqCount": 0
+    }
+  ],
+  "code": {
+    "controllerSha256": "7dfd2cadf7aefbde1c3cbefa1a8fa228522f801536d471138c5318623bb5159b",
+    "expectedControllerSha256": "7dfd2cadf7aefbde1c3cbefa1a8fa228522f801536d471138c5318623bb5159b",
+    "controllerExactApproved": true,
+    "masterSourceSha256": "ad54d06f8272c1949c2191c4563ef350401ed4cef61b5a5292fcb510fd7532c8",
+    "masterSourceExactBaseline": true,
+    "masterBundleSha256": "fbdd6067a4c80db0e5ce99ba6b6fcf0db17881da53d5aac1e682465d23355abb",
+    "masterBundleExactBaseline": false,
+    "selectedRendererUrls": [
+      "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@2c0a0e740677d3e3ce5edefb19e0ecb4a63669c3/pages/home/redesign-2026-12-08/renderer.js"
+    ],
+    "selectedRendererExactApproved": true,
+    "rendererSha256": "b0601a93624ef722b86783cd4e02b2af726e049a8209654b7a2c71516d742efc",
+    "expectedRendererSha256": "b0601a93624ef722b86783cd4e02b2af726e049a8209654b7a2c71516d742efc",
+    "rendererBytes": 71610,
+    "rendererExactApproved": true,
+    "rendererJavaScriptMime": true,
+    "rendererBodyExactCandidate": true,
+    "seoMirrorExactRendererBody": true,
+    "bodyFaqCount": 11,
+    "faqExactBaseline": true,
+    "bodyH1Count": 1,
+    "bodyH1ExactCandidate": true,
+    "bodyLinksExactCandidate": true,
+    "samePageAnchorsResolve": true,
+    "reviewPayloadEmbeddedInPublicSource": false,
+    "backendImplementationPublicRead": "NOT_EXPOSED; parent exact native backend readback and anonymous live QA required"
+  },
+  "serviceDestinations": [
+    {
+      "url": "https://www.matrixmassage.net/japanese-head-spa-salem-wi",
+      "status": 200,
+      "finalUrl": "https://www.matrixmassage.net/japanese-head-spa-salem-wi",
+      "pageId": "l21lg",
+      "expectedPageId": "l21lg",
+      "canonical": "https://www.matrixmassage.net/japanese-head-spa-salem-wi",
+      "siteRevisionObserved": 1672,
+      "identityAndCanonicalPreserved": true,
+      "linkedFromApprovedHome": true,
+      "checkedAtUtc": "2026-12-08T22:46:51.537674+00:00"
+    },
+    {
+      "url": "https://www.matrixmassage.net/custom-facials-salem-wi",
+      "status": 200,
+      "finalUrl": "https://www.matrixmassage.net/custom-facials-salem-wi",
+      "pageId": "rrxx1",
+      "expectedPageId": "rrxx1",
+      "canonical": "https://www.matrixmassage.net/custom-facials-salem-wi",
+      "siteRevisionObserved": 1672,
+      "identityAndCanonicalPreserved": true,
+      "linkedFromApprovedHome": true,
+      "checkedAtUtc": "2026-12-08T22:46:52.551723+00:00"
+    },
+    {
+      "url": "https://www.matrixmassage.net/eyelash-extensions-salem-wi",
+      "status": 200,
+      "finalUrl": "https://www.matrixmassage.net/eyelash-extensions-salem-wi",
+      "pageId": "xkw6l",
+      "expectedPageId": "xkw6l",
+      "canonical": "https://www.matrixmassage.net/eyelash-extensions-salem-wi",
+      "siteRevisionObserved": 1672,
+      "identityAndCanonicalPreserved": true,
+      "linkedFromApprovedHome": true,
+      "checkedAtUtc": "2026-12-08T22:46:52.904200+00:00"
+    },
+    {
+      "url": "https://www.matrixmassage.net/wellness-biotech-services-salem-wi",
+      "status": 200,
+      "finalUrl": "https://www.matrixmassage.net/wellness-biotech-services-salem-wi",
+      "pageId": "hfzq0",
+      "expectedPageId": "hfzq0",
+      "canonical": "https://www.matrixmassage.net/wellness-biotech-services-salem-wi",
+      "siteRevisionObserved": 1672,
+      "identityAndCanonicalPreserved": true,
+      "linkedFromApprovedHome": true,
+      "checkedAtUtc": "2026-12-08T22:46:52.887657+00:00"
+    },
+    {
+      "url": "https://www.matrixmassage.net/massage-therapy-services-salem-wi",
+      "status": 200,
+      "finalUrl": "https://www.matrixmassage.net/massage-therapy-services-salem-wi",
+      "pageId": "anvbe",
+      "expectedPageId": "anvbe",
+      "canonical": "https://www.matrixmassage.net/massage-therapy-services-salem-wi",
+      "siteRevisionObserved": 1672,
+      "identityAndCanonicalPreserved": true,
+      "linkedFromApprovedHome": true,
+      "checkedAtUtc": "2026-12-08T22:46:53.059916+00:00"
+    },
+    {
+      "url": "https://www.matrixmassage.net/waxing-salem-wi",
+      "status": 200,
+      "finalUrl": "https://www.matrixmassage.net/waxing-salem-wi",
+      "pageId": "ganam",
+      "expectedPageId": "ganam",
+      "canonical": "https://www.matrixmassage.net/waxing-salem-wi",
+      "siteRevisionObserved": 1672,
+      "identityAndCanonicalPreserved": true,
+      "linkedFromApprovedHome": true,
+      "checkedAtUtc": "2026-12-08T22:46:52.583136+00:00"
+    }
+  ],
+  "scope": "Two Home HTTP requests, selected features/renderer, Home/master bundles and source maps, six existing service destinations.",
+  "limitations": [
+    "HTTP/source verification does not prove rendered layout, controls, review delivery or computed height.",
+    "Full backend implementation is not exposed by frontend bundle. Use exact native readback.",
+    "No Google review content, raw page body, auth material or source-map content is written to this receipt."
+  ],
+  "mutations": false
+}

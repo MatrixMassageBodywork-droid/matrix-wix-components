@@ -1,0 +1,17 @@
+{
+  "publishedRevision": 1672,
+  "beforeBytes": 9522,
+  "afterBytes": 9522,
+  "beforeSourceCount": 8,
+  "afterSourceCount": 8,
+  "allSourceContentsExact": true,
+  "differentSourceEntries": [],
+  "compiledExactAfterRemovingSourceMapComment": true,
+  "beforeSourceMapComment": [
+    "https://bundler.wix-code.com/cdec8df6-d518-4859-9f1e-f06bf5346d41/undefined/a87d4cd1-cd85-4ee3-9d9a-a33727140f43/pages/masterPage.js.map"
+  ],
+  "afterSourceMapComment": [
+    "https://bundler.wix-code.com/cdec8df6-d518-4859-9f1e-f06bf5346d41/undefined/0ffc88c1-6a10-4e7d-92ef-8a2900733a5d/pages/masterPage.js.map"
+  ],
+  "mutations": false
+}

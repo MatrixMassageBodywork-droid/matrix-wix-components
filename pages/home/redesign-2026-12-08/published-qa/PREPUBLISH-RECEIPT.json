@@ -1,0 +1,97 @@
+{
+  "status": "PREPUBLISH_BASELINE_VERIFIED",
+  "assembledAtUtc": "2026-12-08T22:39:09.273Z",
+  "authorization": "Parent reports owner explicitly approved publication; this task performs reads only.",
+  "manifest": {
+    "path": "release/CUSTOM-EMBED-RELEASE-MANIFEST.json",
+    "sha256": "0394ea85b2f839541517f6a287b2a8f33ca79adf389ed580091bb8438354d4ea",
+    "approvedSourceCommit": "2c0a0e740677d3e3ce5edefb19e0ecb4a63669c3",
+    "approvedRendererSha256": "b0601a93624ef722b86783cd4e02b2af726e049a8209654b7a2c71516d742efc",
+    "approvedControllerSha256": "7dfd2cadf7aefbde1c3cbefa1a8fa228522f801536d471138c5318623bb5159b"
+  },
+  "embeds": {
+    "checkedAtUtc": "2026-12-08T22:38:56.687Z",
+    "results": [
+      {
+        "id": "34f066d2-340b-4755-b4b3-3b537b1db21c",
+        "httpStatus": 200,
+        "revision": "8",
+        "expectedRevision": "8",
+        "htmlExactEqual": true,
+        "htmlSha256": "02066c9d1724aef559202d953e428a86b9fb2e70a4fbf771862bf4622505850e",
+        "allFieldsExactEqual": true
+      },
+      {
+        "id": "efc38ff7-bf28-4170-8685-b2bff22bbe79",
+        "httpStatus": 200,
+        "revision": "4",
+        "expectedRevision": "4",
+        "htmlExactEqual": true,
+        "htmlSha256": "91b88398b61312ba2eb9aa7da11016aa7a3c8eb8c35bc01821997cab55c73f29",
+        "allFieldsExactEqual": true
+      },
+      {
+        "id": "f222d34c-8cac-4b08-af23-5b47c7451c20",
+        "httpStatus": 200,
+        "revision": "3",
+        "expectedRevision": "3",
+        "htmlExactEqual": true,
+        "htmlSha256": "410b5eb538ea6e16acbc79802c3771ef1f1aacaa0c7df8ade1cfff8175f7984a",
+        "allFieldsExactEqual": true
+      },
+      {
+        "id": "237ff6f1-7211-4ef0-acb3-eaa4cb199573",
+        "httpStatus": 200,
+        "revision": "1",
+        "expectedRevision": "1",
+        "htmlExactEqual": true,
+        "htmlSha256": "71576c8bf98dde15018c593265756f323de61dfe6c25d5e1b84900b465e23dd3",
+        "allFieldsExactEqual": true
+      },
+      {
+        "id": "899e4006-7821-43c7-b98b-de8f9750ab15",
+        "httpStatus": 200,
+        "revision": "3",
+        "expectedRevision": "3",
+        "htmlExactEqual": true,
+        "htmlSha256": "6dcd9fc2895afae39c307f32f5320a9fbe01a6049c6ff5f2f78a64c0bf8c3d86",
+        "allFieldsExactEqual": true
+      },
+      {
+        "id": "83b50ac0-dc04-411b-ac00-49d1cecd773f",
+        "httpStatus": 200,
+        "revision": "2",
+        "expectedRevision": "2",
+        "htmlExactEqual": true,
+        "htmlSha256": "dfbfb1a2bb7845017af38f5b2135af67414d9fb21bb25a40b09727ab382d159e",
+        "allFieldsExactEqual": true
+      }
+    ]
+  },
+  "publishedHome": {
+    "url": "https://www.matrixmassage.net/?matrix_release_preflight=20261208T223853",
+    "status": 200,
+    "checkedAtUtc": "2026-12-08T22:39:00.370412+00:00",
+    "siteRevision": 1660,
+    "landingPage": "ghmgt",
+    "draftMarkerPresent": false,
+    "htmlSha256": "419a0aad42fab3881408fdb09f034ab2d897b8305bc6d118afbc27260fd88d5b",
+    "cache": {
+      "Date": "Tue, 08 Dec 2026 22:39:00 GMT",
+      "Age": null,
+      "CF-Cache-Status": "MISS",
+      "Cache-Control": "public,max-age=0,must-revalidate"
+    }
+  },
+  "repository": {
+    "ref": "refs/heads/main",
+    "sha": "a90810198a6aa5f6f588015ea1b2e09e724e5a89",
+    "expectedMainSha": "a90810198a6aa5f6f588015ea1b2e09e724e5a89",
+    "sourceUrl": "https://api.github.com/repos/MatrixMassageBodywork-droid/matrix-wix-components/git/ref/heads/main"
+  },
+  "hashComparisonMethod": "Each baseline HTML SHA256 verified locally; API compared exact current HTML and all saved fields to those baseline objects.",
+  "mutationsPerformed": false,
+  "rawGoogleReviewContentIncluded": false,
+  "authMaterialIncluded": false,
+  "nextAction": "Wait for parent-confirmed native publication and completed embed cutover before postpublish HTTP/source verification."
+}

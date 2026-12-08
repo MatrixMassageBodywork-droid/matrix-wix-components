@@ -1,0 +1,18 @@
+{
+  "status": "NATIVE_PUBLISHED_EMBED_CUTOVER_PENDING",
+  "sourceCommit": "2c0a0e740677d3e3ce5edefb19e0ecb4a63669c3",
+  "publishedRevision": 1672,
+  "publishedNativeDisplay": "Dec 08, 2026, 4:40 PM America/Chicago",
+  "checkedAtUtc": "2026-12-08T22:41:21.753782+00:00",
+  "publishClicks": 1,
+  "confirmation": "Your site is published and live online",
+  "siteHistoryFrameUrl": "https://danelleborglin-mysite.editor.wix.com/html/editor/web/renderer/revisions/view/a276c9bf-bc17-4680-959b-a24ebe7370f6/1672?metaSiteId=cdec8df6-d518-4859-9f1e-f06bf5346d41&branchId=00000000-0000-0000-0000-000000000000&dsOrigin=siteHistory&configName=siteHistory&referer=revisions",
+  "prepublishDraftRevision": 1671,
+  "prepublishLastSavedDisplay": "Dec 08, 2026, 4:11 PM",
+  "newerUnrelatedSavedRevisionsObserved": false,
+  "homeControllerSha256": "7dfd2cadf7aefbde1c3cbefa1a8fa228522f801536d471138c5318623bb5159b",
+  "backendSha256": "7b0b4100793f8ffbb4287ca60551998238ff5374c069a842c7d75f40fb94f4b1",
+  "nativePreviewScriptPinExact": true,
+  "ownerApproval": "I like it. Publish it",
+  "publicBrowserQa": "PENDING"
+}

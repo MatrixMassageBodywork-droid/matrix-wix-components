@@ -1,0 +1,63 @@
+{
+  "status": "ALL_SIX_EXPECTED_AFTER_EXACT",
+  "checkedAtUtc": "2026-12-08T22:44:30.181Z",
+  "results": [
+    {
+      "id": "34f066d2-340b-4755-b4b3-3b537b1db21c",
+      "httpStatus": 200,
+      "revision": "9",
+      "expectedRevision": "9",
+      "htmlExactEqual": true,
+      "htmlSha256": "680ada2d53769151c0b6ab8080e754c2cf2e6acdae452144f85193fdc9458379",
+      "allFieldsExactEqual": true
+    },
+    {
+      "id": "efc38ff7-bf28-4170-8685-b2bff22bbe79",
+      "httpStatus": 200,
+      "revision": "5",
+      "expectedRevision": "5",
+      "htmlExactEqual": true,
+      "htmlSha256": "93adaf74addab00580a8057740ad8af3d450e447c180ac84a6a775522a3c9f86",
+      "allFieldsExactEqual": true
+    },
+    {
+      "id": "f222d34c-8cac-4b08-af23-5b47c7451c20",
+      "httpStatus": 200,
+      "revision": "4",
+      "expectedRevision": "4",
+      "htmlExactEqual": true,
+      "htmlSha256": "9a06f506cc51b72c49e5998b30612cbc9544f0ac073781a80be7b99641429667",
+      "allFieldsExactEqual": true
+    },
+    {
+      "id": "237ff6f1-7211-4ef0-acb3-eaa4cb199573",
+      "httpStatus": 200,
+      "revision": "1",
+      "expectedRevision": "1",
+      "htmlExactEqual": true,
+      "htmlSha256": "71576c8bf98dde15018c593265756f323de61dfe6c25d5e1b84900b465e23dd3",
+      "allFieldsExactEqual": true
+    },
+    {
+      "id": "899e4006-7821-43c7-b98b-de8f9750ab15",
+      "httpStatus": 200,
+      "revision": "3",
+      "expectedRevision": "3",
+      "htmlExactEqual": true,
+      "htmlSha256": "6dcd9fc2895afae39c307f32f5320a9fbe01a6049c6ff5f2f78a64c0bf8c3d86",
+      "allFieldsExactEqual": true
+    },
+    {
+      "id": "83b50ac0-dc04-411b-ac00-49d1cecd773f",
+      "httpStatus": 200,
+      "revision": "2",
+      "expectedRevision": "2",
+      "htmlExactEqual": true,
+      "htmlSha256": "dfbfb1a2bb7845017af38f5b2135af67414d9fb21bb25a40b09727ab382d159e",
+      "allFieldsExactEqual": true
+    }
+  ],
+  "comparison": "Current GET response versus release manifest allSixExpectedAfter; exact HTML and complete entity equality. Hash proven by exact equality to locally SHA256-hashed expected HTML.",
+  "protectedSharedFootersPreserved": true,
+  "mutations": false
+}

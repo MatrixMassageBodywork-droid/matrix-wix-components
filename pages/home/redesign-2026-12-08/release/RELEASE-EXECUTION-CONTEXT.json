@@ -1,8 +1,19 @@
 {
-  "phase": "PREPARED_DO_NOT_EXECUTE",
+  "phase": "COMPLETED_PUBLICATION_AND_EMBED_CUTOVER_DO_NOT_REPEAT",
   "sourceCommit": "2c0a0e740677d3e3ce5edefb19e0ecb4a63669c3",
-  "finalVisualQaReceipt": null,
-  "nativePublishReceipt": null,
-  "publishedRevision": null,
-  "instructions": "Parent fills these existing execution facts after final visual acceptance and one confirmed native Publish. This is a release-state guard, not a request for new permission."
+  "finalVisualQaReceipt": {
+    "path": "NATIVE-DRAFT-QA-RECEIPT.json",
+    "approvedDesign": true,
+    "ownerApproval": "I like it. Publish it"
+  },
+  "nativePublishReceipt": {
+    "path": "published-qa/NATIVE-PUBLICATION-RECEIPT.json",
+    "nativeConfirmation": "Your site is published and live online",
+    "siteHistoryRevision": 1672,
+    "displayTime": "Dec 08, 2026, 4:40 PM America/Chicago"
+  },
+  "publishedRevision": 1672,
+  "instructions": "Publication and all three embed updates are completed and verified. Do not rerun Publish or this execution function. Current live revision1672; actual phone/WebGL limits are recorded in the public browser receipt.",
+  "publicBrowserQaReceipt": "published-qa/PUBLIC-BROWSER-QA-RECEIPT.json",
+  "publicSourceQaReceipt": "published-qa/POSTPUBLISH-AGGREGATE-RECEIPT.json"
 }

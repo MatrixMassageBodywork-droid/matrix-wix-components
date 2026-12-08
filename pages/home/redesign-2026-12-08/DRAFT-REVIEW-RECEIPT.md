@@ -1,3 +1,5 @@
+> Historical draft review: the owner subsequently approved this design and publication completed as Wix revision1672. Current status and limits are in `release/RELEASE-CURRENT-STATUS.json` and the `published-qa/` receipts. The original review state below is preserved as history; do not repeat completed installation or publication.
+
 # Current homepage draft review receipt — December 8, 2026
 
 **SAVED / VERIFIED / TESTED IN WIX PREVIEW / OWNER VISUAL REVIEW PENDING / NOT PUBLISHED**

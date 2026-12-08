@@ -1,9 +1,21 @@
 {
-  "status": "SAVED / VERIFIED / TESTED IN WIX PREVIEW / OWNER VISUAL REVIEW PENDING / NOT PUBLISHED",
-  "receipt": "final-preview-execution/HOME-REFERENCE-TABS-PREVIEW-STATUS-RECEIPT.json",
-  "receiptSha256": "d09e702e62654cf71d8c95811de3a454bc96bc51487c570fa3294109dcb6ff4b",
+  "status": "PUBLISHED / LIVE DESKTOP VERIFIED / MOBILE PREVIEW VERIFIED",
+  "receipt": "final-published-execution/HOME-REFERENCE-TABS-PUBLISHED-STATUS-RECEIPT.json",
+  "receiptSha256": "b6c278d7eb9dfe2daee66236bc0fddb0daf804a6df758ade971b1a7bdf40c7c5",
   "sourceCommit": "2c0a0e740677d3e3ce5edefb19e0ecb4a63669c3",
-  "currentLiveRevision": 1660,
+  "currentLiveRevision": 1672,
+  "publishedAtCentral": "December 8, 2026, 4:40 p.m. Central",
+  "ownerApproved": true,
+  "ownerVisualReviewPending": false,
+  "priorPreviewStatusSuperseded": true,
   "preparedPendingPayloadSuperseded": true,
-  "alreadyApplied": true
+  "alreadyApplied": true,
+  "remainingLimits": [
+    "actualPublicMobileViewportTested",
+    "physicalSwipeTested",
+    "liveOsReducedMotionTested",
+    "isolatedIncognitoSessionTested",
+    "full24HourPublicCacheCycleObserved",
+    "webglShaderTested"
+  ]
 }
