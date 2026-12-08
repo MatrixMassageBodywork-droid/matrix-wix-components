@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "tool": "matrix-offline-redirect-plan-checker",
+  "static_validation": {
+    "status": "passed",
+    "blocker_count": 0,
+    "manual_review_count": 0,
+    "warning_count": 0,
+    "info_count": 0
+  },
+  "release_readiness": {
+    "ready": false,
+    "status": "not_validated_live",
+    "reason": "This offline checker is one guard, never a migration or release certificate.",
+    "static_reviews_pending": false,
+    "limitations": [
+      "No network or live validation was performed. A static pass is not release readiness.",
+      "Evidence references are required labels/paths/URLs; their contents and authenticity are not verified.",
+      "Publication authorization, dependencies, live status/Location, content, canonical/schema/sitemap, runtime links, and monitoring require separate gates.",
+      "Group redirects, language scopes, URL normalization, and opaque query/fragment targets are not simulated."
+    ]
+  },
+  "findings": [],
+  "findings_truncated": false,
+  "limits": {
+    "input_bytes": 2097152,
+    "records_per_array": 2000,
+    "expanded_proposed_rules": 4000,
+    "reported_findings": 250
+  },
+  "mode": "url_migration",
+  "site_origin": "https://www.example.com",
+  "semantic_checks_performed": true,
+  "coverage": {
+    "pages": "complete",
+    "redirects": "complete",
+    "dependencies": "complete"
+  },
+  "evidence": {
+    "checkpoint": "EXAMPLE ONLY: verified pre-change checkpoint reference",
+    "page_inventory": "EXAMPLE ONLY: actual page ID and route inventory reference",
+    "redirect_snapshot": "EXAMPLE ONLY: full redirect snapshot reference",
+    "dependency_audit": "EXAMPLE ONLY: completed dependency audit reference"
+  },
+  "proposed_rule_count": 2,
+  "replacement_count": 1,
+  "remaining_redirect_count": 0,
+  "input_file": "/workspace/scratch/edb619250dd6/matrix-plugin-work/candidate/matrix-page-builder/skills/matrix-page-workflow/assets/migration/redirect-plan.example.json"
+}

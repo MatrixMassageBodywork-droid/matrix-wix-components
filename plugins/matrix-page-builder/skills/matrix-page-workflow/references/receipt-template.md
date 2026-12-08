@@ -16,3 +16,6 @@ Write a concise dated receipt using America/Chicago for the owner and an unambig
 - Remaining action, if any, with exact dependency; do not rerun completed work.
 
 Update the current README/manifest status and link the new receipt. Preserve historical documents without rewriting old approvals. A later verified receipt supersedes older pending-state documents for the same scope.
+
+For architecture/URL work, also use `migration-records.md`: mapping/aliases, dependency coverage, redirect definitions and returned IDs, target HTTP and canonical, loaded runtime pins, actual rendered links, known external references, precise monitoring state, and targeted recovery evidence are required.
+

@@ -30,3 +30,8 @@ Preview HTML has noindex/nofollow; never copy that preview head or robots tag to
 - After release, compare title/description/canonical/indexability, one H1, visible content and schema to baseline/approved patch. Keep evidence and report what was not tested.
 
 Only claim the checks actually performed. Browser screenshots document appearance; they do not alone establish SEO, permissions, save status or publication. Local static checks do not establish live Wix behavior.
+
+## URL and navigation changes
+
+Use `website-architecture-and-migration.md` for migration acceptance and `migration-records.md` for evidence/status reporting. Capture both old and new routes and the approved metadata differences. Custom-element source-field readback, Velo `seoMarkup`, actual loaded script pin, and the rendered link are independent evidence: one cannot stand in for another. A current startup snippet can mask a stale renderer. Compare semantic content and computed appearance when Wix changes harmless rich-text serialization; retain the strict diff and its diagnosis.
+

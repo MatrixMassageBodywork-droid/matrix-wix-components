@@ -1,0 +1,1294 @@
+{
+  "schema_version": "1.0.0",
+  "registry_kind": "partial_verified_url_registry",
+  "generated_at_utc": "2026-12-08T04:46:24.541542+00:00",
+  "scope": {
+    "site_id": "cdec8df6-d518-4859-9f1e-f06bf5346d41",
+    "editor_document_id": "a276c9bf-bc17-4680-959b-a24ebe7370f6",
+    "origin": "https://www.matrixmassage.net",
+    "home_page_id": "ghmgt",
+    "project_root_folder_id": "1ECziqNBjbWlcQ4ndD8-NE33lfdPRcTMh",
+    "project_folder_id": "1jthRMAHOoockNm8hAVBK6mz4iaHbhNK8",
+    "project_folder_name": "FACIAL WEB SEO PW"
+  },
+  "coverage": {
+    "status": "partial",
+    "full_site_registry": false,
+    "page_record_count": 5,
+    "migrated_page_ids": [
+      "ganam"
+    ],
+    "dependency_page_ids": [
+      "ghmgt",
+      "ualp6",
+      "o4xqo",
+      "i4qul"
+    ],
+    "all_records_content_verified": false,
+    "complete_incoming_dependency_inventory_claimed": false,
+    "known_dependency_record_count": 13,
+    "registered_alias_count": 3,
+    "checked_other_page_status_canonical_count": 37,
+    "checked_native_incoming_link_instances": 78,
+    "limits": [
+      "Only the single Waxing migration and its known incoming dependencies are seeded.",
+      "The 37 other checked URLs are not imported as content-verified page records.",
+      "Header navigation is observed; other navigation hierarchies and the native SEO-parent field are not fully inventoried.",
+      "No new live requests were made to create this registry seed. Verification timestamps remain those of the completed pilot."
+    ]
+  },
+  "runtime_centralization": {
+    "status": "not_implemented",
+    "this_seed_is_live_source_of_truth": false,
+    "runtime_consumers": [],
+    "existing_links_remain_distributed": true,
+    "note": "This is a planning/verification registry. Native Wix links, SEO settings, Velo mirrors, Custom Code and immutable renderers still store their own values; editing this file does not change them."
+  },
+  "schema_contract": {
+    "stable_identity": "page_id is the Wix identity and must remain stable across URL changes.",
+    "parent_semantics": {
+      "canonical_parent": "Observed parent in the canonical URL namespace. Null with site_root_namespace means a known root-level URL; it does not prove a native authoring field.",
+      "navigation_parents": "Observed menu/container parent relations, keyed by surface. A page may have more than one.",
+      "seo_parent": "Separately authored SEO-parent setting. Do not infer it from URL depth, rel=canonical, menu parent, contextual links or a reported-but-unverified value."
+    },
+    "unknown_semantics": "Unknown and not-in-scope are explicit states, never encoded as a verified empty relation.",
+    "verification_contract": "Every operational page/alias/dependency record carries scope, evidence IDs and timestamps. Only those observed fields are verified.",
+    "mutation_contract": "The seed itself grants no live mutation authorization and has no execution behavior."
+  },
+  "latest_verified_checkpoint": {
+    "migration_id": "migration.waxing.2026-12-07",
+    "published_local_datetime": "2026-12-07 22:24",
+    "publication_timezone": "America/Chicago",
+    "publication_time_precision": "minute",
+    "overall_public_site_revision": 1568,
+    "publication_status": "published",
+    "native_history_label": "Published by site owner",
+    "final_runtime_verified_at_utc": "2026-12-08T04:25:01.891498+00:00",
+    "final_targeted_qa_completed_at_utc": "2026-12-08T04:25:54.680081+00:00",
+    "project_checkpoint_updated_at_utc": "2026-12-08T04:29:23Z",
+    "evidence_refs": [
+      "project.current_checkpoint",
+      "project.release_receipt",
+      "pilot.final_runtime",
+      "pilot.final_targeted_qa"
+    ]
+  },
+  "pages": [
+    {
+      "page_id": "ganam",
+      "display_name": "Waxing",
+      "record_role": "migrated_page",
+      "stable_id_source": "wix",
+      "url": {
+        "current_path": "/waxing-salem-wi",
+        "canonical_url": "https://www.matrixmassage.net/waxing-salem-wi",
+        "canonical_target_page_id": "ganam",
+        "http_status": 200,
+        "verification": {
+          "status": "verified",
+          "verified_at_utc": "2026-12-08T04:25:54.680081+00:00",
+          "evidence_refs": [
+            "pilot.final_targeted_qa",
+            "pilot.final_runtime"
+          ],
+          "scope": "Canonical/URL availability within the pilot evidence scope; this is a historical checkpoint, not a new live read."
+        }
+      },
+      "parents": {
+        "canonical_parent": {
+          "relation": "site_root_namespace",
+          "parent_page_id": null,
+          "status": "verified_url_structure",
+          "scope": "Parent in the canonical URL namespace, not an alternate rel=canonical target and not proof of a native CMS/SEO parent field.",
+          "evidence_refs": [
+            "pilot.final_targeted_qa",
+            "pilot.final_runtime"
+          ]
+        },
+        "navigation_parents": [
+          {
+            "surface_id": "surface.shared_header",
+            "entry_label": "WAXING",
+            "parent_page_id": "ualp6",
+            "parent_label": "SPA & BEAUTY SERVICES",
+            "relation": "child_of_menu_entry",
+            "resolved_href": "https://www.matrixmassage.net/waxing-salem-wi",
+            "visible": true,
+            "visible_mobile_setting": true,
+            "verification": {
+              "status": "verified",
+              "verified_at_utc": "2026-12-08T04:25:01.891498+00:00",
+              "evidence_refs": [
+                "pilot.final_home_html"
+              ],
+              "scope": "Published header item hierarchy only; mobile setting is not mobile layout testing."
+            }
+          }
+        ],
+        "navigation_coverage": {
+          "checked_surface_ids": [
+            "surface.shared_header"
+          ],
+          "status": "observed_in_checked_menu",
+          "all_navigation_surfaces_audited": false
+        },
+        "seo_parent": {
+          "status": "unresolved_authoring_setting",
+          "parent_page_id": null,
+          "basis": "No persisted native SEO-parent field readback is included in the local pilot evidence; do not infer it from URL depth or header hierarchy.",
+          "reported_but_not_independently_verified": {
+            "editor_parent_label": "HOME",
+            "candidate_page_id": "ghmgt",
+            "source": "Root execution report during registry preparation",
+            "use_as_approved_assignment": false
+          }
+        }
+      },
+      "historical_alias_ids": [
+        "alias.waxing.previous_primary",
+        "alias.waxing.legacy_facials",
+        "alias.waxing.copy_head_spa"
+      ],
+      "alias_inventory_complete_for_page": false,
+      "content_verification": {
+        "status": "preserved_against_pilot_baseline",
+        "scope": [
+          "Waxing body/FAQ/reviews/metadata/booking-destination preservation",
+          "Desktop FAQ and width checks"
+        ],
+        "evidence_refs": [
+          "pilot.release_receipt",
+          "pilot.final_targeted_qa"
+        ]
+      },
+      "known_dependency_ids": [
+        "dep.header.waxing",
+        "dep.footer.waxing",
+        "dep.directory.waxing",
+        "dep.paddock.waxing",
+        "dep.home.renderer",
+        "dep.home.seo_mirror",
+        "dep.spa.renderer",
+        "dep.spa.seo_mirror",
+        "dep.home.startup_part1",
+        "dep.waxing.canonical",
+        "dep.waxing.og_url",
+        "dep.waxing.geo_schema",
+        "dep.waxing.pages_sitemap"
+      ],
+      "alias_coverage_note": "Only the three pilot-verified aliases are registered."
+    },
+    {
+      "page_id": "ghmgt",
+      "display_name": "Home",
+      "record_role": "incoming_dependency_page",
+      "stable_id_source": "wix",
+      "url": {
+        "current_path": "/",
+        "canonical_url": "https://www.matrixmassage.net/",
+        "canonical_target_page_id": "ghmgt",
+        "http_status": 200,
+        "verification": {
+          "status": "verified",
+          "verified_at_utc": "2026-12-08T04:25:01.891498+00:00",
+          "evidence_refs": [
+            "pilot.final_home_html",
+            "pilot.final_runtime"
+          ],
+          "scope": "Canonical/URL availability within the pilot evidence scope; this is a historical checkpoint, not a new live read."
+        }
+      },
+      "parents": {
+        "canonical_parent": {
+          "relation": "site_home",
+          "parent_page_id": null,
+          "status": "verified_url_structure",
+          "scope": "Parent in the canonical URL namespace, not an alternate rel=canonical target and not proof of a native CMS/SEO parent field.",
+          "evidence_refs": [
+            "pilot.final_home_html",
+            "pilot.final_runtime"
+          ]
+        },
+        "navigation_parents": [
+          {
+            "surface_id": "surface.shared_header",
+            "entry_label": "HOME",
+            "parent_page_id": null,
+            "parent_label": null,
+            "relation": "top_level_menu_entry",
+            "resolved_href": "https://www.matrixmassage.net",
+            "visible": true,
+            "visible_mobile_setting": true,
+            "verification": {
+              "status": "verified",
+              "verified_at_utc": "2026-12-08T04:25:01.891498+00:00",
+              "evidence_refs": [
+                "pilot.final_home_html"
+              ],
+              "scope": "Published header item hierarchy only; mobile setting is not mobile layout testing."
+            }
+          }
+        ],
+        "navigation_coverage": {
+          "checked_surface_ids": [
+            "surface.shared_header"
+          ],
+          "status": "observed_in_checked_menu",
+          "all_navigation_surfaces_audited": false
+        },
+        "seo_parent": {
+          "status": "unresolved_authoring_setting",
+          "parent_page_id": null,
+          "basis": "No persisted native SEO-parent field readback is included in the local pilot evidence; do not infer it from URL depth or header hierarchy."
+        }
+      },
+      "historical_alias_ids": [],
+      "alias_inventory_complete_for_page": false,
+      "content_verification": {
+        "status": "not_content_audited",
+        "scope": [
+          "Incoming Waxing dependency and URL/canonical checks only; no broad approval or verification of this page content."
+        ],
+        "evidence_refs": [
+          "pilot.final_home_html",
+          "pilot.final_runtime"
+        ]
+      },
+      "known_dependency_ids": [
+        "dep.home.renderer",
+        "dep.home.seo_mirror",
+        "dep.home.startup_part1"
+      ],
+      "alias_coverage_note": "Aliases of this dependency page were outside the pilot registry scope."
+    },
+    {
+      "page_id": "ualp6",
+      "display_name": "Spa & Beauty Services",
+      "record_role": "incoming_dependency_page",
+      "stable_id_source": "wix",
+      "url": {
+        "current_path": "/spa-and-beauty-services-salem-wi",
+        "canonical_url": "https://www.matrixmassage.net/spa-and-beauty-services-salem-wi",
+        "canonical_target_page_id": "ualp6",
+        "http_status": 200,
+        "verification": {
+          "status": "verified",
+          "verified_at_utc": "2026-12-08T04:25:01.891498+00:00",
+          "evidence_refs": [
+            "pilot.final_spa_html",
+            "pilot.final_runtime"
+          ],
+          "scope": "Canonical/URL availability within the pilot evidence scope; this is a historical checkpoint, not a new live read."
+        }
+      },
+      "parents": {
+        "canonical_parent": {
+          "relation": "site_root_namespace",
+          "parent_page_id": null,
+          "status": "verified_url_structure",
+          "scope": "Parent in the canonical URL namespace, not an alternate rel=canonical target and not proof of a native CMS/SEO parent field.",
+          "evidence_refs": [
+            "pilot.final_spa_html",
+            "pilot.final_runtime"
+          ]
+        },
+        "navigation_parents": [
+          {
+            "surface_id": "surface.shared_header",
+            "entry_label": "SPA & BEAUTY SERVICES",
+            "parent_page_id": null,
+            "parent_label": null,
+            "relation": "top_level_menu_entry",
+            "resolved_href": "https://www.matrixmassage.net/spa-and-beauty-services-salem-wi",
+            "visible": true,
+            "visible_mobile_setting": true,
+            "verification": {
+              "status": "verified",
+              "verified_at_utc": "2026-12-08T04:25:01.891498+00:00",
+              "evidence_refs": [
+                "pilot.final_home_html"
+              ],
+              "scope": "Published header item hierarchy only; mobile setting is not mobile layout testing."
+            }
+          }
+        ],
+        "navigation_coverage": {
+          "checked_surface_ids": [
+            "surface.shared_header"
+          ],
+          "status": "observed_in_checked_menu",
+          "all_navigation_surfaces_audited": false
+        },
+        "seo_parent": {
+          "status": "unresolved_authoring_setting",
+          "parent_page_id": null,
+          "basis": "No persisted native SEO-parent field readback is included in the local pilot evidence; do not infer it from URL depth or header hierarchy."
+        }
+      },
+      "historical_alias_ids": [],
+      "alias_inventory_complete_for_page": false,
+      "content_verification": {
+        "status": "not_content_audited",
+        "scope": [
+          "Incoming Waxing dependency and URL/canonical checks only; no broad approval or verification of this page content."
+        ],
+        "evidence_refs": [
+          "pilot.final_spa_html",
+          "pilot.final_runtime"
+        ]
+      },
+      "known_dependency_ids": [
+        "dep.spa.renderer",
+        "dep.spa.seo_mirror"
+      ],
+      "alias_coverage_note": "Aliases of this dependency page were outside the pilot registry scope."
+    },
+    {
+      "page_id": "o4xqo",
+      "display_name": "All Pages",
+      "record_role": "incoming_dependency_page",
+      "stable_id_source": "wix",
+      "url": {
+        "current_path": "/all-pages",
+        "canonical_url": "https://www.matrixmassage.net/all-pages",
+        "canonical_target_page_id": "o4xqo",
+        "http_status": 200,
+        "verification": {
+          "status": "verified",
+          "verified_at_utc": "2026-12-08T04:17:13.943626+00:00",
+          "evidence_refs": [
+            "pilot.initial_http_qa",
+            "pilot.preflight"
+          ],
+          "scope": "Canonical/URL availability within the pilot evidence scope; this is a historical checkpoint, not a new live read."
+        }
+      },
+      "parents": {
+        "canonical_parent": {
+          "relation": "site_root_namespace",
+          "parent_page_id": null,
+          "status": "verified_url_structure",
+          "scope": "Parent in the canonical URL namespace, not an alternate rel=canonical target and not proof of a native CMS/SEO parent field.",
+          "evidence_refs": [
+            "pilot.initial_http_qa",
+            "pilot.preflight"
+          ]
+        },
+        "navigation_parents": [],
+        "navigation_coverage": {
+          "checked_surface_ids": [
+            "surface.shared_header"
+          ],
+          "status": "not_present_in_checked_menu",
+          "all_navigation_surfaces_audited": false
+        },
+        "seo_parent": {
+          "status": "unresolved_authoring_setting",
+          "parent_page_id": null,
+          "basis": "No persisted native SEO-parent field readback is included in the local pilot evidence; do not infer it from URL depth or header hierarchy."
+        }
+      },
+      "historical_alias_ids": [],
+      "alias_inventory_complete_for_page": false,
+      "content_verification": {
+        "status": "not_content_audited",
+        "scope": [
+          "Incoming Waxing dependency and URL/canonical checks only; no broad approval or verification of this page content."
+        ],
+        "evidence_refs": [
+          "pilot.initial_http_qa",
+          "pilot.preflight"
+        ]
+      },
+      "known_dependency_ids": [
+        "dep.directory.waxing"
+      ],
+      "alias_coverage_note": "Aliases of this dependency page were outside the pilot registry scope."
+    },
+    {
+      "page_id": "i4qul",
+      "display_name": "Spa Services near Paddock Lake",
+      "record_role": "incoming_dependency_page",
+      "stable_id_source": "wix",
+      "url": {
+        "current_path": "/spa-services-near-paddock-lake-wi",
+        "canonical_url": "https://www.matrixmassage.net/spa-services-near-paddock-lake-wi",
+        "canonical_target_page_id": "i4qul",
+        "http_status": 200,
+        "verification": {
+          "status": "verified",
+          "verified_at_utc": "2026-12-08T04:17:13.943626+00:00",
+          "evidence_refs": [
+            "pilot.initial_http_qa",
+            "pilot.preflight"
+          ],
+          "scope": "Canonical/URL availability within the pilot evidence scope; this is a historical checkpoint, not a new live read."
+        }
+      },
+      "parents": {
+        "canonical_parent": {
+          "relation": "site_root_namespace",
+          "parent_page_id": null,
+          "status": "verified_url_structure",
+          "scope": "Parent in the canonical URL namespace, not an alternate rel=canonical target and not proof of a native CMS/SEO parent field.",
+          "evidence_refs": [
+            "pilot.initial_http_qa",
+            "pilot.preflight"
+          ]
+        },
+        "navigation_parents": [],
+        "navigation_coverage": {
+          "checked_surface_ids": [
+            "surface.shared_header"
+          ],
+          "status": "not_present_in_checked_menu",
+          "all_navigation_surfaces_audited": false
+        },
+        "seo_parent": {
+          "status": "unresolved_authoring_setting",
+          "parent_page_id": null,
+          "basis": "No persisted native SEO-parent field readback is included in the local pilot evidence; do not infer it from URL depth or header hierarchy."
+        }
+      },
+      "historical_alias_ids": [],
+      "alias_inventory_complete_for_page": false,
+      "content_verification": {
+        "status": "not_content_audited",
+        "scope": [
+          "Incoming Waxing dependency and URL/canonical checks only; no broad approval or verification of this page content."
+        ],
+        "evidence_refs": [
+          "pilot.initial_http_qa",
+          "pilot.preflight"
+        ]
+      },
+      "known_dependency_ids": [
+        "dep.paddock.waxing"
+      ],
+      "alias_coverage_note": "Aliases of this dependency page were outside the pilot registry scope."
+    }
+  ],
+  "shared_surfaces": [
+    {
+      "surface_id": "surface.shared_header",
+      "kind": "native_wix_menu",
+      "native_component_id": "comp-me0djchh",
+      "shared": true,
+      "scope": "Published header item tree; reference-vs-hardcoded storage not exposed by public output."
+    },
+    {
+      "surface_id": "surface.shared_footer_services",
+      "kind": "native_rich_text",
+      "native_component_id": "comp-mxbblmjt",
+      "velo_id": "text140",
+      "shared": true,
+      "scope": "Services footer link group only; revision-1554 design preserved."
+    },
+    {
+      "surface_id": "surface.pages_sitemap",
+      "kind": "generated_sitemap",
+      "url": "https://www.matrixmassage.net/pages-sitemap.xml",
+      "shared": true,
+      "scope": "Generated canonical route listing; no standalone file edit was performed."
+    }
+  ],
+  "historical_aliases": [
+    {
+      "alias_id": "alias.waxing.legacy_facials",
+      "target_page_id": "ganam",
+      "from_path": "/facials-salem-wi/hair-removal-waxing-salem-wi",
+      "from_url": "https://www.matrixmassage.net/facials-salem-wi/hair-removal-waxing-salem-wi",
+      "to_url": "https://www.matrixmassage.net/waxing-salem-wi",
+      "to_path": "/waxing-salem-wi",
+      "provider_rule_id": "6208f0b1-10d0-47c8-b080-feed002d928e",
+      "provider_rule_source": "PAGE_SLUG_RENAME",
+      "group_redirect": false,
+      "created_at_utc": "2026-12-08T04:16:13.838Z",
+      "http_status": 301,
+      "redirect_hops_to_target": 1,
+      "final_http_status": 200,
+      "status": "published_verified",
+      "verification": {
+        "status": "verified",
+        "verified_at_utc": "2026-12-08T04:25:54.680081+00:00",
+        "evidence_refs": [
+          "pilot.live_api_receipt",
+          "pilot.final_targeted_qa"
+        ],
+        "scope": "These three aliases only; this is not the complete site redirect inventory."
+      }
+    },
+    {
+      "alias_id": "alias.waxing.copy_head_spa",
+      "target_page_id": "ganam",
+      "from_path": "/copy-of-head-spa",
+      "from_url": "https://www.matrixmassage.net/copy-of-head-spa",
+      "to_url": "https://www.matrixmassage.net/waxing-salem-wi",
+      "to_path": "/waxing-salem-wi",
+      "provider_rule_id": "f6c6429f-cc7d-4b56-97ff-63b4116b5790",
+      "provider_rule_source": "PAGE_SLUG_RENAME",
+      "group_redirect": false,
+      "created_at_utc": "2026-12-08T04:16:13.838Z",
+      "http_status": 301,
+      "redirect_hops_to_target": 1,
+      "final_http_status": 200,
+      "status": "published_verified",
+      "verification": {
+        "status": "verified",
+        "verified_at_utc": "2026-12-08T04:25:54.680081+00:00",
+        "evidence_refs": [
+          "pilot.live_api_receipt",
+          "pilot.final_targeted_qa"
+        ],
+        "scope": "These three aliases only; this is not the complete site redirect inventory."
+      }
+    },
+    {
+      "alias_id": "alias.waxing.previous_primary",
+      "target_page_id": "ganam",
+      "from_path": "/spa-and-beauty-services-salem-wi/hair-removal-waxing-salem-wi",
+      "from_url": "https://www.matrixmassage.net/spa-and-beauty-services-salem-wi/hair-removal-waxing-salem-wi",
+      "to_url": "https://www.matrixmassage.net/waxing-salem-wi",
+      "to_path": "/waxing-salem-wi",
+      "provider_rule_id": "359521ce-b106-4f76-854c-0502a404f4a1",
+      "provider_rule_source": "PAGE_SLUG_RENAME",
+      "group_redirect": false,
+      "created_at_utc": "2026-12-08T04:14:47.687Z",
+      "http_status": 301,
+      "redirect_hops_to_target": 1,
+      "final_http_status": 200,
+      "status": "published_verified",
+      "verification": {
+        "status": "verified",
+        "verified_at_utc": "2026-12-08T04:25:54.680081+00:00",
+        "evidence_refs": [
+          "pilot.live_api_receipt",
+          "pilot.final_targeted_qa"
+        ],
+        "scope": "These three aliases only; this is not the complete site redirect inventory."
+      }
+    }
+  ],
+  "dependencies": [
+    {
+      "dependency_id": "dep.header.waxing",
+      "owner_page_id": null,
+      "target_page_id": "ganam",
+      "surface": "surface.shared_header",
+      "binding_type": "native_menu_entry",
+      "location": {
+        "component_id": "comp-me0djchh",
+        "entry_label": "WAXING",
+        "observed_navigation_parent_page_id": "ualp6",
+        "native_reference_kind": "not_exposed_by_public_output"
+      },
+      "current_target_url": "https://www.matrixmassage.net/waxing-salem-wi",
+      "old_target_url": "https://www.matrixmassage.net/spa-and-beauty-services-salem-wi/hair-removal-waxing-salem-wi",
+      "centrally_bound_to_registry": false,
+      "verification": {
+        "status": "verified",
+        "verified_at_utc": "2026-12-08T04:25:01.891498+00:00",
+        "evidence_refs": [
+          "pilot.final_home_html",
+          "pilot.final_targeted_qa"
+        ],
+        "scope": "Waxing URL dependency only; changing this seed alone does not update the live site."
+      }
+    },
+    {
+      "dependency_id": "dep.footer.waxing",
+      "owner_page_id": null,
+      "target_page_id": "ganam",
+      "surface": "surface.shared_footer_services",
+      "binding_type": "native_rich_text_href",
+      "location": {
+        "component_id": "comp-mxbblmjt",
+        "velo_id": "text140",
+        "anchor_text": "Waxing",
+        "target": "_blank",
+        "rel": [
+          "noreferrer",
+          "noopener"
+        ]
+      },
+      "current_target_url": "https://www.matrixmassage.net/waxing-salem-wi",
+      "old_target_url": "https://www.matrixmassage.net/spa-and-beauty-services-salem-wi/hair-removal-waxing-salem-wi",
+      "centrally_bound_to_registry": false,
+      "verification": {
+        "status": "verified",
+        "verified_at_utc": "2026-12-08T04:25:54.680081+00:00",
+        "evidence_refs": [
+          "pilot.initial_http_qa",
+          "pilot.final_targeted_qa",
+          "pilot.release_receipt"
+        ],
+        "scope": "Waxing URL dependency only; changing this seed alone does not update the live site."
+      },
+      "preservation_note": "Wix changed anchor/span nesting; semantic and computed white/underline presentation were preserved."
+    },
+    {
+      "dependency_id": "dep.directory.waxing",
+      "owner_page_id": "o4xqo",
+      "target_page_id": "ganam",
+      "surface": "native_directory",
+      "binding_type": "native_rich_text_href",
+      "location": {
+        "component_id": "comp-mxcnfths",
+        "velo_id": "text142",
+        "anchor_text": "Waxing"
+      },
+      "current_target_url": "https://www.matrixmassage.net/waxing-salem-wi",
+      "old_target_url": "https://www.matrixmassage.net/spa-and-beauty-services-salem-wi/hair-removal-waxing-salem-wi",
+      "centrally_bound_to_registry": false,
+      "verification": {
+        "status": "verified",
+        "verified_at_utc": "2026-12-08T04:17:13.943626+00:00",
+        "evidence_refs": [
+          "pilot.initial_http_qa",
+          "pilot.release_receipt"
+        ],
+        "scope": "Waxing URL dependency only; changing this seed alone does not update the live site."
+      }
+    },
+    {
+      "dependency_id": "dep.paddock.waxing",
+      "owner_page_id": "i4qul",
+      "target_page_id": "ganam",
+      "surface": "native_button",
+      "binding_type": "native_button_href",
+      "location": {
+        "component_id": "comp-mvu2x0co",
+        "anchor_text": "EXPLORE WAXING"
+      },
+      "current_target_url": "https://www.matrixmassage.net/waxing-salem-wi",
+      "old_target_url": "https://www.matrixmassage.net/spa-and-beauty-services-salem-wi/hair-removal-waxing-salem-wi",
+      "centrally_bound_to_registry": false,
+      "verification": {
+        "status": "verified",
+        "verified_at_utc": "2026-12-08T04:17:13.943626+00:00",
+        "evidence_refs": [
+          "pilot.initial_http_qa",
+          "pilot.release_receipt"
+        ],
+        "scope": "Waxing URL dependency only; changing this seed alone does not update the live site."
+      }
+    },
+    {
+      "dependency_id": "dep.home.renderer",
+      "owner_page_id": "ghmgt",
+      "target_page_id": "ganam",
+      "surface": "custom_element_visible_body",
+      "binding_type": "immutable_javascript_href",
+      "location": {
+        "component_id": "comp-mw5v2dtc",
+        "velo_id": "matrixHomePage",
+        "tag_name": "matrix-home-page",
+        "repository": "MatrixMassageBodywork-droid/matrix-wix-components",
+        "repository_path": "pages/navigation/waxing-url-pilot-2026-12-07/home-renderer.js",
+        "immutable_commit": "1e2402295c71f6fe63f02bf343ad1f7aa93a677c",
+        "source_url": "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@1e2402295c71f6fe63f02bf343ad1f7aa93a677c/pages/navigation/waxing-url-pilot-2026-12-07/home-renderer.js"
+      },
+      "current_target_url": "https://www.matrixmassage.net/waxing-salem-wi",
+      "old_target_url": "https://www.matrixmassage.net/spa-and-beauty-services-salem-wi/hair-removal-waxing-salem-wi",
+      "centrally_bound_to_registry": false,
+      "verification": {
+        "status": "verified",
+        "verified_at_utc": "2026-12-08T04:25:01.891498+00:00",
+        "evidence_refs": [
+          "pilot.final_runtime",
+          "pilot.cdn_verification",
+          "pilot.source_publication"
+        ],
+        "scope": "Waxing URL dependency only; changing this seed alone does not update the live site."
+      },
+      "source_sha256": "c9a3d4603e5b16f0e2108163338e954c30a3d7650cb7e7a45433b220eebd3b45",
+      "expected_old_url_count": 0,
+      "expected_new_url_count": 1
+    },
+    {
+      "dependency_id": "dep.home.seo_mirror",
+      "owner_page_id": "ghmgt",
+      "target_page_id": "ganam",
+      "surface": "velo_seo_markup",
+      "binding_type": "page_code_html_literal",
+      "location": {
+        "component_id": "comp-mw5v2dtc",
+        "velo_id": "matrixHomePage",
+        "property": "seoMarkup"
+      },
+      "current_target_url": "https://www.matrixmassage.net/waxing-salem-wi",
+      "old_target_url": "https://www.matrixmassage.net/spa-and-beauty-services-salem-wi/hair-removal-waxing-salem-wi",
+      "centrally_bound_to_registry": false,
+      "verification": {
+        "status": "verified",
+        "verified_at_utc": "2026-12-08T04:25:54.680081+00:00",
+        "evidence_refs": [
+          "pilot.final_targeted_qa",
+          "pilot.home.code_after"
+        ],
+        "scope": "Waxing URL dependency only; changing this seed alone does not update the live site."
+      },
+      "code_before_evidence_ref": "pilot.home.code_before",
+      "code_after_evidence_ref": "pilot.home.code_after",
+      "exact_one_url_substitution": true,
+      "preserve": [
+        "public/matrixPromoUi import/call and existing handlers"
+      ]
+    },
+    {
+      "dependency_id": "dep.spa.renderer",
+      "owner_page_id": "ualp6",
+      "target_page_id": "ganam",
+      "surface": "custom_element_visible_body",
+      "binding_type": "immutable_javascript_href",
+      "location": {
+        "component_id": "comp-mw4g7nbh",
+        "velo_id": "matrixSpaMain",
+        "tag_name": "matrix-spa-main",
+        "repository": "MatrixMassageBodywork-droid/matrix-wix-components",
+        "repository_path": "pages/navigation/waxing-url-pilot-2026-12-07/spa-renderer.js",
+        "immutable_commit": "1e2402295c71f6fe63f02bf343ad1f7aa93a677c",
+        "source_url": "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@1e2402295c71f6fe63f02bf343ad1f7aa93a677c/pages/navigation/waxing-url-pilot-2026-12-07/spa-renderer.js"
+      },
+      "current_target_url": "https://www.matrixmassage.net/waxing-salem-wi",
+      "old_target_url": "https://www.matrixmassage.net/spa-and-beauty-services-salem-wi/hair-removal-waxing-salem-wi",
+      "centrally_bound_to_registry": false,
+      "verification": {
+        "status": "verified",
+        "verified_at_utc": "2026-12-08T04:25:01.891498+00:00",
+        "evidence_refs": [
+          "pilot.final_runtime",
+          "pilot.cdn_verification",
+          "pilot.source_publication"
+        ],
+        "scope": "Waxing URL dependency only; changing this seed alone does not update the live site."
+      },
+      "source_sha256": "24b1d2dcb198783597172453c4aa9f3f8e3613cc4fa737c19c29fdb4c0115483",
+      "expected_old_url_count": 0,
+      "expected_new_url_count": 1
+    },
+    {
+      "dependency_id": "dep.spa.seo_mirror",
+      "owner_page_id": "ualp6",
+      "target_page_id": "ganam",
+      "surface": "velo_seo_markup",
+      "binding_type": "page_code_html_literal",
+      "location": {
+        "component_id": "comp-mw4g7nbh",
+        "velo_id": "matrixSpaMain",
+        "property": "seoMarkup"
+      },
+      "current_target_url": "https://www.matrixmassage.net/waxing-salem-wi",
+      "old_target_url": "https://www.matrixmassage.net/spa-and-beauty-services-salem-wi/hair-removal-waxing-salem-wi",
+      "centrally_bound_to_registry": false,
+      "verification": {
+        "status": "verified",
+        "verified_at_utc": "2026-12-08T04:25:54.680081+00:00",
+        "evidence_refs": [
+          "pilot.final_targeted_qa",
+          "pilot.spa.code_after"
+        ],
+        "scope": "Waxing URL dependency only; changing this seed alone does not update the live site."
+      },
+      "code_before_evidence_ref": "pilot.spa.code_before",
+      "code_after_evidence_ref": "pilot.spa.code_after",
+      "exact_one_url_substitution": true,
+      "preserve": [
+        "Current Bristol and Twin Lakes/Genoa City regional paragraph"
+      ]
+    },
+    {
+      "dependency_id": "dep.home.startup_part1",
+      "owner_page_id": "ghmgt",
+      "target_page_id": "ganam",
+      "surface": "custom_code_head_snippet",
+      "binding_type": "html_javascript_literal",
+      "location": {
+        "custom_code_id": "efc38ff7-bf28-4170-8685-b2bff22bbe79",
+        "name": "Matrix HOME — instant content 1 of 2",
+        "pages": [
+          "ghmgt"
+        ],
+        "position": "head",
+        "load_once": false,
+        "category": "ESSENTIAL"
+      },
+      "current_target_url": "https://www.matrixmassage.net/waxing-salem-wi",
+      "old_target_url": "https://www.matrixmassage.net/spa-and-beauty-services-salem-wi/hair-removal-waxing-salem-wi",
+      "centrally_bound_to_registry": false,
+      "verification": {
+        "status": "verified",
+        "verified_at_utc": "2026-12-08T04:25:54.680081+00:00",
+        "evidence_refs": [
+          "pilot.live_api_receipt",
+          "pilot.final_home_html",
+          "pilot.final_targeted_qa"
+        ],
+        "scope": "Waxing URL dependency only; changing this seed alone does not update the live site."
+      },
+      "related_unchanged_part2_id": "f222d34c-8cac-4b08-af23-5b47c7451c20",
+      "rendering_order_risk": "This early snippet can define matrix-home-page before its external renderer, masking a stale renderer source property."
+    },
+    {
+      "dependency_id": "dep.waxing.canonical",
+      "owner_page_id": "ganam",
+      "target_page_id": "ganam",
+      "surface": "native_seo_canonical",
+      "binding_type": "canonical_url_setting",
+      "location": {
+        "page_id": "ganam",
+        "selector": "link[rel=canonical]"
+      },
+      "current_target_url": "https://www.matrixmassage.net/waxing-salem-wi",
+      "old_target_url": "https://www.matrixmassage.net/spa-and-beauty-services-salem-wi/hair-removal-waxing-salem-wi",
+      "centrally_bound_to_registry": false,
+      "verification": {
+        "status": "verified",
+        "verified_at_utc": "2026-12-08T04:25:54.680081+00:00",
+        "evidence_refs": [
+          "pilot.final_targeted_qa"
+        ],
+        "scope": "Waxing URL dependency only; changing this seed alone does not update the live site."
+      }
+    },
+    {
+      "dependency_id": "dep.waxing.og_url",
+      "owner_page_id": "ganam",
+      "target_page_id": "ganam",
+      "surface": "native_seo_open_graph",
+      "binding_type": "metadata_url_setting",
+      "location": {
+        "page_id": "ganam",
+        "property": "og:url"
+      },
+      "current_target_url": "https://www.matrixmassage.net/waxing-salem-wi",
+      "old_target_url": "https://www.matrixmassage.net/spa-and-beauty-services-salem-wi/hair-removal-waxing-salem-wi",
+      "centrally_bound_to_registry": false,
+      "verification": {
+        "status": "verified",
+        "verified_at_utc": "2026-12-08T04:25:54.680081+00:00",
+        "evidence_refs": [
+          "pilot.final_targeted_qa"
+        ],
+        "scope": "Waxing URL dependency only; changing this seed alone does not update the live site."
+      }
+    },
+    {
+      "dependency_id": "dep.waxing.geo_schema",
+      "owner_page_id": "ganam",
+      "target_page_id": "ganam",
+      "surface": "native_jsonld",
+      "binding_type": "jsonld_url_field",
+      "location": {
+        "page_id": "ganam",
+        "display_name": "GEO Waxing Schema",
+        "schema_type_id": "je05pkEa",
+        "jsonld_type": "HealthAndBeautyBusiness",
+        "json_field": "url"
+      },
+      "current_target_url": "https://www.matrixmassage.net/waxing-salem-wi",
+      "old_target_url": "https://www.matrixmassage.net/spa-and-beauty-services-salem-wi/hair-removal-waxing-salem-wi",
+      "centrally_bound_to_registry": false,
+      "verification": {
+        "status": "verified",
+        "verified_at_utc": "2026-12-08T04:25:54.680081+00:00",
+        "evidence_refs": [
+          "pilot.preflight",
+          "pilot.live_api_receipt",
+          "pilot.final_targeted_qa"
+        ],
+        "scope": "Waxing URL dependency only; changing this seed alone does not update the live site."
+      }
+    },
+    {
+      "dependency_id": "dep.waxing.pages_sitemap",
+      "owner_page_id": "ganam",
+      "target_page_id": "ganam",
+      "surface": "surface.pages_sitemap",
+      "binding_type": "generated_sitemap_entry",
+      "location": {
+        "sitemap_url": "https://www.matrixmassage.net/pages-sitemap.xml",
+        "new_url_count": 1,
+        "old_and_alias_url_count": 0
+      },
+      "current_target_url": "https://www.matrixmassage.net/waxing-salem-wi",
+      "old_target_url": "https://www.matrixmassage.net/spa-and-beauty-services-salem-wi/hair-removal-waxing-salem-wi",
+      "centrally_bound_to_registry": false,
+      "verification": {
+        "status": "verified",
+        "verified_at_utc": "2026-12-08T04:17:13.943626+00:00",
+        "evidence_refs": [
+          "pilot.initial_http_qa"
+        ],
+        "scope": "Waxing URL dependency only; changing this seed alone does not update the live site."
+      }
+    }
+  ],
+  "migration_history": [
+    {
+      "migration_id": "migration.waxing.2026-12-07",
+      "page_id": "ganam",
+      "change_type": "single_page_url_hierarchy_change",
+      "from_url": "https://www.matrixmassage.net/spa-and-beauty-services-salem-wi/hair-removal-waxing-salem-wi",
+      "to_url": "https://www.matrixmassage.net/waxing-salem-wi",
+      "status": "published_verified",
+      "approval_basis": "Explicit user go-ahead for one-page pilot; no future migration approval is implied.",
+      "first_publication_local": "2026-12-07 22:14",
+      "final_publication_local": "2026-12-07 22:24",
+      "timezone": "America/Chicago",
+      "overall_public_site_revision": 1568,
+      "alias_ids": [
+        "alias.waxing.legacy_facials",
+        "alias.waxing.copy_head_spa",
+        "alias.waxing.previous_primary"
+      ],
+      "dependency_ids": [
+        "dep.header.waxing",
+        "dep.footer.waxing",
+        "dep.directory.waxing",
+        "dep.paddock.waxing",
+        "dep.home.renderer",
+        "dep.home.seo_mirror",
+        "dep.spa.renderer",
+        "dep.spa.seo_mirror",
+        "dep.home.startup_part1",
+        "dep.waxing.canonical",
+        "dep.waxing.og_url",
+        "dep.waxing.geo_schema",
+        "dep.waxing.pages_sitemap"
+      ],
+      "renderer_commit": "1e2402295c71f6fe63f02bf343ad1f7aa93a677c",
+      "source_branch": "waxing-url-pilot-2026-12-07",
+      "preserved": [
+        "Native page ganam identity and Waxing body",
+        "Existing title/description, FAQs, photos, genuine review section comp-mposjgn94",
+        "Booking destinations and Home promotion integration",
+        "Spa regional paragraph and completed footer design"
+      ],
+      "initial_qa": {
+        "completed_at_utc": "2026-12-08T04:17:13.943626+00:00",
+        "counts": {
+          "pass": 126,
+          "unknown": 5,
+          "fail": 1
+        },
+        "evidence_ref": "pilot.initial_http_qa",
+        "report_retained_unchanged": true
+      },
+      "final_targeted_qa": {
+        "completed_at_utc": "2026-12-08T04:25:54.680081+00:00",
+        "counts": {
+          "pass": 60,
+          "fail": 0,
+          "unknown": 0
+        },
+        "scope": "Targeted public HTTP/source regression after correction of the two custom-element renderer source properties.",
+        "evidence_ref": "pilot.final_targeted_qa"
+      },
+      "resolved_issues": [
+        {
+          "issue": "Strict footer serialization difference",
+          "resolution": "Only rich-text anchor/span nesting changed; semantic style/link preservation and computed white/underline presentation were verified.",
+          "evidence_refs": [
+            "pilot.footer_diagnosis",
+            "pilot.release_receipt"
+          ]
+        },
+        {
+          "issue": "Source URL textfields initially did not persist both selected custom-element sources",
+          "resolution": "Commit native source setting with Update, reopen settings, publish, then read actual public feature definitions. Both final source pins verified.",
+          "evidence_refs": [
+            "pilot.release_receipt",
+            "pilot.final_runtime"
+          ]
+        },
+        {
+          "issue": "Home early snippet could mask stale Home renderer",
+          "resolution": "Audit startup snippet, renderer and Velo SEO mirror separately; final old URL count is zero in all three.",
+          "evidence_refs": [
+            "pilot.final_home_html",
+            "pilot.final_runtime",
+            "pilot.final_targeted_qa"
+          ]
+        }
+      ],
+      "receipt_refs": [
+        "project.release_receipt",
+        "project.evidence_archive"
+      ],
+      "rollback": {
+        "status": "not_executed_not_needed",
+        "requires_fresh_current_state_comparison": true,
+        "whole_site_restore_allowed": false,
+        "page_id_must_be_retained": "ganam",
+        "before_code_refs": [
+          "pilot.home.code_before",
+          "pilot.spa.code_before"
+        ],
+        "after_code_refs": [
+          "pilot.home.code_after",
+          "pilot.spa.code_after"
+        ],
+        "original_home_renderer_url": "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@0b75f27400c2149b99c51c2e9a1218ad8b3bfe16/pages/home/image-update-2026-11-30/renderer.js",
+        "original_spa_renderer_url": "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@e0a12d1366a3f6a9e70eee179fa348da90a60874/checkpoints/seo-approved-drafts-2026-11-12/links/candidates/spa-renderer.js",
+        "original_alias_definitions_evidence_ref": "pilot.preflight",
+        "limits": "Reverse only this pilot URL/canonical/schema/link/source/redirect changes, preserving intervening edits, footer design, controller behavior and unrelated redirect rules."
+      }
+    }
+  ],
+  "monitoring": {
+    "status": "historical_checkpoint_only",
+    "continuous_monitoring_configured_by_seed": false,
+    "next_scheduled_check": null,
+    "search_baseline": {
+      "page_id": "ganam",
+      "url": "https://www.matrixmassage.net/spa-and-beauty-services-salem-wi/hair-removal-waxing-salem-wi",
+      "inspection_created_at_utc": "2026-12-08T03:36:51.575Z",
+      "coverage_state": "Discovered - currently not indexed",
+      "verdict": "NEUTRAL",
+      "performance_window_start": "2026-09-06",
+      "performance_window_end": "2026-12-04",
+      "page_row_returned": false,
+      "interpretation": "No page row returned; do not convert this into a claim that every metric is zero.",
+      "evidence_refs": [
+        "pilot.preflight"
+      ]
+    },
+    "optional_indexing_request": {
+      "page_id": "ganam",
+      "attempt_count": 1,
+      "accepted": false,
+      "status": "blocked_api_capability_only",
+      "http_status": 400,
+      "error_code": "INVALID_ARGUMENT",
+      "rule": "HOME_PAGE_ONLY",
+      "message": "only the site's home page (https://www.matrixmassage.net/) can be submitted for indexing",
+      "homepage_substitution_attempted": false,
+      "retry_attempted": false,
+      "migration_is_blocked": false,
+      "evidence_refs": [
+        "pilot.release_receipt",
+        "project.release_receipt"
+      ]
+    },
+    "unverified_outcomes": [
+      "Google indexing after migration",
+      "Future ranking/traffic effects",
+      "Native mobile and physical-device behavior in this pilot",
+      "Completed booking transactions"
+    ],
+    "desktop_tested_scope": [
+      "Waxing clientWidth equals scrollWidth at 1348px",
+      "All 8 FAQs opened with visible answers and closed",
+      "Home Explore Waxing click reached new URL",
+      "Spa actual script source and visible Waxing href verified"
+    ],
+    "final_targeted_regression_limits": [
+      "No JavaScript execution or new browser interaction in this regression.",
+      "No repeat of the 37 unrelated-route checks; their original results are preserved.",
+      "No repeat of original sitemap checks because this correction changed only renderer source properties.",
+      "Google indexing and future ranking/traffic outcomes remain untested; no GSC mutation was performed."
+    ]
+  },
+  "evidence_index": [
+    {
+      "evidence_id": "pilot.preflight",
+      "kind": "local_artifact",
+      "artifact_relative_to_pilot_root": "preflight.json",
+      "sha256": "33b40f15dc3a784d625e4daf569518e2b36a23d640e4f42748a425838b301a28",
+      "scope": "Prior page IDs/canonicals, Waxing-only SEO/indexing baseline and original redirect definitions. Other-page analytics are intentionally not copied into the seed.",
+      "canonical_evidence_ref": "project.evidence_archive"
+    },
+    {
+      "evidence_id": "pilot.link_inventory",
+      "kind": "local_artifact",
+      "artifact_relative_to_pilot_root": "link-inventory.json",
+      "sha256": "5064c4e344b687d0b5aecae3ebefda0647d5c31ac68c584afd20a24cb077266e",
+      "scope": "Baseline native Waxing-link locations in fetched public pages; not a full current content inventory.",
+      "canonical_evidence_ref": "project.evidence_archive"
+    },
+    {
+      "evidence_id": "pilot.release_receipt",
+      "kind": "local_artifact",
+      "artifact_relative_to_pilot_root": "Matrix-Waxing-URL-Pilot-Release-2026-12-07.md",
+      "sha256": "c411de492002cae31f0fce8dac94d4fa5ad925cff6bfdf80c9730c6b915bf5dd",
+      "scope": "Final publication, native browser checks, optional indexing rejection, boundaries and source provenance.",
+      "canonical_evidence_ref": "project.release_receipt"
+    },
+    {
+      "evidence_id": "pilot.initial_http_qa",
+      "kind": "local_artifact",
+      "artifact_relative_to_pilot_root": "verification-20261208T041631.823965Z/verification.json",
+      "sha256": "7450e23994ac6cf2d78c40690eb443b01a71d8f052c86fcb401d69727bdbc147",
+      "scope": "Initial broad HTTP/source checks at first publication; later source corrections are documented separately.",
+      "canonical_evidence_ref": "project.evidence_archive"
+    },
+    {
+      "evidence_id": "pilot.footer_diagnosis",
+      "kind": "local_artifact",
+      "artifact_relative_to_pilot_root": "verification-20261208T041631.823965Z/footer-diagnosis.json",
+      "sha256": "c988f19f9dc7ae2d5541a8bd08a402944fd00a5f9b08f599a3485889364b3aa9",
+      "scope": "Rich-text nesting difference; semantic text/style/link equivalence, with computed-style confirmation recorded in release receipt.",
+      "canonical_evidence_ref": "project.evidence_archive"
+    },
+    {
+      "evidence_id": "pilot.final_targeted_qa",
+      "kind": "local_artifact",
+      "artifact_relative_to_pilot_root": "final-targeted-20261208T042546.222471Z/receipt.json",
+      "sha256": "9158100de1ae4e1b10a56c1852b5258f8543573518cf7744f5e44f5b5dbc7a5c",
+      "scope": "60 final scoped HTTP/source checks; no whole-site or mobile certification.",
+      "canonical_evidence_ref": "project.evidence_archive"
+    },
+    {
+      "evidence_id": "pilot.final_runtime",
+      "kind": "local_artifact",
+      "artifact_relative_to_pilot_root": "runtime-diagnosis/final-runtime-verification.json",
+      "sha256": "7c196f376d38975ac47606515d0545b9ffd7333582e9f651617845e38fdd8c2e",
+      "scope": "Both final runtime source definitions and overall public revision 1568.",
+      "canonical_evidence_ref": "project.evidence_archive"
+    },
+    {
+      "evidence_id": "pilot.final_home_features",
+      "kind": "local_artifact",
+      "artifact_relative_to_pilot_root": "runtime-diagnosis/home.final.features.json",
+      "sha256": "a41e1a8adfa5e716f55e7b8104f071e65448cfacc341416a99326befc49ab5dd",
+      "scope": "Published Home custom-element source property.",
+      "canonical_evidence_ref": "project.evidence_archive"
+    },
+    {
+      "evidence_id": "pilot.final_spa_features",
+      "kind": "local_artifact",
+      "artifact_relative_to_pilot_root": "runtime-diagnosis/spa.final.features.json",
+      "sha256": "50ae67f963d5306fc1f6b2c4162a344ba02deba1058e9be268b2d35d1415f815",
+      "scope": "Published Spa custom-element source property.",
+      "canonical_evidence_ref": "project.evidence_archive"
+    },
+    {
+      "evidence_id": "pilot.final_home_html",
+      "kind": "local_artifact",
+      "artifact_relative_to_pilot_root": "runtime-diagnosis/home.final.html",
+      "sha256": "cb979ca03cfd4b4e1e1f964ed82244aa6fe792a2c443acde55fcec0cccaebee5",
+      "scope": "Published header navigation tree, Home SEO mirror, canonical and Home-only startup snippet.",
+      "canonical_evidence_ref": "project.evidence_archive"
+    },
+    {
+      "evidence_id": "pilot.final_spa_html",
+      "kind": "local_artifact",
+      "artifact_relative_to_pilot_root": "runtime-diagnosis/spa.final.html",
+      "sha256": "24fea5193561d8fb0f5f55e4b5812d81ee8b4704d4ba617549e10a6e4803d49f",
+      "scope": "Published Spa SEO mirror and canonical.",
+      "canonical_evidence_ref": "project.evidence_archive"
+    },
+    {
+      "evidence_id": "pilot.live_api_receipt",
+      "kind": "local_artifact",
+      "artifact_relative_to_pilot_root": "live-api-receipt.json",
+      "sha256": "5169553ecbdb0cf98adad51ff47eccb8f6b5617b656d75d2622f67e6898100e6",
+      "scope": "Verified Home startup settings, GEO Waxing schema URL and three final redirect IDs.",
+      "canonical_evidence_ref": "project.evidence_archive"
+    },
+    {
+      "evidence_id": "pilot.source_metadata",
+      "kind": "local_artifact",
+      "artifact_relative_to_pilot_root": "source-patches/source-metadata.json",
+      "sha256": "922716cb69087789784ae93450077e13b31cf7025a8bc62a991661fe7022a31d",
+      "scope": "Original and changed immutable source provenance; older candidate entries are historical.",
+      "canonical_evidence_ref": "project.evidence_archive"
+    },
+    {
+      "evidence_id": "pilot.source_publication",
+      "kind": "local_artifact",
+      "artifact_relative_to_pilot_root": "source-patches/PUBLISHED-SOURCE-RECEIPT.md",
+      "sha256": "3c1054ff4804cb4f498a714a2b2e3095801a23ef4cdf4bc2063f0a8e162af1ad",
+      "scope": "Only two public renderer assets were added to an isolated GitHub branch.",
+      "canonical_evidence_ref": "project.evidence_archive"
+    },
+    {
+      "evidence_id": "pilot.cdn_verification",
+      "kind": "local_artifact",
+      "artifact_relative_to_pilot_root": "source-patches/github-cdn-verification.json",
+      "sha256": "1d52dea6f9eb3cbfca84e3574532b7c69291e1ffddfd186ddc5798a1da930b9f",
+      "scope": "HTTP 200 and exact candidate bytes for both final immutable renderers.",
+      "canonical_evidence_ref": "project.evidence_archive"
+    },
+    {
+      "evidence_id": "pilot.home.code_before",
+      "kind": "local_artifact",
+      "artifact_relative_to_pilot_root": "home-page-code.editor-before.js",
+      "sha256": "14a23aeb2b7163e300319f1fc115843eac6832f9255d73da3d4fda6e727f023e",
+      "scope": "Fresh editor page code capture; full-file rollback requires a fresh unchanged-after comparison.",
+      "canonical_evidence_ref": "project.evidence_archive"
+    },
+    {
+      "evidence_id": "pilot.home.code_after",
+      "kind": "local_artifact",
+      "artifact_relative_to_pilot_root": "home-page-code.editor-after.js",
+      "sha256": "d09b15d189de8c5c9cb5be3f102e6debe842ba73edf0e1720b5e16339756090b",
+      "scope": "Fresh editor page code capture; full-file rollback requires a fresh unchanged-after comparison.",
+      "canonical_evidence_ref": "project.evidence_archive"
+    },
+    {
+      "evidence_id": "pilot.spa.code_before",
+      "kind": "local_artifact",
+      "artifact_relative_to_pilot_root": "spa-page-code.editor-before.js",
+      "sha256": "0b8f02cc5987b87bb0aa899f5eae1c5aa9e98186b443e34f9ebf3e58095e9307",
+      "scope": "Fresh editor page code capture; full-file rollback requires a fresh unchanged-after comparison.",
+      "canonical_evidence_ref": "project.evidence_archive"
+    },
+    {
+      "evidence_id": "pilot.spa.code_after",
+      "kind": "local_artifact",
+      "artifact_relative_to_pilot_root": "spa-page-code.editor-after.js",
+      "sha256": "44e96c9dc23186d2bb5a44baf1a02edcf56ae6fc941e35119bfefc3c9e2de375",
+      "scope": "Fresh editor page code capture; full-file rollback requires a fresh unchanged-after comparison.",
+      "canonical_evidence_ref": "project.evidence_archive"
+    },
+    {
+      "evidence_id": "project.current_checkpoint",
+      "kind": "canonical_project_document",
+      "provider": "google_drive",
+      "provider_file_id": "1nGRF6PxQ-otAccE9-y9h_dgGopD2qWyXt5m0AywRVpQ",
+      "url": "https://docs.google.com/document/d/1nGRF6PxQ-otAccE9-y9h_dgGopD2qWyXt5m0AywRVpQ/edit",
+      "updated_at_utc": "2026-12-08T04:29:23Z",
+      "verification_basis": "Current Google Drive document read back during plugin update; top entry confirms final public revision 1568.",
+      "scope": "Latest authoritative project checkpoint, after pilot publication."
+    },
+    {
+      "evidence_id": "project.release_receipt",
+      "kind": "canonical_project_document",
+      "provider": "google_drive",
+      "provider_file_id": "1bKnqD8FDrIALEYHYF1QRg4t7v9cvhuG2",
+      "url": "https://docs.google.com/document/d/1bKnqD8FDrIALEYHYF1QRg4t7v9cvhuG2/edit",
+      "local_content_evidence_ref": "pilot.release_receipt",
+      "verification_basis": "Successful Drive upload/readback receipt retained in the completed pilot record.",
+      "scope": "Final Waxing release receipt."
+    },
+    {
+      "evidence_id": "project.evidence_archive",
+      "kind": "canonical_evidence_archive",
+      "provider": "google_drive",
+      "provider_file_id": "1MNe7q7N9WmFf_kesGxvgHtqdA8DYqEV5",
+      "url": "https://drive.google.com/file/d/1MNe7q7N9WmFf_kesGxvgHtqdA8DYqEV5/view?usp=drivesdk",
+      "file_count": 206,
+      "bytes": 17153553,
+      "sha256": "6a74c818ebd6790b0e8b24ebdbc08e839d0d808d06c08686494e12ee75c4827a",
+      "excludes_final_release_receipt": true,
+      "verification_basis": "Successful Drive archive upload receipt retained in the completed pilot record.",
+      "scope": "Canonical pilot evidence archive, not a complete site export."
+    },
+    {
+      "evidence_id": "project.footer_baseline",
+      "kind": "canonical_project_document",
+      "provider": "google_drive",
+      "provider_file_id": "1r54awWDHVISCyXxX7AhwgOJv9w248ydf",
+      "url": "https://drive.google.com/file/d/1r54awWDHVISCyXxX7AhwgOJv9w248ydf/view",
+      "scope": "Preserved December 7 footer design, published revision 1554; superseded only for Waxing href."
+    }
+  ],
+  "canonical_registry_location": {
+    "repository": "MatrixMassageBodywork-droid/matrix-wix-components",
+    "path": "docs/website-architecture/url-registry.json",
+    "project_document_references_are_separate": true,
+    "record_role": "initial_canonical_registry_seeded_from_verified_pilot"
+  }
+}

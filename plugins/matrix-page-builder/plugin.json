@@ -19,12 +19,19 @@
         ],
         "developerName": "Matrix Massage",
         "displayName": "Matrix Page Builder",
-        "longDescription": "Reuse the approved Matrix service-page workflow: read current project sources, create a full-width cream and teal page with service-specific images, preserve existing SEO and genuine reviews, save code/assets/proofs to the Matrix GitHub repository, show a complete proof, and install/publish only within the owner\u2019s current approval. Includes Wix, GitHub, Google Drive and Browser connections, an approved layout reference, local build helper, native Wix execution steps and QA receipts. Uses the existing Matrix site; does not replace it or publish new designs automatically.",
+        "longDescription": "Reuse the approved Matrix service-page workflow: read current project sources, create a full-width cream and teal page with service-specific images, preserve existing SEO and genuine reviews, save code/assets/proofs to the Matrix GitHub repository, show a complete proof, and install/publish only within the owner’s current approval. Includes Wix, GitHub, Google Drive and Browser connections, an approved layout reference, local build helper, native Wix execution steps and QA receipts. Uses the existing Matrix site; does not replace it or publish new designs automatically.",
         "shortDescription": "Design, approve, save, publish"
       }
     }
   },
   "name": "matrix-page-builder",
   "repository": "https://github.com/MatrixMassageBodywork-droid/matrix-wix-components",
-  "version": "1.0.1"
+  "version": "1.1.0",
+  "keywords": [
+    "website-architecture",
+    "url-migration",
+    "seo-redirects",
+    "url-registry"
+  ]
 }
+

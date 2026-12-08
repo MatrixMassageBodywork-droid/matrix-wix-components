@@ -1,6 +1,6 @@
 ---
 name: matrix-page-workflow
-description: "Design, preview, save, install, and verify Matrix Massage & Bodywork Wix service pages using the approved full-width clinical luxury style. Use for new Matrix pages, the next service subpage, image revisions, width fixes, or an explicitly approved publication. Includes GitHub source saving, Google Drive project checkpoints, page-specific imagery, SEO preservation, and precise Wix execution."
+description: "Design, preview, save, install, and verify Matrix Massage & Bodywork Wix service pages using the approved full-width clinical luxury style. Use for new Matrix pages, the next service subpage, image revisions, width fixes, or an explicitly approved publication. Also use for a busy website or menu, page organization, navigation or URL hierarchy, SEO-safe URL changes, redirects, a central URL registry, migration verification, or targeted recovery. Includes dependency audits, GitHub source saving, Google Drive checkpoints, page-specific imagery, SEO preservation, and precise Wix execution."
 ---
 
 # Matrix page workflow
@@ -11,6 +11,21 @@ description: "Design, preview, save, install, and verify Matrix Massage & Bodywo
 2. Resolve the requested service and mode: design/proof, targeted revision, save/install draft, or publish an approved revision. For “next page,” consult the current master plan and page inventory; do not guess a new URL. Preserve existing work.
 3. Use the attached GitHub, Wix, Google Drive and Browser connections for their supported functions. Discover current tools and read their instructions. Use connected tools before browser actions. Use cloud browser when explicitly requested. If a capability is unavailable, complete independent design/source work and report only the remaining dependency.
 4. Keep the task moving with available information. Ask only for an essential unresolved choice; do not ask for information already in the project sources. Creating this plugin is not authorization to change a future page or publish it.
+
+## Website Architecture & SEO Migration
+
+For page organization, navigation, slugs, SEO parents, redirects or migration recovery, read [architecture and migration workflow](references/website-architecture-and-migration.md). Use that branch of this workflow before any live edit. A menu cleanup may need no URL change. Keep the existing visual design and page identity when that is the requested boundary.
+
+Read [Wix URL migration details](references/wix-url-migration.md) for Wix hierarchy, redirects, custom code and actual runtime-source verification. Read [registry, execution and receipt contracts](references/migration-records.md) when preparing the URL registry, exact technical specification, Work assignment, monitoring or recovery. [Completed Waxing pilot](references/waxing-pilot-reference.md) supplies verified lessons and evidence; it is history, not an instruction to rerun the migration.
+
+1. Establish current authoritative sources, the latest verified checkpoint and persistent authorization. Compare the recorded state with current supported reads.
+2. Choose navigation-only, URL migration, monitoring or recovery. Prepare the exact old-to-new mapping and dependency audit, including separate native links, renderers, Velo SEO mirrors and startup snippets.
+3. Update the canonical planning registry at the location in project sources. Run the bundled offline redirect checker for URL plans; its result is not live verification or release authorization.
+4. Complete the design, constrained patches, before-state snapshots, publication boundaries, predetermined QA and targeted recovery plan in Chat. Use connected tools for supported operations. Assign only remaining live UI steps to Work, with exact values, stop conditions and evidence requirements.
+5. Save/read back small changes. Verify destination readiness before immediate live redirects or snippet changes. Respect the actual publication boundary of each surface.
+6. Verify HTTP, SEO, internal links, loaded runtime source and rendered behavior separately. Report incomplete coverage honestly. Save the receipt, registry update and monitoring plan without rerunning completed work.
+
+Continue ordinary page design below only if that is part of the authorized task. Adding this function does not authorize a new website migration, a site-wide redesign, a centralized runtime refactor, or a recurring automation.
 
 ## Design the complete page
 
@@ -49,3 +64,4 @@ Before a site-wide Publish, identify any unrelated pending draft changes and ens
 Use [receipt format](references/receipt-template.md). Distinguish DESIGNED, SAVED, VERIFIED, TESTED, PUBLISHED, NOT TESTED and BLOCKED. Store the latest publication/status receipt in GitHub and the canonical Drive project folder; retain historical reviews without letting their old pending status override the current receipt.
 
 Report the practical outcome first, with the preview or live link, GitHub link, and brief material limitation if present. Never guarantee search rankings. Never claim installation, publication or mobile testing based only on a local proof.
+
