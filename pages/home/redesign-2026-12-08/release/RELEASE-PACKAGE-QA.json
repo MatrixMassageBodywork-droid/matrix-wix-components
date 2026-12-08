@@ -1,0 +1,49 @@
+{
+  "status": "LOCAL_EXECUTION_GUARDS_VERIFIED_NO_REMOTE_REQUESTS",
+  "verifiedAtUtc": "2026-12-08T22:16:22.853Z",
+  "checks": [
+    {
+      "name": "Prepared context blocks every live action",
+      "passed": true,
+      "writesInMock": 0
+    },
+    {
+      "name": "Exact before state applies only three ordered HTML patches and verifies all six",
+      "passed": true,
+      "writesInMock": 3
+    },
+    {
+      "name": "Protected footer drift stops before mutation",
+      "passed": true,
+      "writesInMock": 0
+    },
+    {
+      "name": "Exact already-applied state is read-only",
+      "passed": true,
+      "writesInMock": 0
+    },
+    {
+      "name": "Prior partial cutover stops for receipt reconciliation",
+      "passed": true,
+      "writesInMock": 0
+    },
+    {
+      "name": "Transport failure after persistence is read back without duplicate PATCH",
+      "passed": true,
+      "writesInMock": 3
+    },
+    {
+      "name": "Sheet mock applies exactly staged source/status cells in two existing tabs, no pending-edit/operational writes",
+      "passed": true,
+      "requestsInMock": 16
+    }
+  ],
+  "total": 7,
+  "passed": 7,
+  "failed": 0,
+  "sourceCommit": "2c0a0e740677d3e3ce5edefb19e0ecb4a63669c3",
+  "executionFunctionSha256": "fd9fe6733b0c89d315b8484bed265b367f963dcd098c15affbc54fed58854c9f",
+  "liveMutations": 0,
+  "realNativePublication": false,
+  "sheetWritten": false
+}

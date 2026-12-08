@@ -1,0 +1,88 @@
+{
+  "status": "SAVED / VERIFIED / TESTED IN NATIVE PREVIEW / NOT PUBLISHED",
+  "sourceCommit": "2c0a0e740677d3e3ce5edefb19e0ecb4a63669c3",
+  "rendererSha256": "b0601a93624ef722b86783cd4e02b2af726e049a8209654b7a2c71516d742efc",
+  "controllerSha256": "7dfd2cadf7aefbde1c3cbefa1a8fa228522f801536d471138c5318623bb5159b",
+  "backendSha256": "7b0b4100793f8ffbb4287ca60551998238ff5374c069a842c7d75f40fb94f4b1",
+  "nativeSourceUrlReadback": true,
+  "nativeControllerExactReadback": true,
+  "nativeBackendExactReadback": true,
+  "packages": {
+    "@wix/gbp": "1.0.44",
+    "@wix/essentials": "1.0.15"
+  },
+  "desktop": {
+    "brokenLoadedImages": 0,
+    "faqCount": 11,
+    "h1Count": 1,
+    "hostHeight": 6600,
+    "hostMinHeight": "0px",
+    "naturalHeight": 3777,
+    "ratingOnlyCount": 5,
+    "reviewCount": 43,
+    "scrollWidth": 1363,
+    "serviceCount": 6,
+    "serviceLeft": 0,
+    "serviceMotion": "paused",
+    "visibleReviewCount": 3,
+    "width": 1363
+  },
+  "mobile": {
+    "brokenLoadedImages": 0,
+    "faqCount": 11,
+    "h1Count": 1,
+    "height": 5435,
+    "openFaqs": [
+      "Do you have a new client facial offer?"
+    ],
+    "reviewCount": 43,
+    "reviewMotion": "paused",
+    "reviewStatus": "Reviews 2–2 of 43",
+    "scrollWidth": 320,
+    "visibleReviews": 1,
+    "width": 320
+  },
+  "mobileManualService": {
+    "left": 270,
+    "motion": "paused",
+    "width": 280
+  },
+  "mobileMenuAccordions": 8,
+  "desktopMenuRoots": 5,
+  "reviewNativeBackend": {
+    "schemaVersion": 1,
+    "count": 43,
+    "comments": 38,
+    "ratingOnly": 5,
+    "sourceUrl": "https://maps.google.com/maps?cid=13922054554836148682",
+    "fetchedAt": "2026-12-08T21:57:51.007Z",
+    "expiresAt": "2026-12-09T21:57:51.007Z",
+    "ttlMs": 86400000,
+    "cardKeys": [
+      "author",
+      "rating",
+      "excerpt",
+      "isExcerpt",
+      "ratingOnly",
+      "date",
+      "sourceUrl"
+    ],
+    "unexpectedSensitiveFields": false,
+    "source": "Wix native function test / zero-argument call"
+  },
+  "water": {
+    "nativeShaderState": "fallback",
+    "nativeReason": "no-context",
+    "movingTextureObserved": true,
+    "pauseStable": true,
+    "photoRotationObserved": true
+  },
+  "limitations": [
+    "Wix Preview keeps the authored iframe envelope; actual live host/section/footer adjacency remains a publication QA gate.",
+    "Actual WebGL shader cannot be tested in this browser context; native fallback motion and pause passed.",
+    "Anonymous public review access, physical-device swipe and OS-level reduced motion were not tested live. Reduced motion and full43-record rotation coverage passed offline behavior tests."
+  ],
+  "published": false,
+  "liveBaseline": 1660,
+  "ownerVisualReview": "PENDING"
+}

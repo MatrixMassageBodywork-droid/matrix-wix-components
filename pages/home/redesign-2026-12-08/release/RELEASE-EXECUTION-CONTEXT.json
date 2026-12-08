@@ -1,0 +1,8 @@
+{
+  "phase": "PREPARED_DO_NOT_EXECUTE",
+  "sourceCommit": "2c0a0e740677d3e3ce5edefb19e0ecb4a63669c3",
+  "finalVisualQaReceipt": null,
+  "nativePublishReceipt": null,
+  "publishedRevision": null,
+  "instructions": "Parent fills these existing execution facts after final visual acceptance and one confirmed native Publish. This is a release-state guard, not a request for new permission."
+}

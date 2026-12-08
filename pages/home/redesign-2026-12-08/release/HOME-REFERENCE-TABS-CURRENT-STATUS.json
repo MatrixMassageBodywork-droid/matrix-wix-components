@@ -1,0 +1,9 @@
+{
+  "status": "SAVED / VERIFIED / TESTED IN WIX PREVIEW / OWNER VISUAL REVIEW PENDING / NOT PUBLISHED",
+  "receipt": "final-preview-execution/HOME-REFERENCE-TABS-PREVIEW-STATUS-RECEIPT.json",
+  "receiptSha256": "d09e702e62654cf71d8c95811de3a454bc96bc51487c570fa3294109dcb6ff4b",
+  "sourceCommit": "2c0a0e740677d3e3ce5edefb19e0ecb4a63669c3",
+  "currentLiveRevision": 1660,
+  "preparedPendingPayloadSuperseded": true,
+  "alreadyApplied": true
+}

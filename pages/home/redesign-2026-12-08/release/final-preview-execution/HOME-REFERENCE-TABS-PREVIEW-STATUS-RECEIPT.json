@@ -1,0 +1,127 @@
+{
+  "status": "SAVED_AND_VERIFIED_REFERENCE_STATUS_ONLY",
+  "verifiedAtUtc": "2026-12-08T22:23:53.140613+00:00",
+  "spreadsheetId": "1-DYTaszxSVyB5q4cCQxQaDNeEVuVkEa3bmxyhpVzoUg",
+  "tabs": [
+    {
+      "title": "Home Content",
+      "sheetId": 731260607,
+      "url": "https://docs.google.com/spreadsheets/d/1-DYTaszxSVyB5q4cCQxQaDNeEVuVkEa3bmxyhpVzoUg/edit#gid=731260607",
+      "readbackRange": "'Home Content'!A1:H130"
+    },
+    {
+      "title": "Home Reviews",
+      "sheetId": 731260608,
+      "url": "https://docs.google.com/spreadsheets/d/1-DYTaszxSVyB5q4cCQxQaDNeEVuVkEa3bmxyhpVzoUg/edit#gid=731260608",
+      "readbackRange": "'Home Reviews'!A1:H27"
+    }
+  ],
+  "websiteStatus": "SAVED / VERIFIED / TESTED IN WIX PREVIEW / OWNER VISUAL REVIEW PENDING / NOT PUBLISHED",
+  "currentLiveRevision": 1660,
+  "sourceCommit": "2c0a0e740677d3e3ce5edefb19e0ecb4a63669c3",
+  "rendererUrl": "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@2c0a0e740677d3e3ce5edefb19e0ecb4a63669c3/pages/home/redesign-2026-12-08/renderer.js",
+  "rendererSha256": "b0601a93624ef722b86783cd4e02b2af726e049a8209654b7a2c71516d742efc",
+  "controllerSha256": "7dfd2cadf7aefbde1c3cbefa1a8fa228522f801536d471138c5318623bb5159b",
+  "backendSha256": "7b0b4100793f8ffbb4287ca60551998238ff5374c069a842c7d75f40fb94f4b1",
+  "mutationInvocations": 1,
+  "requests": 16,
+  "changedCells": 163,
+  "readbackVerification": {
+    "allTargetValuesExact": true,
+    "allReadNonTargetCellsExact": true,
+    "pendingEditsPreserved": true,
+    "visualFormattingNotesValidationPreserved": true,
+    "automaticLinkMetadataOnlyForThreeUpdatedUrlCells": true,
+    "all24TabPropertiesAndOrderPreserved": true,
+    "onlyTwoTabIdsInMutation": true,
+    "ControlB2B3False": true,
+    "all100PromotionEnableCellsFalse": true,
+    "homeIndexUnchangedNotConnected": true,
+    "noAddSheet": true,
+    "noOperationalWriterInvoked": true,
+    "noGoogleReviewTextNamesIdsWritten": true
+  },
+  "automaticLinkMetadata": [
+    {
+      "cell": "'Home Content'!D7",
+      "uri": "https://github.com/MatrixMassageBodywork-droid/matrix-wix-components/commit/2c0a0e740677d3e3ce5edefb19e0ecb4a63669c3",
+      "cause": "Google Sheets automatically added hyperlink metadata matching updated plain URL value; no formatting mutation was requested."
+    },
+    {
+      "cell": "'Home Content'!D8",
+      "uri": "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@2c0a0e740677d3e3ce5edefb19e0ecb4a63669c3/pages/home/redesign-2026-12-08/renderer.js",
+      "cause": "Google Sheets automatically added hyperlink metadata matching updated plain URL value; no formatting mutation was requested."
+    },
+    {
+      "cell": "'Home Reviews'!D6",
+      "uri": "https://github.com/MatrixMassageBodywork-droid/matrix-wix-components/commit/2c0a0e740677d3e3ce5edefb19e0ecb4a63669c3",
+      "cause": "Google Sheets automatically added hyperlink metadata matching updated plain URL value; no formatting mutation was requested."
+    }
+  ],
+  "nativeQaSource": "Parent verified final Wix Preview and exact native source readbacks before authorizing this Sheet update.",
+  "nativeQaSummary": {
+    "desktop": {
+      "width": 1363,
+      "scrollWidth": 1363,
+      "height": 3777,
+      "h1": 1,
+      "faq": 11,
+      "services": 6,
+      "reviewCount": 43,
+      "visibleReviews": 3,
+      "ratingOnly": 5,
+      "brokenLoadedImages": 0
+    },
+    "mobile": {
+      "width": 320,
+      "scrollWidth": 320,
+      "closedHeight": 5301,
+      "expandedFaqHeight": 5435,
+      "visibleReviews": 1,
+      "serviceNextScrollFrom": 0,
+      "serviceNextScrollTo": 270,
+      "reviewNextFrom": 1,
+      "reviewNextTo": 2,
+      "controlsPausePassed": true,
+      "mobileAccordionsPreserved": 8
+    },
+    "water": {
+      "fallbackReason": "no-context",
+      "movingTransformVerified": true,
+      "pauseStabilityVerified": true,
+      "photoChangeVerified": true,
+      "webglShaderAvailable": false
+    },
+    "offlineChecks": {
+      "runtime": 15,
+      "bridge": 7,
+      "backend": 14
+    }
+  },
+  "remaining": [
+    "Owner visual review",
+    "Anonymous public review feed and actual public caching/expiration",
+    "Published light-DOM host/section/footer adjacency, with FAQ and phone widths",
+    "Live OS reduced-motion preference test and physical swipe"
+  ],
+  "nativePreviewOuterEnvelope": {
+    "height": 6600,
+    "hostMinHeightZeroVerified": true,
+    "notPublicLayoutEvidence": true
+  },
+  "websitePublishedByThisTask": false,
+  "embedChangesPerformed": false,
+  "gitChangesPerformed": false,
+  "evidenceFiles": {
+    "PREVIEW-STATUS.tool-arguments.json": "987f6c7e46f79c57188c329401c918bf156fc89d117105f355514946b6c85a37",
+    "PREVIEW-STATUS.changes.json": "e14f879491af7482dc40486929b96559fce287d9aacdd954cca5fde4eb360ebc",
+    "PREWRITE-GUARD-RECEIPT.json": "c2a57d98323b7fde0e7ba09e99aadd75afef9b1ef21ba118e06f08b2b8ef2e5a",
+    "prewrite-cells.json": "0a6ab3a84ecd087393d2f298b6bff2a52d57fe34cfd3d07e9534f1a373fdbd87",
+    "prewrite-metadata.json": "13bcb6302780b6918b5b6cdf6c61c55de671b7a634b6b83ef5da3e4176d85347",
+    "readback-differences.json": "8571a3f8061be2c5f1c3d7fd817d26738b6b7eaa9860750745153da3582a8447",
+    "postwrite-metadata.json": "bbe9b931d5ace10048b02ef6cd52cb47d32f48c2e6a1c6bc18737498c843c13f",
+    "write-result.json": "9ac2a53f7a33540d9f7e8c8325371129b9579009bf8cecd6485b20c647b40a51",
+    "postwrite-cells.json": "8b07ac1d10f3593d4d9dc6c5248302da5bb01fe987919f84e71177c16ff43473"
+  },
+  "repeatInstruction": "Already applied and verified. Do not repeat the prepared16-request payload. Any later status change must read this current receipt and fresh cells first."
+}

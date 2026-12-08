@@ -1,0 +1,14 @@
+{
+  "customEmbed": {
+    "id": "f222d34c-8cac-4b08-af23-5b47c7451c20",
+    "revision": "3",
+    "name": "Matrix HOME — instant content 2 of 2",
+    "enabled": true,
+    "loadOnce": false,
+    "position": "HEAD",
+    "embedData": {
+      "category": "ESSENTIAL",
+      "html": "<script src=\"https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@2c0a0e740677d3e3ce5edefb19e0ecb4a63669c3/pages/home/redesign-2026-12-08/renderer.js\" defer></script>\n"
+    }
+  }
+}

@@ -1,0 +1,159 @@
+{
+  "status": "LIVE_BASELINE_PRESERVATION_VERIFIED",
+  "checkedAtUtc": "2026-12-08T22:12:07.501Z",
+  "scope": "Existing live Home/footer embeds, published Home revision/code, canonical main ref; no broad crawl",
+  "baselineRevision": 1660,
+  "customEmbeds": {
+    "checkedAtUtc": "2026-12-08T22:10:49.520Z",
+    "method": "Six documented GET Custom Embed calls; no mutations",
+    "results": [
+      {
+        "id": "34f066d2-340b-4755-b4b3-3b537b1db21c",
+        "httpStatus": 200,
+        "revision": "8",
+        "expectedRevision": "8",
+        "htmlExactEqual": true,
+        "htmlCharacters": 14599,
+        "htmlSha256": "02066c9d1724aef559202d953e428a86b9fb2e70a4fbf771862bf4622505850e",
+        "hashMethod": "Baseline SHA256 verified locally; exact fresh HTML string equality proves identical UTF8 content.",
+        "settingsExactEqual": true,
+        "allExactEqual": true
+      },
+      {
+        "id": "efc38ff7-bf28-4170-8685-b2bff22bbe79",
+        "httpStatus": 200,
+        "revision": "4",
+        "expectedRevision": "4",
+        "htmlExactEqual": true,
+        "htmlCharacters": 12064,
+        "htmlSha256": "91b88398b61312ba2eb9aa7da11016aa7a3c8eb8c35bc01821997cab55c73f29",
+        "hashMethod": "Baseline SHA256 verified locally; exact fresh HTML string equality proves identical UTF8 content.",
+        "settingsExactEqual": true,
+        "allExactEqual": true
+      },
+      {
+        "id": "f222d34c-8cac-4b08-af23-5b47c7451c20",
+        "httpStatus": 200,
+        "revision": "3",
+        "expectedRevision": "3",
+        "htmlExactEqual": true,
+        "htmlCharacters": 12656,
+        "htmlSha256": "410b5eb538ea6e16acbc79802c3771ef1f1aacaa0c7df8ade1cfff8175f7984a",
+        "hashMethod": "Baseline SHA256 verified locally; exact fresh HTML string equality proves identical UTF8 content.",
+        "settingsExactEqual": true,
+        "allExactEqual": true
+      },
+      {
+        "id": "237ff6f1-7211-4ef0-acb3-eaa4cb199573",
+        "httpStatus": 200,
+        "revision": "1",
+        "expectedRevision": "1",
+        "htmlExactEqual": true,
+        "htmlCharacters": 2830,
+        "htmlSha256": "71576c8bf98dde15018c593265756f323de61dfe6c25d5e1b84900b465e23dd3",
+        "hashMethod": "Baseline SHA256 verified locally; exact fresh HTML string equality proves identical UTF8 content.",
+        "settingsExactEqual": true,
+        "allExactEqual": true
+      },
+      {
+        "id": "899e4006-7821-43c7-b98b-de8f9750ab15",
+        "httpStatus": 200,
+        "revision": "3",
+        "expectedRevision": "3",
+        "htmlExactEqual": true,
+        "htmlCharacters": 907,
+        "htmlSha256": "6dcd9fc2895afae39c307f32f5320a9fbe01a6049c6ff5f2f78a64c0bf8c3d86",
+        "hashMethod": "Baseline SHA256 verified locally; exact fresh HTML string equality proves identical UTF8 content.",
+        "settingsExactEqual": true,
+        "allExactEqual": true
+      },
+      {
+        "id": "83b50ac0-dc04-411b-ac00-49d1cecd773f",
+        "httpStatus": 200,
+        "revision": "2",
+        "expectedRevision": "2",
+        "htmlExactEqual": true,
+        "htmlCharacters": 1032,
+        "htmlSha256": "dfbfb1a2bb7845017af38f5b2135af67414d9fb21bb25a40b09727ab382d159e",
+        "hashMethod": "Baseline SHA256 verified locally; exact fresh HTML string equality proves identical UTF8 content.",
+        "settingsExactEqual": true,
+        "allExactEqual": true
+      }
+    ]
+  },
+  "publishedHome": {
+    "method": "Two public homepage HTTP GETs plus observed Home code bundle GET; no browser or mutation",
+    "requests": [
+      {
+        "url": "https://www.matrixmassage.net/",
+        "status": 200,
+        "finalUrl": "https://www.matrixmassage.net/",
+        "checkedAtUtc": "2026-12-08T22:11:45.934402+00:00",
+        "siteRevision": 1660,
+        "expectedSiteRevision": 1660,
+        "revisionPreserved": true,
+        "landingPageId": "ghmgt",
+        "homeCodeUrlPreserved": true,
+        "masterCodeUrlPreserved": true,
+        "newDraftVersionMarkerPresent": false,
+        "responseSha256": "0e24cb61ed1190b3ea2a9aaffdcd2aa7e2558187f0569d77f83a8fc9ab460d22",
+        "cache": {
+          "Date": "Tue, 08 Dec 2026 22:11:45 GMT",
+          "CF-Cache-Status": "HIT",
+          "Age": "3473",
+          "Cache-Control": "public,max-age=0,must-revalidate"
+        }
+      },
+      {
+        "url": "https://www.matrixmassage.net/?matrix_preservation=20261208T221140",
+        "status": 200,
+        "finalUrl": "https://www.matrixmassage.net/?matrix_preservation=20261208T221140",
+        "checkedAtUtc": "2026-12-08T22:11:46.722987+00:00",
+        "siteRevision": 1660,
+        "expectedSiteRevision": 1660,
+        "revisionPreserved": true,
+        "landingPageId": "ghmgt",
+        "homeCodeUrlPreserved": true,
+        "masterCodeUrlPreserved": true,
+        "newDraftVersionMarkerPresent": false,
+        "responseSha256": "45206c4f545ed1bdcc4c5408cbec027fc034ae2cc20ad98a32446c3466307010",
+        "cache": {
+          "Date": "Tue, 08 Dec 2026 22:11:46 GMT",
+          "CF-Cache-Status": "MISS",
+          "Age": null,
+          "Cache-Control": "public,max-age=0,must-revalidate"
+        }
+      }
+    ],
+    "homeCodeBundle": {
+      "observedFromFreshHomepage": true,
+      "status": 200,
+      "sha256": "6e19ab847a24ed9d5baf96bf40b2e6005bbedbd8b3ee15c4ee9a01018f596236",
+      "baselineSha256": "6e19ab847a24ed9d5baf96bf40b2e6005bbedbd8b3ee15c4ee9a01018f596236",
+      "bytes": 35057,
+      "exactBytesEqualToBaseline": true,
+      "checkedAtUtc": "2026-12-08T22:11:50.652324+00:00"
+    }
+  },
+  "repository": {
+    "checkedAtUtc": "2026-12-08T22:12:07.501Z",
+    "method": "GitHub connector GET ref",
+    "repository": "MatrixMassageBodywork-droid/matrix-wix-components",
+    "ref": "refs/heads/main",
+    "currentSha": "a90810198a6aa5f6f588015ea1b2e09e724e5a89",
+    "expectedSha": "a90810198a6aa5f6f588015ea1b2e09e724e5a89",
+    "preserved": true,
+    "sourceUrl": "https://api.github.com/repos/MatrixMassageBodywork-droid/matrix-wix-components/git/ref/heads/main"
+  },
+  "sourceDocs": [
+    "https://dev.wix.com/docs/api-reference/business-management/custom-embeds/get-custom-embed"
+  ],
+  "mutations": false,
+  "publication": false,
+  "rawReviewContentIncluded": false,
+  "authMaterialIncluded": false,
+  "limitations": [
+    "This preservation check does not certify the new draft design or native preview behavior.",
+    "HTTP/raw public source verification is not hydrated browser QA."
+  ]
+}
