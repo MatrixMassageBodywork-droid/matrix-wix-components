@@ -1,0 +1,33 @@
+{
+  "status": "EXACT_FALLBACK_CSS_APPENDED_LOCALLY_NOT_REBUILT_NOT_INSTALLED",
+  "atUtc": "2026-12-08T22:05:14.216989+00:00",
+  "runtimeSourceSha256": "1e299f23a4d78dae3de3f283715946c46acd15458f0c0519d833afd382ee74c7",
+  "files": [
+    {
+      "path": "candidate/style.css",
+      "beforeSha256": "8f66229af29cb8f3f4cbb70ce25b2b32efbd782b200e25584383586ded7d0119",
+      "afterSha256": "01b2485f6f0a9f824fb052ff8172edb087afa7d3828adaa87ae24dad6eea1908",
+      "afterBytes": 19255,
+      "onlyExactBlockAppended": true
+    },
+    {
+      "path": "candidate/critical-home.css",
+      "beforeSha256": "4afe76b1729604ea900327cc8e9dc144f6602c10f00743f8be1a74965850d1ee",
+      "afterSha256": "e54cb0de53e39c3d68ef08369a6ca9d9d55bdd9d05d3eb2bf1d8413e1b0bf84b",
+      "afterBytes": 6532,
+      "onlyExactBlockAppended": true
+    },
+    {
+      "path": "candidate/custom-embed-critical.html",
+      "beforeSha256": "c36a3ed9429e00e38ee1f9d979517144498271d5090ce2563df57adcd6cc28a5",
+      "afterSha256": "680ada2d53769151c0b6ab8080e754c2cf2e6acdae452144f85193fdc9458379",
+      "afterBytes": 7554,
+      "onlyExactBlockAppended": true
+    }
+  ],
+  "criticalHtmlCharacters": 7553,
+  "criticalHtmlMaxCharacters": 15000,
+  "protectedOuterBytesExact": true,
+  "minHeightAndBalancedH1Retained": true,
+  "inlineRuntimeOwnsAnimationPlayState": true
+}

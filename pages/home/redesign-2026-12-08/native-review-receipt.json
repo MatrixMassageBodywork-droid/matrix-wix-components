@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "count": 43,
+  "comments": 38,
+  "ratingOnly": 5,
+  "sourceUrl": "https://maps.google.com/maps?cid=13922054554836148682",
+  "fetchedAt": "2026-12-08T21:57:51.007Z",
+  "expiresAt": "2026-12-09T21:57:51.007Z",
+  "ttlMs": 86400000,
+  "cardKeys": [
+    "author",
+    "rating",
+    "excerpt",
+    "isExcerpt",
+    "ratingOnly",
+    "date",
+    "sourceUrl"
+  ],
+  "unexpectedSensitiveFields": false,
+  "source": "Wix native function test / zero-argument call"
+}

@@ -1,0 +1,79 @@
+{
+  "status": "LOCAL_CSS_CORRECTION_PREPARED_NOT_REBUILT_NOT_INSTALLED_NOT_PUBLISHED",
+  "changedAtUtc": "2026-12-08T22:02:11.800541+00:00",
+  "files": [
+    {
+      "path": "candidate/style.css",
+      "beforeBytes": 18537,
+      "afterBytes": 18578,
+      "beforeSha256": "f0cf63d9a218ce99056d230671d4509921155c649c3e3f1e930b3ca86ec67d99",
+      "afterSha256": "8f66229af29cb8f3f4cbb70ce25b2b32efbd782b200e25584383586ded7d0119",
+      "exactAllowedSubstitutionsOnly": true,
+      "replacements": {
+        "hostMinHeightGuard": 1,
+        "h1Balance": 1
+      }
+    },
+    {
+      "path": "candidate/critical-home.css",
+      "beforeBytes": 5814,
+      "afterBytes": 5855,
+      "beforeSha256": "b0e1b8fc95a9ab13a6b20072edf5193e76c8817ce39c940c812f25388a88116e",
+      "afterSha256": "4afe76b1729604ea900327cc8e9dc144f6602c10f00743f8be1a74965850d1ee",
+      "exactAllowedSubstitutionsOnly": true,
+      "replacements": {
+        "hostMinHeightGuard": 1,
+        "h1Balance": 1
+      }
+    },
+    {
+      "path": "candidate/custom-embed-critical.html",
+      "beforeBytes": 6836,
+      "afterBytes": 6877,
+      "beforeSha256": "42dde4bd40c97c177837eceabb9eae853eea389c795538bcfa75fc679da1bcbb",
+      "afterSha256": "c36a3ed9429e00e38ee1f9d979517144498271d5090ce2563df57adcd6cc28a5",
+      "exactAllowedSubstitutionsOnly": true,
+      "replacements": {
+        "hostMinHeightGuard": 1,
+        "h1Balance": 1
+      }
+    }
+  ],
+  "substitutions": [
+    {
+      "before": "matrix-home-page{display:block;width:100%;height:auto;min-width:0}",
+      "after": "matrix-home-page{display:block;width:100%;height:auto;min-width:0;min-height:0!important}"
+    },
+    {
+      "before": ".matrix-home h1{font-size:clamp(32px,3.4cqi,44px);max-width:820px;margin:0 auto 16px}",
+      "after": ".matrix-home h1{font-size:clamp(32px,3.4cqi,44px);max-width:820px;margin:0 auto 16px;text-wrap:balance}"
+    }
+  ],
+  "criticalEmbed": {
+    "characters": 6876,
+    "htmlLimit": 15000,
+    "protectedOuterPrefixExact": true,
+    "protectedOuterSuffixExact": true,
+    "footerSha256": "56a3caa019589b312f836d3e9b813e15eefe250b484483b1257832fdfdc60ff0",
+    "cssInteriorMatchesCriticalFile": true
+  },
+  "pageConfig": {
+    "unchanged": true,
+    "cssFile": "style.css",
+    "inlineStylePresent": false
+  },
+  "notModified": [
+    "Home.ghmgt.js",
+    "home-interactions.js",
+    "renderer.js",
+    "body.html",
+    "masterPage",
+    "shared footer",
+    "native authored box",
+    "Git",
+    "Wix",
+    "Google Sheet"
+  ],
+  "rebuildRequired": true,
+  "finding": "Published Wix CSS imposes min-height:var(--custom-element-height) on the custom-element wrapper first child. Native variable is6600px. Prior approved Home CSS overrode that host minimum with min-height:0!important; candidate omitted the guard. Restored guard lets the already-auto-height live wrapper and section follow content."
+}

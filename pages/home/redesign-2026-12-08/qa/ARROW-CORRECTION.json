@@ -1,0 +1,21 @@
+{
+  "status": "ELEVEN_ARROW_GLYPHS_CORRECTED_LOCALLY_NOT_PUBLISHED",
+  "atUtc": "2026-12-08T22:06:15.385695+00:00",
+  "replacement": {
+    "from": "U+2197 NORTH EAST ARROW",
+    "to": "U+2192 RIGHTWARDS ARROW",
+    "bodyCount": 11,
+    "seoLiteralCount": 11
+  },
+  "bodyBeforeSha256": "76b7a8ccc761b6bb601e59d6db04ab16c09d1edf43d758bfa273855ab7df205d",
+  "bodyAfterSha256": "b292dbd58a1bc8c7ecf49700325f06657e1900dc5d8116f6e569d70b6aa5550b",
+  "controllerBeforeSha256": "0c90b4e7d74745b06d3978418535156669b57a1501f81233e569ce5ca0725235",
+  "controllerAfterSha256": "7dfd2cadf7aefbde1c3cbefa1a8fa228522f801536d471138c5318623bb5159b",
+  "bodySeoExact": true,
+  "controllerOutsideSeoLiteralExact": true,
+  "reviewBridgeExact": true,
+  "faqElevenBlocksExact": true,
+  "hrefSequenceExact": true,
+  "imageMarkupExact": true,
+  "pageConfigUnchanged": true
+}

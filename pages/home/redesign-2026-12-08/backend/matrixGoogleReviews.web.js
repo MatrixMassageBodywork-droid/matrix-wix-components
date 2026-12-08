@@ -114,8 +114,8 @@ async function readMatrixReviewCards() {
 // review IDs, replies and connection/account data never enter this cache.
 export const getGoogleReviewCards = webMethod(
   Permissions.Anyone,
-  async (...args) => {
-    if (args.length !== 0) throw new Error('This method takes no arguments.');
+  async function () {
+    if (arguments.length !== 0) throw new Error('This method takes no arguments.');
     try {
       return await readMatrixReviewCards();
     } catch (_) {

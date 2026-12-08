@@ -1,0 +1,45 @@
+{
+  "h1": 1,
+  "height": 3568,
+  "scrollWidth": 1348,
+  "sections": [
+    {
+      "class": "hm-hero",
+      "height": 630,
+      "id": ""
+    },
+    {
+      "class": "hm-section hm-services",
+      "height": 825,
+      "id": "hm-services"
+    },
+    {
+      "class": "hm-section hm-offers",
+      "height": 489,
+      "id": "hm-specials"
+    },
+    {
+      "class": "hm-section hm-studio",
+      "height": 582,
+      "id": "hm-visit"
+    },
+    {
+      "class": "hm-section hm-reviews",
+      "height": 316,
+      "id": ""
+    },
+    {
+      "class": "hm-section hm-faq",
+      "height": 533,
+      "id": "hm-faq"
+    },
+    {
+      "class": "hm-close",
+      "height": 150,
+      "id": ""
+    }
+  ],
+  "status": "Preview responsive with review bridge disabled",
+  "water": "fallback",
+  "width": 1348
+}

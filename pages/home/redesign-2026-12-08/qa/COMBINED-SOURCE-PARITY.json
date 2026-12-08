@@ -1,0 +1,69 @@
+{
+  "status": "PASS_LOCAL_COMBINED_SOURCE_PARITY_NOT_PUBLISHED",
+  "atUtc": "2026-12-08T22:09:14.833614+00:00",
+  "compiledBodyExact": true,
+  "compiledCssExact": true,
+  "compiledRuntimeExact": true,
+  "singleGuardedCustomElementDefinition": true,
+  "bodySeoExact": true,
+  "arrowOnlyBodyChangeCount": 11,
+  "controllerOutsideSeoLiteralExact": true,
+  "reviewBridgeExact": true,
+  "faqCount": 11,
+  "faqMarkupExact": true,
+  "hrefSequenceExact": true,
+  "imageMarkupExact": true,
+  "hostMinHeightRestored": true,
+  "h1Balanced": true,
+  "fallbackCssPresentFullAndCritical": true,
+  "runtimeOwnsAnimationPlayState": true,
+  "reducedMotionOverridePresent": true,
+  "criticalInteriorExactFile": true,
+  "criticalOuterExact": true,
+  "protectedFooterSha256": "56a3caa019589b312f836d3e9b813e15eefe250b484483b1257832fdfdc60ff0",
+  "criticalEmbedCharacters": 7553,
+  "criticalEmbedBytes": 7554,
+  "criticalLimitCharacters": 15000,
+  "pageConfigUnchanged": true,
+  "rendererSyntaxExitCode": 0,
+  "homeModuleSyntaxExitCode": 0,
+  "runtimeBehaviorTests": {
+    "total": 15,
+    "passed": 15,
+    "failed": 0
+  },
+  "files": {
+    "body.html": {
+      "bytes": 23831,
+      "sha256": "b292dbd58a1bc8c7ecf49700325f06657e1900dc5d8116f6e569d70b6aa5550b"
+    },
+    "style.css": {
+      "bytes": 19255,
+      "sha256": "01b2485f6f0a9f824fb052ff8172edb087afa7d3828adaa87ae24dad6eea1908"
+    },
+    "critical-home.css": {
+      "bytes": 6532,
+      "sha256": "e54cb0de53e39c3d68ef08369a6ca9d9d55bdd9d05d3eb2bf1d8413e1b0bf84b"
+    },
+    "custom-embed-critical.html": {
+      "bytes": 7554,
+      "sha256": "680ada2d53769151c0b6ab8080e754c2cf2e6acdae452144f85193fdc9458379"
+    },
+    "Home.ghmgt.js": {
+      "bytes": 30190,
+      "sha256": "7dfd2cadf7aefbde1c3cbefa1a8fa228522f801536d471138c5318623bb5159b"
+    },
+    "home-interactions.js": {
+      "bytes": 25041,
+      "sha256": "1e299f23a4d78dae3de3f283715946c46acd15458f0c0519d833afd382ee74c7"
+    },
+    "renderer.js": {
+      "bytes": 71610,
+      "sha256": "b0601a93624ef722b86783cd4e02b2af726e049a8209654b7a2c71516d742efc"
+    },
+    "page-config.json": {
+      "bytes": 657,
+      "sha256": "212a2f3b4e64e5e428cd759871bc06f693ba0a079076b48342019e414933f1bd"
+    }
+  }
+}

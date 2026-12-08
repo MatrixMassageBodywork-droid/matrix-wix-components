@@ -117,12 +117,12 @@
     }
   ],
   "files": {
-    "body.html": "76b7a8ccc761b6bb601e59d6db04ab16c09d1edf43d758bfa273855ab7df205d",
-    "style.css": "f0cf63d9a218ce99056d230671d4509921155c649c3e3f1e930b3ca86ec67d99",
-    "renderer.js": "ed5791d52662ee04d8f2ec6dac548878b05471f3bfe07a6cee662299dac298e0",
-    "WIX_SEO_SNIPPET_CANDIDATE.js": "651e4b9576d87e515a3de858026f797b6b9ca51a6e5e4d208280517ad09c40d4",
-    "preview.html": "f6ada80e0f0454c329ba817254737b6c241fd7b6b7b56b8a836229d914adc104",
+    "body.html": "b292dbd58a1bc8c7ecf49700325f06657e1900dc5d8116f6e569d70b6aa5550b",
+    "style.css": "01b2485f6f0a9f824fb052ff8172edb087afa7d3828adaa87ae24dad6eea1908",
+    "renderer.js": "f904ba38db3df9d3cdbe11d6798bd940b2d4e2172a23d7bf5a8e9f1b37da571a",
+    "WIX_SEO_SNIPPET_CANDIDATE.js": "db314eaaf4f359e67c4e2f18a18530a1d1e54ec65b0a13ae15d724b4a598d7da",
+    "preview.html": "0a1fde0ab2b201a06941bac66f00ca3544a97543595d78e214ed87430730b409",
     "faq-schema.json": "c2e498f8e04c0c317d5108976dacd2616c3dd0b33032b039d8b53a3b36e7cfe3"
   },
-  "rendererBytes": 44057
+  "rendererBytes": 44786
 }

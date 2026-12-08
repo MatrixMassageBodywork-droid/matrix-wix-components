@@ -1,0 +1,32 @@
+✖ synchronous host remount is finite: one empty write, one fresh delivery, one fetch (2.587677ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 0
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 91.680932
+
+✖ failing tests:
+
+test at homepage_2026-12-08/candidate/home-review-bridge.test.cjs:61:1
+✖ synchronous host remount is finite: one empty write, one fresh delivery, one fetch (2.587677ms)
+  AssertionError [ERR_ASSERTION]: attribute/remount feedback must remain bounded
+      at Object.setAttribute (/workspace/scratch/9d6c89fce15e/homepage_2026-12-08/candidate/home-review-bridge.test.cjs:25:14)
+      at sendMatrixReviewPayload (evalmachine.<anonymous>:10:25)
+      at evalmachine.<anonymous>:57:5
+      at /workspace/scratch/9d6c89fce15e/homepage_2026-12-08/candidate/home-review-bridge.test.cjs:19:54
+      at Array.forEach (<anonymous>)
+      at emitReady (/workspace/scratch/9d6c89fce15e/homepage_2026-12-08/candidate/home-review-bridge.test.cjs:19:35)
+      at Object.setAttribute (/workspace/scratch/9d6c89fce15e/homepage_2026-12-08/candidate/home-review-bridge.test.cjs:28:7)
+      at sendMatrixReviewPayload (evalmachine.<anonymous>:10:25)
+      at evalmachine.<anonymous>:57:5
+      at /workspace/scratch/9d6c89fce15e/homepage_2026-12-08/candidate/home-review-bridge.test.cjs:19:54 {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }

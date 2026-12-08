@@ -1,8 +1,8 @@
 {
   "status": "OFFLINE_CONTRACT_VERIFIED_NOT_NATIVE_TESTED",
-  "verifiedAtUtc": "2026-12-08T21:27:35.084Z",
-  "sourceSha256": "5acaaf7066b79efc743d16daf9534dc8a201dfe99845b9a973e6f52f4204dfa4",
-  "sourceBytes": 4767,
+  "verifiedAtUtc": "2026-12-08T21:55:36.722Z",
+  "sourceSha256": "7b0b4100793f8ffbb4287ca60551998238ff5374c069a842c7d75f40fb94f4b1",
+  "sourceBytes": 4771,
   "checks": {
     "authentic_fixture_all43_retained": true,
     "five_rating_only_entries_have_no_quote": true,
@@ -14,6 +14,7 @@
     "fixed_location_first_request": true,
     "explicit_anyone_cache_tag_and24h_ttl": true,
     "caller_arguments_rejected_before_elevation": true,
+    "explicit_undefined_or_null_still_rejected_before_api": true,
     "internal_pagination_and_id_dedup": true,
     "upstream_failure_exposes_no_raw_error": true,
     "repeated_cursor_fails_closed": true

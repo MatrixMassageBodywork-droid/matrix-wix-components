@@ -16,8 +16,8 @@ The returned Google comments, names, IDs, and business replies are temporary pri
 
 - Native path: `backend/matrixGoogleReviews.web.js`.
 - Local source: `candidate/matrixGoogleReviews.web.js`.
-- SHA256: `5acaaf7066b79efc743d16daf9534dc8a201dfe99845b9a973e6f52f4204dfa4`.
-- Size: 4,767 bytes.
+- SHA256: `7b0b4100793f8ffbb4287ca60551998238ff5374c069a842c7d75f40fb94f4b1`.
+- Size: 4,771 bytes.
 - Export: `getGoogleReviewCards()`; accepts no arguments.
 - Required SDK packages: `@wix/gbp`, `@wix/essentials`.
 - Native Velo import: `wix-web-module`.
@@ -69,7 +69,7 @@ Only the following operations require native Wix editor/runtime access. Parent o
 
 ## Verification already completed
 
-`BACKEND-OFFLINE-CONTRACT-RECEIPT.json` records 13 passing contract checks at 21:27:35.084 UTC. They cover completeness, rating-only output, distinct same-name reviews, faithful excerpt limits, field preservation, public projection, profile URL, fixed request, cache configuration, argument rejection, paging/deduplication, safe error handling, and repeated-cursor failure. The test mocks Wix SDK/elevation/webMethod behavior; native package resolution, authorization and cache execution remain untested.
+`BACKEND-OFFLINE-CONTRACT-RECEIPT.json` records 14 passing contract checks at 21:55:36.722 UTC. They cover completeness, rating-only output, distinct same-name reviews, faithful excerpt limits, field preservation, public projection, profile URL, fixed request, cache configuration, argument rejection, paging/deduplication, safe error handling, and repeated-cursor failure. The test mocks Wix SDK/elevation/webMethod behavior; native package resolution, authorization and cache execution remain untested.
 
 ## Official sources
 
@@ -81,3 +81,7 @@ Only the following operations require native Wix editor/runtime access. Parent o
 - [Google Business Profile API policies](https://developers.google.com/my-business/content/policies): temporary content-storage restrictions and other use requirements.
 - [Wix Google profile review recipe](https://dev.wix.com/docs/api-reference/business-management/google-business-profile/skills/reply-to-google-reviews-and-add-photos-to-a-google-business-profile): existing connection/location and review read flow. Reply/photo mutations from that recipe were not used.
 
+
+## Native Run signature compatibility refinement
+
+The callback now uses literal `async function ()` with `arguments.length !== 0`. This preserves zero-argument-only behavior while allowing Wix’s native Run UI to recognize the signature without synthesizing an undefined argument for a rest parameter. All 13 prior checks plus an explicit undefined/null rejection check pass. Parent reports both SDK packages installed/read back at the recorded versions; the updated callback still needs its actual zero-argument native run. No account, permission, connection or secret change is included.

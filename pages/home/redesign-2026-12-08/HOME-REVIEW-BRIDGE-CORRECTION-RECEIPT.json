@@ -1,0 +1,104 @@
+{
+  "state": "BRIDGE_NATIVE_PREVIEW_VERIFIED_NOT_PUBLISHED",
+  "recordedAt": "2026-12-08T22:02:05.326117+00:00",
+  "scope": "Only Home review bridge; no renderer/runtime/wrapper/backend changes",
+  "parentNativeIsolation": "Removing only the final review onReady block restored responsive native Preview; backend native test separately returned43 reviews/38comments/5rating-only and86400000ms TTL. Native facts provided by parent.",
+  "correction": [
+    "Cache last serialized payload before setAttribute; identical outbound writes skipped, including synchronous readiness reentry.",
+    "Register bridge and initiate initial fetch once. matrix-ready delivers cached state only and never starts failure retries.",
+    "Assign guarded Promise before backend invocation; release guard after settle, including synchronous backend throws.",
+    "Preserve successful24-hour expiry clear and1500ms scheduled refresh."
+  ],
+  "verification": {
+    "moduleSyntaxExitCode": 0,
+    "newBehaviorTests": {
+      "total": 7,
+      "passed": 7,
+      "failed": 0
+    },
+    "originalSourceRegression": {
+      "tests": 1,
+      "failedAsExpected": 1,
+      "reason": "Attribute/remount feedback exceeded12writes under synchronous host-reconnect model."
+    },
+    "freshDelivery": {
+      "records": 43,
+      "written": 38,
+      "ratingOnly": 5,
+      "onlyFiveApprovedFields": true
+    },
+    "samePayloadReadinessRepeats": 100,
+    "writesWithInitialEmptyThenFresh": 2,
+    "initialFetches": 1
+  },
+  "files": [
+    {
+      "path": "homepage_2026-12-08/candidate/Home.ghmgt.js",
+      "bytes": 30190,
+      "sha256": "7dfd2cadf7aefbde1c3cbefa1a8fa228522f801536d471138c5318623bb5159b"
+    },
+    {
+      "path": "homepage_2026-12-08/candidate/Home.bridge-before.js",
+      "bytes": 29281,
+      "sha256": "5430cf9ac685a765a053f91dd51356819a0fc35a372e8245d9a8ce50bff9da7c"
+    },
+    {
+      "path": "homepage_2026-12-08/candidate/home-review-bridge.test.cjs",
+      "bytes": 7244,
+      "sha256": "e8be18fe170bc619a33901d83fedf75331bf151d24280937491f9d1df54a7cdd"
+    },
+    {
+      "path": "homepage_2026-12-08/candidate/home-review-bridge-test-output.txt",
+      "bytes": 732,
+      "sha256": "d13e4426c5c0e5d6ed5a327538a4b3edd1d630f9571dcf7c0ea482f72debd3eb"
+    },
+    {
+      "path": "homepage_2026-12-08/candidate/home-review-bridge-before-regression.txt",
+      "bytes": 1450,
+      "sha256": "65b0734eeed2cb0aa6e8ff1ea8cea9cf411a14b4d4f0a681c0c951bc1881280e"
+    }
+  ],
+  "remaining": "No further bridge correction is required. Parent owns the combined visual/runtime Preview, publication and anonymous live verification; native bridge Preview verification has passed.",
+  "updatedAt": "2026-12-08T22:08:44.728482+00:00",
+  "originalBridgeInstallationPrefix": {
+    "identical": true,
+    "sha256": "b7570e9dc40a336c2f6dc263ecfc9f158c8c7e889364f0304da2392c00a3c88c"
+  },
+  "protectedPrefix": {
+    "identicalExceptApprovedSeoMarkupLiteral": true,
+    "normalizedSha256": "116e482bdf8d56401525d452ca7fad57ead26aa9f2ce7b54306397e05fd0417f",
+    "seoMarkupEqualsBodyHtml": true,
+    "approvedVisualDelta": "Exactly 11 U+2197 arrows replaced with U+2192 in the SEO markup and matching body; all other non-bridge code preserved."
+  },
+  "nativeVerified": true,
+  "nativeVerification": {
+    "source": "Parent observed native Wix editor readback and Preview; not an anonymous live-site test.",
+    "installedControllerSha256": "0c90b4e7d74745b06d3978418535156669b57a1501f81233e569ce5ca0725235",
+    "installedReadbackExact": true,
+    "previewResponsiveForMinutes": true,
+    "reviewCards": 43,
+    "visibleCards": 3,
+    "ratingOnlyCards": 5,
+    "automaticStatusSequence": [
+      "Reviews 1–3 of 43",
+      "Reviews 7–9 of 43",
+      "Reviews 13–15 of 43"
+    ],
+    "manualServiceNext": {
+      "scrollLeftBefore": 0,
+      "scrollLeftAfter": 368,
+      "motionStateAfter": "paused"
+    },
+    "nativeBackend": {
+      "parameterCount": 0,
+      "records": 43,
+      "working": true
+    },
+    "published": false
+  },
+  "currentCandidate": {
+    "controllerSha256": "7dfd2cadf7aefbde1c3cbefa1a8fa228522f801536d471138c5318623bb5159b",
+    "bridgeSha256": "d19abaa3ceae904f958d997cc1af98ead2b8a015b431f38b26697e0f2bf6817c",
+    "note": "Current controller adds the separately approved 11-arrow visual change; its bridge behavior is unchanged from native-verified 0c90b4e7. This agent did not edit the controller during the receipt/test update."
+  }
+}

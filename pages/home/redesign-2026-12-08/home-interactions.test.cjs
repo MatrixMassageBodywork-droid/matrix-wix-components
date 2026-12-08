@@ -75,7 +75,7 @@ function fakeGL() {
   gl.drawArrays = () => gl.draws++; gl.getExtension = () => ({ loseContext() { gl.lost = true; } });
   return gl;
 }
-function fixture({ width = 1200, reduced = false, webgl = false } = {}) {
+function fixture({ width = 1200, reduced = false, webgl = false, waterFailure = null } = {}) {
   const clock = new Clock(); const doc = new Events(); doc.hidden = false;
   const win = new Events(); doc.defaultView = win;
   const preference = new Events(); preference.matches = reduced;
@@ -86,13 +86,15 @@ function fixture({ width = 1200, reduced = false, webgl = false } = {}) {
   const intersections = [], resizes = [], images = [], nodes = [];
   win.IntersectionObserver = class { constructor(cb) { this.cb = cb; this.disconnected = false; intersections.push(this); } observe() {} disconnect() { this.disconnected = true; } send(node, shown) { this.cb([{ target: node, isIntersecting: shown, intersectionRatio: shown ? 1 : 0 }]); } };
   win.ResizeObserver = class { constructor(cb) { this.cb = cb; this.disconnected = false; resizes.push(this); } observe() {} disconnect() { this.disconnected = true; } };
-  win.Image = class { constructor() { images.push(this); } set src(v) { this.url = v; clock.timeout(() => this.onload?.(), 0); } removeAttribute() {} };
+  win.Image = class { constructor() { images.push(this); } set src(v) { this.url = v; clock.timeout(() => waterFailure === 'texture-load' ? this.onerror?.() : this.onload?.(), 0); } removeAttribute() {} };
   doc.createElement = tag => { const node = new Node(tag); node.ownerDocument = doc; nodes.push(node); return node; };
   function add(parent, tag, attrs, rect) { const node = new Node(tag, attrs, rect); node.ownerDocument = doc; nodes.push(node); if (parent) parent.appendChild(node); return node; }
   const root = add(null, 'div', { class: 'matrix-home' }, { width, height: 1300 });
   const hero = add(root, 'section', { class: 'hm-hero' }, { width, height: 600 });
   const photos = [0,1,2].map(() => add(hero, 'img', { 'data-hero-slide': '' }));
+  const baseWater = add(hero, 'img', { class: 'hm-hero-water' });
   const canvas = add(hero, 'canvas', { 'data-water-canvas': '' }); const gl = webgl ? fakeGL() : null;
+  if (gl && waterFailure === 'compile') gl.getShaderParameter = () => false;
   let contextCalls = 0; canvas.getContext = () => { contextCalls++; return gl; };
   const heroToggle = add(hero, 'button', { 'data-hero-toggle': '' });
   const services = add(root, 'section', {}, { top: 620, width, height: 300 });
@@ -110,7 +112,7 @@ function fixture({ width = 1200, reduced = false, webgl = false } = {}) {
   const empty = add(reviews, 'div', { 'data-review-empty': '' });
   const context = vm.createContext({}); vm.runInContext(source, context);
   const api = context.initMatrixHome(root);
-  return { api, root, hero, photos, canvas, heroToggle, rail, services, serviceToggle, servicePrev, serviceNext, reviews, reviewToggle, reviewPrev, reviewNext, stage, status, empty, win, doc, preference, clock, intersections, resizes, nodes, images, gl, contextCalls: () => contextCalls };
+  return { api, root, hero, photos, baseWater, canvas, heroToggle, rail, services, serviceToggle, servicePrev, serviceNext, reviews, reviewToggle, reviewPrev, reviewNext, stage, status, empty, win, doc, preference, clock, intersections, resizes, nodes, images, gl, contextCalls: () => contextCalls };
 }
 function records(n = 43) { return Array.from({ length: n }, (_, i) => ({ name: 'Guest ' + (i + 1), stars: 5, excerpt: i < 38 ? 'Helpful care and a calm appointment.' : '', hasComment: i < 38, sourceUrl: GOOGLE })); }
 const shown = f => f.stage.children.filter(c => !c.hidden);
@@ -193,9 +195,35 @@ test('offscreen and hidden-document states suspend without restarting a persiste
   assert.equal(shown(f)[0].textContent.includes('Guest 1'), true);
   f.doc.hidden = false; f.doc.emit('visibilitychange'); f.clock.tick(10450); assert.equal(shown(f)[0].textContent.includes('Guest 4'), true); f.api.destroy();
 });
-test('WebGL failure leaves the static water/photo fallback intact', () => {
+test('WebGL failure keeps the base-water/photo fallback and reports a safe reason', () => {
   const f = fixture(); assert.equal(f.hero.getAttribute('data-water-state'), 'fallback'); assert.equal(f.canvas.hidden, true);
+  assert.equal(f.hero.getAttribute('data-water-fallback-reason'), 'no-context');
   assert.equal(f.photos.filter(p => !p.hidden).length, 1); f.api.destroy();
+});
+test('water fallback runs only with hero motion and stops for pause, visibility, reduced motion and destroy', () => {
+  const f = fixture();
+  assert.equal(f.baseWater.style.animationPlayState, 'running');
+  f.heroToggle.emit('click'); assert.equal(f.baseWater.style.animationPlayState, 'paused');
+  f.heroToggle.emit('click'); assert.equal(f.baseWater.style.animationPlayState, 'running');
+  f.intersections[0].send(f.hero, false); assert.equal(f.baseWater.style.animationPlayState, 'paused');
+  f.intersections[0].send(f.hero, true); assert.equal(f.baseWater.style.animationPlayState, 'running');
+  f.doc.hidden = true; f.doc.emit('visibilitychange'); assert.equal(f.baseWater.style.animationPlayState, 'paused');
+  f.doc.hidden = false; f.doc.emit('visibilitychange'); assert.equal(f.baseWater.style.animationPlayState, 'running');
+  f.preference.matches = true; f.preference.emit('change'); assert.equal(f.baseWater.style.animationPlayState, 'paused');
+  f.preference.matches = false; f.preference.emit('change'); assert.equal(f.baseWater.style.animationPlayState, 'paused');
+  f.heroToggle.emit('click'); assert.equal(f.baseWater.style.animationPlayState, 'running');
+  f.api.destroy(); assert.equal(f.baseWater.style.animationPlayState, 'paused');
+  assert.equal(f.clock.frames.size, 0); assert.equal(f.clock.timers.size, 0);
+});
+test('water fallback diagnoses compile and texture failures; successful WebGL keeps CSS fallback paused', () => {
+  for (const reason of ['compile', 'texture-load']) {
+    const f = fixture({ webgl: true, waterFailure: reason }); f.clock.tick(0);
+    assert.equal(f.hero.getAttribute('data-water-fallback-reason'), reason);
+    assert.equal(f.canvas.hidden, true); assert.equal(f.baseWater.style.animationPlayState, 'running'); f.api.destroy();
+  }
+  const f = fixture({ webgl: true }); f.clock.tick(0);
+  assert.equal(f.hero.getAttribute('data-water-state'), 'ready');
+  assert.equal(f.baseWater.style.animationPlayState, 'paused'); f.api.destroy();
 });
 test('GPU draws are capped, dimensions bounded, offscreen paused, resources cleaned', () => {
   const f = fixture({ webgl: true }); f.clock.tick(0); assert.equal(f.canvas.hidden, false);

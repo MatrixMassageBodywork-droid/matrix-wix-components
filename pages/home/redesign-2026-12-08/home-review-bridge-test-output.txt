@@ -1,0 +1,15 @@
+✔ synchronous host remount is finite: one empty write, one fresh delivery, one fetch (12.950378ms)
+✔ duplicate onReady and concurrent refreshes share one in-flight request (3.762387ms)
+✔ failed request stays empty and repeated readiness does not retry (2.077818ms)
+✔ synchronous backend failure clears the in-flight guard for an explicit retry (1.642086ms)
+✔ 24-hour expiry clears once, then refreshes once after 1500 ms (3.024561ms)
+✔ server rendering never registers the review bridge or fetches (2.233637ms)
+✔ all non-bridge handlers stay exact; the approved SEO markup equals body.html (2.190754ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 156.179874

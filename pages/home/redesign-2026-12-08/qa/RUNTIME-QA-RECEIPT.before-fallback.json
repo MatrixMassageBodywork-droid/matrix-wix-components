@@ -1,0 +1,35 @@
+{
+  "state": "LOCAL_CANDIDATE_VERIFIED_NOT_PUBLISHED",
+  "recordedAt": "2026-12-08T21:40:32.644129+00:00",
+  "syntaxCheckExitCode": 0,
+  "behaviorTests": {
+    "total": 13,
+    "passed": 13,
+    "failed": 0,
+    "skipped": 0
+  },
+  "files": [
+    {
+      "path": "homepage_2026-12-08/candidate/home-interactions.js",
+      "bytes": 24092,
+      "sha256": "584b8914e71e909b82eff487e1d338525528287f1623b50eb9312003f7bf8fd3"
+    },
+    {
+      "path": "homepage_2026-12-08/candidate/home-interactions.test.cjs",
+      "bytes": 18037,
+      "sha256": "d41ac3d227bb3e0041d1e2f196114f1deee6e0a6d40da2d51295ed15dd6a49d9"
+    },
+    {
+      "path": "homepage_2026-12-08/candidate/runtime-test-output.txt",
+      "bytes": 1334,
+      "sha256": "353d7c68542f3dad933aca75e26376b26fb82f3f605b18e720f75cc05624992a"
+    },
+    {
+      "path": "homepage_2026-12-08/candidate/RUNTIME-CONTRACT-AND-QA.md",
+      "bytes": 5186,
+      "sha256": "8e378af714e4ae9db937e9ac5ab5b742f3b8886a0c792566124e4a2df60805b5"
+    }
+  ],
+  "noLiveMutations": true,
+  "remainingVerification": "Parent native Wix Preview: appearance, real GPU, integration lifecycle"
+}

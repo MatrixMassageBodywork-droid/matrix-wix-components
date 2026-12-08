@@ -1,28 +1,28 @@
 {
   "state": "LOCAL_CANDIDATE_VERIFIED_NOT_PUBLISHED",
-  "recordedAt": "2026-12-08T21:40:32.644129+00:00",
+  "recordedAt": "2026-12-08T22:09:14.813246+00:00",
   "syntaxCheckExitCode": 0,
   "behaviorTests": {
-    "total": 13,
-    "passed": 13,
+    "total": 15,
+    "passed": 15,
     "failed": 0,
     "skipped": 0
   },
   "files": [
     {
       "path": "homepage_2026-12-08/candidate/home-interactions.js",
-      "bytes": 24092,
-      "sha256": "584b8914e71e909b82eff487e1d338525528287f1623b50eb9312003f7bf8fd3"
+      "bytes": 25041,
+      "sha256": "1e299f23a4d78dae3de3f283715946c46acd15458f0c0519d833afd382ee74c7"
     },
     {
       "path": "homepage_2026-12-08/candidate/home-interactions.test.cjs",
-      "bytes": 18037,
-      "sha256": "d41ac3d227bb3e0041d1e2f196114f1deee6e0a6d40da2d51295ed15dd6a49d9"
+      "bytes": 20353,
+      "sha256": "2f9b58dae2d80990280a1dbe2b55505b1e0bb6893eabf5253b44ddb7a3e212c8"
     },
     {
       "path": "homepage_2026-12-08/candidate/runtime-test-output.txt",
-      "bytes": 1334,
-      "sha256": "353d7c68542f3dad933aca75e26376b26fb82f3f605b18e720f75cc05624992a"
+      "bytes": 1584,
+      "sha256": "f031d6150e31d66f3fe049019d2fdc446a6cc3ed45f30fa22907d94f4c39b4c5"
     },
     {
       "path": "homepage_2026-12-08/candidate/RUNTIME-CONTRACT-AND-QA.md",
@@ -31,5 +31,6 @@
     }
   ],
   "noLiveMutations": true,
-  "remainingVerification": "Parent native Wix Preview: appearance, real GPU, integration lifecycle"
+  "remainingVerification": "Parent native Wix Preview of combined renderer: appearance, real GPU/fallback, lifecycle and phone layout. This receipt proves local tests only.",
+  "fallbackAdded": "CSS fallback preserves motion pause, reduced-motion, visibility and destroy controls; no native WebGL success is claimed."
 }

@@ -1,6 +1,6 @@
 {
   "status": "PREPARED_OFFLINE_VERIFIED_NATIVE_NOT_TESTED_NOT_INSTALLED_NOT_PUBLISHED",
-  "preparedAtUtc": "2026-12-08T21:31:41.433437+00:00",
+  "preparedAtUtc": "2026-12-08T21:55:57.391910+00:00",
   "project": "NEW - Matrix Web Design/Redesign",
   "publishedBaselineRevision": 1660,
   "sourceCheckpoint": "a90810198a6aa5f6f588015ea1b2e09e724e5a89",
@@ -19,13 +19,13 @@
     "profileUrl": "https://maps.google.com/maps?cid=13922054554836148682",
     "individualReviewPermalinksReturned": false,
     "rawResponseSha256": "e4c2c175d7bd224ae5f6d7eaee841b984f74f90e69494be8f14ac7b8395bc20c",
-    "projectedProofSha256": "870556fafea7ca76f238886fcd8cf1b03301ff8528ea0fadf64dbd6316eb1ea7"
+    "projectedProofSha256": "aafb3550029d3a74c26fdc3f51632d4fbb613639d89d93156bcbe7f79d3afb03"
   },
   "candidate": {
     "nativePath": "backend/matrixGoogleReviews.web.js",
     "artifact": "candidate/matrixGoogleReviews.web.js",
-    "sha256": "5acaaf7066b79efc743d16daf9534dc8a201dfe99845b9a973e6f52f4204dfa4",
-    "bytes": 4767,
+    "sha256": "7b0b4100793f8ffbb4287ca60551998238ff5374c069a842c7d75f40fb94f4b1",
+    "bytes": 4771,
     "export": "getGoogleReviewCards",
     "arguments": 0,
     "permission": "Anyone",
@@ -35,18 +35,23 @@
     "pagination": {
       "pageSize": 50,
       "maximumPages": 20
-    }
+    },
+    "wrapperSignature": "async function () with arguments.length guard",
+    "nativeInstallationStatus": "UPDATED_SIGNATURE_CANDIDATE_NOT_YET_READ_BACK",
+    "previousNativeInstalledSha256": "5acaaf7066b79efc743d16daf9534dc8a201dfe99845b9a973e6f52f4204dfa4"
   },
   "packages": [
     {
       "name": "@wix/gbp",
       "registryLatestAtResearch": "1.0.44",
-      "nativeInstalledStatus": "NOT_READ_BACK"
+      "nativeInstalledStatus": "PARENT_NATIVE_READBACK_REPORTED",
+      "nativeInstalledVersion": "1.0.44"
     },
     {
       "name": "@wix/essentials",
       "registryLatestAtResearch": "1.0.15",
-      "nativeInstalledStatus": "NOT_READ_BACK"
+      "nativeInstalledStatus": "PARENT_NATIVE_READBACK_REPORTED",
+      "nativeInstalledVersion": "1.0.15"
     }
   ],
   "nativeModule": "wix-web-module",
@@ -78,12 +83,13 @@
   },
   "offlineVerification": {
     "receipt": "BACKEND-OFFLINE-CONTRACT-RECEIPT.json",
-    "sha256": "b95c6cd3fc6abe58c47b4d980112ac6940ae262f62739a31fb2f79d56c8c2a96",
-    "passingChecks": 13,
+    "sha256": "27304c13495b586b2eb1c0ed50d665abd8aee5c485c2fbbb599ddfda547eb90c",
+    "passingChecks": 14,
     "limitations": [
       "SDK, elevation and webMethod are mocked.",
       "Native package resolution, bound authorization, anonymous runtime and cache remain unverified."
-    ]
+    ],
+    "verifiedAtUtc": "2026-12-08T21:55:36.722Z"
   },
   "retention": {
     "publicGitReviewContent": false,
@@ -102,5 +108,11 @@
   ],
   "websiteMutationsPerformed": false,
   "googleMutationsPerformed": false,
-  "newAccountsOrPaidWidgets": false
+  "newAccountsOrPaidWidgets": false,
+  "signatureCompatibility": {
+    "reason": "Native Run UI treated rest parameter as an undefined argument. A literal zero-parameter function allows the UI to recognize the zero-argument signature while rejecting any actual supplied argument.",
+    "sourceDelta": "Only the callback signature and arguments-length guard changed.",
+    "allOtherSourceContractPreserved": true,
+    "actualNoArgumentNativeRun": "PENDING"
+  }
 }

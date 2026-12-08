@@ -81,6 +81,7 @@ function initMatrixHome(root) {
   /* HERO: independently moving water texture, decorative photo fades. */
   const hero = q('.hm-hero');
   const canvas = q('[data-water-canvas]');
+  const baseWater = q('.hm-hero-water');
   const photos = all('[data-hero-slide]');
   let heroMotion;
   let photoIndex = 0;
@@ -103,6 +104,7 @@ function initMatrixHome(root) {
   let lastPaint = -Infinity;
   const originalPhotoTransitions = photos.map((photo) => photo.style.transition || '');
   if (canvas) { canvas.hidden = true; canvas.setAttribute('aria-hidden', 'true'); }
+  if (baseWater) baseWater.style.animationPlayState = 'paused';
   photos.forEach((photo) => photo.setAttribute('aria-hidden', 'true'));
 
   function settlePhotos() {
@@ -142,10 +144,20 @@ function initMatrixHome(root) {
     if (waterFrame !== null) win.cancelAnimationFrame(waterFrame);
     waterFrame = null; previousTime = null;
   }
-  function failWater() {
+  function playFallbackWater(run) {
+    if (baseWater) baseWater.style.animationPlayState =
+      run && waterFailed && !destroyed && !reduced.matches ? 'running' : 'paused';
+  }
+  function failWater(reason = 'initialization') {
     waterFailed = true; waterReady = false; stopWaterFrame();
     if (canvas) canvas.hidden = true;
-    if (hero) hero.setAttribute('data-water-state', 'fallback');
+    if (hero) {
+      hero.setAttribute('data-water-state', 'fallback');
+      hero.setAttribute('data-water-fallback-reason',
+        ['no-context', 'compile', 'texture-load', 'context-lost', 'draw', 'resize'].includes(reason)
+          ? reason : 'initialization');
+    }
+    playFallbackWater(Boolean(heroMotion && heroMotion.state.running && !heroMotion.state.paused && !doc.hidden));
     if (heroMotion) heroMotion.sync();
   }
   function resizeWater() {
@@ -171,7 +183,7 @@ function initMatrixHome(root) {
     if (previousTime !== null) elapsed += Math.min(100, Math.max(0, time - previousTime)) / 1000;
     previousTime = time;
     if (time - lastPaint >= 1000 / 30) {
-      try { drawWater(); lastPaint = time; } catch (_) { failWater(); return; }
+      try { drawWater(); lastPaint = time; } catch (_) { failWater('draw'); return; }
     }
     waterFrame = win.requestAnimationFrame(frame);
   }
@@ -182,12 +194,15 @@ function initMatrixHome(root) {
     }
   }
   function startWater() {
-    if (!canvas || waterStarted || waterFailed || destroyed) return;
+    if (waterStarted || waterFailed || destroyed) return;
     waterStarted = true;
+    if (!canvas) { failWater('no-context'); return; }
     if (hero) hero.setAttribute('data-water-state', 'loading');
+    let failureReason = 'no-context';
     try {
       gl = canvas.getContext('webgl', { alpha: true, antialias: false, depth: false, stencil: false, premultipliedAlpha: true, preserveDrawingBuffer: false, powerPreference: 'low-power' });
-      if (!gl) { failWater(); return; }
+      if (!gl) { failWater('no-context'); return; }
+      failureReason = 'compile';
       const vertexSource = 'attribute vec2 a_position; varying vec2 v_uv; void main(){v_uv=a_position*.5+.5;gl_Position=vec4(a_position,0.,1.);}';
       const fragmentSource = [
         'precision mediump float; varying vec2 v_uv; uniform sampler2D u_water; uniform vec2 u_resolution; uniform float u_time;',
@@ -209,6 +224,7 @@ function initMatrixHome(root) {
       gl.attachShader(program, shader(gl.FRAGMENT_SHADER, fragmentSource));
       gl.linkProgram(program);
       if (!gl.getProgramParameter(program, gl.LINK_STATUS)) throw new Error('Water program unavailable');
+      failureReason = 'initialization';
       gl.useProgram(program);
       buffer = gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER, buffer);
       gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1,-1,1,-1,-1,1,-1,1,1,-1,1,1]), gl.STATIC_DRAW);
@@ -231,17 +247,17 @@ function initMatrixHome(root) {
           waterReady = true; canvas.hidden = false;
           hero.setAttribute('data-water-state', 'ready');
           drawWater(); resumeWater();
-        } catch (_) { failWater(); }
+        } catch (_) { failWater('texture-load'); }
       };
-      image.onerror = failWater;
+      image.onerror = () => failWater('texture-load');
       image.src = WATER_TEXTURE;
-    } catch (_) { failWater(); }
+    } catch (_) { failWater(failureReason); }
   }
   heroMotion = motion(hero, q('[data-hero-toggle]'), 'background animation',
-    () => photos.length > 1 || Boolean(canvas && !waterFailed),
-    () => { startWater(); resumeWater(); schedulePhoto(); },
-    () => { cancel(photoTimer); photoTimer = null; stopWaterFrame(); settlePhotos(); }, false);
-  listen(canvas, 'webglcontextlost', (event) => { event.preventDefault(); failWater(); });
+    () => photos.length > 1 || Boolean(canvas && !waterFailed) || Boolean(baseWater),
+    () => { startWater(); resumeWater(); playFallbackWater(true); schedulePhoto(); },
+    () => { cancel(photoTimer); photoTimer = null; stopWaterFrame(); playFallbackWater(false); settlePhotos(); }, false);
+  listen(canvas, 'webglcontextlost', (event) => { event.preventDefault(); failWater('context-lost'); });
   settlePhotos();
 
   /* SERVICES: native touch/trackpad scrolling, one-card automatic advancement. */
@@ -418,7 +434,7 @@ function initMatrixHome(root) {
     }
     if (servicePrev) servicePrev.disabled = railMaximum() < 2;
     if (serviceNext) serviceNext.disabled = railMaximum() < 2;
-    try { resizeWater(); if (waterReady && !heroMotion.state.running) drawWater(); } catch (_) { failWater(); }
+    try { resizeWater(); if (waterReady && !heroMotion.state.running) drawWater(); } catch (_) { failWater('resize'); }
     motions.forEach((item) => item.sync());
   }
   listen(doc, 'visibilitychange', () => motions.forEach((item) => item.sync()));
