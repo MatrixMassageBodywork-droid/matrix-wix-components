@@ -1,0 +1,32 @@
+{
+  "state": "PREPARED_NOT_INSTALLED",
+  "sourceRelease": 1688,
+  "sourceCommit": "a4a165837b4cda20bbf901f02e5acb9564b1c89e",
+  "nativeSourceSha256": "538e05928ecdf78b2d6bb00c8e837f0dc0cbbccefce66bf1fa5c37c4652b7d72",
+  "candidateSha256": "60fd23b4eb007d18cf9e730f3a372fbd484fffd92eb40b35463184ece86cbf1a",
+  "candidateBytes": 12355,
+  "sourcePage": "/health-wellness",
+  "sourceEnabled": false,
+  "publicModules": [
+    "matrixMyWellnessData.js",
+    "matrixMyWellnessContentCompiler.js",
+    "matrixMyWellnessMenu.js"
+  ],
+  "replacements": [
+    {
+      "before": "import wixWindowFrontend from 'wix-window-frontend';\n",
+      "after": "import wixWindowFrontend from 'wix-window-frontend';\nimport {loadMyWellnessConfig} from 'public/matrixMyWellnessData';\nimport {buildMyWellnessMenuItems,replaceMyWellnessMenuChildren} from 'public/matrixMyWellnessMenu';\n"
+    },
+    {
+      "before": "$w.onReady(function () {",
+      "after": "$w.onReady(async function () {"
+    },
+    {
+      "before": "  } catch (error) { console.error(\"Navigation menu setup failed\", error); }\n});",
+      "after": "  } catch (error) { console.error(\"Navigation menu setup failed\", error); }\n  // Additive current-source adapter. The original release1688 menu above is the\n  // initial/outage fallback. Only the Health & Wellness children can change.\n  const mwBrowser = wixWindowFrontend.rendering.env === 'browser';\n  const mwPreview = wixWindowFrontend.viewMode === 'Preview';\n  let mwMenuSignature = JSON.stringify(MATRIX_MENU.find(item => item.id === 'health').menuItems);\n  let mwMenuTimer;\n  async function refreshMyWellnessMenu() {\n    try {\n      const config = await loadMyWellnessConfig({preview:mwPreview,browser:mwBrowser});\n      const children = buildMyWellnessMenuItems(config);\n      const signature = JSON.stringify(children);\n      if (signature !== mwMenuSignature) {\n        const menu = $w(wixWindowFrontend.formFactor === 'Mobile' ? '#expandableMenu1' : '#horizontalMenu3');\n        menu.menuItems = replaceMyWellnessMenuChildren(menu.menuItems, children);\n        mwMenuSignature = signature;\n      }\n    } catch (_) {\n      // Keep the reviewed initial menu or the last validated session menu.\n    } finally {\n      if (mwBrowser) {\n        clearTimeout(mwMenuTimer);\n        mwMenuTimer = setTimeout(refreshMyWellnessMenu, 30000);\n      }\n    }\n  }\n  await refreshMyWellnessMenu();\n});"
+    }
+  ],
+  "preserved": "Original MATRIX_MENU, every initial alias label/order/destination, footer HTML and non-health menu roots byte-for-byte. Defaults match all15children. No public vendor paths.",
+  "visibility": "Hide a card alias when its navigation toggle, actual service visibility or current service group section visibility is false. All-options keeps the hub destination.",
+  "installationRule": "Fresh-read current masterPage. Apply only if exact released SHA matches, or verify exact candidate is already saved; otherwise STOP. Never replace newer native code with this baseline."
+}

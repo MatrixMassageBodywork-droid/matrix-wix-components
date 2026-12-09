@@ -1,0 +1,62 @@
+{
+  "status": "PASS",
+  "files": [
+    {
+      "file": "candidate/google/LandingPages.gs",
+      "sha256": "e024073266eddf312ad7f8391ed94276fb5cd12263dd72d418a4dc9b96a70f98",
+      "status": "PASS"
+    },
+    {
+      "file": "candidate/google/MyWellnessPages.gs",
+      "sha256": "695b77b8faf812339298e914422dbcd8d65ebc228c55e67ed48adf1f795457db",
+      "status": "PASS"
+    },
+    {
+      "file": "candidate/wix/backend/matrixLandingPages.web.js",
+      "sha256": "355d96562860a1c1e98863c13b8808221d947bd34d43abe8c4ead5bb7850a7f3",
+      "status": "PASS"
+    },
+    {
+      "file": "candidate/wix/backend/matrixLandingProtocol.js",
+      "sha256": "f235828464d97d53fe21bc310a28edd09c9938e533d46233dad2fd3b469d9727",
+      "status": "PASS"
+    },
+    {
+      "file": "candidate/wix/masterPage.js",
+      "sha256": "60fd23b4eb007d18cf9e730f3a372fbd484fffd92eb40b35463184ece86cbf1a",
+      "status": "PASS"
+    },
+    {
+      "file": "candidate/wix/page/WIX_PAGE_CODE.js",
+      "sha256": "5e4d71c7f1b14555d4351d793ce9fedea582eedef8392d1cd38a60865457edfe",
+      "status": "PASS"
+    },
+    {
+      "file": "candidate/wix/public/matrixMyWellnessContentCompiler.js",
+      "sha256": "7d055159e8d05b99af34b2ca09c12236ff098f4ed7c7d14acf2220089d7ca477",
+      "status": "PASS"
+    },
+    {
+      "file": "candidate/wix/public/matrixMyWellnessData.js",
+      "sha256": "27d4cdab66d176ad21d84f94a15a39ef678b7ca27c14a58e7b8e51404b9b2c32",
+      "status": "PASS"
+    },
+    {
+      "file": "candidate/wix/public/matrixMyWellnessFallback.js",
+      "sha256": "6a17e77a4e98ea590bbdd6a94c7610b6881533aa385f7b8927b2b1d312a80655",
+      "status": "PASS"
+    },
+    {
+      "file": "candidate/wix/public/matrixMyWellnessMenu.js",
+      "sha256": "b172b6d63d5b2c8436cebf2ca7b27afc7d533b641bb34e53fc1e6c496a34df63",
+      "status": "PASS"
+    },
+    {
+      "file": "candidate/wix/public/matrixMyWellnessTemplates.js",
+      "sha256": "a31d8595cb1e630547c3b347055f2cae8954d4de30b967747a112d2c464f8168",
+      "status": "PASS"
+    }
+  ],
+  "liveCalls": 0,
+  "liveWrites": 0
+}

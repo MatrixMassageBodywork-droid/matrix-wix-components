@@ -4,7 +4,7 @@
 
 ## Owner controls
 
-Use the existing Matrix Website Promotions Manager, spreadsheet 1-DYTaszxSVyB5q4cCQxQaDNeEVuVkEa3bmxyhpVzoUg. The existing MyWellness Content tab is sheet 731260609 and MyWellness Links is 731260610. Headers stay in row4. Content now occupies rows5–546: 542 records.
+Use the existing Matrix Website Promotions Manager, spreadsheet 1-DYTaszxSVyB5q4cCQxQaDNeEVuVkEa3bmxyhpVzoUg. The existing MyWellness Content tab is sheet 731260609 and MyWellness Links is 731260610. Headers stay in row 4. Content now occupies rows 5–546: 542 records.
 
 | Column | Owner action |
 | --- | --- |
@@ -28,17 +28,17 @@ Benefits use one line per benefit. Plain text can contain paragraph breaks. A BO
 
 ## What is already complete
 
-Root saved 109 additional records after the existing433 and reconciled31 existing Value cells that still exactly matched the initial seed. All147 concurrently edited Values, the current Photo alt value and all Notes were preserved. Every one of the542 rows and seven columns was read back exactly. The local saved-readback audit matches the complete candidate and reports zero remaining content writes.
+Root saved 109 additional records after the existing 433 and reconciled 31 existing Value cells that still exactly matched the initial seed. All 147 concurrently edited Values, the current Photo alt value and all Notes were preserved. Every one of the 542 rows and seven columns was read back exactly. The local saved-readback audit matches the complete candidate and reports zero remaining content writes.
 
-Do not append these rows or repeat the31 updates in Work. sheet-import-delta.json is a completed receipt and conditional recovery reference, not a pending assignment. check-import-preconditions.cjs verifies current identities and skips operations that are already persisted; it performs no remote writes.
+Do not append these rows or repeat the 31 updates in Work. sheet-import-delta.json is a completed receipt and conditional recovery reference, not a pending assignment. check-import-preconditions.cjs verifies current identities and skips operations that are already persisted; it performs no remote writes.
 
 One already edited FAQ text retains a space before its final period. It is recorded in source-conflicts.json and is not silently overwritten to match the source punctuation.
 
 ## Links and the inactive connection
 
-MyWellness Links has an existing disabled row5 for the phrase “Studio details and directions” within faqs.faq-5.answer, pointing to the existing MATRIX visit section. Preserve A5 FALSE now. Do not append a duplicate logical link.
+MyWellness Links has an existing disabled row 5 for the phrase “Studio details and directions” within faqs.faq-5.answer, pointing to the existing MATRIX visit section. Preserve A5 FALSE now. Do not append a duplicate logical link.
 
-The static candidate explicitly retains that approved source link. The live compiler honors actual view.links and creates no hidden fallback when a link is disabled. The later connection package must re-read the complete row5 identity/phrase/destination, verify the native and pipeline dependencies, and conditionally enable only A5 if the connection scope calls for preserving that link. That step is not part of the completed Content update.
+The static candidate explicitly retains that approved source link. The live compiler honors actual view.links and creates no hidden fallback when a link is disabled. The later connection package must re-read the complete row 5 identity/phrase/destination, verify the native and pipeline dependencies, and conditionally enable only A5 if the connection scope calls for preserving that link. That step is not part of the completed Content update.
 
 Once the adapter is installed and connected, edits flow through the existing authenticated snapshot pipeline. Only whitelisted marketing fields and safe exact-word link instructions reach the public selector. The page and navigation consume validated values, and native SEO derives from the same accepted content. Failed validation must retain the last accepted snapshot and leave other pages unchanged. That end-to-end behavior remains to be verified in the native installation.
 
@@ -46,7 +46,7 @@ Once the adapter is installed and connected, edits flow through the existing aut
 
 The current page is a membership preview. Its plan buttons contact MATRIX by SMS; they do not initiate a payment. The compiler always returns checkoutEnabled:false, ignores activation options and clears retained historical checkout URL cells from the public config. No Sheet field can turn on enrollment.
 
-R4 display prices remain Metabolic99/month, Skin149/month, Scalp179/month and Annual99 upfront. The12/6/3/month-to-month first-year fees remain0/49/74/99. All thirteen first payments are checked explicitly. Price or fee edits that contradict R4 are rejected.
+R4 display prices remain Metabolic 99/month, Skin 149/month, Scalp 179/month and Annual 99 upfront. The12/6/3/month-to-month first-year fees remain 0/49/74/99. All thirteen first payments are checked explicitly. Price or fee edits that contradict R4 are rejected.
 
 Changing a display field never changes Wix plan charges, subscriptions, invoices, customer records or permissions. Native paid enrollment, agreement, payment and private /my-wellness access are separate unfinished dependencies. No patient, clinical, customer or payment data belongs in this public marketing feed.
 
@@ -72,9 +72,9 @@ The field manifest supplies type, semantic kind, allowed values, numeric bounds,
 - candidate-content-rows.json / baseline-current-433-rows.json: candidate and read-only prior-state references. They are not instructions to overwrite a workbook.
 - sheet-import-delta.json: completed109-row/31-cell guarded update receipt, including the separate future link-enable condition.
 - row-compiler.test.cjs / compiler-qa.json:23 meaningful local compiler and precondition tests, PASS.
-- SAVED-SHEET-READBACK-AUDIT.json: independent local audit of root's saved542-row readback, PASS and zero remaining content writes.
+- SAVED-SHEET-READBACK-AUDIT.json: independent local audit of root's saved 542-row readback, PASS and zero remaining content writes.
 - source-conflicts.json: one preserved concurrent punctuation-spacing difference.
 
 Run `node integration/row-compiler.test.cjs` from the build folder only when changing this contract. No native/browser, billing, payment or live connection test is claimed by these local tests. The separate frontend and integration-pipeline receipts cover their own scopes.
 
-The current live renderer is pinned to338325d5497821203e93beb319b51d73081c4e09 with SHA-25610a266de6fd87a6dd781db53413390f576cdda175fe3d3071c5ece92d088908c. Its final scoped min-height correction must be preserved. Consult the current published receipt and the pipeline's exact remaining instructions before any native change. Do not install old review-1/review-2 candidates, recreate apwgk, repeat saved content work, change operating gates or publish as a side effect of connecting this feed.
+The current live renderer is pinned to 338325d5497821203e93beb319b51d73081c4e09 with SHA-256 10a266de6fd87a6dd781db53413390f576cdda175fe3d3071c5ece92d088908c. Its final scoped min-height correction must be preserved. Consult the current published receipt and the pipeline's exact remaining instructions before any native change. Do not install old review-1/review-2 candidates, recreate apwgk, repeat saved content work, change operating gates or publish as a side effect of connecting this feed.

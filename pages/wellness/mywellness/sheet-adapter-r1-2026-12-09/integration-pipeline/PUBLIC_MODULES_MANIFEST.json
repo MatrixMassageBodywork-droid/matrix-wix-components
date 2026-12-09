@@ -1,0 +1,53 @@
+{
+  "state": "PREPARED_NOT_INSTALLED",
+  "schemaVersion": 2,
+  "pageKey": "hub",
+  "rendererSourceCommit": "eafdb345401e8ef705fc6a3d1ae968b2d3ddfe0b",
+  "rendererSourceUrl": "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@eafdb345401e8ef705fc6a3d1ae968b2d3ddfe0b/pages/wellness/mywellness/sheet-adapter-r1-2026-12-09/renderer.js",
+  "rendererSha256": "1b764b71cc5e18ce76493c46e3d434ce9eb2b8c17e8dce304ac16ad65c00347a",
+  "rendererBytes": 189735,
+  "route": "/health-wellness",
+  "nativePageIdentity": "apwgk",
+  "publishedBaseline": 1688,
+  "nativeIdentitySource": "https://docs.google.com/document/d/1rVf3qD4GMxLQms2ShNF4F9bMr0Myb8XQgbwc_Ren6Kw/edit",
+  "componentId": "comp-mxg7j9ie",
+  "containingSectionId": "comp-mxg7i8b3",
+  "elementId": "matrixMyWellnessPage",
+  "tagName": "matrix-mywellness-page",
+  "createPage": false,
+  "leafPages": "OUT_OF_SCOPE",
+  "modules": {
+    "matrixMyWellnessContentCompiler.js": {
+      "sha256": "7d055159e8d05b99af34b2ca09c12236ff098f4ed7c7d14acf2220089d7ca477",
+      "bytes": 163572,
+      "source": "integration/row-compiler.mjs"
+    },
+    "matrixMyWellnessTemplates.js": {
+      "sha256": "a31d8595cb1e630547c3b347055f2cae8954d4de30b967747a112d2c464f8168",
+      "bytes": 182822,
+      "source": "matrixMyWellnessTemplates.js"
+    },
+    "matrixMyWellnessData.js": {
+      "sha256": "27d4cdab66d176ad21d84f94a15a39ef678b7ca27c14a58e7b8e51404b9b2c32",
+      "bytes": 1651,
+      "source": "integration-pipeline/matrixMyWellnessData.js"
+    },
+    "matrixMyWellnessMenu.js": {
+      "sha256": "b172b6d63d5b2c8436cebf2ca7b27afc7d533b641bb34e53fc1e6c496a34df63",
+      "bytes": 5595,
+      "source": "integration-pipeline/matrixMyWellnessMenu.js"
+    },
+    "matrixMyWellnessFallback.js": {
+      "sha256": "6a17e77a4e98ea590bbdd6a94c7610b6881533aa385f7b8927b2b1d312a80655",
+      "bytes": 34807,
+      "source": "integration/compiled-content.json"
+    }
+  },
+  "pageCodeSha256": "5e4d71c7f1b14555d4351d793ce9fedea582eedef8392d1cd38a60865457edfe",
+  "pollMilliseconds": 30000,
+  "readTimeoutMilliseconds": 10000,
+  "sharedReaderCacheMilliseconds": 25000,
+  "navigationCandidateSha256": "60fd23b4eb007d18cf9e730f3a372fbd484fffd92eb40b35463184ece86cbf1a",
+  "faqParity": "Shared renderFaqSchema from current renderer; old own FAQ IDs removed; unrelated schema preserved",
+  "enrollment": "Opening soon; SMS CTAs; no charge or entitlement operation"
+}

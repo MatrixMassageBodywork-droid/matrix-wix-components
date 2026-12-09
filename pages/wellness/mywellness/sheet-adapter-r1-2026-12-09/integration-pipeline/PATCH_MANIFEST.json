@@ -1,0 +1,135 @@
+{
+  "state": "PREPARED_INACTIVE_CURRENT_RELEASE4_NOT_INSTALLED",
+  "sourceDesignCommit": "a4a165837b4cda20bbf901f02e5acb9564b1c89e",
+  "latestPublishedRelease": 1688,
+  "currentRendererCommit": "338325d5497821203e93beb319b51d73081c4e09",
+  "currentRendererSha256": "10a266de6fd87a6dd781db53413390f576cdda175fe3d3071c5ece92d088908c",
+  "page": "mywellness",
+  "version": "mywellness-r1",
+  "canonical": "https://www.matrixmassage.net/health-wellness",
+  "schemaVersion": 2,
+  "fieldCount": 542,
+  "requiredFields": 361,
+  "fieldManifestSha256": "b3b1f18e82e7642dbd6da882c67bf8976c72c5c0da35df698503ac423c8ec53e",
+  "helper": {
+    "path": "google/MyWellnessPages.gs",
+    "candidateSha256": "695b77b8faf812339298e914422dbcd8d65ebc228c55e67ed48adf1f795457db",
+    "candidateBytes": 79435,
+    "sourceEnabled": false,
+    "enabledOnlySha256": "7c93336c8fa8c38f83151b4ef45ee0ee0ddf3898f041d1f14fec7b7a133af52f",
+    "knownPreviousSavedSha256": "88011d6bbd02f0f53dd409b7f29b1228fab90f739bcb843f0f71025c0c1e7929",
+    "knownPreviousSavedBytes": 37090,
+    "installationRule": "Fresh-read exact existing file; replace only recognized saved source, create only if verified absent; stop on any other source. Never add a duplicate helper."
+  },
+  "existingFileChanges": [
+    {
+      "path": "google/LandingPages.gs",
+      "candidateSha256": "e024073266eddf312ad7f8391ed94276fb5cd12263dd72d418a4dc9b96a70f98",
+      "candidateBytes": 9785,
+      "acceptedCurrentStates": [
+        {
+          "label": "archived-installed",
+          "sha256": "fd0659139667be93657cd6a6dc5a6ff4d8f6f1208f61fe782ee455e0dc014818",
+          "bytes": 9611,
+          "action": "APPLY_EXACT_REPLACEMENTS",
+          "replacements": [
+            {
+              "before": "function matrixLandingEdit_(e){\n  const name=e.range.getSheet().getName();",
+              "after": "function matrixLandingEdit_(e){\n  if(typeof matrixMyWellnessEditV1_==='function'&&matrixMyWellnessEditV1_(e))return true;\n  const name=e.range.getSheet().getName();"
+            },
+            {
+              "before": "  return MATRIX_LANDING_CORE_V1.cleanSnapshot(s);",
+              "after": "  if(typeof matrixMyWellnessAppendV1_==='function')matrixMyWellnessAppendV1_(ss,s);\n  return MATRIX_LANDING_CORE_V1.cleanSnapshot(s);"
+            }
+          ]
+        },
+        {
+          "label": "previous-known-hooks",
+          "sha256": "e024073266eddf312ad7f8391ed94276fb5cd12263dd72d418a4dc9b96a70f98",
+          "bytes": 9785,
+          "action": "ALREADY_MATCHES_TARGET",
+          "replacements": []
+        }
+      ]
+    },
+    {
+      "path": "wix/backend/matrixLandingProtocol.js",
+      "candidateSha256": "f235828464d97d53fe21bc310a28edd09c9938e533d46233dad2fd3b469d9727",
+      "candidateBytes": 9971,
+      "acceptedCurrentStates": [
+        {
+          "label": "archived-installed",
+          "sha256": "8feecc11ab455abc96eb23dc22283477d60bc8bf9536080bf96a6bf404363a36",
+          "bytes": 9910,
+          "action": "APPLY_EXACT_REPLACEMENTS",
+          "replacements": [
+            {
+              "before": "const REGISTRY = Object.freeze({'holiday-gifts':'https://www.matrixmassage.net/christmas-holiday-gifts-salem-wi','black-friday':'https://www.matrixmassage.net/black-friday-deals-salem-wi','cyber-monday':'https://www.matrixmassage.net/cyber-monday-spa-deals-salem-wi'});",
+              "after": "const REGISTRY = Object.freeze({'holiday-gifts':'https://www.matrixmassage.net/christmas-holiday-gifts-salem-wi','black-friday':'https://www.matrixmassage.net/black-friday-deals-salem-wi','cyber-monday':'https://www.matrixmassage.net/cyber-monday-spa-deals-salem-wi','mywellness':'https://www.matrixmassage.net/health-wellness'});"
+            }
+          ]
+        },
+        {
+          "label": "previous-known-route",
+          "sha256": "6564aea636fc921def30e01edff19ac11ab7690b84627aa5372cd4b4c829dac1",
+          "bytes": 9966,
+          "action": "APPLY_EXACT_REPLACEMENTS",
+          "replacements": [
+            {
+              "before": "const REGISTRY = Object.freeze({'holiday-gifts':'https://www.matrixmassage.net/christmas-holiday-gifts-salem-wi','black-friday':'https://www.matrixmassage.net/black-friday-deals-salem-wi','cyber-monday':'https://www.matrixmassage.net/cyber-monday-spa-deals-salem-wi','mywellness':'https://www.matrixmassage.net/mywellness'});",
+              "after": "const REGISTRY = Object.freeze({'holiday-gifts':'https://www.matrixmassage.net/christmas-holiday-gifts-salem-wi','black-friday':'https://www.matrixmassage.net/black-friday-deals-salem-wi','cyber-monday':'https://www.matrixmassage.net/cyber-monday-spa-deals-salem-wi','mywellness':'https://www.matrixmassage.net/health-wellness'});"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "wix/backend/matrixLandingPages.web.js",
+      "candidateSha256": "355d96562860a1c1e98863c13b8808221d947bd34d43abe8c4ead5bb7850a7f3",
+      "candidateBytes": 1380,
+      "acceptedCurrentStates": [
+        {
+          "label": "archived-saved-web-module",
+          "sha256": "f920b7990075d9be5978a0260d278b92b3d0b621c40757250765aeb5842226fe",
+          "bytes": 420,
+          "action": "APPLY_EXACT_REPLACEMENTS",
+          "replacements": [
+            {
+              "before": "import {Permissions,webMethod} from 'wix-web-module';\nimport {readLandingPage} from 'backend/matrixLandingPages';\n// The caller cannot select a mode, private version, arbitrary page or future clock.\nexport const activeHolidayLanding=webMethod(Permissions.Anyone,()=>readLandingPage('holiday-gifts','live'));\nexport const previewHolidayLanding=webMethod(Permissions.Admin,()=>readLandingPage('holiday-gifts','preview'));\n",
+              "after": "import {Permissions,webMethod} from 'wix-web-module';\nimport {readLandingPage} from 'backend/matrixLandingPages';\n// The caller cannot select a mode, private version, arbitrary page or future clock.\nexport const activeHolidayLanding=webMethod(Permissions.Anyone,()=>readLandingPage('holiday-gifts','live'));\nexport const previewHolidayLanding=webMethod(Permissions.Admin,()=>readLandingPage('holiday-gifts','preview'));\n\n// Current MyWellness hub uses the same trusted snapshot reader, hardcoded mode\n// and page. No caller chooses a private version, future clock or entitlement.\nasync function readMyWellnessV1(mode){\n  const view=await readLandingPage('mywellness',mode);\n  if(!view||view.page!=='mywellness'||view.version!=='mywellness-r1'||!view.fields||Array.isArray(view.fields)||typeof view.fields!=='object'||(view.offers&&view.offers.length))return null;\n  // The shared reader's historical fallback is Holiday-specific. Its page check\n  // above prevents it from entering the public MyWellness response.\n  return {page:view.page,version:view.version,fields:view.fields,links:view.links||[],offers:[],seoTitle:view.seoTitle,seoDescription:view.seoDescription,serverNow:view.serverNow};\n}\nexport const activeMyWellness=webMethod(Permissions.Anyone,()=>readMyWellnessV1('live'));\nexport const previewMyWellness=webMethod(Permissions.Admin,()=>readMyWellnessV1('preview'));\n"
+            }
+          ]
+        },
+        {
+          "label": "previous-known-web-module",
+          "sha256": "07928a19e46c9b93ee0d9f4fbf3b36d24f9f6fdbaa3f8625a4dc80466cef7941",
+          "bytes": 1391,
+          "action": "APPLY_EXACT_REPLACEMENTS",
+          "replacements": [
+            {
+              "before": "import {Permissions,webMethod} from 'wix-web-module';\nimport {readLandingPage} from 'backend/matrixLandingPages';\n// The caller cannot select a mode, private version, arbitrary page or future clock.\nexport const activeHolidayLanding=webMethod(Permissions.Anyone,()=>readLandingPage('holiday-gifts','live'));\nexport const previewHolidayLanding=webMethod(Permissions.Admin,()=>readLandingPage('holiday-gifts','preview'));\n\n// One source record serves the public hub and the reviewed service views.\n// No caller-selected mode, private version, clock, receipt or enrollment status.\nasync function readMyWellnessV1(mode){\n  const view=await readLandingPage('mywellness',mode);\n  // The shared reader's historical fallback is Holiday-specific. Never expose it\n  // as MyWellness content, and never pass commercial offer rows into this page.\n  if(!view||view.page!=='mywellness'||view.version!=='mywellness-r1'||!view.fields||Array.isArray(view.fields)||typeof view.fields!=='object'||(view.offers&&view.offers.length))return null;\n  return {page:view.page,version:view.version,fields:view.fields,links:view.links||[],offers:[],seoTitle:view.seoTitle,seoDescription:view.seoDescription,serverNow:view.serverNow};\n}\nexport const activeMyWellness=webMethod(Permissions.Anyone,()=>readMyWellnessV1('live'));\nexport const previewMyWellness=webMethod(Permissions.Admin,()=>readMyWellnessV1('preview'));\n",
+              "after": "import {Permissions,webMethod} from 'wix-web-module';\nimport {readLandingPage} from 'backend/matrixLandingPages';\n// The caller cannot select a mode, private version, arbitrary page or future clock.\nexport const activeHolidayLanding=webMethod(Permissions.Anyone,()=>readLandingPage('holiday-gifts','live'));\nexport const previewHolidayLanding=webMethod(Permissions.Admin,()=>readLandingPage('holiday-gifts','preview'));\n\n// Current MyWellness hub uses the same trusted snapshot reader, hardcoded mode\n// and page. No caller chooses a private version, future clock or entitlement.\nasync function readMyWellnessV1(mode){\n  const view=await readLandingPage('mywellness',mode);\n  if(!view||view.page!=='mywellness'||view.version!=='mywellness-r1'||!view.fields||Array.isArray(view.fields)||typeof view.fields!=='object'||(view.offers&&view.offers.length))return null;\n  // The shared reader's historical fallback is Holiday-specific. Its page check\n  // above prevents it from entering the public MyWellness response.\n  return {page:view.page,version:view.version,fields:view.fields,links:view.links||[],offers:[],seoTitle:view.seoTitle,seoDescription:view.seoDescription,serverNow:view.serverNow};\n}\nexport const activeMyWellness=webMethod(Permissions.Anyone,()=>readMyWellnessV1('live'));\nexport const previewMyWellness=webMethod(Permissions.Admin,()=>readMyWellnessV1('preview'));\n"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "freshReadsRequired": [
+    "google/MatrixPromotions.gs",
+    "google/LandingPages.gs",
+    "google/LandingPageCore.gs",
+    "google/MyWellnessPages.gs (or observed absent)",
+    "wix/backend/matrixLandingProtocol.js",
+    "wix/backend/matrixLandingPages.js",
+    "wix/backend/matrixLandingPages.web.js"
+  ],
+  "preserved": [
+    "Existing snapshot namespaces and collection",
+    "Current modes, Control gates, triggers and OAuth scopes",
+    "Existing legacy source rows and order",
+    "Square receipts, price authority and DISABLE_BOOKING",
+    "Current release4 thirteen-card design and opening-soon SMS launch state"
+  ],
+  "activation": "Not performed. sourceEnabled:false remains until matching backend, current page and release ordering are verified."
+}

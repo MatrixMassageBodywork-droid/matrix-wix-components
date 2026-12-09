@@ -1,0 +1,50 @@
+{
+  "state": "ARCHIVED_SOURCE_VERIFIED_NOT_FRESH_NATIVE_CAPTURE",
+  "asOf": "2026-12-09",
+  "files": {
+    "google/MatrixPromotions.gs": {
+      "sha256": "99d6357b22d6be0757a693e79bce7c1e865d8048ea2fadb43c0b1e771971cd95",
+      "bytes": 22825,
+      "authority": "1476 installed/native-readback receipt"
+    },
+    "google/LandingPages.gs": {
+      "sha256": "fd0659139667be93657cd6a6dc5a6ff4d8f6f1208f61fe782ee455e0dc014818",
+      "bytes": 9611,
+      "authority": "1476 installed/native-readback receipt"
+    },
+    "google/LandingPageCore.gs": {
+      "sha256": "a1583da7096f847dd3f535fe523ecef4290a61a80a13a4bc1caf2d46d6cdfb75",
+      "bytes": 14166,
+      "authority": "1485 Google core correction/native-readback receipt"
+    },
+    "wix/backend/matrixLandingProtocol.js": {
+      "sha256": "8feecc11ab455abc96eb23dc22283477d60bc8bf9536080bf96a6bf404363a36",
+      "bytes": 9910,
+      "authority": "1476 installed/native-readback; preserved in1485"
+    },
+    "wix/backend/matrixLandingPages.js": {
+      "sha256": "5994a1d0f050d2c58190fc6b8920909e5997330ec89db0674c8c0134d892efc9",
+      "bytes": 10615,
+      "authority": "1476 installed/native-readback receipt"
+    },
+    "wix/backend/matrixLandingCore.js": {
+      "sha256": "898ddf1b268ee78b5d9d17f614a4a11b21e1334c3322ef7b061e8870af9787d9",
+      "bytes": 14059,
+      "authority": "1485 installed/native-readback and final release receipt"
+    },
+    "wix/backend/matrixLandingPages.web.js": {
+      "sha256": "f920b7990075d9be5978a0260d278b92b3d0b621c40757250765aeb5842226fe",
+      "bytes": 420,
+      "authority": "1462 saved source; later1476/1485 packages do not replace it; fresh capture REQUIRED"
+    }
+  },
+  "freshReadBeforeInstall": [
+    "google/MatrixPromotions.gs",
+    "google/LandingPages.gs",
+    "google/LandingPageCore.gs",
+    "wix/backend/matrixLandingProtocol.js",
+    "wix/backend/matrixLandingPages.js",
+    "wix/backend/matrixLandingPages.web.js"
+  ],
+  "additionalCoreParity": "Verify matrixLandingCore.js hash898ddf1b268ee78b5d9d17f614a4a11b21e1334c3322ef7b061e8870af9787d9 when existing core parity is not otherwise proven."
+}

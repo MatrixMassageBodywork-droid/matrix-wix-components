@@ -1,0 +1,44 @@
+--- release1688/masterPage.js
++++ candidate/masterPage.js
+@@ -1,7 +1,9 @@
+ import wixWindowFrontend from 'wix-window-frontend';
++import {loadMyWellnessConfig} from 'public/matrixMyWellnessData';
++import {buildMyWellnessMenuItems,replaceMyWellnessMenuChildren} from 'public/matrixMyWellnessMenu';
+ 
+ // Global footer and navigation: consolidated main-domain SEO links
+-$w.onReady(function () {
++$w.onReady(async function () {
+   try {
+     $w("#text33").html = '<p style="margin:0;text-align:center;color:#ffffff;font-size:14px;line-height:1.55;">© 2026 Matrix Massage &amp; Bodywork · Salem Lakes, WI<br>(262) 939-9325 · 24804 75th St, Salem, WI 53168<br><a href="/massage-therapy-services-salem-wi" target="_self" style="color:#ffffff;text-decoration:underline;">Massage Therapy</a> · <a href="https://www.matrixmassage.net/custom-facials-salem-wi" target="_self" style="color:#ffffff;text-decoration:underline;">Custom Facials</a> · <a href="/japanese-head-spa-salem-wi" target="_self" style="color:#ffffff;text-decoration:underline;">Japanese Head Spa</a> · <a href="https://www.matrixmassage.net/about-5#ma-visit" target="_self" style="color:#ffffff;text-decoration:underline;">Contact &amp; Visit</a></p>';
+   } catch (error) { console.error("Footer primary links failed", error); }
+@@ -300,4 +302,30 @@
+       $w("#horizontalMenu3").menuItems = copyMenu(MATRIX_MENU);
+     }
+   } catch (error) { console.error("Navigation menu setup failed", error); }
++  // Additive current-source adapter. The original release1688 menu above is the
++  // initial/outage fallback. Only the Health & Wellness children can change.
++  const mwBrowser = wixWindowFrontend.rendering.env === 'browser';
++  const mwPreview = wixWindowFrontend.viewMode === 'Preview';
++  let mwMenuSignature = JSON.stringify(MATRIX_MENU.find(item => item.id === 'health').menuItems);
++  let mwMenuTimer;
++  async function refreshMyWellnessMenu() {
++    try {
++      const config = await loadMyWellnessConfig({preview:mwPreview,browser:mwBrowser});
++      const children = buildMyWellnessMenuItems(config);
++      const signature = JSON.stringify(children);
++      if (signature !== mwMenuSignature) {
++        const menu = $w(wixWindowFrontend.formFactor === 'Mobile' ? '#expandableMenu1' : '#horizontalMenu3');
++        menu.menuItems = replaceMyWellnessMenuChildren(menu.menuItems, children);
++        mwMenuSignature = signature;
++      }
++    } catch (_) {
++      // Keep the reviewed initial menu or the last validated session menu.
++    } finally {
++      if (mwBrowser) {
++        clearTimeout(mwMenuTimer);
++        mwMenuTimer = setTimeout(refreshMyWellnessMenu, 30000);
++      }
++    }
++  }
++  await refreshMyWellnessMenu();
+ });

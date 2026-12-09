@@ -19,7 +19,7 @@ The adapter retains the published natural auto-height behavior and exact scoped 
 
 The compiler accepts **542 master Sheet rows**, producing 564 typed fields including Photo alt values. The package preserves all 147 concurrent Value edits, adds 109 rows, and conditionally reconciles 31 unchanged old seed values with the current published copy. The exact guarded import and field-usage documentation are under `integration/`.
 
-The public template covers all 13 current service cards, their text and approved art, both rails, Family Care, all four ecosystem cards, membership copy and contact links, prices and first-payment calculations, enrollment text, FAQ text and links, section/card order and visibility, approved assets, and nine bounded brand colors. Separate navigation fields control the existing 15 Health & Wellness submenu entries through the bounded helper in `integration-pipeline/`; the body renderer ignores those fields. Reserved older fields are retained and identified so they cannot silently recreate superseded layouts.
+The public template covers all 13 current service cards, their text and approved art, both rails, Family Care, all four ecosystem cards, membership copy and contact links, prices and first-payment calculations, enrollment text, FAQ text and links, section/card order and visibility, care/wellness rail assignment, approved assets, and nine bounded brand colors. Separate navigation fields control the existing 15 Health & Wellness submenu entries through the bounded helper in `integration-pipeline/`; the body renderer ignores those fields. Reserved older fields are retained and identified so they cannot silently recreate superseded layouts.
 
 All four plan links remain SMS contact links. Checkout URLs and private access are not activated by this package.
 
@@ -47,13 +47,13 @@ No Sheet value becomes raw HTML or SVG. Text is escaped, links and asset hosts a
 
 The generated initial body matches the published source byte-for-byte after removing the stable disclosure keys used to preserve open state, with one retained content difference: the current Sheet FAQ5 answer contains a space before its final period. That concurrent edit is preserved. The default CSS is byte-identical to the published CSS, including the final height fix.
 
-`TEMPLATE-QA.json` records 23 passing static checks: body/CSS parity, live-field mutations, assets and alt text, links, card/section ordering and visibility, FAQ/SEO parity, all service proofs, text escaping, approved URLs/icons/colors, hidden-service protection, and R4 payment-preview arithmetic. ESM and browser templates produce identical results.
+`TEMPLATE-QA.json` records 28 passing static checks: body/CSS parity, live-field mutations, assets and alt text, links, card/section ordering and visibility, two-rail regrouping, independent color swaps, hidden/empty controller teardown, FAQ/SEO parity, all service proofs, text escaping, approved URLs/icons/colors, hidden-service protection, and R4 payment-preview arithmetic. ESM and browser templates produce identical results.
 
 **No browser, responsive screenshot, native Sheet-feed, or real enrollment test was performed for this adapter.** The available Chromium launcher has no Chromium binary. Native checks remain required after a future controlled installation. This limitation does not replace or invalidate the separate canonical receipt for the already published static page.
 
 ## Source and build
 
-`prepare-template.py` extracts a lossless trusted tree and field bindings from the pinned release-4 files. `build-adapter.py` combines that tree, the validated compiler snapshot, the shared rendering core, and the published stylesheet. Run the two scripts in that order, then `node verify-adapter.cjs`.
+`prepare-template.py` extracts a lossless trusted tree and field bindings from the exact pinned release-4 files bundled under `reference/release4/`. The build and QA paths are relative so the package can be rebuilt from a fresh checkout. `build-adapter.py` combines that tree, the validated compiler snapshot, the shared rendering core, and the published stylesheet. Run the two scripts in that order, then `node verify-adapter.cjs`.
 
 Current deliverables include `renderer.js`, `preview.html`, `body.html`, `content.json`, `matrixMyWellnessTemplates.js`, the 13 `service-bodies/` proofs, and `faq-schema.json`. The outside preview controls are review UI and are not part of the production body.
 

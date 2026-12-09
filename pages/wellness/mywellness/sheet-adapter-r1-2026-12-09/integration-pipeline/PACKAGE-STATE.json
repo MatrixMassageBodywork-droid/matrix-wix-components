@@ -1,0 +1,62 @@
+{
+  "state": "PREPARED_INACTIVE_NOT_INSTALLED_NOT_PUBLISHED",
+  "publishedBaseline": 1688,
+  "runtimeCommit": "eafdb345401e8ef705fc6a3d1ae968b2d3ddfe0b",
+  "rendererUrl": "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@eafdb345401e8ef705fc6a3d1ae968b2d3ddfe0b/pages/wellness/mywellness/sheet-adapter-r1-2026-12-09/renderer.js",
+  "rendererSha256": "1b764b71cc5e18ce76493c46e3d434ce9eb2b8c17e8dce304ac16ad65c00347a",
+  "rendererBytes": 189735,
+  "nativePage": "apwgk",
+  "component": "comp-mxg7j9ie",
+  "section": "comp-mxg7i8b3",
+  "sheetRecordsSavedVerified": 542,
+  "remainingContentWrites": 0,
+  "sourceEnabled": false,
+  "linksA5": false,
+  "controlB2": false,
+  "controlB3": false,
+  "tests": {
+    "localContracts": 41,
+    "syntaxFiles": 11,
+    "nativeTests": false
+  },
+  "files": {
+    "PATCH_MANIFEST.json": {
+      "sha256": "12da83eb32385ff423c5cdc71164c67efd08970541af04cc2ae18e43acc7c078",
+      "bytes": 11088
+    },
+    "PUBLIC_MODULES_MANIFEST.json": {
+      "sha256": "7dfd5843ad7389f282744b737fe070cecf41d1a2a1c0945f952f3c0412d6bb41",
+      "bytes": 2422
+    },
+    "NAVIGATION_PATCH_MANIFEST.json": {
+      "sha256": "771924a631deba28310d1622531df9c0ccf5a1c23f5eb32999bf85520004dcfb",
+      "bytes": 3025
+    },
+    "WORK-INSTRUCTIONS.md": {
+      "sha256": "f6fda9881b42cd16dd0337f37d1d83acef703907b6a802e6e4a31f86c0862d87",
+      "bytes": 16542
+    },
+    "README.md": {
+      "sha256": "6d3e8368f57922b1889dc067ce86dd45aaf23ea480f89b8bb456a80a826c360d",
+      "bytes": 6959
+    },
+    "TEST-RECEIPT.json": {
+      "sha256": "26342121f4058e706d09414a0a8ef2b2f221a7e8ccf828838cb494ebdc02a58d",
+      "bytes": 3382
+    },
+    "SYNTAX-RECEIPT.json": {
+      "sha256": "24b0ec154b278b692698c1c079e4c879e46e56e3a659220f045851d11d2ceb44",
+      "bytes": 2057
+    }
+  },
+  "cdnVerified": {
+    "status": 200,
+    "contentType": "application/javascript",
+    "bytes": 189735,
+    "sha256": "1b764b71cc5e18ce76493c46e3d434ce9eb2b8c17e8dce304ac16ad65c00347a",
+    "gitBlob": "f6da0c77addf25ce3ce14165c0c04734e66327a8"
+  },
+  "currentWorkScope": "NATIVE_DRAFT_SAVE_AND_QA_ONLY",
+  "wixEditorUrl": "https://danelleborglin-mysite.editor.wix.com/html/editor/web/renderer/edit/a276c9bf-bc17-4680-959b-a24ebe7370f6?metaSiteId=cdec8df6-d518-4859-9f1e-f06bf5346d41",
+  "appsScriptUrl": "https://script.google.com/home/projects/15Q4ZusOJBFB8RPxNBe8qHwQa5t2pfx32limKDfXyOOycb7kn5jNgwuqb/edit"
+}

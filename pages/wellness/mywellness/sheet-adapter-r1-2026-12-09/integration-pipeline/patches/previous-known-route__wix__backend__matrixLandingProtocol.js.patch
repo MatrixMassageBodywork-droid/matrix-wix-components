@@ -1,0 +1,11 @@
+--- previous-known-route/wix/backend/matrixLandingProtocol.js
++++ candidate/wix/backend/matrixLandingProtocol.js
+@@ -3,7 +3,7 @@
+ 
+ const COLLECTION = 'MatrixWebsitePromotionsV1';
+ const SNAPSHOT_IDS = Object.freeze({preview:'matrix-landing-preview-v1',live:'matrix-landing-live-v1'});
+-const REGISTRY = Object.freeze({'holiday-gifts':'https://www.matrixmassage.net/christmas-holiday-gifts-salem-wi','black-friday':'https://www.matrixmassage.net/black-friday-deals-salem-wi','cyber-monday':'https://www.matrixmassage.net/cyber-monday-spa-deals-salem-wi','mywellness':'https://www.matrixmassage.net/mywellness'});
++const REGISTRY = Object.freeze({'holiday-gifts':'https://www.matrixmassage.net/christmas-holiday-gifts-salem-wi','black-friday':'https://www.matrixmassage.net/black-friday-deals-salem-wi','cyber-monday':'https://www.matrixmassage.net/cyber-monday-spa-deals-salem-wi','mywellness':'https://www.matrixmassage.net/health-wellness'});
+ const MAX_PAYLOAD_BYTES = 340000;
+ const UUID_REVISION = /^\d{13}-[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
+ 
