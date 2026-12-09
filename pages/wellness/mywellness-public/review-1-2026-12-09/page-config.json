@@ -1,0 +1,14 @@
+{
+  "serviceName": "The Matrix MyWellness — Public Wellness Hub",
+  "revision": "review-1-2026-12-09",
+  "tagName": "matrix-mywellness-page",
+  "elementId": "matrixMyWellnessPage",
+  "rootClass": "matrix-mywellness",
+  "pageUrl": "https://www.matrixmassage.net/health-wellness",
+  "seoTitle": "MyWellness | Virtual Care & Wellness Memberships | Matrix Salem WI",
+  "seoDescription": "Explore Matrix MyWellness in Salem, WI: virtual care pathways, metabolic wellness, skin and scalp rituals, recovery biotech and Matrix wellness memberships.",
+  "seoSource": "R4 Matrix Wellness plan, Dec 8 2026; new page draft",
+  "bodyFile": "body.html",
+  "cssFile": "style.css",
+  "expectedFaqCount": 5
+}
