@@ -1,0 +1,46 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "When do I get access to My Wellness?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "After you choose a paid MATRIX membership or the Annual Wellness Portal Pass, create or sign into your account, complete your agreement and make your first payment. Creating an account alone does not unlock the private experience."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does my MATRIX plan include medical visits or prescriptions?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Your MATRIX plan covers the stated local wellness benefits and portal access. Clinical memberships, evaluations and prescriptions are selected and billed separately through our partnered medical providers."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I choose portal access without a monthly spa membership?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. The Annual Wellness Portal Pass is $99 upfront for 12 months. It includes one Hands-Free Biotech Circuit visit per annual term, member supplement savings and specialty-lab access, with no monthly spa credits or monthly dues."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How does the annual referral benefit work?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Earn your next $99 annual portal renewal by referring one new MATRIX Wellness Member who completes a paid recurring enrollment, or two new local clients who each complete at least $100 in paid spa or biotech visits during your membership year. Monthly dues continue. Medical, prescription, supplement and lab purchases do not qualify."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Are lab tests included in the supplement savings?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The 20% member savings apply to eligible supplements. Specialty-lab access is included as a benefit, but lab tests and services are charged separately and are not included in the supplement discount."
+      }
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "status": "DOCUMENTATION ONLY; NO SHEET WRITE EXECUTED",
+  "records": 433,
+  "notes": [
+    {
+      "field": "copy.annualBadge",
+      "sheetRow": 50,
+      "range": "MyWellness Content!G50",
+      "note": "Reserved/unused in R1. Use membership copy or the individual service CTA fields for visible controls."
+    },
+    {
+      "field": "copy.detailCtaLabel",
+      "sheetRow": 55,
+      "range": "MyWellness Content!G55",
+      "note": "Reserved/unused in R1. Use membership copy or the individual service CTA fields for visible controls."
+    },
+    {
+      "field": "copy.detailCtaHref",
+      "sheetRow": 56,
+      "range": "MyWellness Content!G56",
+      "note": "Reserved/unused in R1. Use membership copy or the individual service CTA fields for visible controls."
+    },
+    {
+      "field": "sections.how-it-works.eyebrow",
+      "sheetRow": 88,
+      "range": "MyWellness Content!G88",
+      "note": "Reserved in R1. Edit the corresponding copy.* fields for visible section text. Section order and visibility work."
+    },
+    {
+      "field": "sections.how-it-works.title",
+      "sheetRow": 89,
+      "range": "MyWellness Content!G89",
+      "note": "Reserved in R1. Edit the corresponding copy.* fields for visible section text. Section order and visibility work."
+    },
+    {
+      "field": "sections.how-it-works.intro",
+      "sheetRow": 90,
+      "range": "MyWellness Content!G90",
+      "note": "Reserved in R1. Edit the corresponding copy.* fields for visible section text. Section order and visibility work."
+    },
+    {
+      "field": "sections.memberships.eyebrow",
+      "sheetRow": 94,
+      "range": "MyWellness Content!G94",
+      "note": "Reserved in R1. Edit the corresponding copy.* fields for visible section text. Section order and visibility work."
+    },
+    {
+      "field": "sections.memberships.title",
+      "sheetRow": 95,
+      "range": "MyWellness Content!G95",
+      "note": "Reserved in R1. Edit the corresponding copy.* fields for visible section text. Section order and visibility work."
+    },
+    {
+      "field": "sections.memberships.intro",
+      "sheetRow": 96,
+      "range": "MyWellness Content!G96",
+      "note": "Reserved in R1. Edit the corresponding copy.* fields for visible section text. Section order and visibility work."
+    },
+    {
+      "field": "sections.all-options.eyebrow",
+      "sheetRow": 100,
+      "range": "MyWellness Content!G100",
+      "note": "Reserved in R1. Edit the corresponding copy.* fields for visible section text. Section order and visibility work."
+    },
+    {
+      "field": "sections.all-options.title",
+      "sheetRow": 101,
+      "range": "MyWellness Content!G101",
+      "note": "Reserved in R1. Edit the corresponding copy.* fields for visible section text. Section order and visibility work."
+    },
+    {
+      "field": "sections.all-options.intro",
+      "sheetRow": 102,
+      "range": "MyWellness Content!G102",
+      "note": "Reserved in R1. Edit the corresponding copy.* fields for visible section text. Section order and visibility work."
+    },
+    {
+      "field": "sections.faq.eyebrow",
+      "sheetRow": 106,
+      "range": "MyWellness Content!G106",
+      "note": "Reserved in R1. Edit the corresponding copy.* fields for visible section text. Section order and visibility work."
+    },
+    {
+      "field": "sections.faq.title",
+      "sheetRow": 107,
+      "range": "MyWellness Content!G107",
+      "note": "Reserved in R1. Edit the corresponding copy.* fields for visible section text. Section order and visibility work."
+    },
+    {
+      "field": "sections.faq.intro",
+      "sheetRow": 108,
+      "range": "MyWellness Content!G108",
+      "note": "Reserved in R1. Edit the corresponding copy.* fields for visible section text. Section order and visibility work."
+    },
+    {
+      "field": "sections.close.eyebrow",
+      "sheetRow": 112,
+      "range": "MyWellness Content!G112",
+      "note": "Reserved in R1. Edit the corresponding copy.* fields for visible section text. Section order and visibility work."
+    },
+    {
+      "field": "sections.close.title",
+      "sheetRow": 113,
+      "range": "MyWellness Content!G113",
+      "note": "Reserved in R1. Edit the corresponding copy.* fields for visible section text. Section order and visibility work."
+    },
+    {
+      "field": "sections.close.intro",
+      "sheetRow": 114,
+      "range": "MyWellness Content!G114",
+      "note": "Reserved in R1. Edit the corresponding copy.* fields for visible section text. Section order and visibility work."
+    }
+  ]
+}

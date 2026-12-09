@@ -1,0 +1,123 @@
+{
+  "status": "PASS",
+  "scope": "LOCAL COMPILER AND SYNTHETIC BINDING TESTS; NO NATIVE CHECKOUT OR LIVE SITE TEST",
+  "passed": 20,
+  "tests": [
+    "Complete canonical content round-trips without public preview labels",
+    "Proof-only preview defaults are explicitly available",
+    "Every source field fits legacy 80-character key limit",
+    "Visibility and numeric order edits reach shared service records",
+    "PHOTO alt column maps to service imageAlt",
+    "A complete service with a new stable ID is supported",
+    "Incomplete added services are rejected",
+    "Duplicate and prototype paths are rejected",
+    "Arbitrary property and schema paths are rejected",
+    "HTML and wholesale provider names cannot become public copy",
+    "URL validation blocks code, provider intake and external checkout",
+    "Numeric coercion rejects Infinity, exponential strings and NaN",
+    "All thirteen approved R4 first payments are exact",
+    "Public price edits cannot silently diverge from approved R4",
+    "Sheet cells cannot enable checkout",
+    "Trusted native bindings require all thirteen targets",
+    "Public selector output compiles with PHOTO.alt values and stable revision",
+    "Wrong public page, fallback version and commercial offers are rejected",
+    "Inline links require a unique plain-text match and MATRIX destination",
+    "Disabled staged inline links remain inert"
+  ],
+  "rows": 433,
+  "services": 14,
+  "sections": 7,
+  "firstPayments": [
+    {
+      "family": "metabolic",
+      "term": "12",
+      "dues": 99,
+      "fee": 0,
+      "firstPayment": 99
+    },
+    {
+      "family": "metabolic",
+      "term": "6",
+      "dues": 99,
+      "fee": 49,
+      "firstPayment": 148
+    },
+    {
+      "family": "metabolic",
+      "term": "3",
+      "dues": 99,
+      "fee": 74,
+      "firstPayment": 173
+    },
+    {
+      "family": "metabolic",
+      "term": "monthly",
+      "dues": 99,
+      "fee": 99,
+      "firstPayment": 198
+    },
+    {
+      "family": "skin",
+      "term": "12",
+      "dues": 149,
+      "fee": 0,
+      "firstPayment": 149
+    },
+    {
+      "family": "skin",
+      "term": "6",
+      "dues": 149,
+      "fee": 49,
+      "firstPayment": 198
+    },
+    {
+      "family": "skin",
+      "term": "3",
+      "dues": 149,
+      "fee": 74,
+      "firstPayment": 223
+    },
+    {
+      "family": "skin",
+      "term": "monthly",
+      "dues": 149,
+      "fee": 99,
+      "firstPayment": 248
+    },
+    {
+      "family": "scalp",
+      "term": "12",
+      "dues": 179,
+      "fee": 0,
+      "firstPayment": 179
+    },
+    {
+      "family": "scalp",
+      "term": "6",
+      "dues": 179,
+      "fee": 49,
+      "firstPayment": 228
+    },
+    {
+      "family": "scalp",
+      "term": "3",
+      "dues": 179,
+      "fee": 74,
+      "firstPayment": 253
+    },
+    {
+      "family": "scalp",
+      "term": "monthly",
+      "dues": 179,
+      "fee": 99,
+      "firstPayment": 278
+    },
+    {
+      "family": "annual",
+      "term": "annual",
+      "dues": 99,
+      "fee": 0,
+      "firstPayment": 99
+    }
+  ]
+}
