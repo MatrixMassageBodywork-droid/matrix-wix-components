@@ -1,0 +1,49 @@
+{
+  "status": "PREPARED / STATIC VERIFIED / NOT PUBLISHED",
+  "reason": "Wix default CustomElementComponent min-height uses native design-height4886px, preventing host shrink at wider viewport.",
+  "evidenceFile": "../qa/live-1686-height.html",
+  "observedWixDefaultRule": ".DURcgf>:first-child{width:var(--custom-element-width);min-height:var(--custom-element-height)}",
+  "observedNativeWrapperRule": "#comp-mxg7j9ie{width:auto;height:auto;--custom-element-width:100%;--custom-element-height:4886px;display:var(--display);--display:flex;}",
+  "observedNativeGridRule": "height:auto;min-height:auto;grid-template-rows:1fr",
+  "patch": {
+    "selector": "matrix-mywellness-page",
+    "addedDeclaration": "min-height:0!important"
+  },
+  "unchanged": [
+    "body HTML",
+    "all scripts/interactions",
+    "PAGE_CODE.js",
+    "SEO/FAQ",
+    "pricing",
+    "all URLs",
+    "native IDs/tag",
+    "native wrapper/grid CSS"
+  ],
+  "checks": {
+    "singleScopedCSSAddition": true,
+    "rendererCSSLiteralExact": true,
+    "rendererBodyLiteralUnchanged": true,
+    "rendererNonCSSUnchanged": true
+  },
+  "beforeHashes": {
+    "style.css": "c726c82f8a44e46b3ae5a953b970041ec8c89315239266e97758890ff9e9b55b",
+    "renderer.js": "d7a03deceff7d73145078c2524b4888d2c4dcf510e679c749379a5ea2e14f157"
+  },
+  "afterHashes": {
+    "style.css": "5afec90f0d03c1a8edcfaa48f648330d2eb8148aa658457db9da3e1d46a3a9bf",
+    "renderer.js": "10a266de6fd87a6dd781db53413390f576cdda175fe3d3071c5ece92d088908c"
+  },
+  "expectedLiveResult": {
+    "hostMinHeight": "0px",
+    "hostHeight": "matches natural content; around4539px at measured1348px width when collapsed",
+    "gridAndFooter": "auto follow host, including disclosure opening and closing"
+  },
+  "remainingQA": "Actual browser width1348 and mobile; verify min-height0px, content/host/section bottoms match, all FAQ expanded then collapsed, no footer overlap or excessive gap.",
+  "parentCommit": "a4a165837b4cda20bbf901f02e5acb9564b1c89e",
+  "rootLiveGrowthEvidence": {
+    "siteRevision": 1686,
+    "sixDisclosuresOpenContentAndHost": 4922.875,
+    "footerGap": 0,
+    "interpretation": "Native wrapper/grid already follow positive content growth; patch only removes inherited minimum."
+  }
+}

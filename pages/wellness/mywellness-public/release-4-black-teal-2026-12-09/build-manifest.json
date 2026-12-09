@@ -1,5 +1,5 @@
 {
-  "status": "BUILT / STATIC CHECKED; NATIVE VISUAL AND INTERACTION QA PENDING; NOT INSTALLED OR PUBLISHED BY SOURCE AGENT",
+  "status": "HEIGHT FIX PREPARED / STATIC VERIFIED / NOT YET PUBLISHED; preceding R4 page was published as site revision1686",
   "config": {
     "serviceName": "The Matrix MyWellness \u2014 Public Wellness Hub",
     "revision": "release-4-black-teal-2026-12-09",
@@ -55,16 +55,16 @@
   ],
   "files": {
     "body.html": "91ef718787b0ef85096dfb841c03562de8d6610cf7f088248fd847aba11d3c42",
-    "style.css": "c726c82f8a44e46b3ae5a953b970041ec8c89315239266e97758890ff9e9b55b",
+    "style.css": "5afec90f0d03c1a8edcfaa48f648330d2eb8148aa658457db9da3e1d46a3a9bf",
     "interactions.js": "2544a75f88e71412cd7fa05e11bd5609619d4037a825a6d9205ed17081c065cd",
-    "renderer.js": "d7a03deceff7d73145078c2524b4888d2c4dcf510e679c749379a5ea2e14f157",
+    "renderer.js": "10a266de6fd87a6dd781db53413390f576cdda175fe3d3071c5ece92d088908c",
     "WIX_SEO_SNIPPET_CANDIDATE.js": "2b0cfb85ac695908cbed26239a4a99bb5bc3fa040f094c2e332a1072da493429",
     "faq-schema.json": "f8e372a8d4aa6da84b87ddf247529cd005a292f10347ad0334dc1085d035c74a",
     "preview.html": "4f72e01784eb256b8b92db4a8ba2cb9e8a554285d5348745755e423f4ff6e332",
     "preview-standalone.html": "9fcf7c432566228618be4035437113b8bd5e715b54499ee34fbec5f8bbf53d4d",
     "PAGE_CODE.js": "648930acaffe560467821744738b552b0fa6b39bc94deeb2349dc70966b63268"
   },
-  "rendererBytes": 41132,
+  "rendererBytes": 44880,
   "buildAdapter": "Only FAQ extraction scoped to .mw-faq; program disclosures preserved.",
   "assetDelivery": [
     {
@@ -103,11 +103,33 @@
   "nativeTarget": {
     "pageId": "apwgk",
     "slug": "health-wellness",
-    "componentId": "comp-mxg7i8b3",
+    "componentId": "comp-mxg7j9ie",
     "elementId": "matrixMyWellnessPage",
     "tagName": "matrix-mywellness-page",
-    "currentEditorHeight": 5404,
-    "currentEditorWidth": 980
+    "currentEditorHeight": 4886,
+    "currentEditorWidth": 980,
+    "sectionId": "comp-mxg7i8b3"
   },
-  "nativePageCodePattern": "Verified original MyWellness.native-before.js. Replaces only own page body/SEO/FAQ. Removes the old /mywellness#faq and current /health-wellness#faq before adding current FAQ; retains unrelated schema."
+  "nativePageCodePattern": "Verified original MyWellness.native-before.js. Replaces only own page body/SEO/FAQ. Removes the old /mywellness#faq and current /health-wellness#faq before adding current FAQ; retains unrelated schema.",
+  "staticBuilderRendererBytes": 41132,
+  "qaEvidence": {
+    "static": "../qa/STATIC-QA.json",
+    "nativePageCodeLogic": "../qa/NATIVE-PAGECODE-LOGIC-QA.json",
+    "nativeBrowser": "Prior R4 published1686 native visual/interactions checked by root; host minimum-height issue isolated. Height patch awaits post-publication browser verification."
+  },
+  "heightFix": {
+    "parentCommit": "a4a165837b4cda20bbf901f02e5acb9564b1c89e",
+    "patch": "Add min-height:0!important to the existing matrix-mywellness-page host selector.",
+    "reason": "Wix inherited --custom-element-height4886px becomes host min-height, preserving unwanted desktop blank space. Native wrapper/grid are already auto-sized.",
+    "unchanged": [
+      "body.html",
+      "PAGE_CODE.js",
+      "interactions.js",
+      "all visible copy/prices/links",
+      "FAQ schema"
+    ],
+    "receipt": "HEIGHT-FIX-RECEIPT.json",
+    "previewNote": "Original interactive preview HTML is unchanged: it renders the document body directly and has no Wix custom-element minimum-height floor.",
+    "nativeReadback": "Revision1686: host4886px with child4539px collapsed at1348px; six open disclosures grow host/content4922.875px with footerGap0, confirming native auto-growth."
+  }
 }
