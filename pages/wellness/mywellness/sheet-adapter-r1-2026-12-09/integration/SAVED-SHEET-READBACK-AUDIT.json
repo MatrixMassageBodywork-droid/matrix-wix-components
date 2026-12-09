@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "scope": "INDEPENDENT LOCAL AUDIT OF ROOT SAVED-SHEET READBACK; NO REMOTE WRITES",
+  "savedDataRows": 542,
+  "columnsCompared": 7,
+  "exactCandidateMatch": true,
+  "remainingContentWrites": 0,
+  "currentLinkEnabled": false,
+  "inlineLinksForActualDisabledState": 0,
+  "firstPayments": [
+    99,
+    148,
+    173,
+    198,
+    149,
+    198,
+    223,
+    248,
+    179,
+    228,
+    253,
+    278,
+    99
+  ],
+  "checkoutEnabled": false,
+  "savedRowsSha256": "5c182e5b5f001b40d3ef32a965141064a3004e12b1590f6973db05727f4cac86"
+}

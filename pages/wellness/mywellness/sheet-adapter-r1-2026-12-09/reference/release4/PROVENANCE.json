@@ -1,0 +1,12 @@
+{
+  "bodySourceCommit": "a4a165837b4cda20bbf901f02e5acb9564b1c89e",
+  "publishedSourceCommit": "338325d5497821203e93beb319b51d73081c4e09",
+  "files": {
+    "page-config.json": "ed755f026369be4e3699d1ebe9706376a424b1b10c75fa8dcf1682f058768d64",
+    "body.html": "91ef718787b0ef85096dfb841c03562de8d6610cf7f088248fd847aba11d3c42",
+    "asset-map.json": "4b93bf89b245ed404c87229a565cdd60752a51de9de26f23c0442e7b004bbc82",
+    "published-338325d/body.html": "91ef718787b0ef85096dfb841c03562de8d6610cf7f088248fd847aba11d3c42",
+    "published-338325d/style.css": "5afec90f0d03c1a8edcfaa48f648330d2eb8148aa658457db9da3e1d46a3a9bf",
+    "published-338325d/build-manifest.json": "184536184dc74187f96bd1c7eccd8ea949fce5c28e266f34133bf2e8b7876b1f"
+  }
+}

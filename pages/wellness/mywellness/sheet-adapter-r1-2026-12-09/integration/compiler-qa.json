@@ -1,0 +1,103 @@
+{
+  "status": "PASS",
+  "scope": "LOCAL COMPILER AND IMPORT PRECONDITIONS ONLY; NO REMOTE WRITE, NATIVE CONNECTION, PAYMENT OR BROWSER QA",
+  "passed": 23,
+  "tests": [
+    "542 rows compile to the frozen flat default with source FAQ link",
+    "Every existing identity/type and all 147 concurrent Values remain intact",
+    "Only 109 appended fields and 31 original-seed cells are proposed",
+    "Reserved legacy records are optional; required new Family Care cannot be absent",
+    "All 13 approved R4 first payments remain exact",
+    "Price/fee edits cannot silently diverge from R4",
+    "Owner fields and options cannot activate checkout",
+    "Navigation IDs and destinations are fixed while labels/order/visibility are editable",
+    "HTML, vendor text and unsafe public destinations are rejected",
+    "Unknown and prototype fields cannot enter the flat public object",
+    "Appearance accepts only bounded six-digit color literals",
+    "Finite integer ordering and explicit Boolean values are enforced",
+    "Source icons are a trusted enum without raw SVG",
+    "Actual program cards can use only the two implemented rails",
+    "Optional service images require approved media and descriptive alt text",
+    "Public selector rejects fallback page/version and clinical offer payloads",
+    "Public revision remains stable across server clocks and maps typed values",
+    "Disabled current Sheet link stays absent in a live view; static baseline is explicit",
+    "Missing/duplicate/overlapping or external inline links are rejected",
+    "Fresh content import preconditions yield only explicit cells/append rows",
+    "Concurrent target edits or occupied append slots stop rather than overwrite",
+    "A fully persisted import is idempotent and retains Notes",
+    "A moved/changed existing field identity stops the import"
+  ],
+  "rows": 542,
+  "fields": 564,
+  "active": 361,
+  "checkoutEnabled": false,
+  "firstPayments": [
+    {
+      "membership": "metabolic",
+      "term": "12",
+      "firstPayment": 99
+    },
+    {
+      "membership": "metabolic",
+      "term": "6",
+      "firstPayment": 148
+    },
+    {
+      "membership": "metabolic",
+      "term": "3",
+      "firstPayment": 173
+    },
+    {
+      "membership": "metabolic",
+      "term": "monthly",
+      "firstPayment": 198
+    },
+    {
+      "membership": "skin",
+      "term": "12",
+      "firstPayment": 149
+    },
+    {
+      "membership": "skin",
+      "term": "6",
+      "firstPayment": 198
+    },
+    {
+      "membership": "skin",
+      "term": "3",
+      "firstPayment": 223
+    },
+    {
+      "membership": "skin",
+      "term": "monthly",
+      "firstPayment": 248
+    },
+    {
+      "membership": "scalp",
+      "term": "12",
+      "firstPayment": 179
+    },
+    {
+      "membership": "scalp",
+      "term": "6",
+      "firstPayment": 228
+    },
+    {
+      "membership": "scalp",
+      "term": "3",
+      "firstPayment": 253
+    },
+    {
+      "membership": "scalp",
+      "term": "monthly",
+      "firstPayment": 278
+    },
+    {
+      "membership": "annual",
+      "term": "annual",
+      "firstPayment": 99
+    }
+  ],
+  "preservedConcurrentEdits": 147,
+  "expectedCurrentDisabledLink": true
+}

@@ -1,0 +1,11 @@
+{
+  "baselineCommit": "a4a165837b4cda20bbf901f02e5acb9564b1c89e",
+  "publishedCommit": "338325d5497821203e93beb319b51d73081c4e09",
+  "bodyUnchanged": true,
+  "cssDelta": "Add min-height:0!important to matrix-mywellness-page host only",
+  "componentId": "comp-mxg7j9ie",
+  "sectionId": "comp-mxg7i8b3",
+  "adapterSizing": "Retains published natural auto height and exact min-height override; no parent mutation or explicit height observer.",
+  "liveRendererSha256": "10a266de6fd87a6dd781db53413390f576cdda175fe3d3071c5ece92d088908c",
+  "status": "SOURCE DIFF VERIFIED; ADAPTER NOT INSTALLED OR PUBLISHED"
+}

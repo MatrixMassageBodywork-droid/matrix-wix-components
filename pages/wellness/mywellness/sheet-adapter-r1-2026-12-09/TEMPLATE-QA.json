@@ -1,0 +1,133 @@
+{
+  "status": "STATIC SOURCE / DATA BINDING / SEO QA PASSED; NO BROWSER OR NATIVE ADAPTER QA",
+  "tests": [
+    {
+      "name": "Published body parity: only disclosure keys and the preserved FAQ punctuation differ",
+      "passed": true
+    },
+    {
+      "name": "Published CSS and the verified natural-height fix are byte-identical",
+      "passed": true
+    },
+    {
+      "name": "The current 13 cards and both rails are preserved without duplicate IDs",
+      "passed": true
+    },
+    {
+      "name": "Every local hub hash target is present",
+      "passed": true
+    },
+    {
+      "name": "All four plan CTAs preserve SMS-only contact behavior",
+      "passed": true
+    },
+    {
+      "name": "Visible copy edits reach both existing and newly mapped content",
+      "passed": true
+    },
+    {
+      "name": "Logo and optional service image/alt edits reach markup; background edits reach CSS",
+      "passed": true
+    },
+    {
+      "name": "PHOTO alt takes precedence and copy.logoAlt remains a fallback",
+      "passed": true
+    },
+    {
+      "name": "Editable service and ecosystem destinations are honored",
+      "passed": true
+    },
+    {
+      "name": "Service order and visibility act within the current rails",
+      "passed": true
+    },
+    {
+      "name": "Active group fields move cards between rails without duplicates or loss",
+      "passed": true
+    },
+    {
+      "name": "Section order and visibility act on the current layout",
+      "passed": true
+    },
+    {
+      "name": "Ecosystem and membership collection order/visibility are editable",
+      "passed": true
+    },
+    {
+      "name": "FAQ ordering, visibility, edited text and structured data agree",
+      "passed": true
+    },
+    {
+      "name": "Disabling an inline link cannot resurrect the original embedded anchor",
+      "passed": true
+    },
+    {
+      "name": "Appearance edits substitute only approved color tokens",
+      "passed": true
+    },
+    {
+      "name": "Theme color swaps resolve independently in one pass",
+      "passed": true
+    },
+    {
+      "name": "Approved card icons can change without accepting raw SVG",
+      "passed": true
+    },
+    {
+      "name": "Plain copy is escaped; unknown fields, assets and external links are rejected",
+      "passed": true
+    },
+    {
+      "name": "Reserved and navigation fields do not alter public body markup",
+      "passed": true
+    },
+    {
+      "name": "All 13 service views share current fields, one H1 and hub destinations",
+      "passed": true
+    },
+    {
+      "name": "A hidden service view does not restore its old copy",
+      "passed": true
+    },
+    {
+      "name": "All approved R4 first payment amounts remain exact",
+      "passed": true
+    },
+    {
+      "name": "A hidden hero mounts and tears down without missing-node errors",
+      "passed": true
+    },
+    {
+      "name": "A care rail with every card hidden tolerates arrow controls and teardown",
+      "passed": true
+    },
+    {
+      "name": "All sections hidden mount and teardown without errors or leaked timers",
+      "passed": true
+    },
+    {
+      "name": "ESM/native SEO and browser-visible templates have identical outputs",
+      "passed": true
+    },
+    {
+      "name": "Compiler output renders through the same approved default config",
+      "passed": true
+    }
+  ],
+  "passed": 28,
+  "rows": 542,
+  "compiledFields": 564,
+  "sourceCommit": "338325d5497821203e93beb319b51d73081c4e09",
+  "bodySha256": "144eeefa4235e83cbc7d88b612d1bb03284af227091f42d946d1a77380eb1db6",
+  "styleSha256": "5afec90f0d03c1a8edcfaa48f648330d2eb8148aa658457db9da3e1d46a3a9bf",
+  "rendererSha256": "1b764b71cc5e18ce76493c46e3d434ce9eb2b8c17e8dce304ac16ad65c00347a",
+  "parityExceptions": [
+    "Stable data-content-key attributes for disclosure state across content updates.",
+    "Existing concurrent FAQ5 edit has one space before final period; preserved."
+  ],
+  "remaining": [
+    "Native optional-feed installation and dual consumer read-back",
+    "Responsive, rail, disclosure, asset and footer browser QA",
+    "Private gate and enrollment remain unchanged; this adapter provides SMS contact only"
+  ]
+}

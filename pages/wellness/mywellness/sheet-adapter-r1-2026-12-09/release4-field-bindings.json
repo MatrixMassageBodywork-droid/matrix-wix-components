@@ -1,0 +1,1049 @@
+[
+  {
+    "field": "copy.logoFallback",
+    "kind": "text",
+    "tag": "span"
+  },
+  {
+    "field": "assets.logo",
+    "kind": "attribute",
+    "attribute": "src"
+  },
+  {
+    "field": "assets.logo.alt",
+    "kind": "attribute",
+    "attribute": "alt"
+  },
+  {
+    "field": "copy.heroEyebrow",
+    "kind": "text",
+    "tag": "p"
+  },
+  {
+    "field": "copy.heroTitle",
+    "kind": "text",
+    "tag": "h1"
+  },
+  {
+    "field": "copy.heroLead",
+    "kind": "text",
+    "tag": "p"
+  },
+  {
+    "field": "copy.heroIntro",
+    "kind": "text",
+    "tag": "p"
+  },
+  {
+    "field": "copy.heroPrimaryLabel",
+    "kind": "text",
+    "tag": "a"
+  },
+  {
+    "field": "copy.heroPrimaryHref",
+    "kind": "attribute",
+    "attribute": "href"
+  },
+  {
+    "field": "copy.heroSecondaryLabel",
+    "kind": "text",
+    "tag": "a"
+  },
+  {
+    "field": "copy.heroSecondaryHref",
+    "kind": "attribute",
+    "attribute": "href"
+  },
+  {
+    "field": "copy.heroPauseLabel",
+    "kind": "text",
+    "tag": "button"
+  },
+  {
+    "field": "copy.trustOne",
+    "kind": "text",
+    "tag": "span"
+  },
+  {
+    "field": "copy.trustTwo",
+    "kind": "text",
+    "tag": "span"
+  },
+  {
+    "field": "copy.trustThree",
+    "kind": "text",
+    "tag": "span"
+  },
+  {
+    "field": "sections.everyday-care.eyebrow",
+    "kind": "text",
+    "tag": "p"
+  },
+  {
+    "field": "sections.everyday-care.title",
+    "kind": "text",
+    "tag": "h2"
+  },
+  {
+    "field": "sections.everyday-care.intro",
+    "kind": "text",
+    "tag": "p"
+  },
+  {
+    "field": "copy.pauseLabel",
+    "kind": "text",
+    "tag": "button"
+  },
+  {
+    "field": "copy.artLabel",
+    "kind": "text",
+    "tag": "span"
+  },
+  {
+    "field": "services.primary-care.eyebrow",
+    "kind": "text",
+    "tag": "p"
+  },
+  {
+    "field": "services.primary-care.title",
+    "kind": "text",
+    "tag": "h3"
+  },
+  {
+    "field": "services.primary-care.summary",
+    "kind": "text",
+    "tag": "p"
+  },
+  {
+    "field": "copy.learnMoreLabel",
+    "kind": "text-fragment"
+  },
+  {
+    "field": "services.primary-care.detailBody",
+    "kind": "text",
+    "tag": "p"
+  },
+  {
+    "field": "services.primary-care.ctaLabel",
+    "kind": "text",
+    "tag": "a"
+  },
+  {
+    "field": "services.primary-care.ctaHref",
+    "kind": "attribute",
+    "attribute": "href"
+  },
+  {
+    "field": "copy.artLabel",
+    "kind": "text",
+    "tag": "span"
+  },
+  {
+    "field": "services.urgent-care.eyebrow",
+    "kind": "text",
+    "tag": "p"
+  },
+  {
+    "field": "services.urgent-care.title",
+    "kind": "text",
+    "tag": "h3"
+  },
+  {
+    "field": "services.urgent-care.summary",
+    "kind": "text",
+    "tag": "p"
+  },
+  {
+    "field": "copy.learnMoreLabel",
+    "kind": "text-fragment"
+  },
+  {
+    "field": "services.urgent-care.detailBody",
+    "kind": "text",
+    "tag": "p"
+  },
+  {
+    "field": "services.urgent-care.ctaLabel",
+    "kind": "text",
+    "tag": "a"
+  },
+  {
+    "field": "services.urgent-care.ctaHref",
+    "kind": "attribute",
+    "attribute": "href"
+  },
+  {
+    "field": "copy.artLabel",
+    "kind": "text",
+    "tag": "span"
+  },
+  {
+    "field": "services.dermatology.eyebrow",
+    "kind": "text",
+    "tag": "p"
+  },
+  {
+    "field": "services.dermatology.title",
+    "kind": "text",
+    "tag": "h3"
+  },
+  {
+    "field": "services.dermatology.summary",
+    "kind": "text",
+    "tag": "p"
+  },
+  {
+    "field": "copy.learnMoreLabel",
+    "kind": "text-fragment"
+  },
+  {
+    "field": "services.dermatology.detailBody",
+    "kind": "text",
+    "tag": "p"
+  },
+  {
+    "field": "services.dermatology.ctaLabel",
+    "kind": "text",
+    "tag": "a"
+  },
+  {
+    "field": "services.dermatology.ctaHref",
+    "kind": "attribute",
+    "attribute": "href"
+  },
+  {
+    "field": "copy.artLabel",
+    "kind": "text",
+    "tag": "span"
+  },
+  {
+    "field": "services.mental-health.eyebrow",
+    "kind": "text",
+    "tag": "p"
+  },
+  {
+    "field": "services.mental-health.title",
+    "kind": "text",
+    "tag": "h3"
+  },
+  {
+    "field": "services.mental-health.summary",
+    "kind": "text",
+    "tag": "p"
+  },
+  {
+    "field": "copy.learnMoreLabel",
+    "kind": "text-fragment"
+  },
+  {
+    "field": "services.mental-health.detailBody",
+    "kind": "text",
+    "tag": "p"
+  },
+  {
+    "field": "services.mental-health.ctaLabel",
+    "kind": "text",
+    "tag": "a"
+  },
+  {
+    "field": "services.mental-health.ctaHref",
+    "kind": "attribute",
+    "attribute": "href"
+  },
+  {
+    "field": "copy.artLabel",
+    "kind": "text",
+    "tag": "span"
+  },
+  {
+    "field": "services.counseling.eyebrow",
+    "kind": "text",
+    "tag": "p"
+  },
+  {
+    "field": "services.counseling.title",
+    "kind": "text",
+    "tag": "h3"
+  },
+  {
+    "field": "services.counseling.summary",
+    "kind": "text",
+    "tag": "p"
+  },
+  {
+    "field": "copy.learnMoreLabel",
+    "kind": "text-fragment"
+  },
+  {
+    "field": "services.counseling.detailBody",
+    "kind": "text",
+    "tag": "p"
+  },
+  {
+    "field": "services.counseling.ctaLabel",
+    "kind": "text",
+    "tag": "a"
+  },
+  {
+    "field": "services.counseling.ctaHref",
+    "kind": "attribute",
+    "attribute": "href"
+  },
+  {
+    "field": "copy.artLabel",
+    "kind": "text",
+    "tag": "span"
+  },
+  {
+    "field": "services.family-care.eyebrow",
+    "kind": "text",
+    "tag": "p"
+  },
+  {
+    "field": "services.family-care.title",
+    "kind": "text",
+    "tag": "h3"
+  },
+  {
+    "field": "services.family-care.summary",
+    "kind": "text",
+    "tag": "p"
+  },
+  {
+    "field": "copy.learnMoreLabel",
+    "kind": "text-fragment"
+  },
+  {
+    "field": "services.family-care.detailBody",
+    "kind": "text",
+    "tag": "p"
+  },
+  {
+    "field": "services.family-care.ctaLabel",
+    "kind": "text",
+    "tag": "a"
+  },
+  {
+    "field": "services.family-care.ctaHref",
+    "kind": "attribute",
+    "attribute": "href"
+  },
+  {
+    "field": "copy.artLabel",
+    "kind": "text",
+    "tag": "span"
+  },
+  {
+    "field": "services.veterinary-care.eyebrow",
+    "kind": "text",
+    "tag": "p"
+  },
+  {
+    "field": "services.veterinary-care.title",
+    "kind": "text",
+    "tag": "h3"
+  },
+  {
+    "field": "services.veterinary-care.summary",
+    "kind": "text",
+    "tag": "p"
+  },
+  {
+    "field": "copy.learnMoreLabel",
+    "kind": "text-fragment"
+  },
+  {
+    "field": "services.veterinary-care.detailBody",
+    "kind": "text",
+    "tag": "p"
+  },
+  {
+    "field": "services.veterinary-care.ctaLabel",
+    "kind": "text",
+    "tag": "a"
+  },
+  {
+    "field": "services.veterinary-care.ctaHref",
+    "kind": "attribute",
+    "attribute": "href"
+  },
+  {
+    "field": "sections.wellness-care.eyebrow",
+    "kind": "text",
+    "tag": "p"
+  },
+  {
+    "field": "sections.wellness-care.title",
+    "kind": "text",
+    "tag": "h2"
+  },
+  {
+    "field": "sections.wellness-care.intro",
+    "kind": "text",
+    "tag": "p"
+  },
+  {
+    "field": "copy.pauseLabel",
+    "kind": "text",
+    "tag": "button"
+  },
+  {
+    "field": "copy.artLabel",
+    "kind": "text",
+    "tag": "span"
+  },
+  {
+    "field": "services.mens-hormones.eyebrow",
+    "kind": "text",
+    "tag": "p"
+  },
+  {
+    "field": "services.mens-hormones.title",
+    "kind": "text",
+    "tag": "h3"
+  },
+  {
+    "field": "services.mens-hormones.summary",
+    "kind": "text",
+    "tag": "p"
+  },
+  {
+    "field": "copy.learnMoreLabel",
+    "kind": "text-fragment"
+  },
+  {
+    "field": "services.mens-hormones.detailBody",
+    "kind": "text",
+    "tag": "p"
+  },
+  {
+    "field": "services.mens-hormones.ctaLabel",
+    "kind": "text",
+    "tag": "a"
+  },
+  {
+    "field": "services.mens-hormones.ctaHref",
+    "kind": "attribute",
+    "attribute": "href"
+  },
+  {
+    "field": "copy.artLabel",
+    "kind": "text",
+    "tag": "span"
+  },
+  {
+    "field": "services.womens-health.eyebrow",
+    "kind": "text",
+    "tag": "p"
+  },
+  {
+    "field": "services.womens-health.title",
+    "kind": "text",
+    "tag": "h3"
+  },
+  {
+    "field": "services.womens-health.summary",
+    "kind": "text",
+    "tag": "p"
+  },
+  {
+    "field": "copy.learnMoreLabel",
+    "kind": "text-fragment"
+  },
+  {
+    "field": "services.womens-health.detailBody",
+    "kind": "text",
+    "tag": "p"
+  },
+  {
+    "field": "services.womens-health.ctaLabel",
+    "kind": "text",
+    "tag": "a"
+  },
+  {
+    "field": "services.womens-health.ctaHref",
+    "kind": "attribute",
+    "attribute": "href"
+  },
+  {
+    "field": "copy.artLabel",
+    "kind": "text",
+    "tag": "span"
+  },
+  {
+    "field": "services.weight-loss.eyebrow",
+    "kind": "text",
+    "tag": "p"
+  },
+  {
+    "field": "services.weight-loss.title",
+    "kind": "text",
+    "tag": "h3"
+  },
+  {
+    "field": "services.weight-loss.summary",
+    "kind": "text",
+    "tag": "p"
+  },
+  {
+    "field": "copy.learnMoreLabel",
+    "kind": "text-fragment"
+  },
+  {
+    "field": "services.weight-loss.detailBody",
+    "kind": "text",
+    "tag": "p"
+  },
+  {
+    "field": "services.weight-loss.ctaLabel",
+    "kind": "text",
+    "tag": "a"
+  },
+  {
+    "field": "services.weight-loss.ctaHref",
+    "kind": "attribute",
+    "attribute": "href"
+  },
+  {
+    "field": "copy.artLabel",
+    "kind": "text",
+    "tag": "span"
+  },
+  {
+    "field": "services.wellness-peptides.eyebrow",
+    "kind": "text",
+    "tag": "p"
+  },
+  {
+    "field": "services.wellness-peptides.title",
+    "kind": "text",
+    "tag": "h3"
+  },
+  {
+    "field": "services.wellness-peptides.summary",
+    "kind": "text",
+    "tag": "p"
+  },
+  {
+    "field": "copy.learnMoreLabel",
+    "kind": "text-fragment"
+  },
+  {
+    "field": "services.wellness-peptides.detailBody",
+    "kind": "text",
+    "tag": "p"
+  },
+  {
+    "field": "services.wellness-peptides.ctaLabel",
+    "kind": "text",
+    "tag": "a"
+  },
+  {
+    "field": "services.wellness-peptides.ctaHref",
+    "kind": "attribute",
+    "attribute": "href"
+  },
+  {
+    "field": "copy.artLabel",
+    "kind": "text",
+    "tag": "span"
+  },
+  {
+    "field": "services.hair-loss.eyebrow",
+    "kind": "text",
+    "tag": "p"
+  },
+  {
+    "field": "services.hair-loss.title",
+    "kind": "text",
+    "tag": "h3"
+  },
+  {
+    "field": "services.hair-loss.summary",
+    "kind": "text",
+    "tag": "p"
+  },
+  {
+    "field": "copy.learnMoreLabel",
+    "kind": "text-fragment"
+  },
+  {
+    "field": "services.hair-loss.detailBody",
+    "kind": "text",
+    "tag": "p"
+  },
+  {
+    "field": "services.hair-loss.ctaLabel",
+    "kind": "text",
+    "tag": "a"
+  },
+  {
+    "field": "services.hair-loss.ctaHref",
+    "kind": "attribute",
+    "attribute": "href"
+  },
+  {
+    "field": "copy.artLabel",
+    "kind": "text",
+    "tag": "span"
+  },
+  {
+    "field": "services.dna-testing.eyebrow",
+    "kind": "text",
+    "tag": "p"
+  },
+  {
+    "field": "services.dna-testing.title",
+    "kind": "text",
+    "tag": "h3"
+  },
+  {
+    "field": "services.dna-testing.summary",
+    "kind": "text",
+    "tag": "p"
+  },
+  {
+    "field": "copy.learnMoreLabel",
+    "kind": "text-fragment"
+  },
+  {
+    "field": "services.dna-testing.detailBody",
+    "kind": "text",
+    "tag": "p"
+  },
+  {
+    "field": "services.dna-testing.ctaLabel",
+    "kind": "text",
+    "tag": "a"
+  },
+  {
+    "field": "services.dna-testing.ctaHref",
+    "kind": "attribute",
+    "attribute": "href"
+  },
+  {
+    "field": "sections.ecosystem.eyebrow",
+    "kind": "text",
+    "tag": "p"
+  },
+  {
+    "field": "sections.ecosystem.title",
+    "kind": "text",
+    "tag": "h2"
+  },
+  {
+    "field": "sections.ecosystem.intro",
+    "kind": "text",
+    "tag": "p"
+  },
+  {
+    "field": "copy.ecosystemCtaLabel",
+    "kind": "text",
+    "tag": "a"
+  },
+  {
+    "field": "copy.ecosystemCtaHref",
+    "kind": "attribute",
+    "attribute": "href"
+  },
+  {
+    "field": "ecosystem.biotech.title",
+    "kind": "text",
+    "tag": "h3"
+  },
+  {
+    "field": "ecosystem.biotech.body",
+    "kind": "text",
+    "tag": "p"
+  },
+  {
+    "field": "ecosystem.rituals.title",
+    "kind": "text",
+    "tag": "h3"
+  },
+  {
+    "field": "ecosystem.rituals.body",
+    "kind": "text",
+    "tag": "p"
+  },
+  {
+    "field": "ecosystem.dispensary.title",
+    "kind": "text",
+    "tag": "h3"
+  },
+  {
+    "field": "ecosystem.dispensary.body",
+    "kind": "text",
+    "tag": "p"
+  },
+  {
+    "field": "ecosystem.private-wellness.title",
+    "kind": "text",
+    "tag": "h3"
+  },
+  {
+    "field": "ecosystem.private-wellness.body",
+    "kind": "text",
+    "tag": "p"
+  },
+  {
+    "field": "copy.membershipsEyebrow",
+    "kind": "text",
+    "tag": "p"
+  },
+  {
+    "field": "copy.membershipsTitle",
+    "kind": "text",
+    "tag": "h2"
+  },
+  {
+    "field": "copy.membershipsIntro",
+    "kind": "text",
+    "tag": "p"
+  },
+  {
+    "field": "memberships.metabolic.eyebrow",
+    "kind": "text",
+    "tag": "p"
+  },
+  {
+    "field": "memberships.metabolic.title",
+    "kind": "text",
+    "tag": "h3"
+  },
+  {
+    "field": "copy.monthlySuffix",
+    "kind": "text",
+    "tag": "span"
+  },
+  {
+    "field": "memberships.metabolic.ctaLabel",
+    "kind": "text",
+    "tag": "a"
+  },
+  {
+    "field": "memberships.metabolic.contactHref",
+    "kind": "attribute",
+    "attribute": "href"
+  },
+  {
+    "field": "copy.dueTodayLabel",
+    "kind": "text-fragment"
+  },
+  {
+    "field": "copy.commitmentLabel",
+    "kind": "text",
+    "tag": "label"
+  },
+  {
+    "field": "commitments.12.label",
+    "kind": "text",
+    "tag": "option"
+  },
+  {
+    "field": "commitments.6.label",
+    "kind": "text",
+    "tag": "option"
+  },
+  {
+    "field": "commitments.3.label",
+    "kind": "text",
+    "tag": "option"
+  },
+  {
+    "field": "commitments.monthly.label",
+    "kind": "text",
+    "tag": "option"
+  },
+  {
+    "field": "memberships.skin.eyebrow",
+    "kind": "text",
+    "tag": "p"
+  },
+  {
+    "field": "memberships.skin.title",
+    "kind": "text",
+    "tag": "h3"
+  },
+  {
+    "field": "copy.monthlySuffix",
+    "kind": "text",
+    "tag": "span"
+  },
+  {
+    "field": "memberships.skin.ctaLabel",
+    "kind": "text",
+    "tag": "a"
+  },
+  {
+    "field": "memberships.skin.contactHref",
+    "kind": "attribute",
+    "attribute": "href"
+  },
+  {
+    "field": "copy.dueTodayLabel",
+    "kind": "text-fragment"
+  },
+  {
+    "field": "copy.commitmentLabel",
+    "kind": "text",
+    "tag": "label"
+  },
+  {
+    "field": "commitments.12.label",
+    "kind": "text",
+    "tag": "option"
+  },
+  {
+    "field": "commitments.6.label",
+    "kind": "text",
+    "tag": "option"
+  },
+  {
+    "field": "commitments.3.label",
+    "kind": "text",
+    "tag": "option"
+  },
+  {
+    "field": "commitments.monthly.label",
+    "kind": "text",
+    "tag": "option"
+  },
+  {
+    "field": "memberships.scalp.eyebrow",
+    "kind": "text",
+    "tag": "p"
+  },
+  {
+    "field": "memberships.scalp.title",
+    "kind": "text",
+    "tag": "h3"
+  },
+  {
+    "field": "copy.monthlySuffix",
+    "kind": "text",
+    "tag": "span"
+  },
+  {
+    "field": "memberships.scalp.ctaLabel",
+    "kind": "text",
+    "tag": "a"
+  },
+  {
+    "field": "memberships.scalp.contactHref",
+    "kind": "attribute",
+    "attribute": "href"
+  },
+  {
+    "field": "copy.dueTodayLabel",
+    "kind": "text-fragment"
+  },
+  {
+    "field": "copy.commitmentLabel",
+    "kind": "text",
+    "tag": "label"
+  },
+  {
+    "field": "commitments.12.label",
+    "kind": "text",
+    "tag": "option"
+  },
+  {
+    "field": "commitments.6.label",
+    "kind": "text",
+    "tag": "option"
+  },
+  {
+    "field": "commitments.3.label",
+    "kind": "text",
+    "tag": "option"
+  },
+  {
+    "field": "commitments.monthly.label",
+    "kind": "text",
+    "tag": "option"
+  },
+  {
+    "field": "memberships.annual.eyebrow",
+    "kind": "text",
+    "tag": "p"
+  },
+  {
+    "field": "memberships.annual.title",
+    "kind": "text",
+    "tag": "h3"
+  },
+  {
+    "field": "copy.annualSuffix",
+    "kind": "text",
+    "tag": "span"
+  },
+  {
+    "field": "memberships.annual.ctaLabel",
+    "kind": "text",
+    "tag": "a"
+  },
+  {
+    "field": "memberships.annual.contactHref",
+    "kind": "attribute",
+    "attribute": "href"
+  },
+  {
+    "field": "copy.dueTodayLabel",
+    "kind": "text-fragment"
+  },
+  {
+    "field": "copy.annualTerms",
+    "kind": "text",
+    "tag": "p"
+  },
+  {
+    "field": "copy.commitmentTerms",
+    "kind": "text",
+    "tag": "p"
+  },
+  {
+    "field": "copy.renewalLine",
+    "kind": "text",
+    "tag": "p"
+  },
+  {
+    "field": "copy.closeEyebrow",
+    "kind": "text",
+    "tag": "p"
+  },
+  {
+    "field": "copy.closeTitle",
+    "kind": "text",
+    "tag": "h2"
+  },
+  {
+    "field": "copy.closeBody",
+    "kind": "text",
+    "tag": "p"
+  },
+  {
+    "field": "copy.enrollmentIntro",
+    "kind": "text",
+    "tag": "p"
+  },
+  {
+    "field": "copy.howOneTitle",
+    "kind": "text",
+    "tag": "h3"
+  },
+  {
+    "field": "copy.howOneBody",
+    "kind": "text",
+    "tag": "p"
+  },
+  {
+    "field": "copy.howTwoTitle",
+    "kind": "text",
+    "tag": "h3"
+  },
+  {
+    "field": "copy.howTwoBody",
+    "kind": "text",
+    "tag": "p"
+  },
+  {
+    "field": "copy.howThreeTitle",
+    "kind": "text",
+    "tag": "h3"
+  },
+  {
+    "field": "copy.howThreeBody",
+    "kind": "text",
+    "tag": "p"
+  },
+  {
+    "field": "copy.closeCtaLabel",
+    "kind": "text",
+    "tag": "a"
+  },
+  {
+    "field": "copy.closeCtaHref",
+    "kind": "attribute",
+    "attribute": "href"
+  },
+  {
+    "field": "copy.clinicalBilling",
+    "kind": "text",
+    "tag": "p"
+  },
+  {
+    "field": "copy.contactPrefix",
+    "kind": "text-fragment"
+  },
+  {
+    "field": "copy.contactLabel",
+    "kind": "text",
+    "tag": "a"
+  },
+  {
+    "field": "copy.contactHref",
+    "kind": "attribute",
+    "attribute": "href"
+  },
+  {
+    "field": "copy.faqEyebrow",
+    "kind": "text",
+    "tag": "p"
+  },
+  {
+    "field": "copy.faqTitle",
+    "kind": "text",
+    "tag": "h2"
+  },
+  {
+    "field": "faqs.faq-1.question",
+    "kind": "text",
+    "tag": "summary"
+  },
+  {
+    "field": "faqs.faq-1.answer",
+    "kind": "text",
+    "tag": "p"
+  },
+  {
+    "field": "faqs.faq-2.question",
+    "kind": "text",
+    "tag": "summary"
+  },
+  {
+    "field": "faqs.faq-2.answer",
+    "kind": "text",
+    "tag": "p"
+  },
+  {
+    "field": "faqs.faq-3.question",
+    "kind": "text",
+    "tag": "summary"
+  },
+  {
+    "field": "faqs.faq-3.answer",
+    "kind": "text",
+    "tag": "p"
+  },
+  {
+    "field": "faqs.faq-4.question",
+    "kind": "text",
+    "tag": "summary"
+  },
+  {
+    "field": "faqs.faq-4.answer",
+    "kind": "text",
+    "tag": "p"
+  },
+  {
+    "field": "faqs.faq-5.question",
+    "kind": "text",
+    "tag": "summary"
+  },
+  {
+    "field": "faqs.faq-5.answer",
+    "kind": "text",
+    "tag": "p"
+  }
+]

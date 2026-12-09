@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "scope": "Read-back of actual saved Google Sheet controls compiled locally; no native or live feed claim",
+  "records": 542,
+  "fields": 564,
+  "contentFieldsMatchCandidate": true,
+  "disabledLinkPreserved": true,
+  "remainingImportWrites": 0,
+  "checkoutEnabled": false,
+  "firstPayments": [
+    99,
+    148,
+    173,
+    198,
+    149,
+    198,
+    223,
+    248,
+    179,
+    228,
+    253,
+    278,
+    99
+  ]
+}

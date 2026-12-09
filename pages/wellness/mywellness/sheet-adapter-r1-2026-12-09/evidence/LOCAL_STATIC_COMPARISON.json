@@ -1,0 +1,11 @@
+{
+  "scope": "Parsed local markup, not a rendered-browser test",
+  "passed": true,
+  "differences": {},
+  "baselineSourceCommit": "338325d5497821203e93beb319b51d73081c4e09",
+  "initialBodySourceCommit": "a4a165837b4cda20bbf901f02e5acb9564b1c89e",
+  "bodyUnchangedAcrossPublishedHeightFix": true,
+  "nativeInstallationOfAdapter": false,
+  "linksFixture": "Preserves published FAQ destination in local candidate; actual Sheet A5 remains disabled pending verified connection",
+  "browserAttempt": "NOT TESTED: local Chromium launcher points to an absent binary. No browser or responsive test is claimed for this adapter."
+}

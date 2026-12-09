@@ -1,0 +1,81 @@
+{
+  "observedAt": "2026-12-09T15:06:00Z",
+  "status": "PUBLIC STATIC RELEASE 1688 VERIFIED IN CANONICAL RECEIPT; SHEET ADAPTER NOT INSTALLED",
+  "scope": "MyWellness public hub and shared content controls",
+  "sourceAuthority": {
+    "revision": "release-4-black-teal-2026-12-09",
+    "commit": "a4a165837b4cda20bbf901f02e5acb9564b1c89e",
+    "path": "pages/wellness/mywellness-public/release-4-black-teal-2026-12-09",
+    "publishedClaim": false
+  },
+  "spreadsheet": {
+    "id": "1-DYTaszxSVyB5q4cCQxQaDNeEVuVkEa3bmxyhpVzoUg",
+    "contentTabId": 731260609,
+    "linksTabId": 731260610,
+    "originalRows": 433,
+    "concurrentChangedValues": 147,
+    "existingDataPolicy": "Preserve all existing current cells; additive fields only after mapping",
+    "currentVerifiedRecords": 542,
+    "guardedStaleSeedUpdates": 31,
+    "appendedRows": 109
+  },
+  "nativeHistoricalCheckpoint": {
+    "pageFileObserved": "apwkg.js",
+    "newerSourcePageFile": "apwgk.js",
+    "identityStatus": "UNRESOLVED. Read the existing page and component; never create another page to resolve this.",
+    "component": "comp-mxg7i8b3",
+    "veloId": "matrixMyWellnessPage",
+    "tagName": "matrix-mywellness-page",
+    "priorPin": "cf8a2db8cc399dde744652be1caed2579327e9b7",
+    "priorDraftRoute": "/mywellness",
+    "newerSourceRoute": "/health-wellness",
+    "nativeFinalReadback": "BLOCKED after editor unexpectedly returned to website overview twice; one ordinary recovery attempted",
+    "nativeCurrentAppearance": "NOT VERIFIED after concurrent release4 edits"
+  },
+  "feed": "NOT CONNECTED; source must remain inactive until backend/public-reader/component parity is verified",
+  "checkout": "NOT ACTIVATED; preserve current contact-plan SMS CTAs and enrollment opening soon",
+  "historicalSourceCheckpoint": {
+    "commit": "cf8a2db8cc399dde744652be1caed2579327e9b7",
+    "rendererBytes": 80071,
+    "rendererSha256": "5b9fab6a4881d82e3def24db5b68d22978ba6e0974aaee4194827ceb08438492",
+    "pageCodeBytes": 36210,
+    "pageCodeSha256": "283e09496f2a1de06e1ac5662796287b8ef32d3488c691b58d9d4d0555392832",
+    "masterPageSourceSha256": "2ea33b8ada30108ca252d37ab28d3c91568222a3b4fa500d2cfa4aae1551d6aa",
+    "menuChange": "Only health/wellness draft menu routes; Matrix-branded destinations; 13 preserved IDs plus counseling and womens-hormones",
+    "qaObserved": [
+      "desktop Preview 1348px: no horizontal overflow; two rails, 14 historical cards, four plans",
+      "phone Preview 320px: no horizontal overflow in historical candidate",
+      "plan terms: metabolic month-to-month $198, skin 3-month $223, scalp 6-month $228",
+      "native new-component and section height 5404px, footer adjacent at 980px editor layout"
+    ],
+    "limits": [
+      "historical appearance superseded by release4; do not install old draft",
+      "final fresh native code readback and final mobile height verification interrupted by editor navigation",
+      "new source must be independently reconciled and tested"
+    ]
+  },
+  "currentPublishedBaseline": {
+    "revision": 1688,
+    "pageId": "apwgk",
+    "route": "/health-wellness",
+    "componentId": "comp-mxg7j9ie",
+    "sectionId": "comp-mxg7i8b3",
+    "veloId": "matrixMyWellnessPage",
+    "tagName": "matrix-mywellness-page",
+    "commit": "338325d5497821203e93beb319b51d73081c4e09",
+    "rendererSha256": "10a266de6fd87a6dd781db53413390f576cdda175fe3d3071c5ece92d088908c",
+    "receipt": "https://docs.google.com/document/d/1rVf3qD4GMxLQms2ShNF4F9bMr0Myb8XQgbwc_Ren6Kw/edit",
+    "supersedes": "All earlier draft identity, fixed-height and source-pin assumptions"
+  },
+  "historicalPublicHttpRead": [
+    {
+      "url": "https://www.matrixmassage.net/health-wellness",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://www.matrixmassage.net/mywellness",
+      "error": "HTTP Error 404: Not Found"
+    }
+  ],
+  "historicalPublicHttpReadNote": "These 404s predated the later public release and are not current availability evidence."
+}

@@ -1,0 +1,83 @@
+{
+  "status": "LOCAL CANDIDATE / STATIC QA PASSED / NOT INSTALLED / NOT PUBLISHED",
+  "sourceCommit": "338325d5497821203e93beb319b51d73081c4e09",
+  "sourceRevision": "release-4-black-teal-2026-12-09",
+  "contentRevision": "mywellness-r1-release4-3d6efc79",
+  "nativeTarget": {
+    "pageId": "apwgk",
+    "componentId": "comp-mxg7j9ie",
+    "sectionId": "comp-mxg7i8b3",
+    "elementId": "matrixMyWellnessPage",
+    "tagName": "matrix-mywellness-page",
+    "publicRoute": "/health-wellness"
+  },
+  "rowCount": 542,
+  "compiledFieldCount": 564,
+  "serviceViews": [
+    "primary-care",
+    "urgent-care",
+    "dermatology",
+    "mental-health",
+    "counseling",
+    "family-care",
+    "veterinary-care",
+    "mens-hormones",
+    "womens-health",
+    "weight-loss",
+    "wellness-peptides",
+    "hair-loss",
+    "dna-testing"
+  ],
+  "checkoutEnabled": false,
+  "files": {
+    "content.json": {
+      "sha256": "b0f523c9a44790e10e443ff863b800f68d835aa10767a5db379dc915c17cc558",
+      "bytes": 38125
+    },
+    "release4-template.json": {
+      "sha256": "e224c5a305931602aa0a30910a5ee50c3fc9f5dc53b62d7f772e2a287dba9332",
+      "bytes": 108248
+    },
+    "release4-source-values.json": {
+      "sha256": "9b76a565abee73fae0cc553dfd1bc6b59b7c3517b9d5955f9cd32970f7c5dcca",
+      "bytes": 21117
+    },
+    "style.css": {
+      "sha256": "5afec90f0d03c1a8edcfaa48f648330d2eb8148aa658457db9da3e1d46a3a9bf",
+      "bytes": 17733
+    },
+    "template-core.js": {
+      "sha256": "5bd050f9c180cdce741013c857bdde9bad96d6d5eb6bcac9d7810fc1be47f6a2",
+      "bytes": 13731
+    },
+    "wellness-template.js": {
+      "sha256": "fd1d7d1320bde0d9cd9f87af67c03e7f057c6edfffd6fa2e27e0f98e92faed9d",
+      "bytes": 182560
+    },
+    "matrixMyWellnessTemplates.js": {
+      "sha256": "a31d8595cb1e630547c3b347055f2cae8954d4de30b967747a112d2c464f8168",
+      "bytes": 182822
+    },
+    "interactions.js": {
+      "sha256": "0ccf8ed27af341c4de78a45e809dd012b48f78b390733f4fcc3fe5f89450faed",
+      "bytes": 4732
+    },
+    "renderer.js": {
+      "sha256": "1b764b71cc5e18ce76493c46e3d434ce9eb2b8c17e8dce304ac16ad65c00347a",
+      "bytes": 189735
+    },
+    "body.html": {
+      "sha256": "144eeefa4235e83cbc7d88b612d1bb03284af227091f42d946d1a77380eb1db6",
+      "bytes": 22324
+    },
+    "preview.html": {
+      "sha256": "fee3fd1a7cd51ab989e1441d3710d7179a0bc01f2bcc7fc562b1edff7bcbaac8",
+      "bytes": 213851
+    },
+    "faq-schema.json": {
+      "sha256": "d29e435d1c7fbf688bae31cbbf61a649d4ca86de20c405f094f2ea3320d66c81",
+      "bytes": 1765
+    }
+  },
+  "staticQaChecks": 28
+}

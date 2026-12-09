@@ -1,0 +1,155 @@
+'use strict';
+// Pure release-4 marketing compiler. No network, billing, customer or clinical API.
+const PAGE='mywellness', VERSION='mywellness-r1';
+const CONTENT_HEADERS=['Page','Version','Field','Type','Value','Photo alt','Notes'];
+const LINK_HEADERS=['Enabled','Page','Version','Field','Offer ID','Exact words','Destination','Notes'];
+const FIELD_MANIFEST=__FIELD_MANIFEST__;
+const FIELD_MAP=new Map(FIELD_MANIFEST.map(x=>[x.field,x]));
+const FORBIDDEN=/leg\s*up\s*rx|health\.matrixmassage\.net/i;
+const PROTECTED=new Set(['__proto__','prototype','constructor']);
+const APPROVED_ASSETS=__APPROVED_ASSETS__;
+function fail(message){throw new Error('MyWellness release-4 content: '+message);}
+function own(o,k){return Object.prototype.hasOwnProperty.call(o,k);}
+function plain(value,label){
+ if(typeof value!=='string')fail(label+' must be text');
+ if(value.length>5000)fail(label+' exceeds 5000 characters');
+ if(/[<>]/.test(value))fail(label+' must be plain text, without HTML');
+ if(FORBIDDEN.test(value))fail(label+' contains prohibited public provider text');
+ return value;
+}
+function descriptor(field){
+ if(typeof field!=='string'||field.length>80||field.split('.').some(s=>PROTECTED.has(s)))fail('invalid/protected field '+String(field));
+ const d=FIELD_MAP.get(field);if(!d)fail('unknown field '+field);return d;
+}
+function url(value,field,kind,empty=false){
+ plain(value,field);if(!value&&empty)return '';
+ if(!value||/[\u0000-\u0020\u007f\\]/.test(value))fail(field+' has an invalid URL');
+ if(kind==='cta'&&/^#[a-zA-Z][a-zA-Z0-9_-]*$/.test(value))return value;
+ if(kind==='cta'&&value==='sms:+12629399325')return value;
+ let u;try{u=new URL(value);}catch(_){fail(field+' has an invalid URL');}
+ if(u.protocol!=='https:'||u.username||u.password||u.port)fail(field+' requires plain HTTPS');
+ if(kind==='asset'){
+   if(u.hostname==='static.wixstatic.com')return value;
+   if(own(APPROVED_ASSETS,field)&&APPROVED_ASSETS[field]===value)return value;
+   fail(field+' needs approved Wix media or its exact approved immutable asset');
+ }
+ if(!['matrixmassage.net','www.matrixmassage.net'].includes(u.hostname.toLowerCase()))fail(field+' must stay on MATRIX');
+ return value;
+}
+function parse(value,d){
+ const field=d.field,kind=d.kind;
+ if(kind==='bool'){
+  if(value===true||value==='TRUE'||value==='true')return true;
+  if(value===false||value==='FALSE'||value==='false')return false;
+  fail(field+' must be TRUE or FALSE');
+ }
+ const text=typeof value==='number'?String(value):value;
+ plain(text,field);
+ if(d.maxLength&&text.length>d.maxLength)fail(field+' exceeds its field length limit');
+ if(kind==='order'||kind==='money'){
+  if(!/^(?:0|[1-9]\d*)(?:\.\d{1,2})?$/.test(text))fail(field+' must be a finite nonnegative number');
+  const n=Number(text);
+  if(!Number.isFinite(n)||n<(d.min??0)||n>(d.max??100000)||(d.integer&&!Number.isInteger(n)))fail(field+' is outside its numeric bounds');
+  return n;
+ }
+ if(d.allowed&&!d.allowed.includes(text))fail(field+' has an unsupported value');
+ if(d.pattern&&!(new RegExp(d.pattern)).test(text))fail(field+' has an invalid format');
+ if(d.nonempty&&!text.trim())fail(field+' cannot be empty');
+ if(kind==='cta')return url(text,field,'cta');
+ if(kind==='photo'||kind==='photoRequired'||kind==='font')return url(text,field,'asset',kind==='photo');
+ if(kind==='checkout'){
+  // Old proposed checkout cells are retained for history only; never enable enrollment.
+  if(text)url(text,field,'checkout');return '';
+ }
+ if(kind==='slug'&&(!/^\/[a-z0-9][a-z0-9/-]*$/.test(text)||text.includes('//')||text==='/my-wellness'))fail(field+' is not a public path');
+ if(kind==='id'&&!/^[a-z0-9][a-z0-9-]{0,62}$/.test(text))fail(field+' is not a stable identifier');
+ if(kind==='lines'&&d.nonempty&&!text.split(/\r?\n/).some(x=>x.trim()))fail(field+' needs at least one line');
+ return text;
+}
+function normalizeRows(rows){
+ if(!Array.isArray(rows))fail('content rows must be an array');
+ return rows.map(r=>{if(!Array.isArray(r))fail('each row must be an array');return Array.from({length:7},(_,i)=>r[i]==null?'':r[i]);});
+}
+function revisionFor(fields){
+ const text=JSON.stringify(Object.keys(fields).sort().map(k=>[k,fields[k]]));let hash=2166136261;
+ for(let i=0;i<text.length;i++){hash^=text.charCodeAt(i);hash=Math.imul(hash,16777619);}
+ return VERSION+'-release4-'+(hash>>>0).toString(16);
+}
+function validatePricing(config){
+ const f=config.fields||config,prices={metabolic:99,skin:149,scalp:179,annual:99},fees={'12':0,'6':49,'3':74,monthly:99},recapture={'12':99,'6':50,'3':25,monthly:0};
+ for(const id of Object.keys(prices))if(f['memberships.'+id+'.price']!==prices[id])fail('R4 display price mismatch for '+id);
+ for(const id of Object.keys(fees)){
+  if(f['commitments.'+id+'.fee']!==fees[id])fail('R4 entry fee mismatch for '+id);
+  if(f['commitments.'+id+'.recapture']!==recapture[id])fail('R4 recapture mismatch for '+id);
+ }
+ const result=[];
+ for(const id of ['metabolic','skin','scalp'])for(const term of ['12','6','3','monthly'])result.push({membership:id,term,firstPayment:prices[id]+fees[term]});
+ result.push({membership:'annual',term:'annual',firstPayment:99});return result;
+}
+function compileRows(input,options={}){
+ const rows=normalizeRows(input),fields={},seen=new Set();
+ for(const row of rows){
+  if(row.every(v=>v===''))continue;
+  const [page,version,field,type,value,alt]=row;
+  if(page!==PAGE||version!==VERSION)fail('unexpected Page or Version for '+field);
+  const d=descriptor(field);if(seen.has(field))fail('duplicate field '+field);seen.add(field);
+  if(type!==d.type)fail(field+' must use cell Type '+d.type);
+  fields[field]=parse(value,d);
+  if(type==='PHOTO'){
+   fields[field+'.alt']=plain(String(alt),field+'.alt');
+   if(fields[field]&&/^(services|ecosystem)\./.test(field)&&!fields[field+'.alt'].trim())fail(field+' needs Photo alt text');
+  }
+ }
+ for(const d of FIELD_MANIFEST)if(d.required&&!seen.has(d.field))fail('missing required field '+d.field);
+ const config={schemaVersion:2,revision:options.revision||revisionFor(fields),fields,inlineLinks:[],checkoutEnabled:false};
+ validatePricing(config);
+ if(options.linkRows)config.inlineLinks=compileLinks(options.linkRows,config);
+ else if(options.inlineLinks)config.inlineLinks=validateInlineLinks(options.inlineLinks,config);
+ return config;
+}
+function validateInlineLinks(links,config){
+ if(!Array.isArray(links))fail('inline links must be an array');
+ const out=[],used=new Map();
+ for(const item of links){
+  if(!item||typeof item!=='object')fail('invalid inline link');
+  const field=item.field,d=descriptor(field),words=plain(item.exactWords,'Exact words'),href=url(item.href,'link destination','inline');
+  if(!['text','required','lines'].includes(d.kind)||d.status==='reserved')fail('inline target is not active public text '+field);
+  const source=config.fields[field];
+  if(typeof source!=='string'||!words||/[\r\n]/.test(words))fail('inline phrase must be nonempty single-line text');
+  const count=source.split(words).length-1;if(count!==1)fail('inline phrase must occur exactly once in '+field+'; found '+count);
+  const start=source.indexOf(words),end=start+words.length,ranges=used.get(field)||[];
+  if(ranges.some(r=>start<r.end&&end>r.start))fail('overlapping or duplicate inline link in '+field);
+  ranges.push({start,end});used.set(field,ranges);out.push({field,exactWords:words,href});
+ }
+ return out;
+}
+function compileLinks(rows,config){
+ if(!Array.isArray(rows))fail('link rows must be an array');
+ const links=[];
+ for(const r of rows){
+  if(!Array.isArray(r))fail('invalid link row');
+  const enabled=r[0];if(enabled===false||enabled===''||enabled==null||enabled==='FALSE'||enabled==='false')continue;
+  if(![true,'TRUE','true'].includes(enabled))fail('link Enabled must be TRUE or FALSE');
+  if(r[1]!==PAGE||r[2]!==VERSION||r[4])fail('invalid MyWellness link page/version/Offer ID');
+  links.push({field:r[3],exactWords:r[5],href:r[6]});
+ }
+ return validateInlineLinks(links,config);
+}
+function compilePublicView(view,options={}){
+ if(!view||view.page!==PAGE||view.version!==VERSION||!view.fields||typeof view.fields!=='object'||Array.isArray(view.fields))fail('unexpected public view');
+ if(view.offers&&view.offers.length)fail('clinical/commercial offers are not accepted');
+ const rows=[];
+ for(const key of Object.keys(view.fields)){
+  if(key.endsWith('.alt')){
+   const field=key.slice(0,-4),d=descriptor(field);
+   if(d.type!=='PHOTO'||!own(view.fields,field))fail('orphan Photo alt '+key);
+   plain(view.fields[key],key);continue;
+  }
+  const d=descriptor(key);rows.push([PAGE,VERSION,key,d.type,view.fields[key],own(view.fields,key+'.alt')?view.fields[key+'.alt']:'','']);
+ }
+ const config=compileRows(rows,options);
+ config.inlineLinks=validateInlineLinks((view.links||[]).map(x=>({field:x.field,exactWords:x.words,href:x.destination})),config);
+ if(options.pageKey&&options.pageKey!=='hub')fail('this release binds only the current public hub');
+ return config;
+}
+__EXPORTS__
