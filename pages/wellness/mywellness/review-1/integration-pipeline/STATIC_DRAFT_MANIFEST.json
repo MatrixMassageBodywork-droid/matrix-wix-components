@@ -1,0 +1,15 @@
+{
+  "state": "STATIC_DRAFT_ONLY_NOT_SHEET_CONNECTED",
+  "pageKey": "hub",
+  "requiredElementId": "matrixMyWellnessPage",
+  "tagName": "matrix-mywellness-page",
+  "pageCodeSha256": "283e09496f2a1de06e1ac5662796287b8ef32d3488c691b58d9d4d0555392832",
+  "pageCodeBytes": 36210,
+  "bodySha256": "091de42fb97cecc1faff0a141d218bc0efd8f871f842c494bcd6e641731bd8b6",
+  "rendererSha256": "c4573b87efef53df997c1a787f584e2083ca683a503c1e3444be842e852eb267",
+  "rendererBytes": 77000,
+  "faqQuestions": 5,
+  "usesOnlyBuiltInWixImport": true,
+  "externalFetch": false,
+  "noUninstalledImports": true
+}

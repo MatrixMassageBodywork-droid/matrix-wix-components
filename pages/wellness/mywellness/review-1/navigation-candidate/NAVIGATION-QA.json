@@ -1,0 +1,33 @@
+{
+  "status": "PASS",
+  "scope": "LOCAL SOURCE ONLY",
+  "baseline_sha256": "ad54d06f8272c1949c2191c4563ef350401ed4cef61b5a5292fcb510fd7532c8",
+  "candidate_sha256": "2ea33b8ada30108ca252d37ab28d3c91568222a3b4fa500d2cfa4aae1551d6aa",
+  "footer_and_native_handlers_byte_identical": true,
+  "other_roots_identical": true,
+  "desktop_roots": 5,
+  "mobile_roots": 8,
+  "health_children": 15,
+  "original_child_ids_preserved": [
+    "primary-care",
+    "hormones",
+    "peptides",
+    "weight-loss",
+    "mens-health",
+    "womens-health",
+    "hair-loss",
+    "dna-testing",
+    "urgent-care",
+    "behavioral-health",
+    "dermatology",
+    "veterinary-care",
+    "all-medications"
+  ],
+  "added_child_ids": [
+    "womens-hormones",
+    "counseling"
+  ],
+  "public_vendor_name_or_direct_intake_matches": 0,
+  "native_installation": "NOT EXECUTED",
+  "live_QA": "NOT TESTED"
+}

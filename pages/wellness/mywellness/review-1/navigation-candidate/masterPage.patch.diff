@@ -1,0 +1,115 @@
+--- masterPage.baseline.js
++++ masterPage.mywellness.candidate.js
+@@ -135,85 +135,97 @@
+   {
+     "id": "health",
+     "label": "Health & Wellness",
+-    "link": "https://health.matrixmassage.net",
++    "link": "https://www.matrixmassage.net/mywellness",
+     "target": "_self",
+     "menuItems": [
+       {
+         "id": "primary-care",
+         "label": "Primary Care",
+-        "link": "https://health.matrixmassage.net/care-services/primary-care",
++        "link": "https://www.matrixmassage.net/mywellness#primary-care",
+         "target": "_self"
+       },
+       {
+         "id": "hormones",
+         "label": "Hormones · Testosterone Care",
+-        "link": "https://health.matrixmassage.net/mens-health",
++        "link": "https://www.matrixmassage.net/mywellness#mens-hormones",
+         "target": "_self"
+       },
+       {
+         "id": "peptides",
+         "label": "Peptides & Wellness",
+-        "link": "https://health.matrixmassage.net/wellness",
++        "link": "https://www.matrixmassage.net/mywellness#wellness-peptides",
+         "target": "_self"
+       },
+       {
+         "id": "weight-loss",
+         "label": "Weight Loss",
+-        "link": "https://health.matrixmassage.net/weight-loss",
++        "link": "https://www.matrixmassage.net/mywellness#weight-loss",
+         "target": "_self"
+       },
+       {
+         "id": "mens-health",
+         "label": "Men’s Health",
+-        "link": "https://health.matrixmassage.net/mens-health",
++        "link": "https://www.matrixmassage.net/mywellness#mens-health",
+         "target": "_self"
+       },
+       {
+         "id": "womens-health",
+         "label": "Women’s Health",
+-        "link": "https://health.matrixmassage.net/womens-health",
++        "link": "https://www.matrixmassage.net/mywellness#womens-health",
++        "target": "_self"
++      },
++      {
++        "id": "womens-hormones",
++        "label": "Women’s Hormones",
++        "link": "https://www.matrixmassage.net/mywellness#womens-hormones",
+         "target": "_self"
+       },
+       {
+         "id": "hair-loss",
+         "label": "Hair Loss",
+-        "link": "https://health.matrixmassage.net/hair-loss",
++        "link": "https://www.matrixmassage.net/mywellness#hair-loss",
+         "target": "_self"
+       },
+       {
+         "id": "dna-testing",
+         "label": "DNA Testing",
+-        "link": "https://health.matrixmassage.net/dna-testing",
++        "link": "https://www.matrixmassage.net/mywellness#dna-testing",
+         "target": "_self"
+       },
+       {
+         "id": "urgent-care",
+         "label": "Urgent Care",
+-        "link": "https://health.matrixmassage.net/care-services/urgent-care",
++        "link": "https://www.matrixmassage.net/mywellness#urgent-care",
+         "target": "_self"
+       },
+       {
+         "id": "behavioral-health",
+         "label": "Behavioral Health",
+-        "link": "https://health.matrixmassage.net/care-services/behavioral-health",
++        "link": "https://www.matrixmassage.net/mywellness#mental-health",
++        "target": "_self"
++      },
++      {
++        "id": "counseling",
++        "label": "Counseling",
++        "link": "https://www.matrixmassage.net/mywellness#counseling",
+         "target": "_self"
+       },
+       {
+         "id": "dermatology",
+         "label": "Dermatology",
+-        "link": "https://health.matrixmassage.net/care-services/dermatology",
++        "link": "https://www.matrixmassage.net/mywellness#dermatology",
+         "target": "_self"
+       },
+       {
+         "id": "veterinary-care",
+         "label": "Veterinary Care",
+-        "link": "https://health.matrixmassage.net/care-services/veterinary-care",
++        "link": "https://www.matrixmassage.net/mywellness#veterinary-care",
+         "target": "_self"
+       },
+       {
+         "id": "all-medications",
+-        "label": "All LegUp Rx Offerings",
+-        "link": "https://health.matrixmassage.net/all-medications",
++        "label": "All MyWellness Options",
++        "link": "https://www.matrixmassage.net/mywellness",
+         "target": "_self"
+       }
+     ]

@@ -1,0 +1,18 @@
+--- baseline/google/LandingPages.gs
++++ candidate/google/LandingPages.gs
+@@ -6,6 +6,7 @@
+ const ML_LIMITS_V1={'Landing Page Settings':30,'Landing Page Schedule':300,'Landing Page Content':6000,'Landing Page Offers':500,'Landing Page Links':500};
+ function matrixLandingEnabled_(){return ['preview','live'].includes(PropertiesService.getScriptProperties().getProperty('MATRIX_LANDING_PAGES_MODE'));}
+ function matrixLandingEdit_(e){
++  if(typeof matrixMyWellnessEditV1_==='function'&&matrixMyWellnessEditV1_(e))return true;
+   const name=e.range.getSheet().getName();
+   if(!Object.prototype.hasOwnProperty.call(ML_LIMITS_V1,name))return false;
+   if(e.range.getLastRow()>=4&&e.range.getColumn()<=ML_HEADERS_V1[name].length)matrixWebsiteQueueMany_(e.source,['landingPages']);
+@@ -63,6 +64,7 @@
+     if(!matrixLandingCheck_(r[0]))return;
+     s.links.push({enabled:true,page:matrixLandingString_(r[1]),version:matrixLandingString_(r[2]),field:matrixLandingString_(r[3]),offerId:matrixLandingString_(r[4]),words:matrixLandingString_(r[5]),destination:matrixLandingString_(r[6])});
+   });
++  if(typeof matrixMyWellnessAppendV1_==='function')matrixMyWellnessAppendV1_(ss,s);
+   return MATRIX_LANDING_CORE_V1.cleanSnapshot(s);
+ }
+ function matrixLandingTransport_(mode,body){

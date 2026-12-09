@@ -1,0 +1,26 @@
+{
+  "status": "PREPARED_NOT_INSTALLED",
+  "modules": {
+    "matrixMyWellnessContentCompiler.js": {
+      "source": "integration/row-compiler.mjs",
+      "sha256": "80de144ae1b6058ee76ca947d8b12640ae9dbb99d488e84dabdad93ab7ac8587"
+    },
+    "matrixMyWellnessTemplates.js": {
+      "source": "matrixMyWellnessTemplates.js",
+      "sha256": "76adb04b67f84f76596287ae8d766a4836b53e1c0ee5dc53f7a1d7472a7ff6d0"
+    },
+    "matrixMyWellnessDefaults.js": {
+      "source": "content.json",
+      "sha256": "bdd3deddf2a36072544e129d7db49edac975ca0b42b5d8fd6fe3199f822dca28"
+    }
+  },
+  "pageCodeSha256": "0e48df5e0c0cf7f185cb4ee6dcdc5fe7f6a54d9d5dd4fce8d0933797af03cf61",
+  "browserPollingMilliseconds": 30000,
+  "browserReadTimeoutMilliseconds": 10000,
+  "sheetCannotEnableCheckout": true,
+  "structuredData": "Hub FAQPage derives from the same current visible, ordered config.faqs; hidden FAQ section and service pages omit it. Unrelated existing schema is preserved.",
+  "apiReferences": [
+    "https://dev.wix.com/docs/velo/apis/wix-seo-frontend/set-structured-data",
+    "https://dev.wix.com/docs/velo/apis/wix-seo-frontend/structured-data"
+  ]
+}

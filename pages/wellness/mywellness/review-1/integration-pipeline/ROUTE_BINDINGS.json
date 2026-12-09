@@ -1,0 +1,71 @@
+{
+  "state": "PROPOSED_NATIVE_ROUTES_NOT_INSTALLED",
+  "elementId": "matrixMyWellnessPage",
+  "tagName": "matrix-mywellness-page",
+  "contentAttribute": "content",
+  "pageAttribute": "page-key",
+  "snapshotPage": "mywellness",
+  "snapshotVersion": "mywellness-r1",
+  "bindings": [
+    {
+      "pageKey": "hub",
+      "url": "https://www.matrixmassage.net/mywellness"
+    },
+    {
+      "pageKey": "primary-care",
+      "url": "https://www.matrixmassage.net/primary-care"
+    },
+    {
+      "pageKey": "urgent-care",
+      "url": "https://www.matrixmassage.net/urgent-care"
+    },
+    {
+      "pageKey": "dermatology",
+      "url": "https://www.matrixmassage.net/dermatology"
+    },
+    {
+      "pageKey": "mental-health",
+      "url": "https://www.matrixmassage.net/mental-health"
+    },
+    {
+      "pageKey": "counseling",
+      "url": "https://www.matrixmassage.net/counseling"
+    },
+    {
+      "pageKey": "mens-hormones",
+      "url": "https://www.matrixmassage.net/mens-hormones"
+    },
+    {
+      "pageKey": "womens-hormones",
+      "url": "https://www.matrixmassage.net/womens-hormones"
+    },
+    {
+      "pageKey": "weight-loss",
+      "url": "https://www.matrixmassage.net/weight-loss"
+    },
+    {
+      "pageKey": "wellness-peptides",
+      "url": "https://www.matrixmassage.net/wellness-peptides"
+    },
+    {
+      "pageKey": "hair-loss",
+      "url": "https://www.matrixmassage.net/hair-loss"
+    },
+    {
+      "pageKey": "mens-health",
+      "url": "https://www.matrixmassage.net/mens-health"
+    },
+    {
+      "pageKey": "womens-health",
+      "url": "https://www.matrixmassage.net/womens-health"
+    },
+    {
+      "pageKey": "dna-testing",
+      "url": "https://www.matrixmassage.net/dna-testing"
+    },
+    {
+      "pageKey": "veterinary-care",
+      "url": "https://www.matrixmassage.net/veterinary-care"
+    }
+  ]
+}

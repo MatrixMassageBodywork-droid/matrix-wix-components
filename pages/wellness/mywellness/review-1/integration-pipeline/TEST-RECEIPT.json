@@ -1,0 +1,9 @@
+{
+  "status": "PASS_LOCAL_PURE_CONTRACTS",
+  "passed": 34,
+  "liveCalls": 0,
+  "liveWrites": 0,
+  "browserTests": false,
+  "sourceEnabled": false,
+  "fieldCount": 433
+}
