@@ -1,0 +1,47 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Do I need to register to browse?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Browse and compare Matrix membership options freely. When enrollment opens, you will create or sign into your account during enrollment."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is My Wellness?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Once membership enrollment opens, My Wellness will be your private member area for Matrix benefits, nutrition resources, local booking instructions and medical-intake pathways."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does the membership include prescriptions?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Clinical care is independently evaluated by our licensed telehealth medical team; treatment is not guaranteed."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I visit the studio without a monthly membership?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Local spa services remain available separately. The planned Annual Wellness Portal Pass will offer an annual option with one biotech circuit when enrollment opens."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Where is Matrix located?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "24804 75th St, Salem, Wisconsin. Studio details and directions ."
+      }
+    }
+  ],
+  "@id": "https://www.matrixmassage.net/health-wellness#faq"
+}

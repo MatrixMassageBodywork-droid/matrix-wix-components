@@ -1,0 +1,59 @@
+{
+  "approvedBy": "Parent instruction relaying owner first-page launch scope",
+  "canonical": "https://www.matrixmassage.net/health-wellness",
+  "existingDraftPageId": "apwgk",
+  "enrollmentStatus": "Opening soon; contact Matrix; no live checkout claim",
+  "contactUrl": "sms:+12629399325",
+  "changes": [
+    {
+      "before": "<p class=\"mw-kicker\">MAKE MATRIX PART OF YOUR ROUTINE</p>",
+      "after": "<p class=\"mw-kicker\">MEMBERSHIP PREVIEW</p>",
+      "occurrences": 1
+    },
+    {
+      "before": "<h2>Choose your wellness membership.</h2>",
+      "after": "<h2>Explore your wellness membership.</h2>",
+      "occurrences": 1
+    },
+    {
+      "before": "<p>Four ways to enjoy the Matrix experience. All include private provider pathways, member supplement savings and specialty-lab access.</p>",
+      "after": "<p>Four ways to make Matrix part of your routine. Membership enrollment is opening soon. Explore the planned local benefits, member supplement savings and private wellness pathways below.</p>",
+      "occurrences": 1
+    },
+    {
+      "before": "Due today:",
+      "after": "First payment preview:",
+      "occurrences": 4
+    },
+    {
+      "before": "<a href=\"#mw-enrollment\" class=\"mw-button\">Choose this membership \u2192</a>",
+      "after": "<a href=\"sms:+12629399325\" class=\"mw-button\">Contact Matrix about this plan \u2192</a>",
+      "occurrences": 4
+    },
+    {
+      "before": "<h2>One Matrix enrollment.<br>A world of wellness.</h2>",
+      "after": "<h2>One Matrix enrollment.<br>A world of wellness.</h2><p class=\"mw-opening\">Membership enrollment is opening soon. Contact Matrix to choose your plan.</p><p>When enrollment opens, your next steps will be simple:</p>",
+      "occurrences": 1
+    },
+    {
+      "before": "<a class=\"mw-button mw-light\" href=\"#mw-memberships\">Explore Memberships</a>",
+      "after": "<a class=\"mw-button mw-light\" href=\"sms:+12629399325\">Contact Matrix</a>",
+      "occurrences": 1
+    },
+    {
+      "before": "<p>It is your private member area for Matrix benefits, nutrition resources, local booking instructions and medical-intake pathways.</p>",
+      "after": "<p>Once membership enrollment opens, My Wellness will be your private member area for Matrix benefits, nutrition resources, local booking instructions and medical-intake pathways.</p>",
+      "occurrences": 1
+    },
+    {
+      "before": "<p>No. Browse and compare Matrix memberships freely. Create or sign into your account during enrollment.</p>",
+      "after": "<p>No. Browse and compare Matrix membership options freely. When enrollment opens, you will create or sign into your account during enrollment.</p>",
+      "occurrences": 1
+    },
+    {
+      "before": "<p>Yes. The Annual Wellness Portal Pass offers an annual option with one biotech circuit, and local spa services remain available separately.</p>",
+      "after": "<p>Yes. Local spa services remain available separately. The planned Annual Wellness Portal Pass will offer an annual option with one biotech circuit when enrollment opens.</p>",
+      "occurrences": 1
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "logo": {
+    "originalFile": "assets/matrix-wellness-gold-original.png",
+    "sourceCommit": "081916e87081c01eb5a6a90764a70fa856d14eae",
+    "sourceBlob": "9c38490231b810da684da69a69f4487d30f058f3",
+    "sha256": "ae4cb1902e20703bdb66118d91218381c9a72516e13ae1d628df597817330ada",
+    "approvedOriginalUnmodified": true,
+    "display": "R3 CSS viewport crop retained; no image editing",
+    "servedUrl": "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@081916e87081c01eb5a6a90764a70fa856d14eae/pages/wellness/mywellness-public/review-3-turquoise-2026-12-09/assets/matrix-wellness-gold-original.png"
+  },
+  "remoteAssets": [
+    {
+      "name": "logo",
+      "url": "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@081916e87081c01eb5a6a90764a70fa856d14eae/pages/wellness/mywellness-public/review-3-turquoise-2026-12-09/assets/matrix-wellness-gold-original.png",
+      "status": 200,
+      "bytes": 766943,
+      "type": "image/png",
+      "sha256": "ae4cb1902e20703bdb66118d91218381c9a72516e13ae1d628df597817330ada"
+    },
+    {
+      "name": "water",
+      "url": "https://static.wixstatic.com/media/11062b_2413040bb0e142369d76f3878b966792~mv2.jpeg/v1/fit/w_1280,h_1280,q_60/brand-water.webp",
+      "status": 200,
+      "bytes": 61314,
+      "type": "image/webp",
+      "sha256": "35b56e73f6afc475aa4eb981295216c48da3ed4d29b49afc9961a27fd00d3eee"
+    },
+    {
+      "name": "room",
+      "url": "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@6707c3cadc068d9c4bd20d34fb83a23dfb1c288a/pages/home/performance-2026-11-09/room-1200.webp",
+      "status": 200,
+      "bytes": 114068,
+      "type": "image/webp",
+      "sha256": "f748d1d14831d0904849b50410eea29743263e88500cc55501c781ed196156ff"
+    },
+    {
+      "name": "font",
+      "url": "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@a1cf5155e8f0fad0eaa1e288364e6e7f60f7ea9e/pages/massage/deep-tissue/assets/matrix-m2-font-0-2e46554fc8.woff",
+      "status": 200,
+      "bytes": 24656,
+      "type": "font/woff",
+      "sha256": "2e46554fc81c954fabb4c12df86417cfe4fe2ee6cf5650b766f3932a978b8992"
+    }
+  ]
+}

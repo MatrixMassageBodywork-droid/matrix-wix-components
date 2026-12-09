@@ -1,0 +1,14 @@
+{
+  "serviceName": "The Matrix MyWellness \u2014 Public Wellness Hub",
+  "revision": "release-4-black-teal-2026-12-09",
+  "tagName": "matrix-mywellness-page",
+  "elementId": "matrixMyWellnessPage",
+  "rootClass": "matrix-mywellness",
+  "pageUrl": "https://www.matrixmassage.net/health-wellness",
+  "seoTitle": "MyWellness | Virtual Care & Wellness Memberships | Matrix Salem WI",
+  "seoDescription": "Explore Matrix MyWellness in Salem, WI: virtual care pathways, metabolic wellness, skin and scalp rituals, recovery biotech and Matrix wellness memberships.",
+  "seoSource": "Owner approved first public Matrix hub on Dec 9 2026; reuse existing draft apwgk with /health-wellness slug; R4 commercial prices remain a membership preview until native checkout opens.",
+  "bodyFile": "body.html",
+  "cssFile": "style.css",
+  "expectedFaqCount": 5
+}

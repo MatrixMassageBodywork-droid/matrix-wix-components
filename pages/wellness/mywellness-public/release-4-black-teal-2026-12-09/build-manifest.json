@@ -1,0 +1,113 @@
+{
+  "status": "BUILT / STATIC CHECKED; NATIVE VISUAL AND INTERACTION QA PENDING; NOT INSTALLED OR PUBLISHED BY SOURCE AGENT",
+  "config": {
+    "serviceName": "The Matrix MyWellness \u2014 Public Wellness Hub",
+    "revision": "release-4-black-teal-2026-12-09",
+    "tagName": "matrix-mywellness-page",
+    "elementId": "matrixMyWellnessPage",
+    "rootClass": "matrix-mywellness",
+    "pageUrl": "https://www.matrixmassage.net/health-wellness",
+    "seoTitle": "MyWellness | Virtual Care & Wellness Memberships | Matrix Salem WI",
+    "seoDescription": "Explore Matrix MyWellness in Salem, WI: virtual care pathways, metabolic wellness, skin and scalp rituals, recovery biotech and Matrix wellness memberships.",
+    "seoSource": "Owner approved first public Matrix hub on Dec 9 2026; reuse existing draft apwgk with /health-wellness slug; R4 commercial prices remain a membership preview until native checkout opens.",
+    "bodyFile": "body.html",
+    "cssFile": "style.css",
+    "expectedFaqCount": 5
+  },
+  "seo": {
+    "title": "MyWellness | Virtual Care & Wellness Memberships | Matrix Salem WI",
+    "description": "Explore Matrix MyWellness in Salem, WI: virtual care pathways, metabolic wellness, skin and scalp rituals, recovery biotech and Matrix wellness memberships.",
+    "canonical": "https://www.matrixmassage.net/health-wellness",
+    "source": "Owner approved first public Matrix hub on Dec 9 2026; reuse existing draft apwgk with /health-wellness slug; R4 commercial prices remain a membership preview until native checkout opens."
+  },
+  "h1": "The Matrix MyWellness",
+  "faqCount": 5,
+  "links": [
+    "#mw-care",
+    "#mw-memberships",
+    "#mw-memberships",
+    "#mw-memberships",
+    "#mw-memberships",
+    "#mw-memberships",
+    "#mw-memberships",
+    "#mw-memberships",
+    "#mw-memberships",
+    "#mw-memberships",
+    "#mw-memberships",
+    "#mw-memberships",
+    "#mw-memberships",
+    "#mw-memberships",
+    "#mw-memberships",
+    "#mw-memberships",
+    "sms:+12629399325",
+    "sms:+12629399325",
+    "sms:+12629399325",
+    "sms:+12629399325",
+    "sms:+12629399325",
+    "sms:+12629399325",
+    "https://www.matrixmassage.net/about-5#ma-visit"
+  ],
+  "images": [
+    {
+      "src": "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@081916e87081c01eb5a6a90764a70fa856d14eae/pages/wellness/mywellness-public/review-3-turquoise-2026-12-09/assets/matrix-wellness-gold-original.png",
+      "alt": "Matrix Wellness & Health \u2014 gold horizontal molecule logo"
+    }
+  ],
+  "files": {
+    "body.html": "91ef718787b0ef85096dfb841c03562de8d6610cf7f088248fd847aba11d3c42",
+    "style.css": "c726c82f8a44e46b3ae5a953b970041ec8c89315239266e97758890ff9e9b55b",
+    "interactions.js": "2544a75f88e71412cd7fa05e11bd5609619d4037a825a6d9205ed17081c065cd",
+    "renderer.js": "d7a03deceff7d73145078c2524b4888d2c4dcf510e679c749379a5ea2e14f157",
+    "WIX_SEO_SNIPPET_CANDIDATE.js": "2b0cfb85ac695908cbed26239a4a99bb5bc3fa040f094c2e332a1072da493429",
+    "faq-schema.json": "f8e372a8d4aa6da84b87ddf247529cd005a292f10347ad0334dc1085d035c74a",
+    "preview.html": "4f72e01784eb256b8b92db4a8ba2cb9e8a554285d5348745755e423f4ff6e332",
+    "preview-standalone.html": "9fcf7c432566228618be4035437113b8bd5e715b54499ee34fbec5f8bbf53d4d",
+    "PAGE_CODE.js": "648930acaffe560467821744738b552b0fa6b39bc94deeb2349dc70966b63268"
+  },
+  "rendererBytes": 41132,
+  "buildAdapter": "Only FAQ extraction scoped to .mw-faq; program disclosures preserved.",
+  "assetDelivery": [
+    {
+      "name": "logo",
+      "url": "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@081916e87081c01eb5a6a90764a70fa856d14eae/pages/wellness/mywellness-public/review-3-turquoise-2026-12-09/assets/matrix-wellness-gold-original.png",
+      "status": 200,
+      "bytes": 766943,
+      "type": "image/png",
+      "sha256": "ae4cb1902e20703bdb66118d91218381c9a72516e13ae1d628df597817330ada"
+    },
+    {
+      "name": "water",
+      "url": "https://static.wixstatic.com/media/11062b_2413040bb0e142369d76f3878b966792~mv2.jpeg/v1/fit/w_1280,h_1280,q_60/brand-water.webp",
+      "status": 200,
+      "bytes": 61314,
+      "type": "image/webp",
+      "sha256": "35b56e73f6afc475aa4eb981295216c48da3ed4d29b49afc9961a27fd00d3eee"
+    },
+    {
+      "name": "room",
+      "url": "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@6707c3cadc068d9c4bd20d34fb83a23dfb1c288a/pages/home/performance-2026-11-09/room-1200.webp",
+      "status": 200,
+      "bytes": 114068,
+      "type": "image/webp",
+      "sha256": "f748d1d14831d0904849b50410eea29743263e88500cc55501c781ed196156ff"
+    },
+    {
+      "name": "font",
+      "url": "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@a1cf5155e8f0fad0eaa1e288364e6e7f60f7ea9e/pages/massage/deep-tissue/assets/matrix-m2-font-0-2e46554fc8.woff",
+      "status": 200,
+      "bytes": 24656,
+      "type": "font/woff",
+      "sha256": "2e46554fc81c954fabb4c12df86417cfe4fe2ee6cf5650b766f3932a978b8992"
+    }
+  ],
+  "nativeTarget": {
+    "pageId": "apwgk",
+    "slug": "health-wellness",
+    "componentId": "comp-mxg7i8b3",
+    "elementId": "matrixMyWellnessPage",
+    "tagName": "matrix-mywellness-page",
+    "currentEditorHeight": 5404,
+    "currentEditorWidth": 980
+  },
+  "nativePageCodePattern": "Verified original MyWellness.native-before.js. Replaces only own page body/SEO/FAQ. Removes the old /mywellness#faq and current /health-wellness#faq before adding current FAQ; retains unrelated schema."
+}
