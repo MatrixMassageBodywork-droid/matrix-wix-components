@@ -1,0 +1,8 @@
+--- waxing/body.before.html
++++ waxing/body.html
+@@ -195,4 +195,5 @@
+ <a class="" href="https://www.matrixmassage.net/japanese-head-spa-salem-wi">Discover Japanese Head Spa</a>
+ <a class="" href="https://www.matrixmassage.net/spa-and-beauty-services-salem-wi">All Spa &amp; Beauty</a>
++<a href="https://www.matrixmassage.net/post/first-lash-appointment-salem-wi">Planning lash extensions? Read our first-visit guide</a>
+ </div>
+ </div>

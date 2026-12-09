@@ -1,0 +1,9 @@
+--- home/body.before.html
++++ home/body.html
+@@ -93,5 +93,5 @@
+ <p class="hm-eyebrow">CLASSIC · HYBRID · VOLUME</p>
+ <h3>Lash Extensions</h3>
+-<p>Soft definition or a fuller finish, with full sets and maintenance fills for your look.</p>
++<p>Soft definition or a fuller finish, with full sets and maintenance fills for your look. <a href="https://www.matrixmassage.net/post/first-lash-appointment-salem-wi">Meet April and read our first lash appointment guide</a>.</p>
+    <div class="hm-card-links">
+ <a href="https://www.matrixmassage.net/eyelash-extensions-salem-wi">Lash styles &amp; fills <span aria-hidden="true">→</span>

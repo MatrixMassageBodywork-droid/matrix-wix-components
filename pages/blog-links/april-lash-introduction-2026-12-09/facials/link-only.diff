@@ -1,0 +1,8 @@
+--- facials/body.before.html
++++ facials/body.html
+@@ -252,4 +252,5 @@
+ <a class="" href="https://www.matrixmassage.net/facials-near-antioch-il">Facials near Antioch</a>
+ <a class="" href="https://www.matrixmassage.net/spa-services-near-paddock-lake-wi">Spa services near Paddock Lake</a>
++<a href="https://www.matrixmassage.net/post/first-lash-appointment-salem-wi">New to lash extensions? Read our first-visit guide</a>
+ </div>
+ </div>

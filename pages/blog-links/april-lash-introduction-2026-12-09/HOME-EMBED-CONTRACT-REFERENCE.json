@@ -1,0 +1,102 @@
+{
+  "status": "PREPARED_CONTRACT_NOT_EXECUTED",
+  "decision": "One authoritative interactive renderer; keep existing ghmgt, #matrixHomePage, tag matrix-home-page and section.",
+  "final_renderer_pin": "TBD_AFTER_SOURCE_APPROVAL_AND_IMMUTABLE_CDN_HASH_VERIFICATION",
+  "initial_native_attributes": {},
+  "renderer_requirements": [
+    "Same exact final immutable HTTPS URL in native component and early-loader/preload embeds",
+    "IIFE guards customElements.get before define; no duplicate global handlers or timers when executed twice",
+    "Renderer carries its complete CSS and runtime, so Editor/Preview iframe does not rely on Dashboard custom code",
+    "Promotions remain outside renderer",
+    "Only owned component DOM; no shared-header/footer DOM writes",
+    "Deterministic initialization, review attribute updates, pause/reduced-motion and disconnect cleanup per approved UI spec"
+  ],
+  "controller_bounds": {
+    "allowed": "Replace only #matrixHomePage.seoMarkup body and append exact approved reviews fetch/attribute bridge if specified.",
+    "protected": "Existing promotion import/init, rewriteLink regex patterns including bare /facials-salem-wi output, Text/Button handling, and three collapse calls. No masterPage change."
+  },
+  "embed_changes": [
+    {
+      "id": "efc38ff7-bf28-4170-8685-b2bff22bbe79",
+      "baseline_revision": "4",
+      "replacement_template": "<link rel=\"preload\" as=\"script\" href=\"FINAL_PIN\">",
+      "no_custom_element_registration": true
+    },
+    {
+      "id": "f222d34c-8cac-4b08-af23-5b47c7451c20",
+      "baseline_revision": "3",
+      "replacement_template": "<script src=\"FINAL_PIN\" defer></script>",
+      "no_custom_element_registration": true
+    },
+    {
+      "id": "34f066d2-340b-4755-b4b3-3b537b1db21c",
+      "baseline_revision": "8",
+      "replacement": "Replace only the unique matrix-home-critical-styles style interior with the approved essential hero/first-fold CSS subset (target at most10000characters). Full candidate CSS stays in the renderer. Keep all bytes outside the interior unchanged.",
+      "start_marker": "<style id=\"matrix-home-critical-styles\">",
+      "end_marker": "</style>",
+      "interior_character_start": 1014,
+      "interior_character_end_exclusive": 14591,
+      "unchanged_prefix_sha256": "d0066bdae19da2a5ad9b3610fc69344d7961d602e51957c71378f2de535dd150",
+      "unchanged_suffix_sha256": "5e4117ea8905b4866062cf8ae840cc520d1cd0403399e0b7342ea8485ef9a37d",
+      "footer_character_start": 550,
+      "footer_character_end_exclusive": 973,
+      "footer_sha256": "56a3caa019589b312f836d3e9b813e15eefe250b484483b1257832fdfdc60ff0",
+      "outer_chars": 1022,
+      "max_css_chars_with_current_outer_bytes": 13978,
+      "preferred_critical_css_budget": 10000,
+      "full_candidate_css_must_stay_in_renderer": true
+    }
+  ],
+  "protected_embed_ids": [
+    "237ff6f1-7211-4ef0-acb3-eaa4cb199573",
+    "899e4006-7821-43c7-b98b-de8f9750ab15",
+    "83b50ac0-dc04-411b-ac00-49d1cecd773f"
+  ],
+  "api": {
+    "read_docs": "https://dev.wix.com/docs/api-reference/business-management/custom-embeds/get-custom-embed",
+    "update_docs": "https://dev.wix.com/docs/api-reference/business-management/custom-embeds/update-custom-embed",
+    "read_method": "GET",
+    "read_url": "https://www.wixapis.com/embeds/v1/custom-embeds/{id}",
+    "update_method": "PATCH",
+    "update_url": "https://www.wixapis.com/embeds/v1/custom-embeds/{id}",
+    "response_entity": "data.customEmbed",
+    "required": "customEmbed.id, customEmbed.revision, customEmbed.embedData.category",
+    "html_max_characters": 15000,
+    "name_max_characters": 100,
+    "page_filter_read_only": true,
+    "patch_body_rule": "Use fresh existing id/revision and category; html is the only changed value. Existing name/enabled/loadOnce/position/domain can be echoed exactly when present. Omit read-only pageFilter; verify it is unchanged after patch. Never create replacement embeds.",
+    "precondition": "Fresh GET must equal saved baseline HTML and all setting fields; if any drift, stop and reconcile instead of overwriting.",
+    "readback_rule": "Check returned and fresh readback HTML bytes, revision increment, enabled/category/position/loadOnce/name/domain and pageFilter. Re-read each protected embed and assert unchanged.",
+    "live_effect": "IMMEDIATE_ON_NEXT_SITE_RENDER; no editor Publish required for embed update",
+    "live_effect_docs": "https://dev.wix.com/docs/api-reference/business-management/custom-embeds/sample-flows",
+    "mutation_currently_authorized": false
+  },
+  "phases": [
+    {
+      "name": "Design proof",
+      "live_changes": false,
+      "work": "Build standalone responsive proof and source-level QA using approved existing media and live review payload contract; no Dashboard embeds."
+    },
+    {
+      "name": "Native draft and Preview",
+      "live_changes": false,
+      "work": "After exact spec authorization, stage only Home candidate pin/controller and approved review backend. Keep all six live embeds unchanged. Desktop/mobile Preview must render self-contained candidate, show version marker, verify source/attribute behavior and saved source readback. Preview custom element is iframe-isolated; this is not proof of final light-DOM layout."
+    },
+    {
+      "name": "Reviewed release cutover",
+      "live_changes": true,
+      "work": "Only after full design/native review, execute the three already-prepared embed HTML patches as live actions coordinated with native publication. They are not a draft facility and not atomic. Require the same final immutable source everywhere. Record each operation and revision; on uncertainty read persistence before retry. Do not leave a partial initializer/CSS configuration."
+    },
+    {
+      "name": "Final public verification",
+      "live_changes": false,
+      "work": "Fresh ordinary and uncached Home must select and execute final renderer, no old startup class registrations, exact SEO mirror and protected master/footer hashes. Check rendered desktop/mobile height/footer adjacency, promo/legacy state, all retained links, motion controls, reduced motion, review attribution, keyboard/service carousel, and Home\u2194service SPA navigation."
+    }
+  ],
+  "preview_docs": [
+    "https://dev.wix.com/docs/overview/site-features-tools/about-custom-code",
+    "https://support.wix.com/en/article/wix-editor-adding-a-custom-element-to-your-site"
+  ],
+  "preview_limit": "Dashboard code runs on published site; Wix custom element is iframe-isolated in Editor/Preview. Native Preview can test the candidate source without changing live embeds, but does not validate production startup or actual outer-page height.",
+  "recovery": "Preserve exact before HTML/controller/pin locally and in canonical source package. A targeted correction must use fresh revisions. Never restore the entire site or remove protected footer layers."
+}

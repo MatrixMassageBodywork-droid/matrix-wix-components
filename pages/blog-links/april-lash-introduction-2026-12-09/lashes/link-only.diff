@@ -1,0 +1,9 @@
+--- lashes/body.before.html
++++ lashes/body.html
+@@ -233,4 +233,6 @@
+ <h3>A little care goes a long way.</h3>
+ <p>Avoid rubbing, tugging or picking at extensions. Tell us about eye-area irritation or a previous adhesive reaction before booking. If you have an eye infection or inflamed skin around your eyes, wait until it has healed.</p>
++<p>
++<a class="text-link" href="https://www.matrixmassage.net/post/first-lash-appointment-salem-wi">Everything to know before your first lash appointment</a>.</p>
+ </div>
+ </div>
