@@ -1,0 +1,31 @@
+{
+  "status": "NATIVE DRAFT PREVIEW TESTED; LAYOUT CORRECTION IN PROGRESS; NOT PUBLISHED",
+  "nativePageCode": "apwkg.js",
+  "componentId": "comp-mxg7i8b3",
+  "veloId": "matrixMyWellnessPage",
+  "tag": "matrix-mywellness-page",
+  "sourceCommit": "824b19247732ceeb5a3c817510d67398b1a4ced2",
+  "staticCodeExactReadback": true,
+  "desktopViewport": 1348,
+  "mobileViewport": 320,
+  "desktopOverflow": false,
+  "mobileOverflow": false,
+  "rails": 2,
+  "services": 14,
+  "membershipCards": 4,
+  "independentRailsVerified": true,
+  "nativeFirstPaymentsVerified": {
+    "metabolicMonthly": 198,
+    "skinThreeMonths": 223,
+    "scalpSixMonths": 228
+  },
+  "detailExpansionVerified": "primary-care",
+  "imagesLoaded": true,
+  "clinicalOutboundLinks": 0,
+  "remaining": [
+    "Native height retains an initial narrow-layout height on wider preview; inspect/correct before final save.",
+    "Native slug is still /blank and must be changed to /mywellness.",
+    "Shared menu candidate not installed.",
+    "Sheet pipeline and paid enrollment remain unconnected."
+  ]
+}

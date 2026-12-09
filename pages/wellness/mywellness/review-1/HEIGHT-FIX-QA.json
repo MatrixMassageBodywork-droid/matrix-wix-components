@@ -1,0 +1,45 @@
+{
+  "status": "STATIC HEIGHT-CONTROLLER CHECKS PASSED; NATIVE PREVIEW READBACK STILL REQUIRED",
+  "checks": [
+    {
+      "name": "initial_stretched_host_shrinks_to_content",
+      "passed": true
+    },
+    {
+      "name": "observer_targets_inner_content_only",
+      "passed": true
+    },
+    {
+      "name": "stable_measurement_does_not_repeat_height_writes",
+      "passed": true
+    },
+    {
+      "name": "resize_callbacks_coalesce_to_one_frame",
+      "passed": true
+    },
+    {
+      "name": "mobile_content_growth_updates_host",
+      "passed": true
+    },
+    {
+      "name": "disclosure_or_width_shrink_updates_host",
+      "passed": true
+    },
+    {
+      "name": "native_parent_section_is_not_modified",
+      "passed": true
+    },
+    {
+      "name": "font_loading_updates_height",
+      "passed": true
+    },
+    {
+      "name": "cleanup_disconnects_observer_and_cancels_frame",
+      "passed": true
+    },
+    {
+      "name": "disposed_controller_does_not_mutate_host",
+      "passed": true
+    }
+  ]
+}

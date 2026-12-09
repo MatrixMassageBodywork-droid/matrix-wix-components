@@ -5,7 +5,7 @@ No network, account, site or checkout writes.
 import argparse, hashlib, html, importlib.util, json, pathlib, subprocess
 P=pathlib.Path(__file__).resolve().parent
 ap=argparse.ArgumentParser();ap.add_argument('--builder',default='/home/agent/.codex/plugins/cache/created-by-me-remote/matrix-page-builder/1.1.0/skills/matrix-page-workflow/scripts/build_page.py');args=ap.parse_args()
-c=json.loads((P/'content.json').read_text());css=(P/'style.css').read_text();template=(P/'wellness-template.js').read_text();interaction=(P/'wellness-interactions.js').read_text()
+c=json.loads((P/'content.json').read_text());css=(P/'style.css').read_text();template=(P/'wellness-template.js').read_text();interaction=(P/'wellness-interactions.js').read_text();sizing=(P/'wellness-sizing.js').read_text()
 (P/'matrixMyWellnessTemplates.js').write_text(template.replace("if(typeof module!=='undefined'&&module.exports)module.exports=MatrixWellnessTemplates;", "export const render = MatrixWellnessTemplates.render;\nexport const validateContent = MatrixWellnessTemplates.validateContent;\nexport const safeUrl = MatrixWellnessTemplates.safeUrl;"))
 node_code="const fs=require('fs');const t=require(process.argv[1]);const c=JSON.parse(fs.readFileSync(process.argv[2],'utf8'));process.stdout.write(t.render(c,process.argv[3]||'hub'));"
 def render(key='hub'):
@@ -24,12 +24,13 @@ const DEFAULT_CONTENT = __CONTENT__;
 const STYLE = __CSS__;
 __TEMPLATE__
 __INTERACTIONS__
+__SIZING__
 class MatrixMyWellnessPage extends HTMLElement {
  static get observedAttributes() { return ['content','page-key']; }
  connectedCallback() { this.renderPage(); }
  attributeChangedCallback() { if (this.isConnected) this.renderPage(); }
  disconnectedCallback() { this.stop(); }
- stop() { if(this._stopMotion)this._stopMotion();if(this._stopPlans)this._stopPlans();this._stopMotion=this._stopPlans=null; }
+ stop() { if(this._stopSizing)this._stopSizing();if(this._stopMotion)this._stopMotion();if(this._stopPlans)this._stopPlans();this._stopSizing=this._stopMotion=this._stopPlans=null; }
  renderPage() {
    let config,body,key=this.getAttribute('page-key')||'hub';
    try { config=MatrixWellnessTemplates.validateContent(this.getAttribute('content')||DEFAULT_CONTENT);body=MatrixWellnessTemplates.render(config,key); }
@@ -39,11 +40,12 @@ class MatrixMyWellnessPage extends HTMLElement {
    this.stop();
    const css=STYLE.replace(DEFAULT_CONTENT.assets.font,config.assets.font);
    this.innerHTML='<style>'+css+'</style>'+body;
-   this.style.display='block';this.style.height='auto';
+   this.style.display='block';
    openIds.forEach(id=>{const el=this.querySelector('#'+id);if(el&&el.tagName==='DETAILS')el.open=true;});
    choices.forEach(([id,value])=>{const el=this.querySelector('[data-plan-card="'+id+'"] [data-commitment]');if(el&&Array.from(el.options).some(o=>o.value===value))el.value=value;});
    this._stopMotion=initMatrixWellness(this);
    this._stopPlans=MatrixWellnessTemplates.bindPlans(this,config);
+   this._stopSizing=initMatrixWellnessSizing(this,this.querySelector('.matrix-mywellness'));
    this.dataset.contentStatus=this.hasAttribute('content')?'loaded':'snapshot';
    this.dataset.contentRevision=config.revision;
    this.dispatchEvent(new CustomEvent('matrix-ready',{detail:{version:config.revision,pageKey:key}}));
@@ -51,7 +53,7 @@ class MatrixMyWellnessPage extends HTMLElement {
 }
 if(!customElements.get('matrix-mywellness-page'))customElements.define('matrix-mywellness-page',MatrixMyWellnessPage);
 })();
-'''.replace('__CONTENT__',json.dumps(c,ensure_ascii=False)).replace('__CSS__',json.dumps(css)).replace('__TEMPLATE__',template).replace('__INTERACTIONS__',interaction)
+'''.replace('__CONTENT__',json.dumps(c,ensure_ascii=False)).replace('__CSS__',json.dumps(css)).replace('__TEMPLATE__',template).replace('__INTERACTIONS__',interaction).replace('__SIZING__',sizing)
 (P/'renderer.js').write_text(renderer);(out/'renderer.js').write_text(renderer)
 faq={'@context':'https://schema.org','@type':'FAQPage','mainEntity':[{'@type':'Question','name':f['question'],'acceptedAnswer':{'@type':'Answer','text':f['answer']}} for f in c['faqs'] if f['visible']]}
 for d in [P,out]:(d/'faq-schema.json').write_text(json.dumps(faq,ensure_ascii=False,indent=2)+'\n')
@@ -65,6 +67,6 @@ preview='<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="
 service_dir=P/'service-bodies';service_dir.mkdir(exist_ok=True)
 for s in c['services']:(service_dir/(s['id']+'.html')).write_text(render(s['id'])+'\n')
 manifest=json.loads((out/'build-manifest.json').read_text());manifest.update(status='BUILT / STATIC CHECKED / NOT INSTALLED / NOT PUBLISHED / VISUAL QA PENDING',faqCount=len(faq['mainEntity']),nonFaqDisclosureCount=len(c['services']),servicePageCount=len(c['services']),rendererBytes=len(renderer.encode()),dynamicContentAttribute='content',pageKeyAttribute='page-key',checkoutEnabled=c['checkoutEnabled'])
-manifest['files']={name:hashlib.sha256((P/name).read_bytes()).hexdigest() for name in ['body.html','style.css','renderer.js','preview.html','content.json','wellness-template.js','wellness-interactions.js','faq-schema.json','WIX_SEO_SNIPPET_CANDIDATE.js']}
+manifest['files']={name:hashlib.sha256((P/name).read_bytes()).hexdigest() for name in ['body.html','style.css','renderer.js','preview.html','content.json','wellness-template.js','wellness-interactions.js','wellness-sizing.js','faq-schema.json','WIX_SEO_SNIPPET_CANDIDATE.js']}
 for d in [P,out]:(d/'build-manifest.json').write_text(json.dumps(manifest,indent=2)+'\n')
 print(json.dumps({'output':str(out),'rendererBytes':len(renderer.encode()),'previewBytes':len(preview.encode()),'services':len(c['services']),'faqCount':len(faq['mainEntity']),'status':manifest['status']}))
