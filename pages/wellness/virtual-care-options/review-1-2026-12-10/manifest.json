@@ -1,0 +1,51 @@
+{
+  "revision": "2026-12-10-r1-design-source",
+  "status": "DESIGNED / STATIC TESTED / NOT WIX INSTALLED / NOT PUBLISHED",
+  "source_page": "https://www.matrixmassage.net/health-wellness",
+  "target_page": "https://www.matrixmassage.net/virtual-care-options",
+  "verified_live_baseline": "Wix Production 1822 100%, Dec 10 2026",
+  "renderer_tag": "matrix-virtual-care-options",
+  "seo_markup": "complete visible body in Wix page controller",
+  "faq_count": 8,
+  "anchors": [
+    "primary-care",
+    "urgent-care",
+    "dermatology",
+    "mental-health",
+    "combos"
+  ],
+  "files": {
+    "body.html": {
+      "sha256": "4c0ce98f6dc90c59a12b911f2e1d5da1b5162168edd396146e7476c8713d6498",
+      "bytes": 21391
+    },
+    "style.css": {
+      "sha256": "be0a8ac280a07f20e6726308fe0c2e73cf4adec8a985f5882a0fdd26dfc30c34",
+      "bytes": 13702
+    },
+    "renderer.js": {
+      "sha256": "d79c81d26dd23bdd8b5bd40594f3ad7a955345ff18853a4f88aac1253cf538c6",
+      "bytes": 38468
+    },
+    "WIX_PAGE_CODE_CANDIDATE.js": {
+      "sha256": "8bf2591495305f476ddcb573e4ca412edb484f83e0ad859766aaca5c4ff06ac2",
+      "bytes": 28688
+    },
+    "preview.html": {
+      "sha256": "6c270a44bc3f57486792c507376c621f4601b977df424c5a9d83aeef24979350",
+      "bytes": 22466
+    },
+    "page-config.json": {
+      "sha256": "e6cc8884466a75a228c3a3959c3af650da6aa7166c3bc2736a5c7c6e7de909a1",
+      "bytes": 915
+    },
+    "faq.schema.json": {
+      "sha256": "858272950d6d13c2a4692607ef1a4972fdf4fb8db9d234bd7afe9fcd92922227",
+      "bytes": 3471
+    },
+    "seo-schema-candidate.json": {
+      "sha256": "3e59f4778c9d9f49275ebf5903279655c10496a1eb1381fb2e9d8bd01af15d11",
+      "bytes": 5532
+    }
+  }
+}
