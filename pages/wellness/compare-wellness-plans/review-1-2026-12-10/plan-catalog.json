@@ -1,0 +1,286 @@
+{
+  "page": "compare-wellness-plans",
+  "version": "compare-r1",
+  "plans": [
+    {
+      "id": "matrix-annual",
+      "family": "Matrix",
+      "name": "Annual Wellness Portal Pass",
+      "price": 99,
+      "period": "year",
+      "tag": "WELLNESS ACCESS",
+      "summary": "One annual Hands-Free Biotech Circuit, MATRIX Dispensary access and virtual care pathways.",
+      "features": [
+        "annualCircuit",
+        "dispensary",
+        "clinicalAccess"
+      ],
+      "cta": "Explore Annual Pass",
+      "url": "/virtual-care#mw-memberships"
+    },
+    {
+      "id": "matrix-metabolic",
+      "family": "Matrix",
+      "name": "Metabolic, Lymph & Nervous System Reset",
+      "price": 99,
+      "period": "month",
+      "tag": "RECOVERY",
+      "summary": "Four Hands-Free Biotech Circuits monthly, plus wellness collections and dispensary benefits.",
+      "features": [
+        "fourCircuits",
+        "dispensary",
+        "clinicalAccess"
+      ],
+      "cta": "Explore Reset",
+      "url": "/virtual-care#mw-memberships"
+    },
+    {
+      "id": "matrix-skin",
+      "family": "Matrix",
+      "name": "Skin, Cellular & Dermatology Collective",
+      "price": 149,
+      "period": "month",
+      "tag": "SKIN HEALTH",
+      "summary": "One Custom Facial and two Biotech Boosters monthly, with virtual dermatology member benefits.",
+      "features": [
+        "facial",
+        "twoCircuits",
+        "dermatology",
+        "dispensary",
+        "clinicalAccess"
+      ],
+      "cta": "Explore Skin",
+      "url": "/virtual-care#mw-memberships"
+    },
+    {
+      "id": "matrix-scalp",
+      "family": "Matrix",
+      "name": "Scalp, Hair & Nervous System Ritual",
+      "price": 179,
+      "period": "month",
+      "tag": "SCALP & HAIR",
+      "summary": "One Signature Japanese Head Spa and two Biotech sessions monthly, with hair/scalp care benefits.",
+      "features": [
+        "headspa",
+        "twoCircuits",
+        "dermatology",
+        "dispensary",
+        "clinicalAccess"
+      ],
+      "cta": "Explore Scalp",
+      "url": "/virtual-care#mw-memberships"
+    },
+    {
+      "id": "care-primary",
+      "family": "Care",
+      "name": "Primary Care",
+      "price": 69,
+      "period": "month",
+      "tag": "ONGOING CARE",
+      "summary": "Your dedicated primary care clinician, lab coordination and ongoing health support.",
+      "features": [
+        "dedicated",
+        "labs",
+        "urgent",
+        "dermatology",
+        "behavioral"
+      ],
+      "cta": "Explore Primary Care",
+      "url": "/virtual-care-options#primary-care"
+    },
+    {
+      "id": "care-primary-rx",
+      "family": "Care",
+      "name": "Primary Care + Prescription Discount",
+      "price": 79,
+      "period": "month",
+      "tag": "PRIMARY + RX",
+      "summary": "Dedicated ongoing clinician, preventive care, labs, and qualifying prescription savings.",
+      "features": [
+        "dedicated",
+        "labs",
+        "urgent",
+        "dermatology",
+        "behavioral",
+        "rx"
+      ],
+      "cta": "Explore Primary + Rx",
+      "url": "/virtual-care-options#primary-care"
+    },
+    {
+      "id": "care-family",
+      "family": "Care",
+      "name": "Primary Care Family",
+      "price": 109,
+      "period": "month",
+      "tag": "FAMILY CARE",
+      "summary": "Dedicated primary care relationship for up to eight people, with coordinated lab and wellness support.",
+      "features": [
+        "dedicated",
+        "labs",
+        "urgent",
+        "dermatology",
+        "behavioral",
+        "family",
+        "familyLabs"
+      ],
+      "cta": "Explore Family Care",
+      "url": "/virtual-care-options#primary-care"
+    },
+    {
+      "id": "care-family-rx",
+      "family": "Care",
+      "name": "Family Primary Care + Prescription Discount",
+      "price": 129,
+      "period": "month",
+      "tag": "FAMILY + RX",
+      "summary": "Up to eight members with virtual primary care, lab support and eligible prescription savings.",
+      "features": [
+        "dedicated",
+        "labs",
+        "urgent",
+        "dermatology",
+        "behavioral",
+        "family",
+        "familyLabs",
+        "rx"
+      ],
+      "cta": "Explore Family + Rx",
+      "url": "/virtual-care-options#primary-care"
+    },
+    {
+      "id": "care-urgent",
+      "family": "Care",
+      "name": "Urgent Care",
+      "price": 40,
+      "period": "month",
+      "tag": "NON-EMERGENCY",
+      "summary": "24/7 virtual urgent care access for appropriate common illnesses and non-emergency concerns.",
+      "features": [
+        "urgent"
+      ],
+      "cta": "Explore Urgent Care",
+      "url": "/virtual-care-options#urgent-care"
+    },
+    {
+      "id": "care-urgent-rx",
+      "family": "Care",
+      "name": "Urgent Care + Prescription Discount",
+      "price": 47,
+      "period": "month",
+      "tag": "URGENT + RX",
+      "summary": "Virtual urgent care plus a prescription discount benefit at participating pharmacies.",
+      "features": [
+        "urgent",
+        "rx"
+      ],
+      "cta": "Explore Urgent + Rx",
+      "url": "/virtual-care-options#urgent-care"
+    },
+    {
+      "id": "care-behavioral",
+      "family": "Care",
+      "name": "Behavioral Health + Prescription Discount",
+      "price": 39,
+      "period": "month",
+      "tag": "MENTAL HEALTH",
+      "summary": "Behavioral health access, counseling and crisis resources, with prescription discount benefits.",
+      "features": [
+        "behavioral",
+        "rx"
+      ],
+      "cta": "Explore Mental Health",
+      "url": "/virtual-care-options#mental-health"
+    },
+    {
+      "id": "care-derm",
+      "family": "Care",
+      "name": "Dermatology",
+      "price": 43.99,
+      "period": "month",
+      "tag": "SKIN & SCALP",
+      "summary": "Virtual clinician review for appropriate skin, hair and scalp concerns.",
+      "features": [
+        "dermatology"
+      ],
+      "cta": "Explore Dermatology",
+      "url": "/virtual-care-options#dermatology"
+    },
+    {
+      "id": "care-vet",
+      "family": "Care",
+      "name": "Veterinary Care",
+      "price": 21,
+      "period": "month",
+      "tag": "PET CARE",
+      "summary": "Remote veterinary guidance for eligible pet health questions.",
+      "features": [
+        "veterinary"
+      ],
+      "cta": "Explore Vet Care",
+      "url": "/virtual-care-options#combos"
+    }
+  ],
+  "features": [
+    [
+      "dedicated",
+      "Dedicated primary care clinician"
+    ],
+    [
+      "labs",
+      "Lab ordering and results review"
+    ],
+    [
+      "familyLabs",
+      "Annual wellness lab benefit on eligible family tiers"
+    ],
+    [
+      "urgent",
+      "24/7 urgent care access"
+    ],
+    [
+      "dermatology",
+      "Virtual dermatology access"
+    ],
+    [
+      "behavioral",
+      "Behavioral health resources"
+    ],
+    [
+      "rx",
+      "Prescription discount benefits"
+    ],
+    [
+      "family",
+      "Family access for up to eight"
+    ],
+    [
+      "annualCircuit",
+      "Annual Hands-Free Biotech Circuit"
+    ],
+    [
+      "fourCircuits",
+      "Four monthly Biotech Circuits"
+    ],
+    [
+      "twoCircuits",
+      "Two monthly Biotech Boosters"
+    ],
+    [
+      "facial",
+      "Monthly Custom Facial"
+    ],
+    [
+      "headspa",
+      "Monthly Signature Japanese Head Spa"
+    ],
+    [
+      "dispensary",
+      "MATRIX Dispensary benefits"
+    ],
+    [
+      "clinicalAccess",
+      "Virtual care pathways"
+    ]
+  ]
+}
