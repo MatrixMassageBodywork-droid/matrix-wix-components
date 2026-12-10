@@ -1,0 +1,15 @@
+{
+  "runAt": "2026-12-10T00:04:12Z",
+  "status": "BLOCKED",
+  "mode": "Local generated-file screenshot attempt only",
+  "reason": "No Chromium binary in this runtime. Playwright bundled chromium_headless_shell-1234 missing; /usr/bin/chromium wrapper targets missing /usr/lib/chromium/chromium.",
+  "screenshotsCreated": false,
+  "nativeBrowserUsed": false,
+  "nativeWixTested": false,
+  "requestedViewports": [
+    1536,
+    390,
+    320
+  ],
+  "runnableScript": "qa/render-qa.cjs"
+}

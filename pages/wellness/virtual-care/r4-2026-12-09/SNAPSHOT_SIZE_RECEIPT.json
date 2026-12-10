@@ -1,0 +1,35 @@
+{
+  "readAt": "2026-12-10T00:00:00.291Z",
+  "sheetModifiedAt": "2026-12-09T20:23:16.435Z",
+  "source": "Read-only current master Sheet reconstruction using pinned existing cleanSnapshot and adapter code; not a CMS readback.",
+  "latestSheetStatus": [
+    "Landing pages",
+    "LIVE CONTENT VERIFIED",
+    "Content snapshot verified. Square-linked prices/durations remain hidden until a matching private Square verification receipt exists.",
+    "12/9/2026 14:22:34",
+    "1796847751072-12a82493-47dc-4812-b002-48206c8d6152"
+  ],
+  "current": {
+    "pages": 4,
+    "content": 761,
+    "offers": 5,
+    "links": 2,
+    "bytes": 121358
+  },
+  "combined": {
+    "pages": 5,
+    "content": 1303,
+    "offers": 5,
+    "links": 2,
+    "bytes": 204831
+  },
+  "additionBytes": 83473,
+  "limitBytes": 340000,
+  "remainingBytes": 135169,
+  "fits": true,
+  "changedLiveState": false,
+  "sourceReadSha256": "ddce33dd3701d8e5d33fc271e6eca3febb90fbb1260766addf1e8961ff18602b",
+  "currentReconstructionSha256": "6d5dfd9f43e0b2899a3a7559f1926b75d3a9e71e52360a3d6653fc5301869596",
+  "combinedReconstructionSha256": "be63a34b00ac1e0613593450caaf7995bf58d3b6e533786614c5ab235a328653",
+  "dateNormalization": "Formatted December/January native date cells normalized to fixed-length UTC ISO timestamps using Central Standard Time. This is for payload sizing, not an exact CMS-revision claim."
+}

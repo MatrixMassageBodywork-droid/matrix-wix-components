@@ -1,0 +1,24 @@
+{
+  "contentTab": "Virtual Care Content",
+  "linksTab": "Virtual Care Links",
+  "headerRow": 4,
+  "contentHeaders": [
+    "Page",
+    "Version",
+    "Field",
+    "Type",
+    "Value",
+    "Photo alt",
+    "Notes"
+  ],
+  "linkHeaders": [
+    "Enabled",
+    "Page",
+    "Version",
+    "Field",
+    "Offer ID",
+    "Exact words",
+    "Destination",
+    "Notes"
+  ]
+}

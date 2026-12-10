@@ -1,0 +1,14 @@
+{
+  "rendererSha256": "206796d6c7a10933136dd8c751195b002cd5ff8394426a30cc9a46351df00db3",
+  "originalStyleSha256": "5afec90f0d03c1a8edcfaa48f648330d2eb8148aa658457db9da3e1d46a3a9bf",
+  "originalStyleBytes": 17733,
+  "newPage": "/virtual-care",
+  "newTag": "matrix-virtual-care-page",
+  "newVeloId": "matrixVirtualCarePage",
+  "configRevision": "virtual-care-r1-e473922f56b3",
+  "sheetRows": 542,
+  "cssMatchesApprovedRenderer": true,
+  "nativeHubMutated": false,
+  "nativePlanGate": false,
+  "sourceEnabled": false
+}

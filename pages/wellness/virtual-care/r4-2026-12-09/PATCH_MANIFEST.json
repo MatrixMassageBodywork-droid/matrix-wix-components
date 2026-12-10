@@ -1,0 +1,34 @@
+{
+  "basisCommit": "8e2e600240d419c576a2ae2b116055657855ebe0",
+  "existingHubRendererCommit": "eafdb345401e8ef705fc6a3d1ae968b2d3ddfe0b",
+  "preserveExistingHub": true,
+  "sourceEnabled": false,
+  "nativePlanMappingStatus": "13 native IDs supplied after SAVE + GET readback by owning agent; release gate remains false",
+  "changes": [
+    {
+      "file": "backend/matrixLandingProtocol.js",
+      "type": "replace-once",
+      "old": "'mywellness':'https://www.matrixmassage.net/health-wellness'",
+      "new": "'mywellness':'https://www.matrixmassage.net/health-wellness','virtual-care':'https://www.matrixmassage.net/virtual-care'"
+    },
+    {
+      "file": "backend/matrixLandingPages.web.js",
+      "type": "append-once",
+      "text": "\n// Matrix Virtual Care uses the existing public snapshot reader.\nasync function readVirtualCareV1(mode){\n  const view=await readLandingPage('virtual-care',mode);\n  if(!view||view.page!=='virtual-care'||view.version!=='virtual-care-r1'||!view.fields||Array.isArray(view.fields)||typeof view.fields!=='object'||(view.offers&&view.offers.length))return null;\n  return view;\n}\nexport const activeVirtualCare=webMethod(Permissions.Anyone,()=>readVirtualCareV1('live'));\nexport const previewVirtualCare=webMethod(Permissions.Admin,()=>readVirtualCareV1('preview'));\n"
+    },
+    {
+      "file": "LandingPages.gs",
+      "type": "replace-exactly-once",
+      "replacements": [
+        {
+          "old": "  if(typeof matrixMyWellnessEditV1_==='function'&&matrixMyWellnessEditV1_(e))return true;",
+          "new": "  if(typeof matrixMyWellnessEditV1_==='function'&&matrixMyWellnessEditV1_(e))return true;\n  if(typeof matrixVirtualCareEditV1_==='function'&&matrixVirtualCareEditV1_(e))return true;"
+        },
+        {
+          "old": "  if(typeof matrixMyWellnessAppendV1_==='function')matrixMyWellnessAppendV1_(ss,s);",
+          "new": "  if(typeof matrixMyWellnessAppendV1_==='function')matrixMyWellnessAppendV1_(ss,s);\n  if(typeof matrixVirtualCareAppendV1_==='function')matrixVirtualCareAppendV1_(ss,s);"
+        }
+      ]
+    }
+  ]
+}
