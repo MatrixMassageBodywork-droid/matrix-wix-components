@@ -1,0 +1,135 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "@id": "https://www.matrixmassage.net/virtual-care-options#webpage",
+    "url": "https://www.matrixmassage.net/virtual-care-options",
+    "name": "Virtual Care Options | Primary, Urgent, Skin & Mental Health | MATRIX",
+    "description": "Compare virtual primary care, urgent care, dermatology and mental health options through MATRIX in Salem, WI. See verified plan prices, memberships and next steps.",
+    "inLanguage": "en-US",
+    "isPartOf": {
+      "@id": "https://www.matrixmassage.net/#website"
+    },
+    "about": [
+      {
+        "@type": "Thing",
+        "name": "Virtual primary care"
+      },
+      {
+        "@type": "Thing",
+        "name": "Virtual urgent care"
+      },
+      {
+        "@type": "Thing",
+        "name": "Teledermatology"
+      },
+      {
+        "@type": "Thing",
+        "name": "Virtual mental health care"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    "@id": "https://www.matrixmassage.net/virtual-care-options#care-options",
+    "name": "Available virtual care pathways through MATRIX",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Primary Care",
+        "url": "https://www.matrixmassage.net/virtual-care-options#primary-care"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Urgent Care",
+        "url": "https://www.matrixmassage.net/virtual-care-options#urgent-care"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Dermatology",
+        "url": "https://www.matrixmassage.net/virtual-care-options#dermatology"
+      },
+      {
+        "@type": "ListItem",
+        "position": 4,
+        "name": "Mental Health & Counseling",
+        "url": "https://www.matrixmassage.net/virtual-care-options#mental-health"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "@id": "https://www.matrixmassage.net/virtual-care-options#faq",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Do I need health insurance to explore these options?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. MATRIX offers access to separately billed self-pay clinical options. Check the medical provider's current enrollment and payment requirements before choosing a plan; availability depends on your location and service."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does the $99 Annual Wellness Portal Pass include doctor visits?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. It provides access to the MATRIX member area, available care pathways, dispensary benefits and one complimentary annual Hands-Free Biotech Circuit. Medical subscriptions, visits, tests and prescriptions are not prepaid by the Annual Pass."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Are the Skin and Scalp membership prices a single charge?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. The advertised $149/month Skin and $179/month Scalp totals combine the MATRIX studio membership with an eligible, separately activated clinical subscription. The two charges can start on different dates. Review both sets of terms before purchase."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I use an HSA or FSA for virtual care?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "It depends on the individual expense and your account rules. Qualifying medical care can differ from memberships, cosmetic services, wellness sessions and supplements. Confirm each charge with your HSA/FSA administrator before relying on reimbursement."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Are prescriptions or lab tests included?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Not automatically. A licensed clinician determines whether a prescription, lab order, referral or in-person visit is medically appropriate. Outside pharmacy, testing and other charges may apply."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is virtual urgent care right for an emergency?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. If you may be having a medical emergency, call 911 or seek emergency care immediately. Virtual urgent care is for appropriate non-emergency concerns."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Are counseling or psychiatry sessions included in the $39/month mental health option?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "We have not confirmed that scheduled counseling, psychology or psychiatry visits are included in that listed monthly option. Ask for the exact services, session availability and any separate visit fees before enrolling."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Where are MATRIX studio appointments held?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "In-person Matrix Massage & Bodywork wellness appointments are in Salem, Wisconsin, welcoming clients from Paddock Lake, Bristol, Twin Lakes, Kenosha and surrounding communities. Virtual medical care is provided separately by licensed clinicians where available."
+        }
+      }
+    ]
+  }
+]
