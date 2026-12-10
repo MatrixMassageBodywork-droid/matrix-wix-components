@@ -1,0 +1,11 @@
+{
+  "title": "Virtual Care Options | Primary, Urgent, Skin & Mental Health | MATRIX",
+  "description": "Compare virtual primary care, urgent care, dermatology and mental health options through MATRIX in Salem, WI. See verified plan prices, memberships and next steps.",
+  "canonical": "https://www.matrixmassage.net/virtual-care-options",
+  "robots_on_publication": "index,follow",
+  "logo": "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@081916e87081c01eb5a6a90764a70fa856d14eae/pages/wellness/mywellness-public/review-3-turquoise-2026-12-09/assets/matrix-wellness-gold-original.png",
+  "asset_css": "matches the current black/deep-turquoise/gold MyWellness style, NOT spa main page",
+  "page_id": "CREATE NEW in Wix after checking inventory; none exists in static-page read, Dec 10 2026",
+  "elementId": "matrixVirtualCareOptionsPage",
+  "tagName": "matrix-virtual-care-options"
+}
