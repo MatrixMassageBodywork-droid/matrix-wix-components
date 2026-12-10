@@ -1,0 +1,81 @@
+{
+  "status": "SOURCE_ONLY_NOT_INSTALLED",
+  "scope": "/virtual-care only",
+  "approvedReference": {
+    "siteId": "cdec8df6-d518-4859-9f1e-f06bf5346d41",
+    "customEmbed": {
+      "id": "d393a473-9eb3-4677-9ba5-796b06621cd7",
+      "revision": "1",
+      "name": "MyWellness mobile footer spacing",
+      "enabled": true,
+      "loadOnce": true,
+      "position": "HEAD",
+      "embedData": {
+        "category": "ESSENTIAL",
+        "html": "<style id=\"matrix-mywellness-mobile-footer-spacing\">body.device-mobile-optimized #apwgk #comp-mxg7i8b3 #comp-mxg7j9ie{margin-bottom:0!important}</style>"
+      }
+    },
+    "sourceDocUrl": "https://dev.wix.com/docs/api-reference/business-management/custom-embeds/get-custom-embed",
+    "fetchedThisTurn": true
+  },
+  "latestCheckpoint": {
+    "documentId": "1L42Zn_4oUUiaPtz0MfcVF1X0Th8jZZBudGGIhhdGUBc",
+    "modifiedTime": "2026-12-09T20:26:09.057Z",
+    "publishedRevision": 1708,
+    "finalMechanism": "Natural auto height; custom-element host min-height:0!important; page/section/element-scoped mobile margin-bottom:0; no parent height observer.",
+    "previousPreviewDesktop": {
+      "frameHeight": 4916,
+      "closedContentHeight": 4534.25,
+      "openContentHeight": 4579.69,
+      "closedGap": 381.75,
+      "openGap": 336.31
+    },
+    "publishedDesktop": {
+      "closedContentHeight": 4539.39,
+      "openContentHeight": 4584.83,
+      "gapSequence": [
+        0,
+        0,
+        0
+      ]
+    },
+    "published3203901536FinalMaxGapPx": 0.001
+  },
+  "currentRootObservedPreview": {
+    "pageId": "oxim2",
+    "customElementId": "comp-mxgt4njm",
+    "sectionId": "comp-mxgt4nj4",
+    "widthPx": 1521.6,
+    "frameHeightPx": 4916,
+    "contentHeightPx": 3505.76245,
+    "frameMinusContentPx": 1410.23755,
+    "footerMeetsFrameBottom": true,
+    "note": "Root-supplied native Preview measurements; child has not opened a browser."
+  },
+  "currentRenderer": {
+    "pin": "e48deb1ebb6db6b1cb3b09aece7ccc16b9384689",
+    "path": "pages/wellness/virtual-care/r4-2026-12-09/renderer.js",
+    "sha256": "206796d6c7a10933136dd8c751195b002cd5ff8394426a30cc9a46351df00db3",
+    "naturalHostStyle": "display:block;width:100%;min-width:0;height:auto;min-height:0!important",
+    "patchRequired": false
+  },
+  "proposal": {
+    "html": "<style id=\"matrix-virtual-care-mobile-footer-spacing\">body.device-mobile-optimized #oxim2 #comp-mxgt4nj4 #comp-mxgt4njm{margin-bottom:0!important}</style>",
+    "intendedSettings": {
+      "name": "Virtual Care mobile footer spacing",
+      "enabled": false,
+      "loadOnce": true,
+      "position": "HEAD",
+      "category": "ESSENTIAL"
+    },
+    "selectorScope": "body.device-mobile-optimized #oxim2 #comp-mxgt4nj4 #comp-mxgt4njm",
+    "changesOnly": "margin-bottom:0!important on the new page's custom element in mobile-optimized rendering",
+    "doesNotResolvePreviewIframeHeight": true,
+    "noNativeMutationPerformed": true
+  },
+  "officialSources": [
+    "https://support.wix.com/en/article/wix-editor-adding-a-custom-element-to-your-site",
+    "https://support.wix.com/en/article/wix-editor-adding-embeds-and-custom-elements-to-your-mobile-site"
+  ],
+  "conclusion": "The observed Preview gap is consistent with the documented iframe layout distinction and the same site's verified checkpoint. Published/test-site fit remains untested for the new page; do not claim fixed or install explicit parent heights from this Preview evidence."
+}

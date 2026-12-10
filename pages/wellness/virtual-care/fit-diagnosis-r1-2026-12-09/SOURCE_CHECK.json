@@ -1,0 +1,32 @@
+{
+  "status": "SOURCE_VERIFIED_NOT_INSTALLED",
+  "unchangedRuntimeHashes": {
+    "virtualCareRenderer": "206796d6c7a10933136dd8c751195b002cd5ff8394426a30cc9a46351df00db3",
+    "guardedController": "d236fe5c60fb73e5f1e2ef707ddf47389e1f25d2f20a6ba3ed9d1da595b308cb",
+    "approvedHubRenderer": "1b764b71cc5e18ce76493c46e3d434ce9eb2b8c17e8dce304ac16ad65c00347a"
+  },
+  "exactOriginalStyleSha256": "5afec90f0d03c1a8edcfaa48f648330d2eb8148aa658457db9da3e1d46a3a9bf",
+  "candidateHtmlSha256": "155d08722b1bafcab3a20a120c8e24169b26f07f34a101f302cdd28bfe2177d7",
+  "files": [
+    {
+      "path": "FIT_DIAGNOSIS.json",
+      "bytes": 3436,
+      "sha256": "34895faba621b814cf5f01a13601bde29c85852b8288396a2975fab955051837"
+    },
+    {
+      "path": "README.md",
+      "bytes": 7108,
+      "sha256": "b6b96c1fe18e7f2345e0266e2d39c6a5e24a4ba6276bba71bfcb594e13971cd1"
+    },
+    {
+      "path": "measure-current-document.js",
+      "bytes": 2326,
+      "sha256": "5f15504ee5dd5d359c21c3379b20301a90e6feab32029db1bfc9924b891250a2"
+    },
+    {
+      "path": "virtual-care-mobile-footer-spacing.html",
+      "bytes": 155,
+      "sha256": "155d08722b1bafcab3a20a120c8e24169b26f07f34a101f302cdd28bfe2177d7"
+    }
+  ]
+}
