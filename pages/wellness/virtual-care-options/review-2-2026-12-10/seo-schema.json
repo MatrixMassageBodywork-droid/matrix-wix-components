@@ -1,0 +1,117 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "@id": "https://www.matrixmassage.net/virtual-care-options#webpage",
+    "url": "https://www.matrixmassage.net/virtual-care-options",
+    "name": "Virtual Care Options | Primary, Urgent, Skin & Mental Health | MATRIX",
+    "description": "Explore primary care with a dedicated clinician, urgent care, dermatology, mental health and MATRIX wellness memberships in Salem, WI.",
+    "inLanguage": "en-US",
+    "isPartOf": {
+      "@id": "https://www.matrixmassage.net/#website"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "@id": "https://www.matrixmassage.net/virtual-care-options#faq",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Can I explore care without using health insurance?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. MATRIX helps you explore self-pay virtual care pathways alongside your wellness memberships. Each option has its own services and eligibility."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I join MATRIX without a monthly studio commitment?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. The Annual Wellness Portal Pass is $99 per year and includes access to the MATRIX wellness ecosystem, a complimentary annual Hands-Free Biotech Circuit, and available virtual care pathways."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What is included with the Skin and Scalp memberships?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Skin Collective includes a monthly Custom Facial, two Hands-Free Biotech Boosters, and virtual dermatology member benefits. Scalp Ritual includes a monthly Signature Japanese Head Spa, two Biotech sessions, and hair, scalp and dermatology member benefits."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I use HSA or FSA funds for virtual care?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "HSA/FSA eligibility depends on the qualifying medical service and your account rules. Check with your plan administrator for the specific expense."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can my primary care clinician order labs and prescriptions?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes, when medically appropriate. Primary Care offers a dedicated provider relationship, lab ordering and results review, and coordinated ongoing care. Some family plans include an annual wellness lab benefit."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is virtual urgent care right for an emergency?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. If you may be having a medical emergency, call 911 or seek emergency care immediately. Virtual urgent care is for appropriate non-emergency concerns."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What types of mental health support can I explore?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Explore behavioral health, counseling resources, and available professional consultations. The exact services depend on the care option you select."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Where are MATRIX studio appointments held?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "In-person Matrix Massage & Bodywork wellness appointments are in Salem, Wisconsin, welcoming clients from Paddock Lake, Bristol, Twin Lakes, Kenosha and surrounding communities. Virtual medical care is provided separately by licensed clinicians where available."
+        }
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    "@id": "https://www.matrixmassage.net/virtual-care-options#pathways",
+    "name": "MATRIX virtual care options",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Primary Care",
+        "url": "https://www.matrixmassage.net/virtual-care-options#primary-care"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Urgent Care",
+        "url": "https://www.matrixmassage.net/virtual-care-options#urgent-care"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Dermatology",
+        "url": "https://www.matrixmassage.net/virtual-care-options#dermatology"
+      },
+      {
+        "@type": "ListItem",
+        "position": 4,
+        "name": "Mental Health & Counseling",
+        "url": "https://www.matrixmassage.net/virtual-care-options#mental-health"
+      }
+    ]
+  }
+]
