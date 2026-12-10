@@ -1,0 +1,33 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "@id": "https://www.matrixmassage.net/virtual-care#faq",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Do I need a monthly spa membership?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. The Annual Wellness Portal Pass gives you access without monthly onsite services."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "When does my Care start?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "After your Matrix enrollment, open MyWellness Matrix and complete Step 2 with your chosen medical team."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I combine Care with local services?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Skin and Scalp memberships pair your monthly studio ritual with an eligible virtual dermatology Care option."
+        }
+      }
+    ]
+  }
+]

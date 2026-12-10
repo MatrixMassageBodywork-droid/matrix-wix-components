@@ -1,0 +1,4880 @@
+[
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "assets.logo",
+    "PHOTO",
+    "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@081916e87081c01eb5a6a90764a70fa856d14eae/pages/wellness/mywellness-public/review-3-turquoise-2026-12-09/assets/matrix-wellness-gold-original.png",
+    "Matrix Wellness & Health — gold horizontal molecule logo",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "assets.water",
+    "PHOTO",
+    "https://static.wixstatic.com/media/11062b_2413040bb0e142369d76f3878b966792~mv2.jpeg/v1/fit/w_1280,h_1280,q_60/brand-water.webp",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "assets.font",
+    "TEXT",
+    "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@a1cf5155e8f0fad0eaa1e288364e6e7f60f7ea9e/pages/massage/deep-tissue/assets/matrix-m2-font-0-2e46554fc8.woff",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "copy.heroEyebrow",
+    "TEXT",
+    "MATRIX VIRTUAL CARE",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "copy.heroTitle",
+    "TEXT",
+    "Care that fits your life.",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "copy.heroLead",
+    "TEXT",
+    "Connect with our licensed telehealth medical team for everyday health, skin concerns and mental wellness.",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "copy.heroIntro",
+    "TEXT",
+    "Start with Matrix, then activate the care that fits you.",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "copy.heroPrimaryLabel",
+    "TEXT",
+    "Choose My Care Pathway",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "copy.heroPrimaryHref",
+    "URL",
+    "#mw-care",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "copy.heroSecondaryLabel",
+    "TEXT",
+    "Find My Membership",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "copy.heroSecondaryHref",
+    "URL",
+    "#mw-memberships",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "copy.heroMemberLabel",
+    "TEXT",
+    "Already a member? MyWellness Matrix",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "copy.heroMemberHref",
+    "URL",
+    "https://www.matrixmassage.net/my-wellness",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "copy.logoAlt",
+    "TEXT",
+    "Matrix Wellness & Health — gold horizontal molecule logo",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "copy.pauseLabel",
+    "TEXT",
+    "Pause",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "copy.heroPauseLabel",
+    "TEXT",
+    "Pause water",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "copy.trustOne",
+    "TEXT",
+    "Choose Plan",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "copy.trustTwo",
+    "TEXT",
+    "Pay on Matrix (Step 1)",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "copy.trustThree",
+    "TEXT",
+    "Activate Your Care (Step 2)",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "copy.learnMoreLabel",
+    "TEXT",
+    "Get Started",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "copy.allOptionsLabel",
+    "TEXT",
+    "View every care option",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "copy.allOptionsHref",
+    "URL",
+    "https://www.matrixmassage.net/health-wellness#mw-care",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "copy.careNote",
+    "TEXT",
+    "Explore care with our licensed telehealth medical team. Your selected clinical plan determines the services included.",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "copy.wellnessNote",
+    "TEXT",
+    "Start with your goals. Our partnered medical providers guide eligibility and clinical treatment.",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "copy.howEyebrow",
+    "TEXT",
+    "YOUR NEXT CHAPTER",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "copy.howTitle",
+    "TEXT",
+    "One Matrix enrollment. A world of wellness.",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "copy.howOneTitle",
+    "TEXT",
+    "Choose Plan",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "copy.howOneBody",
+    "TEXT",
+    "Select your Matrix plan and commitment.",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "copy.howTwoTitle",
+    "TEXT",
+    "Pay on Matrix",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "copy.howTwoBody",
+    "TEXT",
+    "Complete Step 1 securely through Matrix checkout.",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "copy.howThreeTitle",
+    "TEXT",
+    "Activate Your Care",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "copy.howThreeBody",
+    "TEXT",
+    "Open your private MyWellness Matrix portal and complete Step 2.",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "copy.membershipsEyebrow",
+    "TEXT",
+    "YOUR MATRIX MEMBERSHIP",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "copy.membershipsTitle",
+    "TEXT",
+    "Bring your care and your rituals together.",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "copy.membershipsIntro",
+    "TEXT",
+    "Pair virtual dermatology with a monthly Matrix facial or Japanese Head Spa and two Biotech sessions. Enjoy member pricing on Care and savings on your in-studio routine, with your benefits together in MyWellness Matrix.",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "copy.commonBenefitTitle",
+    "TEXT",
+    "Included with every option",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "copy.commonBenefitBody",
+    "TEXT",
+    "Private wellness portal access · 20% member supplement savings through the MATRIX Dispensary · Access to specialty lab testing",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "copy.commitmentLabel",
+    "TEXT",
+    "Choose your commitment",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "copy.monthlySuffix",
+    "TEXT",
+    "/month",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "copy.annualSuffix",
+    "TEXT",
+    "/year",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "copy.entryFeeLabel",
+    "TEXT",
+    "First-year entry fee",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "copy.dueTodayLabel",
+    "TEXT",
+    "First month total",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "copy.renewalLine",
+    "TEXT",
+    "Earn your next $99 annual renewal by referring one new paid recurring Matrix Wellness Member or two new local clients who each complete $100 in paid local spa/biotech services. Early commitment exit recoups the applicable $99, $50 or $25 entry-fee reduction.",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "copy.clinicalBilling",
+    "TEXT",
+    "Complete your Matrix enrollment first, then activate your selected Care services inside MyWellness Matrix.",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "copy.commitmentTerms",
+    "TEXT",
+    "Annual Wellness Onboarding & Portal Fee: $99 standard; first-year fee is $0 with a signed 12-month commitment, $49 with 6 months, $74 with 3 months, or $99 month-to-month. The first monthly payment is always due. Monthly dues continue until canceled.",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "copy.annualBadge",
+    "TEXT",
+    "Just want virtual Care and wellness access?",
+    "",
+    "Virtual Care only. Standalone Annual Pass heading on /virtual-care."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "copy.annualTerms",
+    "TEXT",
+    "Care services are selected and paid for separately in Step 2. Standard annual renewal applies.",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "copy.directoryEyebrow",
+    "TEXT",
+    "THE FULL PICTURE",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "copy.directoryTitle",
+    "TEXT",
+    "All your MyWellness Matrix options.",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "copy.directoryIntro",
+    "TEXT",
+    "Learn a little more about each pathway, then choose how you would like to begin.",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "copy.detailCtaLabel",
+    "TEXT",
+    "Explore Matrix memberships →",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "copy.detailCtaHref",
+    "URL",
+    "#mw-memberships",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "copy.detailBackLabel",
+    "TEXT",
+    "Back to all MyWellness Matrix options",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "copy.detailBackHref",
+    "URL",
+    "https://www.matrixmassage.net/virtual-care",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "copy.serviceLocalEyebrow",
+    "TEXT",
+    "YOUR MATRIX CONNECTION",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "copy.serviceNextTitle",
+    "TEXT",
+    "Your next step starts with Matrix.",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "copy.serviceNextBody",
+    "TEXT",
+    "Enrollment opens soon. Text Matrix if you need help.",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "copy.faqEyebrow",
+    "TEXT",
+    "A FEW HELPFUL ANSWERS",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "copy.faqTitle",
+    "TEXT",
+    "Good to know.",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "copy.closeEyebrow",
+    "TEXT",
+    "YOUR NEXT STEP",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "copy.closeTitle",
+    "TEXT",
+    "Your next step starts with Matrix.",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "copy.closeBody",
+    "TEXT",
+    "Choose your plan and we’ll guide you from here.",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "copy.closeCtaLabel",
+    "TEXT",
+    "Get Started",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "copy.closeCtaHref",
+    "URL",
+    "#mw-memberships",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "copy.contactLabel",
+    "TEXT",
+    "Text 262-939-9325",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "copy.contactHref",
+    "URL",
+    "sms:+12629399325",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "copy.seoTitle",
+    "TEXT",
+    "Virtual Care & Wellness Memberships | Matrix",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "copy.seoDescription",
+    "TEXT",
+    "Explore Primary Care, Urgent Care, Dermatology and Mental Health/Counseling with Matrix. Choose annual access or pair Care with your monthly spa routine.",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "sections.everyday-care.type",
+    "TEXT",
+    "carousel",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "sections.everyday-care.order",
+    "TEXT",
+    10,
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "sections.everyday-care.visible",
+    "BOOLEAN",
+    true,
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "sections.everyday-care.eyebrow",
+    "TEXT",
+    "CARE THAT FITS YOU",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "sections.everyday-care.title",
+    "TEXT",
+    "Choose your Care pathway",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "sections.everyday-care.intro",
+    "TEXT",
+    "Start with the $99/year Annual Wellness Portal Pass, or choose a monthly Matrix membership below. Care services are selected and paid for separately in Step 2.",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "sections.wellness-care.type",
+    "TEXT",
+    "carousel",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "sections.wellness-care.order",
+    "TEXT",
+    20,
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "sections.wellness-care.visible",
+    "BOOLEAN",
+    false,
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "sections.wellness-care.eyebrow",
+    "TEXT",
+    "PERSONALIZED WELLNESS · LOOK FORWARD",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "sections.wellness-care.title",
+    "TEXT",
+    "Go beyond everyday care.",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "sections.wellness-care.intro",
+    "TEXT",
+    "Explore clinician-led pathways for your changing wellness needs.",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "sections.how-it-works.type",
+    "TEXT",
+    "how",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "sections.how-it-works.order",
+    "TEXT",
+    30,
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "sections.how-it-works.visible",
+    "BOOLEAN",
+    true,
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "sections.how-it-works.eyebrow",
+    "TEXT",
+    "",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "sections.how-it-works.title",
+    "TEXT",
+    "",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "sections.how-it-works.intro",
+    "TEXT",
+    "",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "sections.memberships.type",
+    "TEXT",
+    "memberships",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "sections.memberships.order",
+    "TEXT",
+    40,
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "sections.memberships.visible",
+    "BOOLEAN",
+    true,
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "sections.memberships.eyebrow",
+    "TEXT",
+    "",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "sections.memberships.title",
+    "TEXT",
+    "",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "sections.memberships.intro",
+    "TEXT",
+    "",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "sections.all-options.type",
+    "TEXT",
+    "directory",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "sections.all-options.order",
+    "TEXT",
+    50,
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "sections.all-options.visible",
+    "BOOLEAN",
+    false,
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "sections.all-options.eyebrow",
+    "TEXT",
+    "",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "sections.all-options.title",
+    "TEXT",
+    "",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "sections.all-options.intro",
+    "TEXT",
+    "",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "sections.faq.type",
+    "TEXT",
+    "faq",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "sections.faq.order",
+    "TEXT",
+    60,
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "sections.faq.visible",
+    "BOOLEAN",
+    true,
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "sections.faq.eyebrow",
+    "TEXT",
+    "",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "sections.faq.title",
+    "TEXT",
+    "",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "sections.faq.intro",
+    "TEXT",
+    "",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "sections.close.type",
+    "TEXT",
+    "close",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "sections.close.order",
+    "TEXT",
+    70,
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "sections.close.visible",
+    "BOOLEAN",
+    true,
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "sections.close.eyebrow",
+    "TEXT",
+    "",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "sections.close.title",
+    "TEXT",
+    "",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "sections.close.intro",
+    "TEXT",
+    "",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.primary-care.group",
+    "TEXT",
+    "care",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.primary-care.order",
+    "TEXT",
+    10,
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.primary-care.visible",
+    "BOOLEAN",
+    true,
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.primary-care.title",
+    "TEXT",
+    "Primary Care",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.primary-care.eyebrow",
+    "TEXT",
+    "Everyday health",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.primary-care.summary",
+    "TEXT",
+    "Everyday health questions, ongoing concerns and a care plan that fits your routine.",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.primary-care.detailTitle",
+    "TEXT",
+    "Primary Care with MATRIX",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.primary-care.detailBody",
+    "TEXT",
+    "Explore available individual and family care options. Ask our team which local membership complements your routine.",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.primary-care.localTitle",
+    "TEXT",
+    "Care that connects with your routine",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.primary-care.localBody",
+    "TEXT",
+    "Pair virtual care access with local wellness benefits and a routine you can return to at MATRIX.",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.primary-care.ctaLabel",
+    "TEXT",
+    "Get Started",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.primary-care.ctaHref",
+    "URL",
+    "#mw-memberships",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.primary-care.imageUrl",
+    "PHOTO",
+    "",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.primary-care.icon",
+    "TEXT",
+    "r4-primary-care",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.primary-care.slug",
+    "TEXT",
+    "/primary-care",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.primary-care.seoTitle",
+    "TEXT",
+    "Primary Care | MyWellness Matrix",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.primary-care.seoDescription",
+    "TEXT",
+    "A familiar place to start with everyday health questions and ongoing care.",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.urgent-care.group",
+    "TEXT",
+    "care",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.urgent-care.order",
+    "TEXT",
+    20,
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.urgent-care.visible",
+    "BOOLEAN",
+    true,
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.urgent-care.title",
+    "TEXT",
+    "Urgent Care",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.urgent-care.eyebrow",
+    "TEXT",
+    "When you need support",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.urgent-care.summary",
+    "TEXT",
+    "Convenient virtual support for common, non-emergency concerns.",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.urgent-care.detailTitle",
+    "TEXT",
+    "Urgent Care with MATRIX",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.urgent-care.detailBody",
+    "TEXT",
+    "For emergencies, call 911. Virtual urgent care is not emergency care.",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.urgent-care.localTitle",
+    "TEXT",
+    "Care that connects with your routine",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.urgent-care.localBody",
+    "TEXT",
+    "Your MATRIX membership brings the pathway into your private portal so your options are easy to find.",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.urgent-care.ctaLabel",
+    "TEXT",
+    "Get Started",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.urgent-care.ctaHref",
+    "URL",
+    "#mw-memberships",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.urgent-care.imageUrl",
+    "PHOTO",
+    "",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.urgent-care.icon",
+    "TEXT",
+    "r4-urgent-care",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.urgent-care.slug",
+    "TEXT",
+    "/urgent-care",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.urgent-care.seoTitle",
+    "TEXT",
+    "Urgent Care | MyWellness Matrix",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.urgent-care.seoDescription",
+    "TEXT",
+    "Explore convenient virtual care for common, non-emergency concerns.",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.dermatology.group",
+    "TEXT",
+    "care",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.dermatology.order",
+    "TEXT",
+    30,
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.dermatology.visible",
+    "BOOLEAN",
+    true,
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.dermatology.title",
+    "TEXT",
+    "Dermatology",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.dermatology.eyebrow",
+    "TEXT",
+    "Skin, inside and out",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.dermatology.summary",
+    "TEXT",
+    "Clinical guidance for skin, hair and scalp concerns, with treatment options when appropriate.",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.dermatology.detailTitle",
+    "TEXT",
+    "Dermatology with MATRIX",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.dermatology.detailBody",
+    "TEXT",
+    "An eligible, separately selected Care membership includes unlimited virtual dermatology. Pair with the Skin Collective for your local esthetic routine.",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.dermatology.localTitle",
+    "TEXT",
+    "Care that connects with your routine",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.dermatology.localBody",
+    "TEXT",
+    "The Skin, Cellular & Dermatology Collective combines a monthly Custom Facial with two local Biotech Boosters. Clinical care is selected separately after MATRIX enrollment.",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.dermatology.ctaLabel",
+    "TEXT",
+    "Get Started",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.dermatology.ctaHref",
+    "URL",
+    "#mw-memberships",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.dermatology.imageUrl",
+    "PHOTO",
+    "",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.dermatology.icon",
+    "TEXT",
+    "r4-dermatology",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.dermatology.slug",
+    "TEXT",
+    "/dermatology",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.dermatology.seoTitle",
+    "TEXT",
+    "Dermatology | MyWellness Matrix",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.dermatology.seoDescription",
+    "TEXT",
+    "Connect your skin questions with virtual clinical guidance and local esthetic care.",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.mental-health.group",
+    "TEXT",
+    "care",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.mental-health.order",
+    "TEXT",
+    40,
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.mental-health.visible",
+    "BOOLEAN",
+    true,
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.mental-health.title",
+    "TEXT",
+    "Mental Health & Counseling",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.mental-health.eyebrow",
+    "TEXT",
+    "Space for your mind",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.mental-health.summary",
+    "TEXT",
+    "Explore support for emotional wellness, medication management or counseling based on your chosen Care option.",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.mental-health.detailTitle",
+    "TEXT",
+    "Mental Health with MATRIX",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.mental-health.detailBody",
+    "TEXT",
+    "Availability and the right kind of care depend on the provider and your needs.",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.mental-health.localTitle",
+    "TEXT",
+    "Care that connects with your routine",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.mental-health.localBody",
+    "TEXT",
+    "Your private MyWellness Matrix experience keeps the medical next steps together with your local wellness benefits.",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.mental-health.ctaLabel",
+    "TEXT",
+    "Get Started",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.mental-health.ctaHref",
+    "URL",
+    "#mw-memberships",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.mental-health.imageUrl",
+    "PHOTO",
+    "",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.mental-health.icon",
+    "TEXT",
+    "r4-mental-health",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.mental-health.slug",
+    "TEXT",
+    "/mental-health",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.mental-health.seoTitle",
+    "TEXT",
+    "Mental Health | MyWellness Matrix",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.mental-health.seoDescription",
+    "TEXT",
+    "Explore behavioral health support and appointments with partnered clinicians.",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.counseling.group",
+    "TEXT",
+    "care",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.counseling.order",
+    "TEXT",
+    50,
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.counseling.visible",
+    "BOOLEAN",
+    false,
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.counseling.title",
+    "TEXT",
+    "Counseling",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.counseling.eyebrow",
+    "TEXT",
+    "A place to be heard",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.counseling.summary",
+    "TEXT",
+    "Explore counseling and behavioral health options.",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.counseling.detailTitle",
+    "TEXT",
+    "Counseling with MATRIX",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.counseling.detailBody",
+    "TEXT",
+    "Confirm the available counseling services and any additional visit fees during medical intake.",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.counseling.localTitle",
+    "TEXT",
+    "Care that connects with your routine",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.counseling.localBody",
+    "TEXT",
+    "Find the clinical pathway inside MyWellness Matrix after paid MATRIX enrollment, alongside your local wellness resources.",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.counseling.ctaLabel",
+    "TEXT",
+    "Explore Matrix memberships →",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.counseling.ctaHref",
+    "URL",
+    "#mw-memberships",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.counseling.imageUrl",
+    "PHOTO",
+    "",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.counseling.icon",
+    "TEXT",
+    "r4-counseling",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.counseling.slug",
+    "TEXT",
+    "/counseling",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.counseling.seoTitle",
+    "TEXT",
+    "Counseling | MyWellness Matrix",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.counseling.seoDescription",
+    "TEXT",
+    "A private place to talk through stress, relationships and everyday challenges.",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.mens-hormones.group",
+    "TEXT",
+    "wellness",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.mens-hormones.order",
+    "TEXT",
+    10,
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.mens-hormones.visible",
+    "BOOLEAN",
+    false,
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.mens-hormones.title",
+    "TEXT",
+    "Men’s Hormone Health",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.mens-hormones.eyebrow",
+    "TEXT",
+    "Feel more like yourself",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.mens-hormones.summary",
+    "TEXT",
+    "Explore clinician-led men’s hormone evaluation and testosterone-care options.",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.mens-hormones.detailTitle",
+    "TEXT",
+    "Men’s Hormones with MATRIX",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.mens-hormones.detailBody",
+    "TEXT",
+    "Our partnered medical providers determine whether evaluation and any treatment are appropriate.",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.mens-hormones.localTitle",
+    "TEXT",
+    "Care that connects with your routine",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.mens-hormones.localBody",
+    "TEXT",
+    "Choose a MATRIX membership for local wellness sessions, dispensary benefits and private access to your medical next steps.",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.mens-hormones.ctaLabel",
+    "TEXT",
+    "Explore Matrix memberships →",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.mens-hormones.ctaHref",
+    "URL",
+    "#mw-memberships",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.mens-hormones.imageUrl",
+    "PHOTO",
+    "",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.mens-hormones.icon",
+    "TEXT",
+    "r4-mens-hormones",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.mens-hormones.slug",
+    "TEXT",
+    "/mens-hormones",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.mens-hormones.seoTitle",
+    "TEXT",
+    "Men’s Hormones | MyWellness Matrix",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.mens-hormones.seoDescription",
+    "TEXT",
+    "Discuss hormone-related questions, symptoms and possible next steps with a medical provider.",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.womens-hormones.group",
+    "TEXT",
+    "wellness",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.womens-hormones.order",
+    "TEXT",
+    20,
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.womens-hormones.visible",
+    "BOOLEAN",
+    true,
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.womens-hormones.title",
+    "TEXT",
+    "Women’s Health & Hormones",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.womens-hormones.eyebrow",
+    "TEXT",
+    "Every stage of life",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.womens-hormones.summary",
+    "TEXT",
+    "Explore women’s health questions and available virtual care.",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.womens-hormones.detailTitle",
+    "TEXT",
+    "Women’s Hormones with MATRIX",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.womens-hormones.detailBody",
+    "TEXT",
+    "Ask about current hormone-therapy availability; no women’s hormone-replacement treatment is promised.",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.womens-hormones.localTitle",
+    "TEXT",
+    "Care that connects with your routine",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.womens-hormones.localBody",
+    "TEXT",
+    "Make room for regular local care while keeping your medical pathway and wellness resources in one private experience.",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.womens-hormones.ctaLabel",
+    "TEXT",
+    "Explore Matrix memberships →",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.womens-hormones.ctaHref",
+    "URL",
+    "#mw-memberships",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.womens-hormones.imageUrl",
+    "PHOTO",
+    "",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.womens-hormones.icon",
+    "TEXT",
+    "balance",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.womens-hormones.slug",
+    "TEXT",
+    "/womens-hormones",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.womens-hormones.seoTitle",
+    "TEXT",
+    "Women’s Hormones | MyWellness Matrix",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.womens-hormones.seoDescription",
+    "TEXT",
+    "Explore support for hormone questions and changing wellness needs.",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.weight-loss.group",
+    "TEXT",
+    "wellness",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.weight-loss.order",
+    "TEXT",
+    30,
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.weight-loss.visible",
+    "BOOLEAN",
+    false,
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.weight-loss.title",
+    "TEXT",
+    "Weight Loss & Metabolic Wellness",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.weight-loss.eyebrow",
+    "TEXT",
+    "Beyond the scale",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.weight-loss.summary",
+    "TEXT",
+    "Pair clinician-guided weight management with your local Matrix recovery routine.",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.weight-loss.detailTitle",
+    "TEXT",
+    "Weight Loss with MATRIX",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.weight-loss.detailBody",
+    "TEXT",
+    "Our Metabolic Reset membership brings together hands-free biotech, nutrition resources and local support.",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.weight-loss.localTitle",
+    "TEXT",
+    "Care that connects with your routine",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.weight-loss.localBody",
+    "TEXT",
+    "The Metabolic, Lymph & Nervous System Reset Membership includes four monthly Hands-Free Biotech Circuits, plus dispensary benefits and specialty-lab access.",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.weight-loss.ctaLabel",
+    "TEXT",
+    "Explore Matrix memberships →",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.weight-loss.ctaHref",
+    "URL",
+    "#mw-memberships",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.weight-loss.imageUrl",
+    "PHOTO",
+    "",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.weight-loss.icon",
+    "TEXT",
+    "r4-weight-loss",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.weight-loss.slug",
+    "TEXT",
+    "/weight-loss",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.weight-loss.seoTitle",
+    "TEXT",
+    "Weight Loss | MyWellness Matrix",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.weight-loss.seoDescription",
+    "TEXT",
+    "Explore medical weight-management options alongside a steady local wellness routine.",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.wellness-peptides.group",
+    "TEXT",
+    "wellness",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.wellness-peptides.order",
+    "TEXT",
+    40,
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.wellness-peptides.visible",
+    "BOOLEAN",
+    false,
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.wellness-peptides.title",
+    "TEXT",
+    "Wellness Peptides",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.wellness-peptides.eyebrow",
+    "TEXT",
+    "Personalized wellness",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.wellness-peptides.summary",
+    "TEXT",
+    "Explore available clinician-led wellness pathways and peptide consultations.",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.wellness-peptides.detailTitle",
+    "TEXT",
+    "Wellness Peptides with MATRIX",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.wellness-peptides.detailBody",
+    "TEXT",
+    "Specific options depend on current availability and individual clinical evaluation.",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.wellness-peptides.localTitle",
+    "TEXT",
+    "Care that connects with your routine",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.wellness-peptides.localBody",
+    "TEXT",
+    "Your MATRIX plan provides the local wellness benefits and private portal access; clinical evaluation and any prescriptions are handled separately.",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.wellness-peptides.ctaLabel",
+    "TEXT",
+    "Explore Matrix memberships →",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.wellness-peptides.ctaHref",
+    "URL",
+    "#mw-memberships",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.wellness-peptides.imageUrl",
+    "PHOTO",
+    "",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.wellness-peptides.icon",
+    "TEXT",
+    "r4-wellness-peptides",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.wellness-peptides.slug",
+    "TEXT",
+    "/wellness-peptides",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.wellness-peptides.seoTitle",
+    "TEXT",
+    "Wellness Peptides | MyWellness Matrix",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.wellness-peptides.seoDescription",
+    "TEXT",
+    "Learn about available pathways and discuss whether a clinical option fits your goals.",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.hair-loss.group",
+    "TEXT",
+    "wellness",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.hair-loss.order",
+    "TEXT",
+    50,
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.hair-loss.visible",
+    "BOOLEAN",
+    false,
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.hair-loss.title",
+    "TEXT",
+    "Hair & Scalp Health",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.hair-loss.eyebrow",
+    "TEXT",
+    "A whole-person ritual",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.hair-loss.summary",
+    "TEXT",
+    "Connect your Japanese Head Spa routine with private clinician evaluation for hair concerns.",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.hair-loss.detailTitle",
+    "TEXT",
+    "Hair & Scalp Health with MATRIX",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.hair-loss.detailBody",
+    "TEXT",
+    "Our Scalp Ritual pairs a monthly Head Spa with local biotech sessions and nutrition resources.",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.hair-loss.localTitle",
+    "TEXT",
+    "Care that connects with your routine",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.hair-loss.localBody",
+    "TEXT",
+    "The Scalp, Hair & Nervous System Ritual Membership includes a monthly Signature Japanese Head Spa with in-house scalp infusions and two Biotech sessions.",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.hair-loss.ctaLabel",
+    "TEXT",
+    "Explore Matrix memberships →",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.hair-loss.ctaHref",
+    "URL",
+    "#mw-memberships",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.hair-loss.imageUrl",
+    "PHOTO",
+    "",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.hair-loss.icon",
+    "TEXT",
+    "r4-hair-loss",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.hair-loss.slug",
+    "TEXT",
+    "/hair-loss",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.hair-loss.seoTitle",
+    "TEXT",
+    "Hair & Scalp Health | MyWellness Matrix",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.hair-loss.seoDescription",
+    "TEXT",
+    "Explore hair concerns with medical guidance and thoughtful local scalp care.",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.mens-health.group",
+    "TEXT",
+    "more",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.mens-health.order",
+    "TEXT",
+    10,
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.mens-health.visible",
+    "BOOLEAN",
+    true,
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.mens-health.title",
+    "TEXT",
+    "Men’s Hormone Health",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.mens-health.eyebrow",
+    "TEXT",
+    "Feel more like yourself",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.mens-health.summary",
+    "TEXT",
+    "Explore clinician-led men’s hormone evaluation and testosterone-care options.",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.mens-health.detailTitle",
+    "TEXT",
+    "Men’s Health with MATRIX",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.mens-health.detailBody",
+    "TEXT",
+    "Our partnered medical providers determine whether evaluation and any treatment are appropriate.",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.mens-health.localTitle",
+    "TEXT",
+    "Care that connects with your routine",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.mens-health.localBody",
+    "TEXT",
+    "Your MATRIX membership makes medical pathways easy to find alongside your local care and dispensary benefits.",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.mens-health.ctaLabel",
+    "TEXT",
+    "Explore Matrix memberships →",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.mens-health.ctaHref",
+    "URL",
+    "#mw-memberships",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.mens-health.imageUrl",
+    "PHOTO",
+    "",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.mens-health.icon",
+    "TEXT",
+    "cross",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.mens-health.slug",
+    "TEXT",
+    "/mens-health",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.mens-health.seoTitle",
+    "TEXT",
+    "Men’s Health | MyWellness Matrix",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.mens-health.seoDescription",
+    "TEXT",
+    "Explore men’s health questions and available medical pathways.",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.womens-health.group",
+    "TEXT",
+    "wellness",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.womens-health.order",
+    "TEXT",
+    20,
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.womens-health.visible",
+    "BOOLEAN",
+    false,
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.womens-health.title",
+    "TEXT",
+    "Women’s Health & Hormones",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.womens-health.eyebrow",
+    "TEXT",
+    "Every stage of life",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.womens-health.summary",
+    "TEXT",
+    "Explore women’s health questions and available virtual care.",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.womens-health.detailTitle",
+    "TEXT",
+    "Women’s Health with MATRIX",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.womens-health.detailBody",
+    "TEXT",
+    "Ask about current hormone-therapy availability; no women’s hormone-replacement treatment is promised.",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.womens-health.localTitle",
+    "TEXT",
+    "Care that connects with your routine",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.womens-health.localBody",
+    "TEXT",
+    "Connect your medical next steps with local MATRIX wellness benefits and a routine that works for you.",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.womens-health.ctaLabel",
+    "TEXT",
+    "Explore Matrix memberships →",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.womens-health.ctaHref",
+    "URL",
+    "#mw-memberships",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.womens-health.imageUrl",
+    "PHOTO",
+    "",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.womens-health.icon",
+    "TEXT",
+    "r4-womens-health",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.womens-health.slug",
+    "TEXT",
+    "/womens-health",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.womens-health.seoTitle",
+    "TEXT",
+    "Women’s Health | MyWellness Matrix",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.womens-health.seoDescription",
+    "TEXT",
+    "Explore women’s health support and care that fits your needs.",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.dna-testing.group",
+    "TEXT",
+    "wellness",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.dna-testing.order",
+    "TEXT",
+    60,
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.dna-testing.visible",
+    "BOOLEAN",
+    false,
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.dna-testing.title",
+    "TEXT",
+    "Specialty Labs & DNA",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.dna-testing.eyebrow",
+    "TEXT",
+    "More informed conversations",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.dna-testing.summary",
+    "TEXT",
+    "Explore specialty testing and curated nutritional resources.",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.dna-testing.detailTitle",
+    "TEXT",
+    "DNA Testing with MATRIX",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.dna-testing.detailBody",
+    "TEXT",
+    "Available tests and orders are reviewed through the appropriate provider or dispensing partner.",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.dna-testing.localTitle",
+    "TEXT",
+    "Care that connects with your routine",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.dna-testing.localBody",
+    "TEXT",
+    "Find available testing resources alongside your MATRIX dispensary and specialty-lab access.",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.dna-testing.ctaLabel",
+    "TEXT",
+    "Explore Matrix memberships →",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.dna-testing.ctaHref",
+    "URL",
+    "#mw-memberships",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.dna-testing.imageUrl",
+    "PHOTO",
+    "",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.dna-testing.icon",
+    "TEXT",
+    "r4-dna-testing",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.dna-testing.slug",
+    "TEXT",
+    "/dna-testing",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.dna-testing.seoTitle",
+    "TEXT",
+    "DNA Testing | MyWellness Matrix",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.dna-testing.seoDescription",
+    "TEXT",
+    "Learn about available testing options and what each test is designed to tell you.",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.veterinary-care.group",
+    "TEXT",
+    "care",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.veterinary-care.order",
+    "TEXT",
+    70,
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.veterinary-care.visible",
+    "BOOLEAN",
+    false,
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.veterinary-care.title",
+    "TEXT",
+    "Virtual Veterinary Care",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.veterinary-care.eyebrow",
+    "TEXT",
+    "For your companions",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.veterinary-care.summary",
+    "TEXT",
+    "Explore virtual veterinary support for your pets.",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.veterinary-care.detailTitle",
+    "TEXT",
+    "Veterinary Care with MATRIX",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.veterinary-care.detailBody",
+    "TEXT",
+    "Availability and appropriate care depend on the veterinary provider.",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.veterinary-care.localTitle",
+    "TEXT",
+    "Care that connects with your routine",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.veterinary-care.localBody",
+    "TEXT",
+    "This additional pathway is listed in your MyWellness Matrix options so you can find it when you need it.",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.veterinary-care.ctaLabel",
+    "TEXT",
+    "Explore Matrix memberships →",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.veterinary-care.ctaHref",
+    "URL",
+    "#mw-memberships",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.veterinary-care.imageUrl",
+    "PHOTO",
+    "",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.veterinary-care.icon",
+    "TEXT",
+    "r4-veterinary-care",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.veterinary-care.slug",
+    "TEXT",
+    "/veterinary-care",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.veterinary-care.seoTitle",
+    "TEXT",
+    "Veterinary Care | MyWellness Matrix",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.veterinary-care.seoDescription",
+    "TEXT",
+    "Explore virtual veterinary guidance through the available care pathway.",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "memberships.metabolic.order",
+    "TEXT",
+    10,
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "memberships.metabolic.visible",
+    "BOOLEAN",
+    true,
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "memberships.metabolic.title",
+    "TEXT",
+    "Metabolic, Lymph & Nervous System Reset",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "memberships.metabolic.fullName",
+    "TEXT",
+    "Metabolic, Lymph & Nervous System Reset Membership",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "memberships.metabolic.eyebrow",
+    "TEXT",
+    "MONTHLY MEMBERSHIP",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "memberships.metabolic.price",
+    "TEXT",
+    99,
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "memberships.metabolic.period",
+    "TEXT",
+    "monthly",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "memberships.metabolic.summary",
+    "TEXT",
+    "Four moments each month to move, unwind and reset.",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "memberships.metabolic.benefits",
+    "TEXT",
+    "4 monthly Hands-Free Biotech Circuits\nMember dispensary benefits\nAccess to optional Care pathways",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "memberships.metabolic.ctaLabel",
+    "TEXT",
+    "Get Started",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "memberships.metabolic.checkoutUrls.3",
+    "TEXT",
+    "",
+    "",
+    "Virtual Care only. Native checkout is controlled by a verified plan mapping, not this cell."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "memberships.metabolic.checkoutUrls.6",
+    "TEXT",
+    "",
+    "",
+    "Virtual Care only. Native checkout is controlled by a verified plan mapping, not this cell."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "memberships.metabolic.checkoutUrls.12",
+    "TEXT",
+    "",
+    "",
+    "Virtual Care only. Native checkout is controlled by a verified plan mapping, not this cell."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "memberships.metabolic.checkoutUrls.monthly",
+    "TEXT",
+    "",
+    "",
+    "Virtual Care only. Native checkout is controlled by a verified plan mapping, not this cell."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "memberships.skin.order",
+    "TEXT",
+    20,
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "memberships.skin.visible",
+    "BOOLEAN",
+    true,
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "memberships.skin.title",
+    "TEXT",
+    "Skin, Cellular & Dermatology Collective",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "memberships.skin.fullName",
+    "TEXT",
+    "Skin, Cellular & Dermatology Collective Membership",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "memberships.skin.eyebrow",
+    "TEXT",
+    "MONTHLY MEMBERSHIP",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "memberships.skin.price",
+    "TEXT",
+    149,
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "memberships.skin.period",
+    "TEXT",
+    "monthly",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "memberships.skin.summary",
+    "TEXT",
+    "Attentive skin care, with time for the rest of you.",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "memberships.skin.benefits",
+    "TEXT",
+    "1 monthly Custom Facial\n2 Biotech Boosters\nUnlimited virtual dermatology after Care activation",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "memberships.skin.ctaLabel",
+    "TEXT",
+    "Get Started",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "memberships.skin.checkoutUrls.3",
+    "TEXT",
+    "",
+    "",
+    "Virtual Care only. Native checkout is controlled by a verified plan mapping, not this cell."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "memberships.skin.checkoutUrls.6",
+    "TEXT",
+    "",
+    "",
+    "Virtual Care only. Native checkout is controlled by a verified plan mapping, not this cell."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "memberships.skin.checkoutUrls.12",
+    "TEXT",
+    "",
+    "",
+    "Virtual Care only. Native checkout is controlled by a verified plan mapping, not this cell."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "memberships.skin.checkoutUrls.monthly",
+    "TEXT",
+    "",
+    "",
+    "Virtual Care only. Native checkout is controlled by a verified plan mapping, not this cell."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "memberships.scalp.order",
+    "TEXT",
+    30,
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "memberships.scalp.visible",
+    "BOOLEAN",
+    true,
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "memberships.scalp.title",
+    "TEXT",
+    "Scalp, Hair & Nervous System Ritual",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "memberships.scalp.fullName",
+    "TEXT",
+    "Scalp, Hair & Nervous System Ritual Membership",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "memberships.scalp.eyebrow",
+    "TEXT",
+    "MONTHLY MEMBERSHIP",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "memberships.scalp.price",
+    "TEXT",
+    179,
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "memberships.scalp.period",
+    "TEXT",
+    "monthly",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "memberships.scalp.summary",
+    "TEXT",
+    "A head-to-toe pause that starts at the scalp.",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "memberships.scalp.benefits",
+    "TEXT",
+    "1 monthly Signature Japanese Head Spa\n2 Biotech sessions\nUnlimited virtual dermatology with eligible hair and scalp evaluation after activation",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "memberships.scalp.ctaLabel",
+    "TEXT",
+    "Get Started",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "memberships.scalp.checkoutUrls.3",
+    "TEXT",
+    "",
+    "",
+    "Virtual Care only. Native checkout is controlled by a verified plan mapping, not this cell."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "memberships.scalp.checkoutUrls.6",
+    "TEXT",
+    "",
+    "",
+    "Virtual Care only. Native checkout is controlled by a verified plan mapping, not this cell."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "memberships.scalp.checkoutUrls.12",
+    "TEXT",
+    "",
+    "",
+    "Virtual Care only. Native checkout is controlled by a verified plan mapping, not this cell."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "memberships.scalp.checkoutUrls.monthly",
+    "TEXT",
+    "",
+    "",
+    "Virtual Care only. Native checkout is controlled by a verified plan mapping, not this cell."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "memberships.annual.order",
+    "TEXT",
+    40,
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "memberships.annual.visible",
+    "BOOLEAN",
+    true,
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "memberships.annual.title",
+    "TEXT",
+    "Annual Wellness Portal Pass",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "memberships.annual.fullName",
+    "TEXT",
+    "Standalone Annual Wellness Portal Pass",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "memberships.annual.eyebrow",
+    "TEXT",
+    "ANNUAL PASS",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "memberships.annual.price",
+    "TEXT",
+    99,
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "memberships.annual.period",
+    "TEXT",
+    "annual",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "memberships.annual.summary",
+    "TEXT",
+    "Access Primary Care, Urgent Care, Dermatology, Mental Health/Counseling and the Matrix Dispensary without a monthly onsite spa membership. Choose and activate your Care services inside your private portal.",
+    "",
+    "Virtual Care only. Standalone Annual Pass body on /virtual-care."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "memberships.annual.benefits",
+    "TEXT",
+    "Primary Care, Urgent Care, Dermatology and Mental Health/Counseling pathways\nMatrix Dispensary access without a monthly onsite spa membership\n1 complimentary Hands-Free Biotech Circuit per annual term",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "memberships.annual.ctaLabel",
+    "TEXT",
+    "Get Started",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "memberships.annual.checkoutUrls.annual",
+    "TEXT",
+    "",
+    "",
+    "Virtual Care only. Native checkout is controlled by a verified plan mapping, not this cell."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "commitments.12.label",
+    "TEXT",
+    "12 months · $0 entry fee",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "commitments.12.fee",
+    "TEXT",
+    0,
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "commitments.12.recapture",
+    "TEXT",
+    99,
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "commitments.6.label",
+    "TEXT",
+    "6 months · $49 entry fee",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "commitments.6.fee",
+    "TEXT",
+    49,
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "commitments.6.recapture",
+    "TEXT",
+    50,
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "commitments.3.label",
+    "TEXT",
+    "3 months · $74 entry fee",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "commitments.3.fee",
+    "TEXT",
+    74,
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "commitments.3.recapture",
+    "TEXT",
+    25,
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "commitments.monthly.label",
+    "TEXT",
+    "Month-to-month · $99 entry fee",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "commitments.monthly.fee",
+    "TEXT",
+    99,
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "commitments.monthly.recapture",
+    "TEXT",
+    0,
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "faqs.faq-1.order",
+    "TEXT",
+    10,
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "faqs.faq-1.visible",
+    "BOOLEAN",
+    true,
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "faqs.faq-1.question",
+    "TEXT",
+    "Do I need a monthly spa membership?",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "faqs.faq-1.answer",
+    "TEXT",
+    "No. The Annual Wellness Portal Pass gives you access without monthly onsite services.",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "faqs.faq-2.order",
+    "TEXT",
+    20,
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "faqs.faq-2.visible",
+    "BOOLEAN",
+    true,
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "faqs.faq-2.question",
+    "TEXT",
+    "When does my Care start?",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "faqs.faq-2.answer",
+    "TEXT",
+    "After your Matrix enrollment, open MyWellness Matrix and complete Step 2 with your chosen medical team.",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "faqs.faq-3.order",
+    "TEXT",
+    30,
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "faqs.faq-3.visible",
+    "BOOLEAN",
+    true,
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "faqs.faq-3.question",
+    "TEXT",
+    "Can I combine Care with local services?",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "faqs.faq-3.answer",
+    "TEXT",
+    "Yes. Skin and Scalp memberships pair your monthly studio ritual with an eligible virtual dermatology Care option.",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "faqs.faq-4.order",
+    "TEXT",
+    40,
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "faqs.faq-4.visible",
+    "BOOLEAN",
+    false,
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "faqs.faq-4.question",
+    "TEXT",
+    "Can I visit the studio without a monthly membership?",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "faqs.faq-4.answer",
+    "TEXT",
+    "Yes. Local spa services remain available separately. The planned Annual Wellness Portal Pass will offer an annual option with one biotech circuit when enrollment opens.",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "faqs.faq-5.order",
+    "TEXT",
+    50,
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "faqs.faq-5.visible",
+    "BOOLEAN",
+    false,
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "faqs.faq-5.question",
+    "TEXT",
+    "Where is Matrix located?",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "faqs.faq-5.answer",
+    "TEXT",
+    "24804 75th St, Salem, Wisconsin. Studio details and directions .",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "sections.hero.visible",
+    "BOOLEAN",
+    true,
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "sections.hero.order",
+    "TEXT",
+    0,
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "copy.logoFallback",
+    "TEXT",
+    "MATRIX WELLNESS & HEALTH",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "copy.heroResumeLabel",
+    "TEXT",
+    "Resume water",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "copy.playLabel",
+    "TEXT",
+    "Play",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "sections.strip.visible",
+    "BOOLEAN",
+    true,
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "sections.strip.order",
+    "TEXT",
+    5,
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "copy.artLabel",
+    "TEXT",
+    "MATRIX WELLNESS",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.family-care.visible",
+    "BOOLEAN",
+    false,
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.family-care.order",
+    "TEXT",
+    60,
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.family-care.group",
+    "TEXT",
+    "care",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.family-care.icon",
+    "TEXT",
+    "r4-family-care",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.family-care.imageUrl",
+    "PHOTO",
+    "",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.family-care.eyebrow",
+    "TEXT",
+    "Care for your household",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.family-care.title",
+    "TEXT",
+    "Family Care",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.family-care.summary",
+    "TEXT",
+    "Explore virtual primary care options for families.",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.family-care.detailBody",
+    "TEXT",
+    "Choose the appropriate individual or family provider plan during medical intake.",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.family-care.ctaLabel",
+    "TEXT",
+    "Explore Matrix memberships →",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "services.family-care.ctaHref",
+    "URL",
+    "#mw-memberships",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "sections.ecosystem.visible",
+    "BOOLEAN",
+    false,
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "sections.ecosystem.order",
+    "TEXT",
+    30,
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "sections.ecosystem.eyebrow",
+    "TEXT",
+    "CARE THAT FEELS LIKE MATRIX",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "sections.ecosystem.title",
+    "TEXT",
+    "Wellness, connected.",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "sections.ecosystem.intro",
+    "TEXT",
+    "Bring your goals together with a routine that extends beyond a screen. Choose from hands-free biotech, expert esthetic rituals, scalp care and nutrition resources.",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "copy.ecosystemCtaLabel",
+    "TEXT",
+    "Discover the membership that fits →",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "copy.ecosystemCtaHref",
+    "URL",
+    "#mw-memberships",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "ecosystem.biotech.visible",
+    "BOOLEAN",
+    true,
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "ecosystem.biotech.order",
+    "TEXT",
+    10,
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "ecosystem.biotech.title",
+    "TEXT",
+    "Hands-Free Biotech",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "ecosystem.biotech.body",
+    "TEXT",
+    "PlatinumLED red & near-infrared light, infrared sauna, lymphatic vibration and Woojer relaxation.",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "ecosystem.biotech.imageUrl",
+    "PHOTO",
+    "",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "ecosystem.rituals.visible",
+    "BOOLEAN",
+    true,
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "ecosystem.rituals.order",
+    "TEXT",
+    20,
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "ecosystem.rituals.title",
+    "TEXT",
+    "Skin & Scalp Rituals",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "ecosystem.rituals.body",
+    "TEXT",
+    "Custom Circadia facials, dermaplaning options, Japanese Head Spa and in-house scalp infusions.",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "ecosystem.rituals.imageUrl",
+    "PHOTO",
+    "",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "ecosystem.dispensary.visible",
+    "BOOLEAN",
+    true,
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "ecosystem.dispensary.order",
+    "TEXT",
+    30,
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "ecosystem.dispensary.title",
+    "TEXT",
+    "Matrix Dispensary",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "ecosystem.dispensary.body",
+    "TEXT",
+    "20% member savings on eligible practitioner-grade supplements, specialty-lab access and curated nutrition collections.",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "ecosystem.dispensary.imageUrl",
+    "PHOTO",
+    "",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "ecosystem.private-wellness.visible",
+    "BOOLEAN",
+    true,
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "ecosystem.private-wellness.order",
+    "TEXT",
+    40,
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "ecosystem.private-wellness.title",
+    "TEXT",
+    "Private MyWellness Matrix",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "ecosystem.private-wellness.body",
+    "TEXT",
+    "One place for local benefits, membership details and your next medical-intake step.",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "ecosystem.private-wellness.imageUrl",
+    "PHOTO",
+    "",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "memberships.metabolic.contactHref",
+    "URL",
+    "#mw-memberships",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "memberships.skin.contactHref",
+    "URL",
+    "#mw-memberships",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "memberships.scalp.contactHref",
+    "URL",
+    "#mw-memberships",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "memberships.annual.contactHref",
+    "URL",
+    "#mw-memberships",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "sections.enrollment.visible",
+    "BOOLEAN",
+    true,
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "sections.enrollment.order",
+    "TEXT",
+    70,
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "copy.enrollmentIntro",
+    "TEXT",
+    "Choose Plan → Pay on Matrix (Step 1) → Activate Your Care (Step 2).",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "copy.contactPrefix",
+    "TEXT",
+    "Questions about Matrix memberships?",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "assets.room",
+    "PHOTO",
+    "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@6707c3cadc068d9c4bd20d34fb83a23dfb1c288a/pages/home/performance-2026-11-09/room-1200.webp",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "theme.black",
+    "TEXT",
+    "#080B0D",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "theme.darkCard",
+    "TEXT",
+    "#111719",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "theme.deepTeal",
+    "TEXT",
+    "#003D50",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "theme.heroTeal",
+    "TEXT",
+    "#005D73",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "theme.heroTealDark",
+    "TEXT",
+    "#073B4B",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "theme.turquoise",
+    "TEXT",
+    "#00A9B8",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "theme.gold",
+    "TEXT",
+    "#C5A574",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "theme.ivory",
+    "TEXT",
+    "#F5F2EB",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "theme.charcoal",
+    "TEXT",
+    "#1D2424",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "navigation.primary-care.label",
+    "TEXT",
+    "Primary Care",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "navigation.primary-care.order",
+    "TEXT",
+    10,
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "navigation.primary-care.visible",
+    "BOOLEAN",
+    true,
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "navigation.hormones.label",
+    "TEXT",
+    "Hormones · Testosterone Care",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "navigation.hormones.order",
+    "TEXT",
+    20,
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "navigation.hormones.visible",
+    "BOOLEAN",
+    true,
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "navigation.peptides.label",
+    "TEXT",
+    "Peptides & Wellness",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "navigation.peptides.order",
+    "TEXT",
+    30,
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "navigation.peptides.visible",
+    "BOOLEAN",
+    true,
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "navigation.weight-loss.label",
+    "TEXT",
+    "Weight Loss",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "navigation.weight-loss.order",
+    "TEXT",
+    40,
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "navigation.weight-loss.visible",
+    "BOOLEAN",
+    true,
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "navigation.mens-health.label",
+    "TEXT",
+    "Men’s Health",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "navigation.mens-health.order",
+    "TEXT",
+    50,
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "navigation.mens-health.visible",
+    "BOOLEAN",
+    true,
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "navigation.womens-health.label",
+    "TEXT",
+    "Women’s Health",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "navigation.womens-health.order",
+    "TEXT",
+    60,
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "navigation.womens-health.visible",
+    "BOOLEAN",
+    true,
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "navigation.womens-hormones.label",
+    "TEXT",
+    "Women’s Hormones",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "navigation.womens-hormones.order",
+    "TEXT",
+    70,
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "navigation.womens-hormones.visible",
+    "BOOLEAN",
+    true,
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "navigation.hair-loss.label",
+    "TEXT",
+    "Hair Loss",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "navigation.hair-loss.order",
+    "TEXT",
+    80,
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "navigation.hair-loss.visible",
+    "BOOLEAN",
+    true,
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "navigation.dna-testing.label",
+    "TEXT",
+    "DNA Testing",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "navigation.dna-testing.order",
+    "TEXT",
+    90,
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "navigation.dna-testing.visible",
+    "BOOLEAN",
+    true,
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "navigation.urgent-care.label",
+    "TEXT",
+    "Urgent Care",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "navigation.urgent-care.order",
+    "TEXT",
+    100,
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "navigation.urgent-care.visible",
+    "BOOLEAN",
+    true,
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "navigation.behavioral-health.label",
+    "TEXT",
+    "Behavioral Health",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "navigation.behavioral-health.order",
+    "TEXT",
+    110,
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "navigation.behavioral-health.visible",
+    "BOOLEAN",
+    true,
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "navigation.counseling.label",
+    "TEXT",
+    "Counseling",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "navigation.counseling.order",
+    "TEXT",
+    120,
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "navigation.counseling.visible",
+    "BOOLEAN",
+    true,
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "navigation.dermatology.label",
+    "TEXT",
+    "Dermatology",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "navigation.dermatology.order",
+    "TEXT",
+    130,
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "navigation.dermatology.visible",
+    "BOOLEAN",
+    true,
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "navigation.veterinary-care.label",
+    "TEXT",
+    "Veterinary Care",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "navigation.veterinary-care.order",
+    "TEXT",
+    140,
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "navigation.veterinary-care.visible",
+    "BOOLEAN",
+    true,
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "navigation.all-medications.label",
+    "TEXT",
+    "All MyWellness Matrix Options",
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "navigation.all-medications.order",
+    "TEXT",
+    150,
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ],
+  [
+    "virtual-care",
+    "virtual-care-r1",
+    "navigation.all-medications.visible",
+    "BOOLEAN",
+    true,
+    "",
+    "Virtual Care only. Stable key; edit Value only. Hidden/reserved fields retain existing template compatibility."
+  ]
+]

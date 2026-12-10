@@ -1,0 +1,140 @@
+{
+  "status": "PROPOSED_ONLY_NOT_APPLIED",
+  "sourceReadAt": "2026-12-10T00:00:00.291Z",
+  "spreadsheetId": "1-DYTaszxSVyB5q4cCQxQaDNeEVuVkEa3bmxyhpVzoUg",
+  "destination": "https://www.matrixmassage.net/virtual-care",
+  "preconditions": [
+    "Destination native page exists and is usable by public visitors.",
+    "Reconcile every C key and E original value before writing; stop on mismatch.",
+    "No bulk import; update only listed E cells and read back."
+  ],
+  "limitation": "These hrefs belong to anchors inside the currently pinned summary disclosures. They do not make the visible initial Explore care summary click navigate. That requires a separately reviewed renderer behavior revision; no hub renderer change is included.",
+  "changes": [
+    {
+      "field": "services.primary-care.ctaHref",
+      "sheet": "MyWellness Content",
+      "keyCell": "C126",
+      "valueCell": "E126",
+      "expectedBefore": "#mw-memberships",
+      "after": "https://www.matrixmassage.net/virtual-care"
+    },
+    {
+      "field": "services.urgent-care.ctaHref",
+      "sheet": "MyWellness Content",
+      "keyCell": "C143",
+      "valueCell": "E143",
+      "expectedBefore": "#mw-memberships",
+      "after": "https://www.matrixmassage.net/virtual-care"
+    },
+    {
+      "field": "services.dermatology.ctaHref",
+      "sheet": "MyWellness Content",
+      "keyCell": "C160",
+      "valueCell": "E160",
+      "expectedBefore": "#mw-memberships",
+      "after": "https://www.matrixmassage.net/virtual-care"
+    },
+    {
+      "field": "services.mental-health.ctaHref",
+      "sheet": "MyWellness Content",
+      "keyCell": "C177",
+      "valueCell": "E177",
+      "expectedBefore": "#mw-memberships",
+      "after": "https://www.matrixmassage.net/virtual-care"
+    },
+    {
+      "field": "services.counseling.ctaHref",
+      "sheet": "MyWellness Content",
+      "keyCell": "C194",
+      "valueCell": "E194",
+      "expectedBefore": "#mw-memberships",
+      "after": "https://www.matrixmassage.net/virtual-care"
+    },
+    {
+      "field": "services.mens-hormones.ctaHref",
+      "sheet": "MyWellness Content",
+      "keyCell": "C211",
+      "valueCell": "E211",
+      "expectedBefore": "#mw-memberships",
+      "after": "https://www.matrixmassage.net/virtual-care"
+    },
+    {
+      "field": "services.womens-hormones.ctaHref",
+      "sheet": "MyWellness Content",
+      "keyCell": "C228",
+      "valueCell": "E228",
+      "expectedBefore": "#mw-memberships",
+      "after": "https://www.matrixmassage.net/virtual-care"
+    },
+    {
+      "field": "services.weight-loss.ctaHref",
+      "sheet": "MyWellness Content",
+      "keyCell": "C245",
+      "valueCell": "E245",
+      "expectedBefore": "#mw-memberships",
+      "after": "https://www.matrixmassage.net/virtual-care"
+    },
+    {
+      "field": "services.wellness-peptides.ctaHref",
+      "sheet": "MyWellness Content",
+      "keyCell": "C262",
+      "valueCell": "E262",
+      "expectedBefore": "#mw-memberships",
+      "after": "https://www.matrixmassage.net/virtual-care"
+    },
+    {
+      "field": "services.hair-loss.ctaHref",
+      "sheet": "MyWellness Content",
+      "keyCell": "C279",
+      "valueCell": "E279",
+      "expectedBefore": "#mw-memberships",
+      "after": "https://www.matrixmassage.net/virtual-care"
+    },
+    {
+      "field": "services.mens-health.ctaHref",
+      "sheet": "MyWellness Content",
+      "keyCell": "C296",
+      "valueCell": "E296",
+      "expectedBefore": "#mw-memberships",
+      "after": "https://www.matrixmassage.net/virtual-care"
+    },
+    {
+      "field": "services.womens-health.ctaHref",
+      "sheet": "MyWellness Content",
+      "keyCell": "C313",
+      "valueCell": "E313",
+      "expectedBefore": "#mw-memberships",
+      "after": "https://www.matrixmassage.net/virtual-care"
+    },
+    {
+      "field": "services.dna-testing.ctaHref",
+      "sheet": "MyWellness Content",
+      "keyCell": "C330",
+      "valueCell": "E330",
+      "expectedBefore": "#mw-memberships",
+      "after": "https://www.matrixmassage.net/virtual-care"
+    },
+    {
+      "field": "services.veterinary-care.ctaHref",
+      "sheet": "MyWellness Content",
+      "keyCell": "C347",
+      "valueCell": "E347",
+      "expectedBefore": "#mw-memberships",
+      "after": "https://www.matrixmassage.net/virtual-care"
+    },
+    {
+      "field": "services.family-care.ctaHref",
+      "sheet": "MyWellness Content",
+      "keyCell": "C456",
+      "valueCell": "E456",
+      "expectedBefore": "#mw-memberships",
+      "after": "https://www.matrixmassage.net/virtual-care"
+    }
+  ],
+  "verification": [
+    "All 15 saved href values equal the Matrix destination.",
+    "Existing 13 rendered service anchors, fallback and SEO representation must agree.",
+    "No provider domain or private code appears publicly.",
+    "Hub CSS, fonts, colors, layout and renderer pin remain unchanged by this value-only patch."
+  ]
+}

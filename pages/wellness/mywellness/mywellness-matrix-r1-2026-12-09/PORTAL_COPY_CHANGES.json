@@ -1,0 +1,158 @@
+{
+  "status": "SOURCE_ONLY_NO_SHEET_WRITE",
+  "portalName": "MyWellness Matrix",
+  "slugPreserved": "/my-wellness",
+  "changes": [
+    {
+      "field": "copy.heroTitle",
+      "before": "The Matrix MyWellness",
+      "after": "MyWellness Matrix"
+    },
+    {
+      "field": "copy.heroMemberLabel",
+      "before": "Already a member? My Wellness",
+      "after": "Already a member? MyWellness Matrix"
+    },
+    {
+      "field": "copy.howThreeBody",
+      "before": "Open your private My Wellness portal and complete Step 2.",
+      "after": "Open your private MyWellness Matrix portal and complete Step 2."
+    },
+    {
+      "field": "copy.clinicalBilling",
+      "before": "Complete your Matrix enrollment first, then activate your selected Care services inside My Wellness.",
+      "after": "Complete your Matrix enrollment first, then activate your selected Care services inside MyWellness Matrix."
+    },
+    {
+      "field": "copy.directoryTitle",
+      "before": "All your MyWellness options.",
+      "after": "All your MyWellness Matrix options."
+    },
+    {
+      "field": "copy.detailBackLabel",
+      "before": "Back to all MyWellness options",
+      "after": "Back to all MyWellness Matrix options"
+    },
+    {
+      "field": "copy.seoTitle",
+      "before": "MyWellness | Virtual Care & Wellness Memberships | Matrix Salem WI",
+      "after": "MyWellness Matrix | Virtual Care & Wellness Memberships | Matrix Salem WI"
+    },
+    {
+      "field": "copy.seoDescription",
+      "before": "Explore Matrix MyWellness in Salem, WI: virtual care pathways, metabolic wellness, skin and scalp rituals, recovery biotech and Matrix wellness memberships.",
+      "after": "Explore MyWellness Matrix in Salem, WI: virtual care pathways, metabolic wellness, skin and scalp rituals, recovery biotech and Matrix wellness memberships."
+    },
+    {
+      "field": "services.primary-care.seoTitle",
+      "before": "Primary Care | MATRIX MyWellness",
+      "after": "Primary Care | MyWellness Matrix"
+    },
+    {
+      "field": "services.urgent-care.seoTitle",
+      "before": "Urgent Care | MATRIX MyWellness",
+      "after": "Urgent Care | MyWellness Matrix"
+    },
+    {
+      "field": "services.dermatology.seoTitle",
+      "before": "Dermatology | MATRIX MyWellness",
+      "after": "Dermatology | MyWellness Matrix"
+    },
+    {
+      "field": "services.mental-health.localBody",
+      "before": "Your private My Wellness experience keeps the medical next steps together with your local wellness benefits.",
+      "after": "Your private MyWellness Matrix experience keeps the medical next steps together with your local wellness benefits."
+    },
+    {
+      "field": "services.mental-health.seoTitle",
+      "before": "Mental Health | MATRIX MyWellness",
+      "after": "Mental Health | MyWellness Matrix"
+    },
+    {
+      "field": "services.counseling.localBody",
+      "before": "Find the clinical pathway inside My Wellness after paid MATRIX enrollment, alongside your local wellness resources.",
+      "after": "Find the clinical pathway inside MyWellness Matrix after paid MATRIX enrollment, alongside your local wellness resources."
+    },
+    {
+      "field": "services.counseling.seoTitle",
+      "before": "Counseling | MATRIX MyWellness",
+      "after": "Counseling | MyWellness Matrix"
+    },
+    {
+      "field": "services.mens-hormones.seoTitle",
+      "before": "Men’s Hormones | MATRIX MyWellness",
+      "after": "Men’s Hormones | MyWellness Matrix"
+    },
+    {
+      "field": "services.womens-hormones.seoTitle",
+      "before": "Women’s Hormones | MATRIX MyWellness",
+      "after": "Women’s Hormones | MyWellness Matrix"
+    },
+    {
+      "field": "services.weight-loss.seoTitle",
+      "before": "Weight Loss | MATRIX MyWellness",
+      "after": "Weight Loss | MyWellness Matrix"
+    },
+    {
+      "field": "services.wellness-peptides.seoTitle",
+      "before": "Wellness Peptides | MATRIX MyWellness",
+      "after": "Wellness Peptides | MyWellness Matrix"
+    },
+    {
+      "field": "services.hair-loss.seoTitle",
+      "before": "Hair & Scalp Health | MATRIX MyWellness",
+      "after": "Hair & Scalp Health | MyWellness Matrix"
+    },
+    {
+      "field": "services.mens-health.seoTitle",
+      "before": "Men’s Health | MATRIX MyWellness",
+      "after": "Men’s Health | MyWellness Matrix"
+    },
+    {
+      "field": "services.womens-health.seoTitle",
+      "before": "Women’s Health | MATRIX MyWellness",
+      "after": "Women’s Health | MyWellness Matrix"
+    },
+    {
+      "field": "services.dna-testing.seoTitle",
+      "before": "DNA Testing | MATRIX MyWellness",
+      "after": "DNA Testing | MyWellness Matrix"
+    },
+    {
+      "field": "services.veterinary-care.localBody",
+      "before": "This additional pathway is listed in your My Wellness options so you can find it when you need it.",
+      "after": "This additional pathway is listed in your MyWellness Matrix options so you can find it when you need it."
+    },
+    {
+      "field": "services.veterinary-care.seoTitle",
+      "before": "Veterinary Care | MATRIX MyWellness",
+      "after": "Veterinary Care | MyWellness Matrix"
+    },
+    {
+      "field": "memberships.annual.summary",
+      "before": "Your MyWellness experience, with one local circuit visit each year.",
+      "after": "Your MyWellness Matrix experience, with one local circuit visit each year."
+    },
+    {
+      "field": "faqs.faq-2.question",
+      "before": "What is My Wellness?",
+      "after": "What is MyWellness Matrix?"
+    },
+    {
+      "field": "faqs.faq-2.answer",
+      "before": "Once membership enrollment opens, My Wellness will be your private member area for Matrix benefits, nutrition resources, local booking instructions and medical-intake pathways.",
+      "after": "Once membership enrollment opens, MyWellness Matrix will be your private member area for Matrix benefits, nutrition resources, local booking instructions and medical-intake pathways."
+    },
+    {
+      "field": "ecosystem.private-wellness.title",
+      "before": "Private My Wellness",
+      "after": "Private MyWellness Matrix"
+    },
+    {
+      "field": "navigation.all-medications.label",
+      "before": "All MyWellness Options",
+      "after": "All MyWellness Matrix Options"
+    }
+  ],
+  "displayNormalizer": "Only these visible fields; original Sheet values are not written. URLs and technical keys stay unchanged."
+}

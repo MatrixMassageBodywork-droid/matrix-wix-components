@@ -1,0 +1,143 @@
+{
+  "status": "FROZEN_SOURCE_REVIEW_PASS_NOT_NATIVE_TESTED",
+  "frozenAt": "2026-12-10T02:44:40.345181+00:00",
+  "brandingRevision": "mywellness-matrix-r1",
+  "files": {
+    "BRANDING_QA_RECEIPT.json": {
+      "bytes": 487,
+      "sha256": "9ae53db0167e3b6efc5f31a8db66cf662cdb45762c0ff4f5e227de494f2a7715"
+    },
+    "BRANDING_REVIEW_RECEIPT.json": {
+      "bytes": 524,
+      "sha256": "1d4f3d4d2a6a2cd8f5d98f7981bf574f0291cda36ce7414ca8f0b3798609f276"
+    },
+    "BUILD_MANIFEST.json": {
+      "bytes": 585,
+      "sha256": "1acee0f0cce492b9aa17d1ce484ae9597d93aa149620b34976f6417bc05cb577"
+    },
+    "HUB_CARE_DESTINATIONS_PROPOSED.json": {
+      "bytes": 4888,
+      "sha256": "fd37e2a5d23cff417f71fd23d1bad856ca9284e304ef9dc0b1d40015181f0b72"
+    },
+    "NATIVE_THANK_YOU_COPY.json": {
+      "bytes": 821,
+      "sha256": "0a544a50e46218578c0d81d6fab4f1116f969e11e0ed4bf9ca68f3b77b8f0460"
+    },
+    "PATCH_MANIFEST.json": {
+      "bytes": 3559,
+      "sha256": "d7b14e925bcf2099fe0a63cd43ea7e728dde5236de7c74896ed1c1ca34c19ee8"
+    },
+    "PORTAL_COPY_CHANGES.json": {
+      "bytes": 5658,
+      "sha256": "7744f81bd091e9ab0c2e3e3ca3177a507328ec3fbfeb30fbc409bb28027a9037"
+    },
+    "README.md": {
+      "bytes": 16433,
+      "sha256": "42855676b096639cfe3a94fa97b283b681018591fbd60fe0416334b073a46d75"
+    },
+    "RENDER_QA_RECEIPT.json": {
+      "bytes": 803,
+      "sha256": "ec107e5fd9e430883e4e4bf84d31ea35b9e5b68ca47a48fc1844e5892ff88a70"
+    },
+    "SNAPSHOT_SIZE_RECEIPT.json": {
+      "bytes": 1908,
+      "sha256": "de00026e4f578e1f04cf9dbe9d74ef2757c95cbf08012cbdb54d1c02ca353ebc"
+    },
+    "SOURCE_QA_RECEIPT.json": {
+      "bytes": 1324,
+      "sha256": "57dd5c7195b2edddb3d719288f598e3cefee457b0e1104cc5d179b63e920064a"
+    },
+    "content.json": {
+      "bytes": 37873,
+      "sha256": "3d6ade4c484c9fcc34c6e8de71a49f0a988233c8fbb0aef28f9da978ac0e21b3"
+    },
+    "field-overrides.json": {
+      "bytes": 8537,
+      "sha256": "3e555e47db215841d2e625d150d3748aeeb16408d34a612370fac43fd7635d1a"
+    },
+    "google/LandingPages.candidate.gs": {
+      "bytes": 9964,
+      "sha256": "71fb15c08dfd2fa25b99e7bf3b3cd773694563ab4e0aa341cd0a2998ff343781"
+    },
+    "google/VirtualCarePages.gs": {
+      "bytes": 79494,
+      "sha256": "aca60afd67d815cf03b201766a00482e47ca3535b148a4a9d60cf6fbd998511b"
+    },
+    "preview/faq-schema.json": {
+      "bytes": 1021,
+      "sha256": "49b534f8820e405c51d8986067be9ccd52838f9ee0550b12c2c40e098a289efc"
+    },
+    "preview/seo-body.html": {
+      "bytes": 11581,
+      "sha256": "f5e7a57a31c3d351b39b6450ec9030dc0383c257e986c99a778a835b194766c4"
+    },
+    "preview/virtual-care.html": {
+      "bytes": 1404,
+      "sha256": "103b60eb44039f99080ea0e1e72b23eb2d96d6d3337be65806ed676e473dba52"
+    },
+    "qa/render-qa.cjs": {
+      "bytes": 5328,
+      "sha256": "442076a20f9cdd599fa457337d807136932ad52dd0b6c56eccc052f2b7437f32"
+    },
+    "qa/source-qa.mjs": {
+      "bytes": 9777,
+      "sha256": "b7e16499523d2aa65246029a78371afc966386f0a150c2dfde1286a04dcb4ea0"
+    },
+    "renderer.js": {
+      "bytes": 186047,
+      "sha256": "fbed628d595fecfe52828214889adbea915a98eabb2fd4dc65a0dfa805be8545"
+    },
+    "sheet/content-rows.json": {
+      "bytes": 141187,
+      "sha256": "322fe2b3bc22a804c627b10a15e3e37036264d0677fa159b8e7bfb8766a423c2"
+    },
+    "sheet/headers.json": {
+      "bytes": 363,
+      "sha256": "76ef1150486aaa0ae3bad21e28d8b70d8072f876d5ada01c965ac6217984d6a0"
+    },
+    "sheet/link-rows.json": {
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "style.css": {
+      "bytes": 17733,
+      "sha256": "5afec90f0d03c1a8edcfaa48f648330d2eb8148aa658457db9da3e1d46a3a9bf"
+    },
+    "wix/backend/matrixLandingPages.web.candidate.js": {
+      "bytes": 1942,
+      "sha256": "37775829ea2d30a4f35a351be55d21d52e54501adf32a156139df6a320445ab4"
+    },
+    "wix/backend/matrixLandingProtocol.candidate.js": {
+      "bytes": 10032,
+      "sha256": "1d6ac0c84abcb66dbdfcc3a46178ec5069e24efd55b2612c6646426cddfc54e2"
+    },
+    "wix/page/WIX_PAGE_CODE.js": {
+      "bytes": 6370,
+      "sha256": "b1617c329ba26be06038d7f7a8af5cb365b3594a10939779369bd116cd373bed"
+    },
+    "wix/public/matrixVirtualCareContentCompiler.js": {
+      "bytes": 163453,
+      "sha256": "b9fd4a1557bb82fae0f4d6b0f8866566aba0d937d6ef1f12785316637d127862"
+    },
+    "wix/public/matrixVirtualCareData.js": {
+      "bytes": 1660,
+      "sha256": "2685cea1a15e8a9b9ff8374fbd531f38a418ca83910b00e0f303c72af7c659df"
+    },
+    "wix/public/matrixVirtualCareFallback.js": {
+      "bytes": 34499,
+      "sha256": "0ff469feea263e0b70e48527652e98d016551729dec8c63679c44eab027faab1"
+    },
+    "wix/public/matrixVirtualCarePlans.js": {
+      "bytes": 3471,
+      "sha256": "af0d878134fdce4f44dde395cbf7adf53863d256792c9342723252a16bee40ef"
+    },
+    "wix/public/matrixVirtualCareSelection.js": {
+      "bytes": 889,
+      "sha256": "4276bb80ace48652fc3d8e891bb56bbc11b44302db80a5acab532bd39b8d8d35"
+    },
+    "wix/public/matrixVirtualCareTemplates.js": {
+      "bytes": 173073,
+      "sha256": "2028df04d90ecaa360e139bcb648758b3041e9ba92da82013bb2d4ea4673bb05"
+    }
+  }
+}

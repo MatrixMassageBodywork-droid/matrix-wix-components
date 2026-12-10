@@ -1,0 +1,71 @@
+{
+  "basisCommit": "8e2e600240d419c576a2ae2b116055657855ebe0",
+  "existingHubRendererCommit": "eafdb345401e8ef705fc6a3d1ae968b2d3ddfe0b",
+  "preserveExistingHub": true,
+  "sourceEnabled": false,
+  "nativePlanMappingStatus": "13 native IDs supplied after SAVE + GET readback by owning agent; release gate remains false",
+  "changes": [
+    {
+      "file": "backend/matrixLandingProtocol.js",
+      "type": "replace-once",
+      "old": "'mywellness':'https://www.matrixmassage.net/health-wellness'",
+      "new": "'mywellness':'https://www.matrixmassage.net/health-wellness','virtual-care':'https://www.matrixmassage.net/virtual-care'"
+    },
+    {
+      "file": "backend/matrixLandingPages.web.js",
+      "type": "append-once",
+      "text": "\n// Matrix Virtual Care uses the existing public snapshot reader.\nasync function readVirtualCareV1(mode){\n  const view=await readLandingPage('virtual-care',mode);\n  if(!view||view.page!=='virtual-care'||view.version!=='virtual-care-r1'||!view.fields||Array.isArray(view.fields)||typeof view.fields!=='object'||(view.offers&&view.offers.length))return null;\n  return view;\n}\nexport const activeVirtualCare=webMethod(Permissions.Anyone,()=>readVirtualCareV1('live'));\nexport const previewVirtualCare=webMethod(Permissions.Admin,()=>readVirtualCareV1('preview'));\n"
+    },
+    {
+      "file": "LandingPages.gs",
+      "type": "replace-exactly-once",
+      "replacements": [
+        {
+          "old": "  if(typeof matrixMyWellnessEditV1_==='function'&&matrixMyWellnessEditV1_(e))return true;",
+          "new": "  if(typeof matrixMyWellnessEditV1_==='function'&&matrixMyWellnessEditV1_(e))return true;\n  if(typeof matrixVirtualCareEditV1_==='function'&&matrixVirtualCareEditV1_(e))return true;"
+        },
+        {
+          "old": "  if(typeof matrixMyWellnessAppendV1_==='function')matrixMyWellnessAppendV1_(ss,s);",
+          "new": "  if(typeof matrixMyWellnessAppendV1_==='function')matrixMyWellnessAppendV1_(ss,s);\n  if(typeof matrixVirtualCareAppendV1_==='function')matrixVirtualCareAppendV1_(ss,s);"
+        }
+      ]
+    }
+  ],
+  "brandingRevision": "mywellness-matrix-r1",
+  "portalName": "MyWellness Matrix",
+  "brandingFieldsChanged": [
+    "copy.heroMemberLabel",
+    "copy.howThreeBody",
+    "copy.membershipsIntro",
+    "copy.clinicalBilling",
+    "copy.directoryTitle",
+    "copy.detailBackLabel",
+    "services.primary-care.seoTitle",
+    "services.urgent-care.seoTitle",
+    "services.dermatology.seoTitle",
+    "services.mental-health.localBody",
+    "services.mental-health.seoTitle",
+    "services.counseling.localBody",
+    "services.counseling.seoTitle",
+    "services.mens-hormones.seoTitle",
+    "services.womens-hormones.seoTitle",
+    "services.weight-loss.seoTitle",
+    "services.wellness-peptides.seoTitle",
+    "services.hair-loss.seoTitle",
+    "services.mens-health.seoTitle",
+    "services.womens-health.seoTitle",
+    "services.dna-testing.seoTitle",
+    "services.veterinary-care.localBody",
+    "services.veterinary-care.seoTitle",
+    "faqs.faq-2.answer",
+    "ecosystem.private-wellness.title",
+    "navigation.all-medications.label"
+  ],
+  "status": "DRAFT_SOURCE_ONLY_NOT_PUBLISHED",
+  "rendererSha256": "fbed628d595fecfe52828214889adbea915a98eabb2fd4dc65a0dfa805be8545",
+  "controllerSha256": "b1617c329ba26be06038d7f7a8af5cb365b3594a10939779369bd116cd373bed",
+  "originalStyleByteIdentical": true,
+  "templateStructureUnchangedVisibleTextOnly": true,
+  "independentBrandingReview": "PASS_SOURCE_COPY_SECURITY_MENU_SCOPE",
+  "nativeBrandingVisualQA": "NOT_TESTED"
+}

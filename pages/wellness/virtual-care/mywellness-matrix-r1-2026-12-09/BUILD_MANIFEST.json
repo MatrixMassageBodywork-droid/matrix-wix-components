@@ -1,0 +1,15 @@
+{
+  "rendererSha256": "fbed628d595fecfe52828214889adbea915a98eabb2fd4dc65a0dfa805be8545",
+  "originalStyleSha256": "5afec90f0d03c1a8edcfaa48f648330d2eb8148aa658457db9da3e1d46a3a9bf",
+  "originalStyleBytes": 17733,
+  "newPage": "/virtual-care",
+  "newTag": "matrix-virtual-care-page",
+  "newVeloId": "matrixVirtualCarePage",
+  "configRevision": "virtual-care-r4-brand-mywellness-matrix-2026-12-09",
+  "sheetRows": 542,
+  "cssMatchesApprovedRenderer": true,
+  "nativeHubMutated": false,
+  "nativePlanGate": false,
+  "sourceEnabled": false,
+  "brandingRevision": "mywellness-matrix-r1"
+}

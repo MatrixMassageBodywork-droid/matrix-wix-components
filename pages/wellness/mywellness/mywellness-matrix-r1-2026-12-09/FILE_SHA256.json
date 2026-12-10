@@ -1,0 +1,79 @@
+{
+  "status": "FROZEN_SOURCE_REVIEW_PASS_NOT_NATIVE_TESTED",
+  "frozenAt": "2026-12-10T02:44:40.345181+00:00",
+  "brandingRevision": "mywellness-matrix-r1",
+  "files": {
+    "BRANDING_QA_RECEIPT.json": {
+      "bytes": 487,
+      "sha256": "2a11b35326e4d737952aeb27e99128c6c45c6f3c87a7361a030a1e171355a55d"
+    },
+    "BRANDING_REVIEW_RECEIPT.json": {
+      "bytes": 524,
+      "sha256": "1d4f3d4d2a6a2cd8f5d98f7981bf574f0291cda36ce7414ca8f0b3798609f276"
+    },
+    "CHARGE_EXPECTATIONS_INTERNAL.json": {
+      "bytes": 3530,
+      "sha256": "5f8cb55eeee873cd00029d20125ad1e958406d9a5b0366ded111c9749bd9415d"
+    },
+    "HUB_CHECKOUT_FIELDS_PROPOSED.json": {
+      "bytes": 5668,
+      "sha256": "29dcc896737e69c7a3491280fbd39bfe6613ead9b99f2d7d4d0826d1988d7063"
+    },
+    "PATCH_MANIFEST.json": {
+      "bytes": 3097,
+      "sha256": "50bba1408178c2624ceeba16375cf6d5846fdac97ba242c9bddb806bba84690d"
+    },
+    "PORTAL_COPY_CHANGES.json": {
+      "bytes": 6412,
+      "sha256": "a477dfd2f891d2ce0d0a11eac3f358a5a0de94297c11cca526b6474edcde044b"
+    },
+    "README.md": {
+      "bytes": 10125,
+      "sha256": "6748b41f2b05cc7b0e50feb413079371cf7f2140eee7e8fd7586cf066deedb8a"
+    },
+    "SOURCE_QA_RECEIPT.json": {
+      "bytes": 1053,
+      "sha256": "325620fff9a2c91d8d4b9a7edb253e423307b35f1790a0c5cf1b30824e9a3cc1"
+    },
+    "checkout-behavior.js": {
+      "bytes": 7464,
+      "sha256": "4e0497d9dc2240fe0d062abad5dcdaa920a32a3c85b5de0975ccb3c87aaaf8b5"
+    },
+    "content.json": {
+      "bytes": 38465,
+      "sha256": "637ff5d99319701f1cc579b9e7a1e153d3b9d6c24b0adbff97af96ff0d7df247"
+    },
+    "qa/basis/matrixMyWellnessMenu.js": {
+      "bytes": 5595,
+      "sha256": "b172b6d63d5b2c8436cebf2ca7b27afc7d533b641bb34e53fc1e6c496a34df63"
+    },
+    "qa/basis/renderer.js": {
+      "bytes": 191381,
+      "sha256": "22e62f62cfdd5907c1c57411dc2f2c27350c2c88d664f71fd8600e82741631e1"
+    },
+    "qa/source-qa.mjs": {
+      "bytes": 10610,
+      "sha256": "4e2e2ddf0e220ff166ad8d6bf2927b9011a5c596aec4e17be24792eb0e633163"
+    },
+    "renderer.js": {
+      "bytes": 193444,
+      "sha256": "df4a108355b1d2f74eebdd2169cc26dd72af47174349d74b071e4ec9af6749b6"
+    },
+    "wix/page/WIX_PAGE_CODE.js": {
+      "bytes": 7692,
+      "sha256": "822f2493ac8fb60ad7ffb056043bd1cac71ea69bd4060c463e1501e3fe12cb85"
+    },
+    "wix/public/matrixMyWellnessFallback.js": {
+      "bytes": 35132,
+      "sha256": "a8da7091dd6dcf6503d20a7149a9706a2e35cfce50c32a0264eb8bae071075f6"
+    },
+    "wix/public/matrixMyWellnessMenu.js": {
+      "bytes": 5837,
+      "sha256": "89083063fe3a69980ac1e044c18ae37ef6d13044d0894b6948778c6d4e603ea3"
+    },
+    "wix/public/matrixMyWellnessTemplates.js": {
+      "bytes": 177054,
+      "sha256": "8465bd095337cd61fc15cd1163d22107f92a5e05a6d5819139b6d5f65bb46626"
+    }
+  }
+}

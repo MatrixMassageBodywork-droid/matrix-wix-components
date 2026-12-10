@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "portalName": "MyWellness Matrix",
+  "visibleFields": 26,
+  "cssByteIdentical": true,
+  "templateStructureUnchanged": true,
+  "oldSheetPortalCopyNormalized": true,
+  "urlsAndTechnicalKeysPreserved": true,
+  "checkoutLogicUnchanged": true,
+  "release": false,
+  "rendererSha256": "fbed628d595fecfe52828214889adbea915a98eabb2fd4dc65a0dfa805be8545",
+  "controllerSha256": "b1617c329ba26be06038d7f7a8af5cb365b3594a10939779369bd116cd373bed",
+  "nativeTested": false
+}

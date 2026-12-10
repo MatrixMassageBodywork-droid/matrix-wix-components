@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "runAt": "2026-12-10T02:40:34.762Z",
+  "checks": [
+    "Approved CSS/template structure and displayed headline/setup amounts are preserved",
+    "Visible/SEO labels distinguish three First month totals from the Annual total; SMS is never checkout",
+    "Actual hub bindings retain all selected tiers, keyboard activation, selected closing offer and cleanup",
+    "All 13 controller targets use the exact shared native ID, single session hint, native confirmation and duplicate guard",
+    "Independent hub/common gates and Preview all remain closed",
+    "Public first-month totals reconcile to actual native charge plus separate Care without changing public prices"
+  ],
+  "rendererSha256": "df4a108355b1d2f74eebdd2169cc26dd72af47174349d74b071e4ec9af6749b6",
+  "controllerSha256": "822f2493ac8fb60ad7ffb056043bd1cac71ea69bd4060c463e1501e3fe12cb85",
+  "originalStyleUnchanged": true,
+  "templateStructureUnchanged": true,
+  "hubRelease": false,
+  "commonRelease": false,
+  "liveStateChanged": false,
+  "nativeWixTested": false
+}

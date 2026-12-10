@@ -1,0 +1,18 @@
+{
+  "portalName": "MyWellness Matrix",
+  "path": "/my-wellness",
+  "thankYouPage": {
+    "content": {
+      "title": "Welcome to Matrix. Step 1 is complete.",
+      "message": "Your Matrix enrollment is confirmed. Your next step is ready in MyWellness Matrix—open your private portal to activate your care and access your member benefits.",
+      "cta": "Go to Step 2: Activate Your Care"
+    },
+    "navigation": {
+      "url": "/my-wellness",
+      "type": "url"
+    }
+  },
+  "metabolicMessage": "Your Matrix membership is confirmed. Open MyWellness Matrix to access your local benefits and explore optional Care activation.",
+  "scope": "Exact public/native copy payload. No live plan edit or release. Annual/Skin/Scalp use the main message; Metabolic uses the optional-Care message.",
+  "promoWaiverClaim": false
+}
