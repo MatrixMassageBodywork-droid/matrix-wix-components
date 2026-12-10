@@ -1,0 +1,1098 @@
+{
+  "page": "compare-wellness-plans",
+  "version": "compare-r1",
+  "fields": [
+    {
+      "field": "plans.matrix-annual.tag",
+      "type": "TEXT",
+      "value": "WELLNESS ACCESS",
+      "notes": "Annual Wellness Portal Pass / tag",
+      "alt": ""
+    },
+    {
+      "field": "plans.matrix-annual.name",
+      "type": "TEXT",
+      "value": "Annual Wellness Portal Pass",
+      "notes": "Annual Wellness Portal Pass / name",
+      "alt": ""
+    },
+    {
+      "field": "plans.matrix-annual.price",
+      "type": "PRICE",
+      "value": "99",
+      "notes": "Annual Wellness Portal Pass / price",
+      "alt": ""
+    },
+    {
+      "field": "plans.matrix-annual.summary",
+      "type": "TEXT",
+      "value": "One annual Hands-Free Biotech Circuit, MATRIX Dispensary access and virtual care pathways.",
+      "notes": "Annual Wellness Portal Pass / summary",
+      "alt": ""
+    },
+    {
+      "field": "plans.matrix-annual.period",
+      "type": "TEXT",
+      "value": "year",
+      "notes": "Annual Wellness Portal Pass / billing interval",
+      "alt": ""
+    },
+    {
+      "field": "plans.matrix-annual.features",
+      "type": "LIST",
+      "value": "annualCircuit,dispensary,clinicalAccess",
+      "notes": "Annual Wellness Portal Pass / verified inclusion codes; do not change without source validation",
+      "alt": ""
+    },
+    {
+      "field": "plans.matrix-annual.url",
+      "type": "URL",
+      "value": "/virtual-care#mw-memberships",
+      "notes": "Annual Wellness Portal Pass / care-detail or membership destination",
+      "alt": ""
+    },
+    {
+      "field": "plans.matrix-metabolic.tag",
+      "type": "TEXT",
+      "value": "RECOVERY",
+      "notes": "Metabolic, Lymph & Nervous System Reset / tag",
+      "alt": ""
+    },
+    {
+      "field": "plans.matrix-metabolic.name",
+      "type": "TEXT",
+      "value": "Metabolic, Lymph & Nervous System Reset",
+      "notes": "Metabolic, Lymph & Nervous System Reset / name",
+      "alt": ""
+    },
+    {
+      "field": "plans.matrix-metabolic.price",
+      "type": "PRICE",
+      "value": "99",
+      "notes": "Metabolic, Lymph & Nervous System Reset / price",
+      "alt": ""
+    },
+    {
+      "field": "plans.matrix-metabolic.summary",
+      "type": "TEXT",
+      "value": "Four Hands-Free Biotech Circuits monthly, plus wellness collections and dispensary benefits.",
+      "notes": "Metabolic, Lymph & Nervous System Reset / summary",
+      "alt": ""
+    },
+    {
+      "field": "plans.matrix-metabolic.period",
+      "type": "TEXT",
+      "value": "month",
+      "notes": "Metabolic, Lymph & Nervous System Reset / billing interval",
+      "alt": ""
+    },
+    {
+      "field": "plans.matrix-metabolic.features",
+      "type": "LIST",
+      "value": "fourCircuits,dispensary,clinicalAccess",
+      "notes": "Metabolic, Lymph & Nervous System Reset / verified inclusion codes; do not change without source validation",
+      "alt": ""
+    },
+    {
+      "field": "plans.matrix-metabolic.url",
+      "type": "URL",
+      "value": "/virtual-care#mw-memberships",
+      "notes": "Metabolic, Lymph & Nervous System Reset / care-detail or membership destination",
+      "alt": ""
+    },
+    {
+      "field": "plans.matrix-skin.tag",
+      "type": "TEXT",
+      "value": "SKIN HEALTH",
+      "notes": "Skin, Cellular & Dermatology Collective / tag",
+      "alt": ""
+    },
+    {
+      "field": "plans.matrix-skin.name",
+      "type": "TEXT",
+      "value": "Skin, Cellular & Dermatology Collective",
+      "notes": "Skin, Cellular & Dermatology Collective / name",
+      "alt": ""
+    },
+    {
+      "field": "plans.matrix-skin.price",
+      "type": "PRICE",
+      "value": "149",
+      "notes": "Skin, Cellular & Dermatology Collective / price",
+      "alt": ""
+    },
+    {
+      "field": "plans.matrix-skin.summary",
+      "type": "TEXT",
+      "value": "One Custom Facial and two Biotech Boosters monthly, with virtual dermatology member benefits.",
+      "notes": "Skin, Cellular & Dermatology Collective / summary",
+      "alt": ""
+    },
+    {
+      "field": "plans.matrix-skin.period",
+      "type": "TEXT",
+      "value": "month",
+      "notes": "Skin, Cellular & Dermatology Collective / billing interval",
+      "alt": ""
+    },
+    {
+      "field": "plans.matrix-skin.features",
+      "type": "LIST",
+      "value": "facial,twoCircuits,dermatology,dispensary,clinicalAccess",
+      "notes": "Skin, Cellular & Dermatology Collective / verified inclusion codes; do not change without source validation",
+      "alt": ""
+    },
+    {
+      "field": "plans.matrix-skin.url",
+      "type": "URL",
+      "value": "/virtual-care#mw-memberships",
+      "notes": "Skin, Cellular & Dermatology Collective / care-detail or membership destination",
+      "alt": ""
+    },
+    {
+      "field": "plans.matrix-scalp.tag",
+      "type": "TEXT",
+      "value": "SCALP & HAIR",
+      "notes": "Scalp, Hair & Nervous System Ritual / tag",
+      "alt": ""
+    },
+    {
+      "field": "plans.matrix-scalp.name",
+      "type": "TEXT",
+      "value": "Scalp, Hair & Nervous System Ritual",
+      "notes": "Scalp, Hair & Nervous System Ritual / name",
+      "alt": ""
+    },
+    {
+      "field": "plans.matrix-scalp.price",
+      "type": "PRICE",
+      "value": "179",
+      "notes": "Scalp, Hair & Nervous System Ritual / price",
+      "alt": ""
+    },
+    {
+      "field": "plans.matrix-scalp.summary",
+      "type": "TEXT",
+      "value": "One Signature Japanese Head Spa and two Biotech sessions monthly, with hair/scalp care benefits.",
+      "notes": "Scalp, Hair & Nervous System Ritual / summary",
+      "alt": ""
+    },
+    {
+      "field": "plans.matrix-scalp.period",
+      "type": "TEXT",
+      "value": "month",
+      "notes": "Scalp, Hair & Nervous System Ritual / billing interval",
+      "alt": ""
+    },
+    {
+      "field": "plans.matrix-scalp.features",
+      "type": "LIST",
+      "value": "headspa,twoCircuits,dermatology,dispensary,clinicalAccess",
+      "notes": "Scalp, Hair & Nervous System Ritual / verified inclusion codes; do not change without source validation",
+      "alt": ""
+    },
+    {
+      "field": "plans.matrix-scalp.url",
+      "type": "URL",
+      "value": "/virtual-care#mw-memberships",
+      "notes": "Scalp, Hair & Nervous System Ritual / care-detail or membership destination",
+      "alt": ""
+    },
+    {
+      "field": "plans.care-primary.tag",
+      "type": "TEXT",
+      "value": "ONGOING CARE",
+      "notes": "Primary Care / tag",
+      "alt": ""
+    },
+    {
+      "field": "plans.care-primary.name",
+      "type": "TEXT",
+      "value": "Primary Care",
+      "notes": "Primary Care / name",
+      "alt": ""
+    },
+    {
+      "field": "plans.care-primary.price",
+      "type": "PRICE",
+      "value": "69",
+      "notes": "Primary Care / price",
+      "alt": ""
+    },
+    {
+      "field": "plans.care-primary.summary",
+      "type": "TEXT",
+      "value": "Your dedicated primary care clinician, lab coordination and ongoing health support.",
+      "notes": "Primary Care / summary",
+      "alt": ""
+    },
+    {
+      "field": "plans.care-primary.period",
+      "type": "TEXT",
+      "value": "month",
+      "notes": "Primary Care / billing interval",
+      "alt": ""
+    },
+    {
+      "field": "plans.care-primary.features",
+      "type": "LIST",
+      "value": "dedicated,labs,urgent,dermatology,behavioral",
+      "notes": "Primary Care / verified inclusion codes; do not change without source validation",
+      "alt": ""
+    },
+    {
+      "field": "plans.care-primary.url",
+      "type": "URL",
+      "value": "/virtual-care-options#primary-care",
+      "notes": "Primary Care / care-detail or membership destination",
+      "alt": ""
+    },
+    {
+      "field": "plans.care-primary-rx.tag",
+      "type": "TEXT",
+      "value": "PRIMARY + RX",
+      "notes": "Primary Care + Prescription Discount / tag",
+      "alt": ""
+    },
+    {
+      "field": "plans.care-primary-rx.name",
+      "type": "TEXT",
+      "value": "Primary Care + Prescription Discount",
+      "notes": "Primary Care + Prescription Discount / name",
+      "alt": ""
+    },
+    {
+      "field": "plans.care-primary-rx.price",
+      "type": "PRICE",
+      "value": "79",
+      "notes": "Primary Care + Prescription Discount / price",
+      "alt": ""
+    },
+    {
+      "field": "plans.care-primary-rx.summary",
+      "type": "TEXT",
+      "value": "Dedicated ongoing clinician, preventive care, labs, and qualifying prescription savings.",
+      "notes": "Primary Care + Prescription Discount / summary",
+      "alt": ""
+    },
+    {
+      "field": "plans.care-primary-rx.period",
+      "type": "TEXT",
+      "value": "month",
+      "notes": "Primary Care + Prescription Discount / billing interval",
+      "alt": ""
+    },
+    {
+      "field": "plans.care-primary-rx.features",
+      "type": "LIST",
+      "value": "dedicated,labs,urgent,dermatology,behavioral,rx",
+      "notes": "Primary Care + Prescription Discount / verified inclusion codes; do not change without source validation",
+      "alt": ""
+    },
+    {
+      "field": "plans.care-primary-rx.url",
+      "type": "URL",
+      "value": "/virtual-care-options#primary-care",
+      "notes": "Primary Care + Prescription Discount / care-detail or membership destination",
+      "alt": ""
+    },
+    {
+      "field": "plans.care-family.tag",
+      "type": "TEXT",
+      "value": "FAMILY CARE",
+      "notes": "Primary Care Family / tag",
+      "alt": ""
+    },
+    {
+      "field": "plans.care-family.name",
+      "type": "TEXT",
+      "value": "Primary Care Family",
+      "notes": "Primary Care Family / name",
+      "alt": ""
+    },
+    {
+      "field": "plans.care-family.price",
+      "type": "PRICE",
+      "value": "109",
+      "notes": "Primary Care Family / price",
+      "alt": ""
+    },
+    {
+      "field": "plans.care-family.summary",
+      "type": "TEXT",
+      "value": "Dedicated primary care relationship for up to eight people, with coordinated lab and wellness support.",
+      "notes": "Primary Care Family / summary",
+      "alt": ""
+    },
+    {
+      "field": "plans.care-family.period",
+      "type": "TEXT",
+      "value": "month",
+      "notes": "Primary Care Family / billing interval",
+      "alt": ""
+    },
+    {
+      "field": "plans.care-family.features",
+      "type": "LIST",
+      "value": "dedicated,labs,urgent,dermatology,behavioral,family,familyLabs",
+      "notes": "Primary Care Family / verified inclusion codes; do not change without source validation",
+      "alt": ""
+    },
+    {
+      "field": "plans.care-family.url",
+      "type": "URL",
+      "value": "/virtual-care-options#primary-care",
+      "notes": "Primary Care Family / care-detail or membership destination",
+      "alt": ""
+    },
+    {
+      "field": "plans.care-family-rx.tag",
+      "type": "TEXT",
+      "value": "FAMILY + RX",
+      "notes": "Family Primary Care + Prescription Discount / tag",
+      "alt": ""
+    },
+    {
+      "field": "plans.care-family-rx.name",
+      "type": "TEXT",
+      "value": "Family Primary Care + Prescription Discount",
+      "notes": "Family Primary Care + Prescription Discount / name",
+      "alt": ""
+    },
+    {
+      "field": "plans.care-family-rx.price",
+      "type": "PRICE",
+      "value": "129",
+      "notes": "Family Primary Care + Prescription Discount / price",
+      "alt": ""
+    },
+    {
+      "field": "plans.care-family-rx.summary",
+      "type": "TEXT",
+      "value": "Up to eight members with virtual primary care, lab support and eligible prescription savings.",
+      "notes": "Family Primary Care + Prescription Discount / summary",
+      "alt": ""
+    },
+    {
+      "field": "plans.care-family-rx.period",
+      "type": "TEXT",
+      "value": "month",
+      "notes": "Family Primary Care + Prescription Discount / billing interval",
+      "alt": ""
+    },
+    {
+      "field": "plans.care-family-rx.features",
+      "type": "LIST",
+      "value": "dedicated,labs,urgent,dermatology,behavioral,family,familyLabs,rx",
+      "notes": "Family Primary Care + Prescription Discount / verified inclusion codes; do not change without source validation",
+      "alt": ""
+    },
+    {
+      "field": "plans.care-family-rx.url",
+      "type": "URL",
+      "value": "/virtual-care-options#primary-care",
+      "notes": "Family Primary Care + Prescription Discount / care-detail or membership destination",
+      "alt": ""
+    },
+    {
+      "field": "plans.care-urgent.tag",
+      "type": "TEXT",
+      "value": "NON-EMERGENCY",
+      "notes": "Urgent Care / tag",
+      "alt": ""
+    },
+    {
+      "field": "plans.care-urgent.name",
+      "type": "TEXT",
+      "value": "Urgent Care",
+      "notes": "Urgent Care / name",
+      "alt": ""
+    },
+    {
+      "field": "plans.care-urgent.price",
+      "type": "PRICE",
+      "value": "40",
+      "notes": "Urgent Care / price",
+      "alt": ""
+    },
+    {
+      "field": "plans.care-urgent.summary",
+      "type": "TEXT",
+      "value": "24/7 virtual urgent care access for appropriate common illnesses and non-emergency concerns.",
+      "notes": "Urgent Care / summary",
+      "alt": ""
+    },
+    {
+      "field": "plans.care-urgent.period",
+      "type": "TEXT",
+      "value": "month",
+      "notes": "Urgent Care / billing interval",
+      "alt": ""
+    },
+    {
+      "field": "plans.care-urgent.features",
+      "type": "LIST",
+      "value": "urgent",
+      "notes": "Urgent Care / verified inclusion codes; do not change without source validation",
+      "alt": ""
+    },
+    {
+      "field": "plans.care-urgent.url",
+      "type": "URL",
+      "value": "/virtual-care-options#urgent-care",
+      "notes": "Urgent Care / care-detail or membership destination",
+      "alt": ""
+    },
+    {
+      "field": "plans.care-urgent-rx.tag",
+      "type": "TEXT",
+      "value": "URGENT + RX",
+      "notes": "Urgent Care + Prescription Discount / tag",
+      "alt": ""
+    },
+    {
+      "field": "plans.care-urgent-rx.name",
+      "type": "TEXT",
+      "value": "Urgent Care + Prescription Discount",
+      "notes": "Urgent Care + Prescription Discount / name",
+      "alt": ""
+    },
+    {
+      "field": "plans.care-urgent-rx.price",
+      "type": "PRICE",
+      "value": "47",
+      "notes": "Urgent Care + Prescription Discount / price",
+      "alt": ""
+    },
+    {
+      "field": "plans.care-urgent-rx.summary",
+      "type": "TEXT",
+      "value": "Virtual urgent care plus a prescription discount benefit at participating pharmacies.",
+      "notes": "Urgent Care + Prescription Discount / summary",
+      "alt": ""
+    },
+    {
+      "field": "plans.care-urgent-rx.period",
+      "type": "TEXT",
+      "value": "month",
+      "notes": "Urgent Care + Prescription Discount / billing interval",
+      "alt": ""
+    },
+    {
+      "field": "plans.care-urgent-rx.features",
+      "type": "LIST",
+      "value": "urgent,rx",
+      "notes": "Urgent Care + Prescription Discount / verified inclusion codes; do not change without source validation",
+      "alt": ""
+    },
+    {
+      "field": "plans.care-urgent-rx.url",
+      "type": "URL",
+      "value": "/virtual-care-options#urgent-care",
+      "notes": "Urgent Care + Prescription Discount / care-detail or membership destination",
+      "alt": ""
+    },
+    {
+      "field": "plans.care-behavioral.tag",
+      "type": "TEXT",
+      "value": "MENTAL HEALTH",
+      "notes": "Behavioral Health + Prescription Discount / tag",
+      "alt": ""
+    },
+    {
+      "field": "plans.care-behavioral.name",
+      "type": "TEXT",
+      "value": "Behavioral Health + Prescription Discount",
+      "notes": "Behavioral Health + Prescription Discount / name",
+      "alt": ""
+    },
+    {
+      "field": "plans.care-behavioral.price",
+      "type": "PRICE",
+      "value": "39",
+      "notes": "Behavioral Health + Prescription Discount / price",
+      "alt": ""
+    },
+    {
+      "field": "plans.care-behavioral.summary",
+      "type": "TEXT",
+      "value": "Behavioral health access, counseling and crisis resources, with prescription discount benefits.",
+      "notes": "Behavioral Health + Prescription Discount / summary",
+      "alt": ""
+    },
+    {
+      "field": "plans.care-behavioral.period",
+      "type": "TEXT",
+      "value": "month",
+      "notes": "Behavioral Health + Prescription Discount / billing interval",
+      "alt": ""
+    },
+    {
+      "field": "plans.care-behavioral.features",
+      "type": "LIST",
+      "value": "behavioral,rx",
+      "notes": "Behavioral Health + Prescription Discount / verified inclusion codes; do not change without source validation",
+      "alt": ""
+    },
+    {
+      "field": "plans.care-behavioral.url",
+      "type": "URL",
+      "value": "/virtual-care-options#mental-health",
+      "notes": "Behavioral Health + Prescription Discount / care-detail or membership destination",
+      "alt": ""
+    },
+    {
+      "field": "plans.care-derm.tag",
+      "type": "TEXT",
+      "value": "SKIN & SCALP",
+      "notes": "Dermatology / tag",
+      "alt": ""
+    },
+    {
+      "field": "plans.care-derm.name",
+      "type": "TEXT",
+      "value": "Dermatology",
+      "notes": "Dermatology / name",
+      "alt": ""
+    },
+    {
+      "field": "plans.care-derm.price",
+      "type": "PRICE",
+      "value": "43.99",
+      "notes": "Dermatology / price",
+      "alt": ""
+    },
+    {
+      "field": "plans.care-derm.summary",
+      "type": "TEXT",
+      "value": "Virtual clinician review for appropriate skin, hair and scalp concerns.",
+      "notes": "Dermatology / summary",
+      "alt": ""
+    },
+    {
+      "field": "plans.care-derm.period",
+      "type": "TEXT",
+      "value": "month",
+      "notes": "Dermatology / billing interval",
+      "alt": ""
+    },
+    {
+      "field": "plans.care-derm.features",
+      "type": "LIST",
+      "value": "dermatology",
+      "notes": "Dermatology / verified inclusion codes; do not change without source validation",
+      "alt": ""
+    },
+    {
+      "field": "plans.care-derm.url",
+      "type": "URL",
+      "value": "/virtual-care-options#dermatology",
+      "notes": "Dermatology / care-detail or membership destination",
+      "alt": ""
+    },
+    {
+      "field": "plans.care-vet.tag",
+      "type": "TEXT",
+      "value": "PET CARE",
+      "notes": "Veterinary Care / tag",
+      "alt": ""
+    },
+    {
+      "field": "plans.care-vet.name",
+      "type": "TEXT",
+      "value": "Veterinary Care",
+      "notes": "Veterinary Care / name",
+      "alt": ""
+    },
+    {
+      "field": "plans.care-vet.price",
+      "type": "PRICE",
+      "value": "21",
+      "notes": "Veterinary Care / price",
+      "alt": ""
+    },
+    {
+      "field": "plans.care-vet.summary",
+      "type": "TEXT",
+      "value": "Remote veterinary guidance for eligible pet health questions.",
+      "notes": "Veterinary Care / summary",
+      "alt": ""
+    },
+    {
+      "field": "plans.care-vet.period",
+      "type": "TEXT",
+      "value": "month",
+      "notes": "Veterinary Care / billing interval",
+      "alt": ""
+    },
+    {
+      "field": "plans.care-vet.features",
+      "type": "LIST",
+      "value": "veterinary",
+      "notes": "Veterinary Care / verified inclusion codes; do not change without source validation",
+      "alt": ""
+    },
+    {
+      "field": "plans.care-vet.url",
+      "type": "URL",
+      "value": "/virtual-care-options#combos",
+      "notes": "Veterinary Care / care-detail or membership destination",
+      "alt": ""
+    },
+    {
+      "field": "hero.text.001",
+      "type": "TEXT",
+      "value": "MATRIX WELLNESS & HEALTH / FIND YOUR FIT",
+      "notes": "hero / p",
+      "alt": ""
+    },
+    {
+      "field": "hero.h1.001",
+      "type": "TEXT",
+      "value": "Compare wellness and virtual care plans your way.",
+      "notes": "hero / h1",
+      "alt": ""
+    },
+    {
+      "field": "hero.text.002",
+      "type": "TEXT",
+      "value": "Your goals are personal. Your comparison should be, too.",
+      "notes": "hero / p",
+      "alt": ""
+    },
+    {
+      "field": "hero.text.003",
+      "type": "TEXT",
+      "value": "Choose up to four MATRIX wellness memberships or virtual care options. See the services that matter to you, side by side, then take the next step when you're ready.",
+      "notes": "hero / p",
+      "alt": ""
+    },
+    {
+      "field": "hero.a.001",
+      "type": "TEXT",
+      "value": "Choose plans to compare",
+      "notes": "hero / a",
+      "alt": ""
+    },
+    {
+      "field": "hero.a.002",
+      "type": "TEXT",
+      "value": "Explore care pathways",
+      "notes": "hero / a",
+      "alt": ""
+    },
+    {
+      "field": "picker.text.001",
+      "type": "TEXT",
+      "value": "YOUR PLANS, YOUR PRIORITIES",
+      "notes": "picker / p",
+      "alt": ""
+    },
+    {
+      "field": "picker.h2.001",
+      "type": "TEXT",
+      "value": "Pick up to four to compare.",
+      "notes": "picker / h2",
+      "alt": ""
+    },
+    {
+      "field": "picker.text.002",
+      "type": "TEXT",
+      "value": "From in-studio facials and recovery to dedicated primary care, skin health and family coverage, choose the options you want to explore.",
+      "notes": "picker / p",
+      "alt": ""
+    },
+    {
+      "field": "picker.text.003",
+      "type": "TEXT",
+      "value": "All options",
+      "notes": "picker / button",
+      "alt": ""
+    },
+    {
+      "field": "picker.text.004",
+      "type": "TEXT",
+      "value": "MATRIX memberships",
+      "notes": "picker / button",
+      "alt": ""
+    },
+    {
+      "field": "picker.text.005",
+      "type": "TEXT",
+      "value": "Virtual care",
+      "notes": "picker / button",
+      "alt": ""
+    },
+    {
+      "field": "picker.label.001",
+      "type": "TEXT",
+      "value": "Find a plan",
+      "notes": "picker / label",
+      "alt": ""
+    },
+    {
+      "field": "picker.text.006",
+      "type": "TEXT",
+      "value": "Choose up to four plans to compare.",
+      "notes": "picker / p",
+      "alt": ""
+    },
+    {
+      "field": "picker.text.007",
+      "type": "TEXT",
+      "value": "/",
+      "notes": "picker / span",
+      "alt": ""
+    },
+    {
+      "field": "picker.text.008",
+      "type": "TEXT",
+      "value": "Select to compare",
+      "notes": "picker / span",
+      "alt": ""
+    },
+    {
+      "field": "picker.text.009",
+      "type": "TEXT",
+      "value": "/",
+      "notes": "picker / span",
+      "alt": ""
+    },
+    {
+      "field": "picker.text.010",
+      "type": "TEXT",
+      "value": "Select to compare",
+      "notes": "picker / span",
+      "alt": ""
+    },
+    {
+      "field": "picker.text.011",
+      "type": "TEXT",
+      "value": "/",
+      "notes": "picker / span",
+      "alt": ""
+    },
+    {
+      "field": "picker.text.012",
+      "type": "TEXT",
+      "value": "Select to compare",
+      "notes": "picker / span",
+      "alt": ""
+    },
+    {
+      "field": "picker.text.013",
+      "type": "TEXT",
+      "value": "/",
+      "notes": "picker / span",
+      "alt": ""
+    },
+    {
+      "field": "picker.text.014",
+      "type": "TEXT",
+      "value": "Select to compare",
+      "notes": "picker / span",
+      "alt": ""
+    },
+    {
+      "field": "picker.text.015",
+      "type": "TEXT",
+      "value": "/",
+      "notes": "picker / span",
+      "alt": ""
+    },
+    {
+      "field": "picker.text.016",
+      "type": "TEXT",
+      "value": "Select to compare",
+      "notes": "picker / span",
+      "alt": ""
+    },
+    {
+      "field": "picker.text.017",
+      "type": "TEXT",
+      "value": "/",
+      "notes": "picker / span",
+      "alt": ""
+    },
+    {
+      "field": "picker.text.018",
+      "type": "TEXT",
+      "value": "Select to compare",
+      "notes": "picker / span",
+      "alt": ""
+    },
+    {
+      "field": "picker.text.019",
+      "type": "TEXT",
+      "value": "/",
+      "notes": "picker / span",
+      "alt": ""
+    },
+    {
+      "field": "picker.text.020",
+      "type": "TEXT",
+      "value": "Select to compare",
+      "notes": "picker / span",
+      "alt": ""
+    },
+    {
+      "field": "picker.text.021",
+      "type": "TEXT",
+      "value": "/",
+      "notes": "picker / span",
+      "alt": ""
+    },
+    {
+      "field": "picker.text.022",
+      "type": "TEXT",
+      "value": "Select to compare",
+      "notes": "picker / span",
+      "alt": ""
+    },
+    {
+      "field": "picker.text.023",
+      "type": "TEXT",
+      "value": "/",
+      "notes": "picker / span",
+      "alt": ""
+    },
+    {
+      "field": "picker.text.024",
+      "type": "TEXT",
+      "value": "Select to compare",
+      "notes": "picker / span",
+      "alt": ""
+    },
+    {
+      "field": "picker.text.025",
+      "type": "TEXT",
+      "value": "/",
+      "notes": "picker / span",
+      "alt": ""
+    },
+    {
+      "field": "picker.text.026",
+      "type": "TEXT",
+      "value": "Select to compare",
+      "notes": "picker / span",
+      "alt": ""
+    },
+    {
+      "field": "picker.text.027",
+      "type": "TEXT",
+      "value": "/",
+      "notes": "picker / span",
+      "alt": ""
+    },
+    {
+      "field": "picker.text.028",
+      "type": "TEXT",
+      "value": "Select to compare",
+      "notes": "picker / span",
+      "alt": ""
+    },
+    {
+      "field": "picker.text.029",
+      "type": "TEXT",
+      "value": "/",
+      "notes": "picker / span",
+      "alt": ""
+    },
+    {
+      "field": "picker.text.030",
+      "type": "TEXT",
+      "value": "Select to compare",
+      "notes": "picker / span",
+      "alt": ""
+    },
+    {
+      "field": "picker.text.031",
+      "type": "TEXT",
+      "value": "/",
+      "notes": "picker / span",
+      "alt": ""
+    },
+    {
+      "field": "picker.text.032",
+      "type": "TEXT",
+      "value": "Select to compare",
+      "notes": "picker / span",
+      "alt": ""
+    },
+    {
+      "field": "picker.text.033",
+      "type": "TEXT",
+      "value": "0 of 4 selected",
+      "notes": "picker / span",
+      "alt": ""
+    },
+    {
+      "field": "picker.text.034",
+      "type": "TEXT",
+      "value": "Clear",
+      "notes": "picker / button",
+      "alt": ""
+    },
+    {
+      "field": "picker.text.035",
+      "type": "TEXT",
+      "value": "Compare selected",
+      "notes": "picker / button",
+      "alt": ""
+    },
+    {
+      "field": "results.text.001",
+      "type": "TEXT",
+      "value": "SIDE-BY-SIDE, SIMPLIFIED",
+      "notes": "results / p",
+      "alt": ""
+    },
+    {
+      "field": "results.h2.001",
+      "type": "TEXT",
+      "value": "What matters most to you?",
+      "notes": "results / h2",
+      "alt": ""
+    },
+    {
+      "field": "results.text.002",
+      "type": "TEXT",
+      "value": "Select plans above to see a personalized comparison. On a phone, swipe the table sideways to view all your choices.",
+      "notes": "results / p",
+      "alt": ""
+    },
+    {
+      "field": "results.text.003",
+      "type": "TEXT",
+      "value": "What's included",
+      "notes": "results / th",
+      "alt": ""
+    },
+    {
+      "field": "results.text.004",
+      "type": "TEXT",
+      "value": "Choose a plan above",
+      "notes": "results / th",
+      "alt": ""
+    },
+    {
+      "field": "results.text.005",
+      "type": "TEXT",
+      "value": "Plan benefits",
+      "notes": "results / th",
+      "alt": ""
+    },
+    {
+      "field": "results.text.006",
+      "type": "TEXT",
+      "value": "Choose up to four plans to see their features.",
+      "notes": "results / td",
+      "alt": ""
+    },
+    {
+      "field": "results.a.001",
+      "type": "TEXT",
+      "value": "Explore MATRIX memberships",
+      "notes": "results / a",
+      "alt": ""
+    },
+    {
+      "field": "results.text.007",
+      "type": "TEXT",
+      "value": "All selections are for comparison only. Full membership terms are shown during enrollment. Clinician services are provided by independent licensed providers; MATRIX in-studio services are nonmedical. For emergencies, call 911.",
+      "notes": "results / p",
+      "alt": ""
+    },
+    {
+      "field": "close.text.001",
+      "type": "TEXT",
+      "value": "WELLNESS, YOUR WAY",
+      "notes": "close / p",
+      "alt": ""
+    },
+    {
+      "field": "close.h2.001",
+      "type": "TEXT",
+      "value": "Find your fit. Feel the difference.",
+      "notes": "close / h2",
+      "alt": ""
+    },
+    {
+      "field": "close.text.002",
+      "type": "TEXT",
+      "value": "Explore your favorite options, then start with the MATRIX membership that suits your life.",
+      "notes": "close / p",
+      "alt": ""
+    },
+    {
+      "field": "close.a.001",
+      "type": "TEXT",
+      "value": "Explore memberships",
+      "notes": "close / a",
+      "alt": ""
+    },
+    {
+      "field": "close.a.002",
+      "type": "TEXT",
+      "value": "Back to care options",
+      "notes": "close / a",
+      "alt": ""
+    },
+    {
+      "field": "links.001",
+      "type": "URL",
+      "value": "/health-wellness",
+      "notes": "Link / ",
+      "alt": ""
+    },
+    {
+      "field": "links.002",
+      "type": "URL",
+      "value": "#mvc-picker",
+      "notes": "Link / Choose plans to compare",
+      "alt": ""
+    },
+    {
+      "field": "links.003",
+      "type": "URL",
+      "value": "/virtual-care-options",
+      "notes": "Link / Explore care pathways",
+      "alt": ""
+    },
+    {
+      "field": "links.004",
+      "type": "URL",
+      "value": "/virtual-care#mw-memberships",
+      "notes": "Link / Explore MATRIX memberships",
+      "alt": ""
+    },
+    {
+      "field": "links.005",
+      "type": "URL",
+      "value": "/virtual-care#mw-memberships",
+      "notes": "Link / Explore memberships",
+      "alt": ""
+    },
+    {
+      "field": "links.006",
+      "type": "URL",
+      "value": "/virtual-care-options",
+      "notes": "Link / Back to care options",
+      "alt": ""
+    },
+    {
+      "field": "images.001.src",
+      "type": "URL",
+      "value": "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@081916e87081c01eb5a6a90764a70fa856d14eae/pages/wellness/mywellness-public/review-3-turquoise-2026-12-09/assets/matrix-wellness-gold-original.png",
+      "notes": "Approved MATRIX original logo",
+      "alt": ""
+    },
+    {
+      "field": "images.001.alt",
+      "type": "TEXT",
+      "value": "MATRIX Wellness & Health original gold molecule logo",
+      "notes": "Logo alternate text",
+      "alt": ""
+    }
+  ]
+}
