@@ -1,0 +1,1287 @@
+{
+  "page": "virtual-care-options",
+  "version": "guide-r2",
+  "fields": [
+    {
+      "field": "guide.text.001",
+      "type": "TEXT",
+      "value": "MATRIX MYWELLNESS   /   YOUR CARE OPTIONS",
+      "alt": "",
+      "notes": "Guide and navigation / p"
+    },
+    {
+      "field": "guide.h1.001",
+      "type": "TEXT",
+      "value": "Virtual care for everyday health, skin and mental well-being.",
+      "alt": "",
+      "notes": "Guide and navigation / h1"
+    },
+    {
+      "field": "guide.text.002",
+      "type": "TEXT",
+      "value": "Finding the right care shouldn't mean sorting through insurance surprises.",
+      "alt": "",
+      "notes": "Guide and navigation / p"
+    },
+    {
+      "field": "guide.text.003",
+      "type": "TEXT",
+      "value": "Explore primary care, non-emergency urgent care, dermatology, and mental health options designed for real life. Whether you're uninsured, managing a high deductible, or just want care that fits your schedule, you can find your path through MATRIX.",
+      "alt": "",
+      "notes": "Guide and navigation / p"
+    },
+    {
+      "field": "guide.a.001",
+      "type": "TEXT",
+      "value": "Explore care options",
+      "alt": "",
+      "notes": "Guide and navigation / a"
+    },
+    {
+      "field": "guide.a.002",
+      "type": "TEXT",
+      "value": "Compare plans",
+      "alt": "",
+      "notes": "Guide and navigation / a"
+    },
+    {
+      "field": "guide.text.004",
+      "type": "TEXT",
+      "value": "A seamless connection between your wellness goals and our Salem, Wisconsin studio.",
+      "alt": "",
+      "notes": "Guide and navigation / p"
+    },
+    {
+      "field": "guide.a.003",
+      "type": "TEXT",
+      "value": "Primary care",
+      "alt": "",
+      "notes": "Guide and navigation / a"
+    },
+    {
+      "field": "guide.a.004",
+      "type": "TEXT",
+      "value": "Urgent care",
+      "alt": "",
+      "notes": "Guide and navigation / a"
+    },
+    {
+      "field": "guide.a.005",
+      "type": "TEXT",
+      "value": "Dermatology",
+      "alt": "",
+      "notes": "Guide and navigation / a"
+    },
+    {
+      "field": "guide.a.006",
+      "type": "TEXT",
+      "value": "Mental health",
+      "alt": "",
+      "notes": "Guide and navigation / a"
+    },
+    {
+      "field": "guide.a.007",
+      "type": "TEXT",
+      "value": "MATRIX + care",
+      "alt": "",
+      "notes": "Guide and navigation / a"
+    },
+    {
+      "field": "guide.a.008",
+      "type": "TEXT",
+      "value": "Compare plans",
+      "alt": "",
+      "notes": "Guide and navigation / a"
+    },
+    {
+      "field": "guide.text.005",
+      "type": "TEXT",
+      "value": "REAL OPTIONS, CLEAR EXPECTATIONS",
+      "alt": "",
+      "notes": "Guide and navigation / p"
+    },
+    {
+      "field": "guide.h2.001",
+      "type": "TEXT",
+      "value": "The kind of care you can feel good about choosing.",
+      "alt": "",
+      "notes": "Guide and navigation / h2"
+    },
+    {
+      "field": "guide.text.006",
+      "type": "TEXT",
+      "value": "From an ongoing relationship with your primary care clinician to help with a sudden cold, a stubborn skin concern, or your mental well-being—explore what fits your life.",
+      "alt": "",
+      "notes": "Guide and navigation / p"
+    },
+    {
+      "field": "guide.strong.001",
+      "type": "TEXT",
+      "value": "Feel known.",
+      "alt": "",
+      "notes": "Guide and navigation / strong"
+    },
+    {
+      "field": "guide.text.007",
+      "type": "TEXT",
+      "value": "Get to know a dedicated primary care clinician who can build on your health history.",
+      "alt": "",
+      "notes": "Guide and navigation / p"
+    },
+    {
+      "field": "guide.strong.002",
+      "type": "TEXT",
+      "value": "Look after the whole you.",
+      "alt": "",
+      "notes": "Guide and navigation / strong"
+    },
+    {
+      "field": "guide.text.008",
+      "type": "TEXT",
+      "value": "Explore clinical care and in-studio skin, scalp and recovery memberships in one place.",
+      "alt": "",
+      "notes": "Guide and navigation / p"
+    },
+    {
+      "field": "guide.strong.003",
+      "type": "TEXT",
+      "value": "Make it yours.",
+      "alt": "",
+      "notes": "Guide and navigation / strong"
+    },
+    {
+      "field": "guide.text.009",
+      "type": "TEXT",
+      "value": "Compare your options, choose a plan, and get started when you're ready.",
+      "alt": "",
+      "notes": "Guide and navigation / p"
+    },
+    {
+      "field": "primary.text.001",
+      "type": "TEXT",
+      "value": "01 / EVERYDAY HEALTH",
+      "alt": "",
+      "notes": "Primary Care / p"
+    },
+    {
+      "field": "primary.text.002",
+      "type": "TEXT",
+      "value": "CARE FOR THE QUESTIONS THAT KEEP COMING UP",
+      "alt": "",
+      "notes": "Primary Care / p"
+    },
+    {
+      "field": "primary.h2.001",
+      "type": "TEXT",
+      "value": "Primary Care",
+      "alt": "",
+      "notes": "Primary Care / h2"
+    },
+    {
+      "field": "primary.text.003",
+      "type": "TEXT",
+      "value": "A clinician who knows your name—and your health story.",
+      "alt": "",
+      "notes": "Primary Care / p"
+    },
+    {
+      "field": "primary.text.004",
+      "type": "TEXT",
+      "value": "Build a genuine, ongoing connection with a dedicated primary care clinician, rather than starting from scratch with a different person each time. Get help with routine health, preventive wellness, follow-ups and long-term concerns.",
+      "alt": "",
+      "notes": "Primary Care / p"
+    },
+    {
+      "field": "primary.span.001",
+      "type": "TEXT",
+      "value": "PRIMARY CARE MEMBERSHIP",
+      "alt": "",
+      "notes": "Primary Care / span"
+    },
+    {
+      "field": "primary.span.002",
+      "type": "TEXT",
+      "value": "$69",
+      "alt": "",
+      "notes": "Primary Care / span"
+    },
+    {
+      "field": "primary.text.005",
+      "type": "TEXT",
+      "value": "/ month",
+      "alt": "",
+      "notes": "Primary Care / p"
+    },
+    {
+      "field": "primary.text.006",
+      "type": "TEXT",
+      "value": "Dedicated clinician relationship • Care coordination • Lab orders and results review",
+      "alt": "",
+      "notes": "Primary Care / p"
+    },
+    {
+      "field": "primary.a.001",
+      "type": "TEXT",
+      "value": "Choose a MATRIX access option",
+      "alt": "",
+      "notes": "Primary Care / a"
+    },
+    {
+      "field": "primary.h3.001",
+      "type": "TEXT",
+      "value": "How it works",
+      "alt": "",
+      "notes": "Primary Care / h3"
+    },
+    {
+      "field": "primary.text.007",
+      "type": "TEXT",
+      "value": "Complete a short health profile, connect with your dedicated clinician and continue care over time. Your provider can discuss preventive health, order or review laboratory work, and prescribe when medically appropriate.",
+      "alt": "",
+      "notes": "Primary Care / p"
+    },
+    {
+      "field": "primary.text.008",
+      "type": "TEXT",
+      "value": "For eligible family primary care memberships, ask about the included annual wellness laboratory benefit.",
+      "alt": "",
+      "notes": "Primary Care / p"
+    },
+    {
+      "field": "primary.h3.002",
+      "type": "TEXT",
+      "value": "Who it may suit",
+      "alt": "",
+      "notes": "Primary Care / h3"
+    },
+    {
+      "field": "primary.text.009",
+      "type": "TEXT",
+      "value": "A great fit when you want continuity, ongoing health guidance, and convenient care even if you have a high deductible or no insurance.",
+      "alt": "",
+      "notes": "Primary Care / p"
+    },
+    {
+      "field": "urgent.text.001",
+      "type": "TEXT",
+      "value": "02 / NON-EMERGENCY SUPPORT",
+      "alt": "",
+      "notes": "Urgent Care / p"
+    },
+    {
+      "field": "urgent.text.002",
+      "type": "TEXT",
+      "value": "WHEN SOMETHING COMES UP",
+      "alt": "",
+      "notes": "Urgent Care / p"
+    },
+    {
+      "field": "urgent.h2.001",
+      "type": "TEXT",
+      "value": "Urgent Care",
+      "alt": "",
+      "notes": "Urgent Care / h2"
+    },
+    {
+      "field": "urgent.text.003",
+      "type": "TEXT",
+      "value": "A simpler way to get help when something comes up.",
+      "alt": "",
+      "notes": "Urgent Care / p"
+    },
+    {
+      "field": "urgent.text.004",
+      "type": "TEXT",
+      "value": "From sinus concerns and common colds to minor flare-ups, explore clinician-led virtual urgent care for appropriate non-emergency needs—wherever you are eligible for care.",
+      "alt": "",
+      "notes": "Urgent Care / p"
+    },
+    {
+      "field": "urgent.span.001",
+      "type": "TEXT",
+      "value": "URGENT CARE MEMBERSHIP",
+      "alt": "",
+      "notes": "Urgent Care / span"
+    },
+    {
+      "field": "urgent.span.002",
+      "type": "TEXT",
+      "value": "$40",
+      "alt": "",
+      "notes": "Urgent Care / span"
+    },
+    {
+      "field": "urgent.text.005",
+      "type": "TEXT",
+      "value": "/ month",
+      "alt": "",
+      "notes": "Urgent Care / p"
+    },
+    {
+      "field": "urgent.text.006",
+      "type": "TEXT",
+      "value": "Convenient support • Common non-emergency concerns • Care on your schedule",
+      "alt": "",
+      "notes": "Urgent Care / p"
+    },
+    {
+      "field": "urgent.a.001",
+      "type": "TEXT",
+      "value": "See MATRIX membership access",
+      "alt": "",
+      "notes": "Urgent Care / a"
+    },
+    {
+      "field": "urgent.h3.001",
+      "type": "TEXT",
+      "value": "How it works",
+      "alt": "",
+      "notes": "Urgent Care / h3"
+    },
+    {
+      "field": "urgent.text.007",
+      "type": "TEXT",
+      "value": "Tell the care team what is happening and connect through the available telehealth option. A clinician evaluates your concerns and recommends next steps, including prescriptions when appropriate.",
+      "alt": "",
+      "notes": "Urgent Care / p"
+    },
+    {
+      "field": "urgent.h3.002",
+      "type": "TEXT",
+      "value": "Who it may suit",
+      "alt": "",
+      "notes": "Urgent Care / h3"
+    },
+    {
+      "field": "urgent.text.008",
+      "type": "TEXT",
+      "value": "A useful option for people who want to avoid unnecessary waiting-room visits for common, non-emergency concerns.",
+      "alt": "",
+      "notes": "Urgent Care / p"
+    },
+    {
+      "field": "urgent.strong.001",
+      "type": "TEXT",
+      "value": "For emergencies, call 911.",
+      "alt": "",
+      "notes": "Urgent Care / strong"
+    },
+    {
+      "field": "urgent.text.009",
+      "type": "TEXT",
+      "value": "Chest pain, severe trouble breathing, stroke symptoms or another possible emergency require immediate emergency care—not this virtual pathway.",
+      "alt": "",
+      "notes": "Urgent Care / div"
+    },
+    {
+      "field": "derm.text.001",
+      "type": "TEXT",
+      "value": "03 / SKIN & SCALP HEALTH",
+      "alt": "",
+      "notes": "Dermatology / p"
+    },
+    {
+      "field": "derm.text.002",
+      "type": "TEXT",
+      "value": "YOUR SKIN HAS A STORY, TOO",
+      "alt": "",
+      "notes": "Dermatology / p"
+    },
+    {
+      "field": "derm.h2.001",
+      "type": "TEXT",
+      "value": "Dermatology",
+      "alt": "",
+      "notes": "Dermatology / h2"
+    },
+    {
+      "field": "derm.text.003",
+      "type": "TEXT",
+      "value": "Care for your skin, hair and scalp—beyond the surface.",
+      "alt": "",
+      "notes": "Dermatology / p"
+    },
+    {
+      "field": "derm.text.004",
+      "type": "TEXT",
+      "value": "From acne and rashes to hair shedding and scalp concerns, get guidance from licensed clinicians. Bring clinical insight together with the facial and head spa rituals you love at MATRIX.",
+      "alt": "",
+      "notes": "Dermatology / p"
+    },
+    {
+      "field": "derm.span.001",
+      "type": "TEXT",
+      "value": "DERMATOLOGY MEMBERSHIP",
+      "alt": "",
+      "notes": "Dermatology / span"
+    },
+    {
+      "field": "derm.span.002",
+      "type": "TEXT",
+      "value": "$43.99",
+      "alt": "",
+      "notes": "Dermatology / span"
+    },
+    {
+      "field": "derm.text.005",
+      "type": "TEXT",
+      "value": "/ month",
+      "alt": "",
+      "notes": "Dermatology / p"
+    },
+    {
+      "field": "derm.text.006",
+      "type": "TEXT",
+      "value": "Acne, skin and scalp concerns • Virtual case reviews • Clinical guidance",
+      "alt": "",
+      "notes": "Dermatology / p"
+    },
+    {
+      "field": "derm.a.001",
+      "type": "TEXT",
+      "value": "Explore Skin & Scalp memberships",
+      "alt": "",
+      "notes": "Dermatology / a"
+    },
+    {
+      "field": "derm.a.002",
+      "type": "TEXT",
+      "value": "See in-studio facials",
+      "alt": "",
+      "notes": "Dermatology / a"
+    },
+    {
+      "field": "derm.h3.001",
+      "type": "TEXT",
+      "value": "How it works",
+      "alt": "",
+      "notes": "Dermatology / h3"
+    },
+    {
+      "field": "derm.text.007",
+      "type": "TEXT",
+      "value": "Share your concern, and clear photos when requested. A licensed clinician reviews the information and discusses appropriate treatment or follow-up options.",
+      "alt": "",
+      "notes": "Dermatology / p"
+    },
+    {
+      "field": "derm.h3.002",
+      "type": "TEXT",
+      "value": "Who it may suit",
+      "alt": "",
+      "notes": "Dermatology / h3"
+    },
+    {
+      "field": "derm.text.008",
+      "type": "TEXT",
+      "value": "A natural fit if you want to address skin or scalp concerns alongside your esthetic and wellness routine.",
+      "alt": "",
+      "notes": "Dermatology / p"
+    },
+    {
+      "field": "mental.text.001",
+      "type": "TEXT",
+      "value": "04 / EMOTIONAL WELL-BEING",
+      "alt": "",
+      "notes": "Mental Health & Counseling / p"
+    },
+    {
+      "field": "mental.text.002",
+      "type": "TEXT",
+      "value": "SUPPORT FOR THE THINGS YOU CARRY",
+      "alt": "",
+      "notes": "Mental Health & Counseling / p"
+    },
+    {
+      "field": "mental.h2.001",
+      "type": "TEXT",
+      "value": "Mental Health & Counseling",
+      "alt": "",
+      "notes": "Mental Health & Counseling / h2"
+    },
+    {
+      "field": "mental.text.003",
+      "type": "TEXT",
+      "value": "Support for the things you carry.",
+      "alt": "",
+      "notes": "Mental Health & Counseling / p"
+    },
+    {
+      "field": "mental.text.004",
+      "type": "TEXT",
+      "value": "Explore approachable virtual options for stress, anxiety and emotional well-being, alongside your overall wellness routine.",
+      "alt": "",
+      "notes": "Mental Health & Counseling / p"
+    },
+    {
+      "field": "mental.span.001",
+      "type": "TEXT",
+      "value": "MENTAL HEALTH MEMBERSHIP",
+      "alt": "",
+      "notes": "Mental Health & Counseling / span"
+    },
+    {
+      "field": "mental.span.002",
+      "type": "TEXT",
+      "value": "$39",
+      "alt": "",
+      "notes": "Mental Health & Counseling / span"
+    },
+    {
+      "field": "mental.text.005",
+      "type": "TEXT",
+      "value": "/ month",
+      "alt": "",
+      "notes": "Mental Health & Counseling / p"
+    },
+    {
+      "field": "mental.text.006",
+      "type": "TEXT",
+      "value": "Emotional health • Counseling resources • Behavioral health options",
+      "alt": "",
+      "notes": "Mental Health & Counseling / p"
+    },
+    {
+      "field": "mental.a.001",
+      "type": "TEXT",
+      "value": "Explore wellness access",
+      "alt": "",
+      "notes": "Mental Health & Counseling / a"
+    },
+    {
+      "field": "mental.h3.001",
+      "type": "TEXT",
+      "value": "How it works",
+      "alt": "",
+      "notes": "Mental Health & Counseling / h3"
+    },
+    {
+      "field": "mental.text.007",
+      "type": "TEXT",
+      "value": "Explore available care services, complete a private intake and connect with the appropriate clinician or counseling resource for your needs.",
+      "alt": "",
+      "notes": "Mental Health & Counseling / p"
+    },
+    {
+      "field": "mental.h3.002",
+      "type": "TEXT",
+      "value": "Who it may suit",
+      "alt": "",
+      "notes": "Mental Health & Counseling / h3"
+    },
+    {
+      "field": "mental.text.008",
+      "type": "TEXT",
+      "value": "For people who want more accessible conversations about stress, anxiety and ongoing emotional wellness.",
+      "alt": "",
+      "notes": "Mental Health & Counseling / p"
+    },
+    {
+      "field": "mental.strong.001",
+      "type": "TEXT",
+      "value": "If you are in immediate danger, call 911.",
+      "alt": "",
+      "notes": "Mental Health & Counseling / strong"
+    },
+    {
+      "field": "mental.text.009",
+      "type": "TEXT",
+      "value": "In the U.S., call or text",
+      "alt": "",
+      "notes": "Mental Health & Counseling / div"
+    },
+    {
+      "field": "mental.a.002",
+      "type": "TEXT",
+      "value": "988",
+      "alt": "",
+      "notes": "Mental Health & Counseling / a"
+    },
+    {
+      "field": "mental.text.010",
+      "type": "TEXT",
+      "value": "for the Suicide & Crisis Lifeline.",
+      "alt": "",
+      "notes": "Mental Health & Counseling / div"
+    },
+    {
+      "field": "combos.text.001",
+      "type": "TEXT",
+      "value": "MORE THAN A PORTAL",
+      "alt": "",
+      "notes": "MATRIX Studio + Care Memberships / p"
+    },
+    {
+      "field": "combos.h2.001",
+      "type": "TEXT",
+      "value": "MATRIX Studio + Care Memberships",
+      "alt": "",
+      "notes": "MATRIX Studio + Care Memberships / h2"
+    },
+    {
+      "field": "combos.text.002",
+      "type": "TEXT",
+      "value": "Explore the MATRIX plan that fits your lifestyle—from annual wellness access to regular recovery, facials, and head spa rituals in Salem, Wisconsin.",
+      "alt": "",
+      "notes": "MATRIX Studio + Care Memberships / p"
+    },
+    {
+      "field": "combos.text.003",
+      "type": "TEXT",
+      "value": "ACCESS ONLY",
+      "alt": "",
+      "notes": "MATRIX Studio + Care Memberships / p"
+    },
+    {
+      "field": "combos.h3.001",
+      "type": "TEXT",
+      "value": "Annual Wellness Portal Pass",
+      "alt": "",
+      "notes": "MATRIX Studio + Care Memberships / h3"
+    },
+    {
+      "field": "combos.strong.001",
+      "type": "TEXT",
+      "value": "$99",
+      "alt": "",
+      "notes": "MATRIX Studio + Care Memberships / strong"
+    },
+    {
+      "field": "combos.text.004",
+      "type": "TEXT",
+      "value": "/ year",
+      "alt": "",
+      "notes": "MATRIX Studio + Care Memberships / p"
+    },
+    {
+      "field": "combos.li.001",
+      "type": "TEXT",
+      "value": "Explore virtual care pathways and MATRIX Dispensary access",
+      "alt": "",
+      "notes": "MATRIX Studio + Care Memberships / li"
+    },
+    {
+      "field": "combos.li.002",
+      "type": "TEXT",
+      "value": "One complimentary Hands-Free Biotech Circuit per annual term",
+      "alt": "",
+      "notes": "MATRIX Studio + Care Memberships / li"
+    },
+    {
+      "field": "combos.li.003",
+      "type": "TEXT",
+      "value": "No monthly studio membership or monthly treatment credits",
+      "alt": "",
+      "notes": "MATRIX Studio + Care Memberships / li"
+    },
+    {
+      "field": "combos.text.005",
+      "type": "TEXT",
+      "value": "A flexible way to explore the MATRIX wellness ecosystem.",
+      "alt": "",
+      "notes": "MATRIX Studio + Care Memberships / p"
+    },
+    {
+      "field": "combos.a.001",
+      "type": "TEXT",
+      "value": "Explore Annual Pass",
+      "alt": "",
+      "notes": "MATRIX Studio + Care Memberships / a"
+    },
+    {
+      "field": "combos.text.006",
+      "type": "TEXT",
+      "value": "RECOVERY & ROUTINE",
+      "alt": "",
+      "notes": "MATRIX Studio + Care Memberships / p"
+    },
+    {
+      "field": "combos.h3.002",
+      "type": "TEXT",
+      "value": "Metabolic, Lymph & Nervous System Reset",
+      "alt": "",
+      "notes": "MATRIX Studio + Care Memberships / h3"
+    },
+    {
+      "field": "combos.strong.002",
+      "type": "TEXT",
+      "value": "$99",
+      "alt": "",
+      "notes": "MATRIX Studio + Care Memberships / strong"
+    },
+    {
+      "field": "combos.text.007",
+      "type": "TEXT",
+      "value": "/ month",
+      "alt": "",
+      "notes": "MATRIX Studio + Care Memberships / p"
+    },
+    {
+      "field": "combos.li.004",
+      "type": "TEXT",
+      "value": "Four Hands-Free Biotech Circuit sessions each month",
+      "alt": "",
+      "notes": "MATRIX Studio + Care Memberships / li"
+    },
+    {
+      "field": "combos.li.005",
+      "type": "TEXT",
+      "value": "Member dispensary and wellness collection benefits",
+      "alt": "",
+      "notes": "MATRIX Studio + Care Memberships / li"
+    },
+    {
+      "field": "combos.li.006",
+      "type": "TEXT",
+      "value": "Explore virtual care options through your member experience",
+      "alt": "",
+      "notes": "MATRIX Studio + Care Memberships / li"
+    },
+    {
+      "field": "combos.text.008",
+      "type": "TEXT",
+      "value": "A practical routine for recovery, movement and feeling more balanced.",
+      "alt": "",
+      "notes": "MATRIX Studio + Care Memberships / p"
+    },
+    {
+      "field": "combos.a.002",
+      "type": "TEXT",
+      "value": "Explore Reset Membership",
+      "alt": "",
+      "notes": "MATRIX Studio + Care Memberships / a"
+    },
+    {
+      "field": "combos.text.009",
+      "type": "TEXT",
+      "value": "SKIN + CLINICAL OPTIONS",
+      "alt": "",
+      "notes": "MATRIX Studio + Care Memberships / p"
+    },
+    {
+      "field": "combos.h3.003",
+      "type": "TEXT",
+      "value": "Skin, Cellular & Dermatology Collective",
+      "alt": "",
+      "notes": "MATRIX Studio + Care Memberships / h3"
+    },
+    {
+      "field": "combos.strong.003",
+      "type": "TEXT",
+      "value": "$149",
+      "alt": "",
+      "notes": "MATRIX Studio + Care Memberships / strong"
+    },
+    {
+      "field": "combos.text.010",
+      "type": "TEXT",
+      "value": "/ month",
+      "alt": "",
+      "notes": "MATRIX Studio + Care Memberships / p"
+    },
+    {
+      "field": "combos.li.007",
+      "type": "TEXT",
+      "value": "One 60-minute Custom Facial each month at MATRIX",
+      "alt": "",
+      "notes": "MATRIX Studio + Care Memberships / li"
+    },
+    {
+      "field": "combos.li.008",
+      "type": "TEXT",
+      "value": "Two monthly Hands-Free Biotech Boosters",
+      "alt": "",
+      "notes": "MATRIX Studio + Care Memberships / li"
+    },
+    {
+      "field": "combos.li.009",
+      "type": "TEXT",
+      "value": "Virtual dermatology member benefits",
+      "alt": "",
+      "notes": "MATRIX Studio + Care Memberships / li"
+    },
+    {
+      "field": "combos.text.011",
+      "type": "TEXT",
+      "value": "Bring clinical skin insight together with your monthly facial ritual.",
+      "alt": "",
+      "notes": "MATRIX Studio + Care Memberships / p"
+    },
+    {
+      "field": "combos.a.003",
+      "type": "TEXT",
+      "value": "Explore Skin Collective",
+      "alt": "",
+      "notes": "MATRIX Studio + Care Memberships / a"
+    },
+    {
+      "field": "combos.text.012",
+      "type": "TEXT",
+      "value": "SCALP + CLINICAL OPTIONS",
+      "alt": "",
+      "notes": "MATRIX Studio + Care Memberships / p"
+    },
+    {
+      "field": "combos.h3.004",
+      "type": "TEXT",
+      "value": "Scalp, Hair & Nervous System Ritual",
+      "alt": "",
+      "notes": "MATRIX Studio + Care Memberships / h3"
+    },
+    {
+      "field": "combos.strong.004",
+      "type": "TEXT",
+      "value": "$179",
+      "alt": "",
+      "notes": "MATRIX Studio + Care Memberships / strong"
+    },
+    {
+      "field": "combos.text.013",
+      "type": "TEXT",
+      "value": "/ month",
+      "alt": "",
+      "notes": "MATRIX Studio + Care Memberships / p"
+    },
+    {
+      "field": "combos.li.010",
+      "type": "TEXT",
+      "value": "One 60-minute Signature Japanese Head Spa monthly",
+      "alt": "",
+      "notes": "MATRIX Studio + Care Memberships / li"
+    },
+    {
+      "field": "combos.li.011",
+      "type": "TEXT",
+      "value": "Two monthly Hands-Free Biotech sessions",
+      "alt": "",
+      "notes": "MATRIX Studio + Care Memberships / li"
+    },
+    {
+      "field": "combos.li.012",
+      "type": "TEXT",
+      "value": "Virtual hair, scalp and dermatology member benefits",
+      "alt": "",
+      "notes": "MATRIX Studio + Care Memberships / li"
+    },
+    {
+      "field": "combos.text.014",
+      "type": "TEXT",
+      "value": "A complete ritual for scalp, hair and nervous system wellness.",
+      "alt": "",
+      "notes": "MATRIX Studio + Care Memberships / p"
+    },
+    {
+      "field": "combos.a.004",
+      "type": "TEXT",
+      "value": "Explore Scalp Ritual",
+      "alt": "",
+      "notes": "MATRIX Studio + Care Memberships / a"
+    },
+    {
+      "field": "combos.text.015",
+      "type": "TEXT",
+      "value": "Choose your commitment: 12 months with no entry fee, 6 months with a $49 entry fee, 3 months with a $74 entry fee, or month-to-month with a $99 entry fee. Your selected plan details are shown during enrollment.",
+      "alt": "",
+      "notes": "MATRIX Studio + Care Memberships / p"
+    },
+    {
+      "field": "combos.text.016",
+      "type": "TEXT",
+      "value": "A SIMPLE PLACE TO START",
+      "alt": "",
+      "notes": "MATRIX Studio + Care Memberships / p"
+    },
+    {
+      "field": "combos.h3.005",
+      "type": "TEXT",
+      "value": "How getting started works",
+      "alt": "",
+      "notes": "MATRIX Studio + Care Memberships / h3"
+    },
+    {
+      "field": "combos.strong.005",
+      "type": "TEXT",
+      "value": "Explore your options.",
+      "alt": "",
+      "notes": "MATRIX Studio + Care Memberships / strong"
+    },
+    {
+      "field": "combos.span.001",
+      "type": "TEXT",
+      "value": "Browse care and wellness paths that support your goals.",
+      "alt": "",
+      "notes": "MATRIX Studio + Care Memberships / span"
+    },
+    {
+      "field": "combos.strong.006",
+      "type": "TEXT",
+      "value": "Find the right plan.",
+      "alt": "",
+      "notes": "MATRIX Studio + Care Memberships / strong"
+    },
+    {
+      "field": "combos.span.002",
+      "type": "TEXT",
+      "value": "See what is included and compare up to four at a time.",
+      "alt": "",
+      "notes": "MATRIX Studio + Care Memberships / span"
+    },
+    {
+      "field": "combos.strong.007",
+      "type": "TEXT",
+      "value": "Join MATRIX.",
+      "alt": "",
+      "notes": "MATRIX Studio + Care Memberships / strong"
+    },
+    {
+      "field": "combos.span.003",
+      "type": "TEXT",
+      "value": "Sign up securely and start enjoying your MATRIX benefits.",
+      "alt": "",
+      "notes": "MATRIX Studio + Care Memberships / span"
+    },
+    {
+      "field": "combos.a.005",
+      "type": "TEXT",
+      "value": "Compare all plans →",
+      "alt": "",
+      "notes": "MATRIX Studio + Care Memberships / a"
+    },
+    {
+      "field": "combos.text.017",
+      "type": "TEXT",
+      "value": "QUESTIONS WORTH ASKING",
+      "alt": "",
+      "notes": "MATRIX Studio + Care Memberships / p"
+    },
+    {
+      "field": "combos.h3.006",
+      "type": "TEXT",
+      "value": "Virtual care, answered simply",
+      "alt": "",
+      "notes": "MATRIX Studio + Care Memberships / h3"
+    },
+    {
+      "field": "combos.summary.001",
+      "type": "TEXT",
+      "value": "Can I explore care without using health insurance?",
+      "alt": "",
+      "notes": "MATRIX Studio + Care Memberships / summary"
+    },
+    {
+      "field": "combos.text.018",
+      "type": "TEXT",
+      "value": "Yes. MATRIX helps you explore self-pay virtual care pathways alongside your wellness memberships. Each option has its own services and eligibility.",
+      "alt": "",
+      "notes": "MATRIX Studio + Care Memberships / p"
+    },
+    {
+      "field": "combos.summary.002",
+      "type": "TEXT",
+      "value": "Can I join MATRIX without a monthly studio commitment?",
+      "alt": "",
+      "notes": "MATRIX Studio + Care Memberships / summary"
+    },
+    {
+      "field": "combos.text.019",
+      "type": "TEXT",
+      "value": "Yes. The Annual Wellness Portal Pass is $99 per year and includes access to the MATRIX wellness ecosystem, a complimentary annual Hands-Free Biotech Circuit, and available virtual care pathways.",
+      "alt": "",
+      "notes": "MATRIX Studio + Care Memberships / p"
+    },
+    {
+      "field": "combos.summary.003",
+      "type": "TEXT",
+      "value": "What is included with the Skin and Scalp memberships?",
+      "alt": "",
+      "notes": "MATRIX Studio + Care Memberships / summary"
+    },
+    {
+      "field": "combos.text.020",
+      "type": "TEXT",
+      "value": "Skin Collective includes a monthly Custom Facial, two Hands-Free Biotech Boosters, and virtual dermatology member benefits. Scalp Ritual includes a monthly Signature Japanese Head Spa, two Biotech sessions, and hair, scalp and dermatology member benefits.",
+      "alt": "",
+      "notes": "MATRIX Studio + Care Memberships / p"
+    },
+    {
+      "field": "combos.summary.004",
+      "type": "TEXT",
+      "value": "Can I use HSA or FSA funds for virtual care?",
+      "alt": "",
+      "notes": "MATRIX Studio + Care Memberships / summary"
+    },
+    {
+      "field": "combos.text.021",
+      "type": "TEXT",
+      "value": "HSA/FSA eligibility depends on the qualifying medical service and your account rules. Check with your plan administrator for the specific expense.",
+      "alt": "",
+      "notes": "MATRIX Studio + Care Memberships / p"
+    },
+    {
+      "field": "combos.summary.005",
+      "type": "TEXT",
+      "value": "Can my primary care clinician order labs and prescriptions?",
+      "alt": "",
+      "notes": "MATRIX Studio + Care Memberships / summary"
+    },
+    {
+      "field": "combos.text.022",
+      "type": "TEXT",
+      "value": "Yes, when medically appropriate. Primary Care offers a dedicated provider relationship, lab ordering and results review, and coordinated ongoing care. Some family plans include an annual wellness lab benefit.",
+      "alt": "",
+      "notes": "MATRIX Studio + Care Memberships / p"
+    },
+    {
+      "field": "combos.summary.006",
+      "type": "TEXT",
+      "value": "Is virtual urgent care right for an emergency?",
+      "alt": "",
+      "notes": "MATRIX Studio + Care Memberships / summary"
+    },
+    {
+      "field": "combos.text.023",
+      "type": "TEXT",
+      "value": "No. If you may be having a medical emergency, call 911 or seek emergency care immediately. Virtual urgent care is for appropriate non-emergency concerns.",
+      "alt": "",
+      "notes": "MATRIX Studio + Care Memberships / p"
+    },
+    {
+      "field": "combos.summary.007",
+      "type": "TEXT",
+      "value": "What types of mental health support can I explore?",
+      "alt": "",
+      "notes": "MATRIX Studio + Care Memberships / summary"
+    },
+    {
+      "field": "combos.text.024",
+      "type": "TEXT",
+      "value": "Explore behavioral health, counseling resources, and available professional consultations. The exact services depend on the care option you select.",
+      "alt": "",
+      "notes": "MATRIX Studio + Care Memberships / p"
+    },
+    {
+      "field": "combos.summary.008",
+      "type": "TEXT",
+      "value": "Where are MATRIX studio appointments held?",
+      "alt": "",
+      "notes": "MATRIX Studio + Care Memberships / summary"
+    },
+    {
+      "field": "combos.text.025",
+      "type": "TEXT",
+      "value": "In-person Matrix Massage & Bodywork wellness appointments are in Salem, Wisconsin, welcoming clients from Paddock Lake, Bristol, Twin Lakes, Kenosha and surrounding communities. Virtual medical care is provided separately by licensed clinicians where available.",
+      "alt": "",
+      "notes": "MATRIX Studio + Care Memberships / p"
+    },
+    {
+      "field": "guide.text.010",
+      "type": "TEXT",
+      "value": "WELLNESS, ON YOUR TERMS",
+      "alt": "",
+      "notes": "Guide and navigation / p"
+    },
+    {
+      "field": "guide.h2.002",
+      "type": "TEXT",
+      "value": "Know your options. Choose what feels right.",
+      "alt": "",
+      "notes": "Guide and navigation / h2"
+    },
+    {
+      "field": "guide.text.011",
+      "type": "TEXT",
+      "value": "Explore your options, compare what matters to you, and choose a MATRIX membership that fits your goals.",
+      "alt": "",
+      "notes": "Guide and navigation / p"
+    },
+    {
+      "field": "guide.a.009",
+      "type": "TEXT",
+      "value": "Compare all plans",
+      "alt": "",
+      "notes": "Guide and navigation / a"
+    },
+    {
+      "field": "guide.a.010",
+      "type": "TEXT",
+      "value": "Text MATRIX: 262-939-9325",
+      "alt": "",
+      "notes": "Guide and navigation / a"
+    },
+    {
+      "field": "guide.text.012",
+      "type": "TEXT",
+      "value": "MATRIX Massage & Bodywork offers nonmedical wellness and esthetic services in Salem, WI. Virtual clinical care is provided by independent licensed clinicians and is not health insurance. If you may be experiencing a medical emergency, call 911.",
+      "alt": "",
+      "notes": "Guide and navigation / p"
+    },
+    {
+      "field": "guide.link.001",
+      "type": "URL",
+      "value": "/health-wellness",
+      "alt": "",
+      "notes": "guide / link: "
+    },
+    {
+      "field": "guide.link.002",
+      "type": "URL",
+      "value": "#primary-care",
+      "alt": "",
+      "notes": "guide / link: Explore care options →"
+    },
+    {
+      "field": "guide.link.003",
+      "type": "URL",
+      "value": "/compare-wellness-plans",
+      "alt": "",
+      "notes": "guide / link: Compare plans"
+    },
+    {
+      "field": "guide.link.004",
+      "type": "URL",
+      "value": "#primary-care",
+      "alt": "",
+      "notes": "guide / link: Primary care"
+    },
+    {
+      "field": "guide.link.005",
+      "type": "URL",
+      "value": "#urgent-care",
+      "alt": "",
+      "notes": "guide / link: Urgent care"
+    },
+    {
+      "field": "guide.link.006",
+      "type": "URL",
+      "value": "#dermatology",
+      "alt": "",
+      "notes": "guide / link: Dermatology"
+    },
+    {
+      "field": "guide.link.007",
+      "type": "URL",
+      "value": "#mental-health",
+      "alt": "",
+      "notes": "guide / link: Mental health"
+    },
+    {
+      "field": "guide.link.008",
+      "type": "URL",
+      "value": "#combos",
+      "alt": "",
+      "notes": "guide / link: MATRIX + care"
+    },
+    {
+      "field": "guide.link.009",
+      "type": "URL",
+      "value": "/compare-wellness-plans",
+      "alt": "",
+      "notes": "guide / link: Compare plans"
+    },
+    {
+      "field": "primary.link.001",
+      "type": "URL",
+      "value": "/virtual-care#mw-memberships",
+      "alt": "",
+      "notes": "primary / link: Choose a MATRIX access option →"
+    },
+    {
+      "field": "urgent.link.001",
+      "type": "URL",
+      "value": "/virtual-care#mw-memberships",
+      "alt": "",
+      "notes": "urgent / link: See MATRIX membership access →"
+    },
+    {
+      "field": "derm.link.001",
+      "type": "URL",
+      "value": "/virtual-care#mw-memberships",
+      "alt": "",
+      "notes": "derm / link: Explore Skin & Scalp memberships →"
+    },
+    {
+      "field": "derm.link.002",
+      "type": "URL",
+      "value": "/custom-facials-salem-wi",
+      "alt": "",
+      "notes": "derm / link: See in-studio facials"
+    },
+    {
+      "field": "mental.link.001",
+      "type": "URL",
+      "value": "/virtual-care#mw-memberships",
+      "alt": "",
+      "notes": "mental / link: Explore wellness access →"
+    },
+    {
+      "field": "mental.link.002",
+      "type": "URL",
+      "value": "tel:988",
+      "alt": "",
+      "notes": "mental / link: 988"
+    },
+    {
+      "field": "combos.link.001",
+      "type": "URL",
+      "value": "/virtual-care#mw-memberships",
+      "alt": "",
+      "notes": "combos / link: Explore Annual Pass"
+    },
+    {
+      "field": "combos.link.002",
+      "type": "URL",
+      "value": "/virtual-care#mw-memberships",
+      "alt": "",
+      "notes": "combos / link: Explore Reset Membership"
+    },
+    {
+      "field": "combos.link.003",
+      "type": "URL",
+      "value": "/virtual-care#mw-memberships",
+      "alt": "",
+      "notes": "combos / link: Explore Skin Collective"
+    },
+    {
+      "field": "combos.link.004",
+      "type": "URL",
+      "value": "/virtual-care#mw-memberships",
+      "alt": "",
+      "notes": "combos / link: Explore Scalp Ritual"
+    },
+    {
+      "field": "combos.link.005",
+      "type": "URL",
+      "value": "/compare-wellness-plans",
+      "alt": "",
+      "notes": "combos / link: Compare all plans →"
+    },
+    {
+      "field": "guide.link.010",
+      "type": "URL",
+      "value": "/compare-wellness-plans",
+      "alt": "",
+      "notes": "guide / link: Compare all plans"
+    },
+    {
+      "field": "guide.link.011",
+      "type": "URL",
+      "value": "sms:+12629399325",
+      "alt": "",
+      "notes": "guide / link: Text MATRIX: 262-939-9325"
+    },
+    {
+      "field": "guide.image.001.url",
+      "type": "URL",
+      "value": "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@081916e87081c01eb5a6a90764a70fa856d14eae/pages/wellness/mywellness-public/review-3-turquoise-2026-12-09/assets/matrix-wellness-gold-original.png",
+      "alt": "",
+      "notes": "Logo image / src"
+    },
+    {
+      "field": "guide.image.001.alt",
+      "type": "TEXT",
+      "value": "MATRIX Wellness & Health original gold molecule logo",
+      "alt": "",
+      "notes": "Logo image / alt"
+    }
+  ]
+}
