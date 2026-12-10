@@ -1,0 +1,91 @@
+{
+  "sourceUrl": "https://github.com/wix-incubator/wix-code-docs/blob/master/wix-pricing-plans-frontend/wix-pricing-plans-frontend/CustomPurchaseFlow.service.json",
+  "sourceBlobSha": "c115f3ded6471d8570765c6f6632239b5bfa2bf6",
+  "module": "wix-pricing-plans-frontend",
+  "method": "customPurchaseFlow.navigateToCheckout",
+  "types": [
+    {
+      "name": "CheckoutOptions",
+      "members": [
+        {
+          "name": "planId",
+          "type": "string",
+          "doc": "Selected pricing plan ID."
+        },
+        {
+          "name": "minStartDate",
+          "type": "string",
+          "doc": "Earliest date the selected plan can start in `yyyy-MM-dd` format.",
+          "optional": true
+        },
+        {
+          "name": "maxStartDate",
+          "type": "string",
+          "doc": "Latest date the selected plan can start in `yyyy-MM-dd` format.",
+          "optional": true
+        },
+        {
+          "name": "thankYouPage",
+          "type": "wix-pricing-plans-frontend.CustomPurchaseFlow.ThankYouPage",
+          "doc": "The data associated with the Thank You page.",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "name": "ThankYouPage",
+      "members": [
+        {
+          "name": "content",
+          "type": "wix-pricing-plans-frontend.CustomPurchaseFlow.content",
+          "doc": "The content displayed on the Thank You page.",
+          "optional": true
+        },
+        {
+          "name": "navigation",
+          "type": "wix-pricing-plans-frontend.CustomPurchaseFlow.navigation",
+          "doc": "The page to navigate to when a user clicks the button on the Thank You Page.\nIt must be a page on a site.",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "name": "content",
+      "members": [
+        {
+          "name": "title",
+          "type": "string",
+          "doc": "Thank You page title.",
+          "optional": true
+        },
+        {
+          "name": "message",
+          "type": "string",
+          "doc": "Thank You page body.",
+          "optional": true
+        },
+        {
+          "name": "cta",
+          "type": "string",
+          "doc": "Thank You page button label.",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "name": "navigation",
+      "members": [
+        {
+          "name": "url",
+          "type": "string",
+          "doc": "URL of a page on a site. The link may be relative or a site's base URL. Examples:\n+ `/home`\n+ `https://my.wixsite.com/path`"
+        },
+        {
+          "name": "type",
+          "type": "string",
+          "doc": "Link type.\n\nSupported values:\n - `\"url\"`"
+        }
+      ]
+    }
+  ]
+}

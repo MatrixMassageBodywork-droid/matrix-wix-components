@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "runAt": "2026-12-10T00:30:45.053Z",
+  "controllerSha256": "880ae550e0f115d076336f182dd68b36bc9085b4bf1fab9eedbb959bbaef6640",
+  "checks": [
+    "Only the supported thankYouPage option changes in the existing native call",
+    "All four family branches use the correct title/message/CTA/private route",
+    "One existing session key and one existing duplicate lock are retained",
+    "Annual does not make an unverified promo claim",
+    "Metabolic describes optional Care",
+    "Preview and unreleased states never call checkout"
+  ],
+  "families": [
+    "metabolic",
+    "skin",
+    "scalp",
+    "annual"
+  ],
+  "liveWixTested": false,
+  "originalFrozenPackageChanged": false
+}

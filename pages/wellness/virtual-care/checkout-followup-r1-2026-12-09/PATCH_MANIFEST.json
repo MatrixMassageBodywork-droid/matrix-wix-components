@@ -1,0 +1,23 @@
+{
+  "status": "SOURCE_ONLY_NOT_INSTALLED",
+  "basisCommit": "e48deb1ebb6db6b1cb3b09aece7ccc16b9384689",
+  "basisPath": "pages/wellness/virtual-care/r4-2026-12-09/wix/page/WIX_PAGE_CODE.js",
+  "siteId": "cdec8df6-d518-4859-9f1e-f06bf5346d41",
+  "nativePageId": "oxim2",
+  "path": "/virtual-care",
+  "elementId": "matrixVirtualCarePage",
+  "rendererUnchanged": true,
+  "publicModulesUnchanged": true,
+  "releaseGateUnchangedFalse": true,
+  "singleSessionKey": "matrix.virtualCareSelection.v1",
+  "changes": [
+    {
+      "file": "wix/page/WIX_PAGE_CODE.js",
+      "expectedOccurrences": 1,
+      "old": "await customPurchaseFlow.navigateToCheckout({planId:target.planId});",
+      "new": "await customPurchaseFlow.navigateToCheckout({\n          planId:target.planId,\n          thankYouPage:{\n            content:{\n              title:'Welcome to Matrix. Step 1 is complete.',\n              message:target.family==='metabolic'\n                ? 'Your Matrix membership is confirmed. Open My Wellness to access your local benefits and explore optional Care activation.'\n                : 'Your Matrix enrollment is confirmed. Your next step is ready in My Wellness\u2014open your private portal to activate your care and access your member benefits.',\n              cta:'Go to Step 2: Activate Your Care'\n            },\n            navigation:{url:'/my-wellness',type:'url'}\n          }\n        });"
+    }
+  ],
+  "newControllerSha256": "880ae550e0f115d076336f182dd68b36bc9085b4bf1fab9eedbb959bbaef6640",
+  "privateHelperDisposition": "Do not install standalone frontend/matrixCheckout.js; its old second session key and duplicated plan map are superseded by this existing-controller integration."
+}
