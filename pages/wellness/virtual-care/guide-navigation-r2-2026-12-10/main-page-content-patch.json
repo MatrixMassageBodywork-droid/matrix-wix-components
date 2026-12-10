@@ -15,7 +15,7 @@
     "copy.heroPrimaryLabel": "Explore Care Options",
     "copy.heroPrimaryHref": "#mw-care",
     "copy.heroSecondaryLabel": "Compare Plans",
-    "copy.heroSecondaryHref": "/compare-wellness-plans",
+    "copy.heroSecondaryHref": "https://www.matrixmassage.net/compare-wellness-plans",
     "copy.trustOne": "Explore four care pathways",
     "copy.trustTwo": "Choose what fits your life",
     "copy.trustThree": "Choose your MATRIX membership",
@@ -34,13 +34,13 @@
     "services.mental-health.title": "Mental Health & Counseling",
     "services.mental-health.summary": "Explore behavioral health support, counseling resources and emotional wellness options for stress, anxiety and everyday life.",
     "services.primary-care.ctaLabel": "Explore Primary Care",
-    "services.primary-care.ctaHref": "/virtual-care-options#primary-care",
+    "services.primary-care.ctaHref": "https://www.matrixmassage.net/virtual-care-options#primary-care",
     "services.urgent-care.ctaLabel": "Explore Urgent Care",
-    "services.urgent-care.ctaHref": "/virtual-care-options#urgent-care",
+    "services.urgent-care.ctaHref": "https://www.matrixmassage.net/virtual-care-options#urgent-care",
     "services.dermatology.ctaLabel": "Explore Dermatology",
-    "services.dermatology.ctaHref": "/virtual-care-options#dermatology",
+    "services.dermatology.ctaHref": "https://www.matrixmassage.net/virtual-care-options#dermatology",
     "services.mental-health.ctaLabel": "Explore Mental Health",
-    "services.mental-health.ctaHref": "/virtual-care-options#mental-health"
+    "services.mental-health.ctaHref": "https://www.matrixmassage.net/virtual-care-options#mental-health"
   },
   "description": "R2 person-first marketing, primary clinician continuity, 4 pathway anchors and comparison-page destination. Existing public homepage unchanged. No Wix backend or billing changes."
 }

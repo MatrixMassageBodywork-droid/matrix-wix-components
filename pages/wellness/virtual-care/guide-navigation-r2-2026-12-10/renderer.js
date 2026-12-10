@@ -13,10 +13,22 @@ function createMatrixWellnessTemplates(TEMPLATE, DEFAULT_CONTENT, CSS_SOURCE) {
   const canonical = 'https://www.matrixmassage.net/virtual-care';
   const serviceNodes=[];
   (function collect(node){if(typeof node!=='object')return;if(node.record&&node.record.startsWith('services.'))serviceNodes.push(node);for(const child of node.children)collect(child);})(TEMPLATE.tree);
+  const guideLinkFields = [
+    'copy.heroSecondaryHref',
+    'services.primary-care.ctaHref',
+    'services.urgent-care.ctaHref',
+    'services.dermatology.ctaHref',
+    'services.mental-health.ctaHref',
+  ];
+  const siteOrigin = 'https://www.matrixmassage.net';
+  const guidePaths = new Set(guideLinkFields.map(field => DEFAULT_CONTENT.fields[field]));
   const safeUrl = (value, asset=false) => {
     if (!value) return '';
     const text = String(value).trim();
     if (/[\s<>"'\\()]/.test(text)) return '';
+    // Keep the five approved links on the current site, including the Wix test site.
+    const path = text.startsWith(siteOrigin + '/') ? text.slice(siteOrigin.length) : text;
+    if (!asset && guidePaths.has(path)) return path;
     if (!asset && /^#[A-Za-z][\w-]*$/.test(text)) return text;
     if (!asset && text === 'sms:+12629399325') return text;
     try {
@@ -44,6 +56,14 @@ function createMatrixWellnessTemplates(TEMPLATE, DEFAULT_CONTENT, CSS_SOURCE) {
       if ((/Href$/.test(field) || /\.checkoutUrls\./.test(field)) && value && !safeUrl(value)) throw new Error('Unapproved public link');
     }
     const fields = {...DEFAULT_CONTENT.fields, ...c.fields};
+    // The connected R1 sheet can still supply the old membership jump during cutover.
+    for (const field of guideLinkFields) {
+      if (fields[field] !== '#mw-memberships') continue;
+      fields[field] = DEFAULT_CONTENT.fields[field];
+      const label = field.slice(0, -4) + 'Label';
+      const oldLabel = field === 'copy.heroSecondaryHref' ? 'Find My Membership' : 'Get Started';
+      if (fields[label] === oldLabel) fields[label] = DEFAULT_CONTENT.fields[label];
+    }
     for(const field of portalCopyFields)fields[field]=portalCopy(fields[field]);
     for (const name of ['logo','water','room','font']) if (!safeUrl(fields['assets.'+name],true)) throw new Error('Missing approved asset');
     for (const id of Object.keys(TEMPLATE.services)) {
