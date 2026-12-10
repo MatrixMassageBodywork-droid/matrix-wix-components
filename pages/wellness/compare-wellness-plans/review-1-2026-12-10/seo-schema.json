@@ -1,0 +1,100 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "@id": "https://www.matrixmassage.net/compare-wellness-plans#webpage",
+    "url": "https://www.matrixmassage.net/compare-wellness-plans",
+    "name": "Compare Virtual Care & MATRIX Wellness Plans | Salem WI",
+    "description": "Select up to four MATRIX wellness memberships or virtual care plans and compare features, prices, primary care, skin, head spa and recovery options.",
+    "inLanguage": "en-US",
+    "isPartOf": {
+      "@id": "https://www.matrixmassage.net/#website"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    "@id": "https://www.matrixmassage.net/compare-wellness-plans#plans",
+    "name": "MATRIX wellness and virtual care options",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Annual Wellness Portal Pass",
+        "url": "https://www.matrixmassage.net/compare-wellness-plans#mvc-picker"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Metabolic, Lymph & Nervous System Reset",
+        "url": "https://www.matrixmassage.net/compare-wellness-plans#mvc-picker"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Skin, Cellular & Dermatology Collective",
+        "url": "https://www.matrixmassage.net/compare-wellness-plans#mvc-picker"
+      },
+      {
+        "@type": "ListItem",
+        "position": 4,
+        "name": "Scalp, Hair & Nervous System Ritual",
+        "url": "https://www.matrixmassage.net/compare-wellness-plans#mvc-picker"
+      },
+      {
+        "@type": "ListItem",
+        "position": 5,
+        "name": "Primary Care",
+        "url": "https://www.matrixmassage.net/compare-wellness-plans#mvc-picker"
+      },
+      {
+        "@type": "ListItem",
+        "position": 6,
+        "name": "Primary Care + Prescription Discount",
+        "url": "https://www.matrixmassage.net/compare-wellness-plans#mvc-picker"
+      },
+      {
+        "@type": "ListItem",
+        "position": 7,
+        "name": "Primary Care Family",
+        "url": "https://www.matrixmassage.net/compare-wellness-plans#mvc-picker"
+      },
+      {
+        "@type": "ListItem",
+        "position": 8,
+        "name": "Family Primary Care + Prescription Discount",
+        "url": "https://www.matrixmassage.net/compare-wellness-plans#mvc-picker"
+      },
+      {
+        "@type": "ListItem",
+        "position": 9,
+        "name": "Urgent Care",
+        "url": "https://www.matrixmassage.net/compare-wellness-plans#mvc-picker"
+      },
+      {
+        "@type": "ListItem",
+        "position": 10,
+        "name": "Urgent Care + Prescription Discount",
+        "url": "https://www.matrixmassage.net/compare-wellness-plans#mvc-picker"
+      },
+      {
+        "@type": "ListItem",
+        "position": 11,
+        "name": "Behavioral Health + Prescription Discount",
+        "url": "https://www.matrixmassage.net/compare-wellness-plans#mvc-picker"
+      },
+      {
+        "@type": "ListItem",
+        "position": 12,
+        "name": "Dermatology",
+        "url": "https://www.matrixmassage.net/compare-wellness-plans#mvc-picker"
+      },
+      {
+        "@type": "ListItem",
+        "position": 13,
+        "name": "Veterinary Care",
+        "url": "https://www.matrixmassage.net/compare-wellness-plans#mvc-picker"
+      }
+    ]
+  }
+]
