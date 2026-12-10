@@ -1,0 +1,58 @@
+{
+  "status": "SOURCE_FROZEN_FOR_GIT",
+  "frozenAt": "2026-12-10T00:52:56.264895+00:00",
+  "files": {
+    "CHARGE_EXPECTATIONS_INTERNAL.json": {
+      "bytes": 3530,
+      "sha256": "5f8cb55eeee873cd00029d20125ad1e958406d9a5b0366ded111c9749bd9415d"
+    },
+    "HUB_CHECKOUT_FIELDS_PROPOSED.json": {
+      "bytes": 5656,
+      "sha256": "b0e15b13474f0c79265e6ac521b52d71d1ce43ba123299713f60f0c6ae1e5993"
+    },
+    "PATCH_MANIFEST.json": {
+      "bytes": 1703,
+      "sha256": "4dfab8475770660c991b8318de27e4671c43ab524842c69da59fa24926aa94f3"
+    },
+    "README.md": {
+      "bytes": 9630,
+      "sha256": "7bd59cd9cc1b36e321cf89eb334aae2bccdc3bead318e7127aaa8768a82c8c9a"
+    },
+    "SOURCE_QA_RECEIPT.json": {
+      "bytes": 1017,
+      "sha256": "96442dff75efc7572892272ee237130d48d364e4cff9440fbe59f2110fa0c9c6"
+    },
+    "checkout-behavior.js": {
+      "bytes": 7464,
+      "sha256": "4e0497d9dc2240fe0d062abad5dcdaa920a32a3c85b5de0975ccb3c87aaaf8b5"
+    },
+    "content.json": {
+      "bytes": 38378,
+      "sha256": "22c2989f79d073834c1f8612b102d79834a21fee3c7cbf181da3eba6f508c81c"
+    },
+    "qa/basis/renderer.js": {
+      "bytes": 191381,
+      "sha256": "22e62f62cfdd5907c1c57411dc2f2c27350c2c88d664f71fd8600e82741631e1"
+    },
+    "qa/source-qa.mjs": {
+      "bytes": 10163,
+      "sha256": "45b1a5f1be7edd9f40b4838dd6712cb29cd5b11c2c64839f8dda791f4edb0049"
+    },
+    "renderer.js": {
+      "bytes": 198857,
+      "sha256": "45712ab118b3c751d1f71318dcc59ec74352741a92942ddb7f8cb721f0587db7"
+    },
+    "wix/page/WIX_PAGE_CODE.js": {
+      "bytes": 7680,
+      "sha256": "e4092343446aff7c63b63050d1eb86b775a671a5083a5ff083f32a3d88cd615c"
+    },
+    "wix/public/matrixMyWellnessFallback.js": {
+      "bytes": 35060,
+      "sha256": "d1c7eafd100d7d46257ce025fa905718168d38a7bc46cab4747c2fdc81612b2e"
+    },
+    "wix/public/matrixMyWellnessTemplates.js": {
+      "bytes": 182467,
+      "sha256": "0e43fe9047114b1f24b6706d5e428428dcc6ac52b9ee5faffba49205d7535ce0"
+    }
+  }
+}

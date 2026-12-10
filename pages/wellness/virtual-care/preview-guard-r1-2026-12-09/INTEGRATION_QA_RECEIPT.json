@@ -1,0 +1,51 @@
+{
+  "status": "PASS",
+  "runAt": "2026-12-10T00:52:56.104Z",
+  "test": "Actual pinned custom-element class and approved page controller joined through a controlled $w bridge",
+  "normalBefore": {
+    "readyEvents": 2,
+    "renders": 2,
+    "bridgeEcho": false,
+    "writes": {
+      "checkout-state": 2,
+      "content": 1
+    },
+    "error": null,
+    "contentStatus": "loaded"
+  },
+  "echoBefore": {
+    "readyEvents": 41,
+    "renders": 1,
+    "bridgeEcho": true,
+    "writes": {
+      "checkout-state": 41
+    },
+    "error": "BRIDGE_WRITE_LOOP",
+    "contentStatus": "snapshot"
+  },
+  "normalAfter": {
+    "readyEvents": 2,
+    "renders": 2,
+    "bridgeEcho": false,
+    "writes": {
+      "checkout-state": 1,
+      "content": 1
+    },
+    "error": null,
+    "contentStatus": "loaded"
+  },
+  "echoAfter": {
+    "readyEvents": 3,
+    "renders": 2,
+    "bridgeEcho": true,
+    "writes": {
+      "checkout-state": 1,
+      "content": 1
+    },
+    "error": null,
+    "contentStatus": "loaded"
+  },
+  "conclusion": "The renderer has no direct ready/attribute render loop. The original controller has an unbounded write/ready-echo cycle if the native bridge echoes ready on an attribute write; caching before the write makes that boundary idempotent.",
+  "nativePreviewRootCauseConfirmed": false,
+  "nativeOrBrowserStateChanged": false
+}

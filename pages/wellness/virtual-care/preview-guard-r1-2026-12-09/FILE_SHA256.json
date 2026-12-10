@@ -1,0 +1,26 @@
+{
+  "status": "SOURCE_FROZEN_FOR_GIT",
+  "frozenAt": "2026-12-10T00:52:56.261457+00:00",
+  "files": {
+    "INTEGRATION_QA_RECEIPT.json": {
+      "bytes": 1337,
+      "sha256": "0b3004ae794a17f33bde4c5e0a9b9a44e18c879dca0d2e0461568cdc56364f03"
+    },
+    "PATCH_MANIFEST.json": {
+      "bytes": 1494,
+      "sha256": "801712314f42d48bd04b23d97f339423a5e7e15461bc44778d22ec630dd6bb41"
+    },
+    "README.md": {
+      "bytes": 3044,
+      "sha256": "788c1fc951a479c7bd1f04569603a979406cd1cc4641e3d272caa0be09347347"
+    },
+    "integration-qa.mjs": {
+      "bytes": 6821,
+      "sha256": "6e91d35c51109ed25fdf06d705a0c9068db80ae5f45b45252cffcf9df0476cbd"
+    },
+    "wix/page/WIX_PAGE_CODE.js": {
+      "bytes": 6358,
+      "sha256": "d236fe5c60fb73e5f1e2ef707ddf47389e1f25d2f20a6ba3ed9d1da595b308cb"
+    }
+  }
+}

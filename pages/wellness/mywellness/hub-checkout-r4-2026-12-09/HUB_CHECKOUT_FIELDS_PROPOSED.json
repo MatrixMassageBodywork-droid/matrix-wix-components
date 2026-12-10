@@ -1,0 +1,167 @@
+{
+  "status": "PROPOSED_ONLY_NOT_APPLIED",
+  "readAt": "2026-12-10T00:00:00.291Z",
+  "spreadsheetId": "1-DYTaszxSVyB5q4cCQxQaDNeEVuVkEa3bmxyhpVzoUg",
+  "applyOnlyAfterApprovedReleaseReadiness": true,
+  "preservePublicPrices": {
+    "metabolic": 99,
+    "skin": 149,
+    "scalp": 179,
+    "annual": 99
+  },
+  "annualLabelControl": "Existing copy.annualBadge is bound to the Annual total label by this renderer; record its active usage in that row Notes.",
+  "changes": [
+    {
+      "field": "copy.dueTodayLabel",
+      "sheet": "MyWellness Content",
+      "keyCell": "C46",
+      "valueCell": "E46",
+      "expectedBefore": "First payment preview",
+      "after": "First month total"
+    },
+    {
+      "field": "copy.annualBadge",
+      "sheet": "MyWellness Content",
+      "keyCell": "C50",
+      "valueCell": "E50",
+      "expectedBefore": "NO MONTHLY SPA DUES",
+      "after": "Annual total"
+    },
+    {
+      "field": "copy.clinicalBilling",
+      "sheet": "MyWellness Content",
+      "keyCell": "C48",
+      "valueCell": "E48",
+      "expectedBefore": "Your Matrix enrollment covers your local spa services and wellness onboarding; clinical evaluations and prescriptions are billed separately by our partnered medical providers during medical intake.",
+      "after": "Complete your Matrix enrollment first, then activate your selected Care services inside My Wellness."
+    },
+    {
+      "field": "copy.annualTerms",
+      "sheet": "MyWellness Content",
+      "keyCell": "C51",
+      "valueCell": "E51",
+      "expectedBefore": "No initial fee waiver. Earn a future annual renewal with local referrals.",
+      "after": "$99 per year. Standard annual renewal applies."
+    },
+    {
+      "field": "copy.closeEyebrow",
+      "sheet": "MyWellness Content",
+      "keyCell": "C64",
+      "valueCell": "E64",
+      "expectedBefore": "YOUR NEXT CHAPTER",
+      "after": "YOUR NEXT STEP"
+    },
+    {
+      "field": "copy.closeTitle",
+      "sheet": "MyWellness Content",
+      "keyCell": "C65",
+      "valueCell": "E65",
+      "expectedBefore": "One Matrix enrollment. A world of wellness.",
+      "after": "Your next step starts with Matrix."
+    },
+    {
+      "field": "copy.closeBody",
+      "sheet": "MyWellness Content",
+      "keyCell": "C66",
+      "valueCell": "E66",
+      "expectedBefore": "Membership enrollment is opening soon. Contact Matrix to choose your plan.",
+      "after": "Choose your plan and we’ll guide you from here."
+    },
+    {
+      "field": "copy.closeCtaLabel",
+      "sheet": "MyWellness Content",
+      "keyCell": "C67",
+      "valueCell": "E67",
+      "expectedBefore": "Contact Matrix",
+      "after": "Get Started"
+    },
+    {
+      "field": "copy.enrollmentIntro",
+      "sheet": "MyWellness Content",
+      "keyCell": "C490",
+      "valueCell": "E490",
+      "expectedBefore": "When enrollment opens, your next steps will be simple:",
+      "after": "Choose Plan → Pay on Matrix (Step 1) → Activate Your Care (Step 2)."
+    },
+    {
+      "field": "copy.howOneTitle",
+      "sheet": "MyWellness Content",
+      "keyCell": "C31",
+      "valueCell": "E31",
+      "expectedBefore": "Choose",
+      "after": "Choose Plan"
+    },
+    {
+      "field": "copy.howTwoTitle",
+      "sheet": "MyWellness Content",
+      "keyCell": "C33",
+      "valueCell": "E33",
+      "expectedBefore": "Enroll",
+      "after": "Pay on Matrix"
+    },
+    {
+      "field": "copy.howTwoBody",
+      "sheet": "MyWellness Content",
+      "keyCell": "C34",
+      "valueCell": "E34",
+      "expectedBefore": "Create your account, accept the agreement and pay Matrix.",
+      "after": "Complete Step 1 securely through Matrix checkout."
+    },
+    {
+      "field": "copy.howThreeTitle",
+      "sheet": "MyWellness Content",
+      "keyCell": "C35",
+      "valueCell": "E35",
+      "expectedBefore": "Make it yours",
+      "after": "Activate Your Care"
+    },
+    {
+      "field": "copy.howThreeBody",
+      "sheet": "MyWellness Content",
+      "keyCell": "C36",
+      "valueCell": "E36",
+      "expectedBefore": "Open My Wellness, schedule local services and continue to private medical intake.",
+      "after": "Open your private My Wellness portal and complete Step 2."
+    },
+    {
+      "field": "memberships.annual.benefits",
+      "sheet": "MyWellness Content",
+      "keyCell": "C403",
+      "valueCell": "E403",
+      "expectedBefore": "1 Hands-Free Biotech Circuit each year\nNo monthly dues or monthly spa credits\nInitial $99 paid in full",
+      "after": "Primary Care, Urgent Care, Dermatology and Mental Health/Counseling pathways\nMatrix Dispensary access without a monthly onsite spa membership\n1 complimentary Hands-Free Biotech Circuit per annual term"
+    },
+    {
+      "field": "memberships.metabolic.ctaLabel",
+      "sheet": "MyWellness Content",
+      "keyCell": "C362",
+      "valueCell": "E362",
+      "expectedBefore": "Contact Matrix about this plan →",
+      "after": "Get Started"
+    },
+    {
+      "field": "memberships.skin.ctaLabel",
+      "sheet": "MyWellness Content",
+      "keyCell": "C376",
+      "valueCell": "E376",
+      "expectedBefore": "Contact Matrix about this plan →",
+      "after": "Get Started"
+    },
+    {
+      "field": "memberships.scalp.ctaLabel",
+      "sheet": "MyWellness Content",
+      "keyCell": "C390",
+      "valueCell": "E390",
+      "expectedBefore": "Contact Matrix about this plan →",
+      "after": "Get Started"
+    },
+    {
+      "field": "memberships.annual.ctaLabel",
+      "sheet": "MyWellness Content",
+      "keyCell": "C404",
+      "valueCell": "E404",
+      "expectedBefore": "Contact Matrix about this plan →",
+      "after": "Get Started"
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "publicLabel": "First month total",
+  "notAClaimAboutTheWixCharge": true,
+  "monthlyVariants": [
+    {
+      "family": "metabolic",
+      "tier": "12",
+      "publicMonthlyHeadline": 99,
+      "setupFee": 0,
+      "publicFirstMonthTotal": 99,
+      "nativeWixMonthlyAmount": 99,
+      "nativeWixFirstCharge": 99,
+      "separateCareMonthlyAmount": 0
+    },
+    {
+      "family": "metabolic",
+      "tier": "6",
+      "publicMonthlyHeadline": 99,
+      "setupFee": 49,
+      "publicFirstMonthTotal": 148,
+      "nativeWixMonthlyAmount": 99,
+      "nativeWixFirstCharge": 148,
+      "separateCareMonthlyAmount": 0
+    },
+    {
+      "family": "metabolic",
+      "tier": "3",
+      "publicMonthlyHeadline": 99,
+      "setupFee": 74,
+      "publicFirstMonthTotal": 173,
+      "nativeWixMonthlyAmount": 99,
+      "nativeWixFirstCharge": 173,
+      "separateCareMonthlyAmount": 0
+    },
+    {
+      "family": "metabolic",
+      "tier": "monthly",
+      "publicMonthlyHeadline": 99,
+      "setupFee": 99,
+      "publicFirstMonthTotal": 198,
+      "nativeWixMonthlyAmount": 99,
+      "nativeWixFirstCharge": 198,
+      "separateCareMonthlyAmount": 0
+    },
+    {
+      "family": "skin",
+      "tier": "12",
+      "publicMonthlyHeadline": 149,
+      "setupFee": 0,
+      "publicFirstMonthTotal": 149,
+      "nativeWixMonthlyAmount": 122.42,
+      "nativeWixFirstCharge": 122.42,
+      "separateCareMonthlyAmount": 26.58
+    },
+    {
+      "family": "skin",
+      "tier": "6",
+      "publicMonthlyHeadline": 149,
+      "setupFee": 49,
+      "publicFirstMonthTotal": 198,
+      "nativeWixMonthlyAmount": 122.42,
+      "nativeWixFirstCharge": 171.42,
+      "separateCareMonthlyAmount": 26.58
+    },
+    {
+      "family": "skin",
+      "tier": "3",
+      "publicMonthlyHeadline": 149,
+      "setupFee": 74,
+      "publicFirstMonthTotal": 223,
+      "nativeWixMonthlyAmount": 122.42,
+      "nativeWixFirstCharge": 196.42,
+      "separateCareMonthlyAmount": 26.58
+    },
+    {
+      "family": "skin",
+      "tier": "monthly",
+      "publicMonthlyHeadline": 149,
+      "setupFee": 99,
+      "publicFirstMonthTotal": 248,
+      "nativeWixMonthlyAmount": 122.42,
+      "nativeWixFirstCharge": 221.42,
+      "separateCareMonthlyAmount": 26.58
+    },
+    {
+      "family": "scalp",
+      "tier": "12",
+      "publicMonthlyHeadline": 179,
+      "setupFee": 0,
+      "publicFirstMonthTotal": 179,
+      "nativeWixMonthlyAmount": 152.42,
+      "nativeWixFirstCharge": 152.42,
+      "separateCareMonthlyAmount": 26.58
+    },
+    {
+      "family": "scalp",
+      "tier": "6",
+      "publicMonthlyHeadline": 179,
+      "setupFee": 49,
+      "publicFirstMonthTotal": 228,
+      "nativeWixMonthlyAmount": 152.42,
+      "nativeWixFirstCharge": 201.42,
+      "separateCareMonthlyAmount": 26.58
+    },
+    {
+      "family": "scalp",
+      "tier": "3",
+      "publicMonthlyHeadline": 179,
+      "setupFee": 74,
+      "publicFirstMonthTotal": 253,
+      "nativeWixMonthlyAmount": 152.42,
+      "nativeWixFirstCharge": 226.42,
+      "separateCareMonthlyAmount": 26.58
+    },
+    {
+      "family": "scalp",
+      "tier": "monthly",
+      "publicMonthlyHeadline": 179,
+      "setupFee": 99,
+      "publicFirstMonthTotal": 278,
+      "nativeWixMonthlyAmount": 152.42,
+      "nativeWixFirstCharge": 251.42,
+      "separateCareMonthlyAmount": 26.58
+    }
+  ],
+  "annual": {
+    "price": 99,
+    "durationMonths": 12,
+    "onePayment": true,
+    "setupFee": 0
+  },
+  "nativePlanIdsSource": "Reuse installed public/matrixVirtualCarePlans.js; do not duplicate IDs."
+}

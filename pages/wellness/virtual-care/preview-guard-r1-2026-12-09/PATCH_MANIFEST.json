@@ -1,0 +1,22 @@
+{
+  "status": "SOURCE_ONLY_RUNTIME_DIAGNOSIS",
+  "nativePageId": "oxim2",
+  "path": "/virtual-care",
+  "basisControllerSha256": "880ae550e0f115d076336f182dd68b36bc9085b4bf1fab9eedbb959bbaef6640",
+  "newControllerSha256": "d236fe5c60fb73e5f1e2ef707ddf47389e1f25d2f20a6ba3ed9d1da595b308cb",
+  "changes": [
+    {
+      "old": "  let lastMarkup='',lastSeo='',lastGood=null,pollTimer,inFlight=false,refreshAgain=false,checkoutPending=false;",
+      "new": "  let lastMarkup='',lastSeo='',lastGood=null,pollTimer,inFlight=false,refreshAgain=false,checkoutPending=false,lastCheckoutState='';"
+    },
+    {
+      "old": "  function setCheckoutState(){\n    element.setAttribute('checkout-state',JSON.stringify(checkoutPending?{enabled:false,targets:[]}:releaseState));\n  }",
+      "new": "  function setCheckoutState(){\n    const serialized=JSON.stringify(checkoutPending?{enabled:false,targets:[]}:releaseState);\n    if(serialized===lastCheckoutState)return;\n    const previous=lastCheckoutState;\n    // Cache before crossing the native bridge: a synchronous ready echo must\n    // observe the state already sent and must not write the same attribute again.\n    lastCheckoutState=serialized;\n    try{element.setAttribute('checkout-state',serialized);}\n    catch(error){lastCheckoutState=previous;throw error;}\n  }"
+    }
+  ],
+  "rendererChanged": false,
+  "planMapChanged": false,
+  "releaseGateChanged": false,
+  "thankYouOptionChanged": false,
+  "nativePreviewRootCauseConfirmed": false
+}
