@@ -1,0 +1,17 @@
+--- before/VirtualCareOptions.js
++++ after/VirtualCareOptions.js
+@@ -1 +1,2 @@
++import wixLocationFrontend from 'wix-location-frontend';
+ // MATRIX Wellness guide new page; independent of /virtual-care checkout and protected member page.
+@@ -3,3 +4,3 @@
+ import {readPublicWellnessGuide} from 'public/matrixWellnessGuidesData';
+-import {compileGuideSeoHtml,renderGuideFaqSchema} from 'public/matrixWellnessGuidesCompiler';
++import {careSeoMarkup,compileGuideSeoHtml,renderGuideFaqSchema} from 'public/matrixWellnessGuidesCompiler';
+ const PAGE="virtual-care-options";
+@@ -19,3 +20,5 @@
+     const html=compileGuideSeoHtml(BODY,fields);
+-    element.seoMarkup=html;
++    const testSite = wixLocationFrontend.query.rc === 'test-site';
++    element.setAttribute('care-test-site', String(testSite));
++    element.seoMarkup=careSeoMarkup(html,testSite);
+     element.setAttribute('content',JSON.stringify(fields));

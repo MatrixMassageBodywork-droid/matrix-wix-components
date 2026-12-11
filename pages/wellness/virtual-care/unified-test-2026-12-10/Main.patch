@@ -1,0 +1,13 @@
+--- before/Main.js
++++ after/Main.js
+@@ -1 +1,3 @@
++import wixLocationFrontend from 'wix-location-frontend';
++import {careSeoMarkup} from 'public/matrixWellnessGuidesCompiler';
+ // NEW native /virtual-care page only; existing /health-wellness remains unchanged.
+@@ -186,3 +188,5 @@
+       // Identical validated content drives visible and native SEO markup.
+-      element.seoMarkup=render(config,'hub');
++      const testSite = wixLocationFrontend.query.rc === 'test-site';
++    element.setAttribute('care-test-site', String(testSite));
++    element.seoMarkup=careSeoMarkup(render(config,'hub'),testSite);
+       element.setAttribute('content',serialized);lastMarkup=serialized;
