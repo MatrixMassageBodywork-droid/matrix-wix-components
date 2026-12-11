@@ -443,11 +443,13 @@ function wellnessMenu(activePath) {
   const links = document.createElement('div');
   links.className = 'mx-wellness-grid';
   const here = new URL(document.URL);
-  const staged = here.searchParams.get('rc') === 'test-site' || here.hostname !== 'www.matrixmassage.net' && here.hostname !== 'matrixmassage.net';
+  const onSite = ['www.matrixmassage.net','matrixmassage.net'].includes(here.hostname);
+  const staged = here.searchParams.get('rc') === 'test-site' || !onSite;
   for (const [name, path] of WELLNESS_MENU_LINKS) {
     const a = document.createElement('a');
     a.textContent = name;
-    a.href = path + (staged ? '?rc=test-site&review=' + WELLNESS_REVIEW : '');
+    a.href = (onSite ? '' : 'https://www.matrixmassage.net') + path + (staged ? '?rc=test-site&review=' + WELLNESS_REVIEW : '');
+    if (!onSite) { a.target = '_blank'; a.rel = 'noopener'; }
     if (path === activePath) a.setAttribute('aria-current','page');
     links.append(a);
   }
