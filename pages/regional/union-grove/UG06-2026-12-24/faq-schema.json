@@ -1,0 +1,86 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Where can I get a massage near Union Grove, Wisconsin?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "MATRIX Massage & Bodywork is located at 24804 75th Street in Salem, approximately 15\u201320 minutes from downtown Union Grove. All appointments take place at our Salem studio."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What type of massage is best for tight muscles?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Custom therapeutic or deep tissue massage can be a good choice when you're experiencing persistent muscular tension. We'll discuss your areas of concern and tailor the session to your comfort."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the difference between Swedish and deep tissue massage?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Swedish massage generally emphasizes flowing movements and relaxation, while deep tissue massage uses slower, more focused work on areas of muscle tension. A custom massage may incorporate both approaches."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does deep tissue massage have to hurt?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Effective therapeutic work doesn't have to be painful. Your therapist will adjust the pressure to your comfort and the needs of your body."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I request extra attention to my neck, shoulders or lower back?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Of course. Let us know what has been bothering you, and we'll tailor the session to prioritize the areas that matter most."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How long should I book a massage for?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A shorter session can work well for focused areas, while longer sessions allow time for more comprehensive bodywork. You'll find current service lengths and appointment options in our booking menu."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is manual lymphatic drainage different from a regular massage?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Manual lymphatic drainage uses gentle, rhythmic movements rather than the firmer pressure associated with deep tissue massage."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do you offer prenatal massage?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, we offer prenatal massage tailored to your stage of pregnancy and individual comfort. Please share any relevant medical guidance before your visit."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I book a Japanese Head Spa or facial at the same location?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Absolutely. Japanese Head Spa, custom facials and other beauty and wellness services are offered at our Salem studio. Contact us if you'd like help coordinating multiple services."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I get a same-day massage near Union Grove?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "When our schedule allows, yes. Visit our last-minute appointments page to check for openings. Same-day requests are arranged by text and are subject to confirmation."
+      }
+    }
+  ]
+}
