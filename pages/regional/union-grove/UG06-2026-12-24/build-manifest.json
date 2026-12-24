@@ -1,0 +1,96 @@
+{
+  "status": "BUILT / STATIC CHECKED; NOT VISUALLY TESTED, INSTALLED OR PUBLISHED",
+  "config": {
+    "serviceName": "Massage Near Union Grove, WI",
+    "revision": "UG06-20261224",
+    "tagName": "matrix-union-grove-page",
+    "elementId": "matrixUnionGrove",
+    "rootClass": "matrix-union-grove",
+    "pageUrl": "https://www.matrixmassage.net/massage-near-union-grove-wi",
+    "seoTitle": "Massage Near Union Grove, WI | Matrix Massage & Bodywork",
+    "seoDescription": "Looking for massage near Union Grove, WI? Visit Matrix Massage & Bodywork in Salem for personalized therapeutic, deep tissue, Swedish and lymphatic massage.",
+    "seoSource": "Preserved current verified live metadata for initial safe draft; any SEO title/description patch separately reviewed",
+    "bodyFile": "body.html",
+    "cssFile": "style.css",
+    "expectedFaqCount": 10
+  },
+  "seo": {
+    "title": "Massage Near Union Grove, WI | Matrix Massage & Bodywork",
+    "description": "Looking for massage near Union Grove, WI? Visit Matrix Massage & Bodywork in Salem for personalized therapeutic, deep tissue, Swedish and lymphatic massage.",
+    "canonical": "https://www.matrixmassage.net/massage-near-union-grove-wi",
+    "source": "Preserved current verified live metadata for initial safe draft; any SEO title/description patch separately reviewed"
+  },
+  "h1": "Massage Near Union Grove, WI",
+  "faqCount": 10,
+  "links": [
+    "https://www.matrixmassage.net/massage-therapy-services-salem-wi",
+    "https://www.matrixmassage.net/book-appointments-salem-wi",
+    "#massage-options",
+    "https://www.matrixmassage.net/last-minute-appointments-salem-wi",
+    "https://www.ugbroncos.com/",
+    "https://www.racinecountyfair.com/history",
+    "https://www.greatlakesdragaway.com/",
+    "https://dva.wi.gov/services/state-veterans-cemeteries/southern-wvmc/",
+    "https://www.matrixmassage.net/deep-tissue-massage-salem-wi",
+    "https://www.matrixmassage.net/swedish-massage-salem-wi",
+    "https://www.matrixmassage.net/manual-lymphatic-drainage-massage-salem-wi",
+    "https://www.matrixmassage.net/massage-therapy-services-salem-wi",
+    "https://www.matrixmassage.net/book-appointments-salem-wi",
+    "https://www.matrixmassage.net/japanese-head-spa-salem-wi",
+    "https://www.matrixmassage.net/spa-and-beauty-services-salem-wi",
+    "https://www.matrixmassage.net/wellness-biotech-services-salem-wi",
+    "https://maps.google.com/maps?cid=13922054554836148682",
+    "https://www.google.com/maps/dir/?api=1&origin=Union%20Grove%2C%20WI&destination=24804%2075th%20Street%2C%20Salem%2C%20WI%2053168&travelmode=driving",
+    "sms:+18333165567",
+    "https://www.google.com/maps/dir/?api=1&origin=3433%20S%20Colony%20Ave%2C%20Union%20Grove%2C%20WI%2053182&destination=24804%2075th%20Street%2C%20Salem%2C%20WI%2053168&travelmode=driving",
+    "https://www.google.com/maps/dir/?api=1&origin=19805%20Durand%20Ave%2C%20Union%20Grove%2C%20WI%2053182&destination=24804%2075th%20Street%2C%20Salem%2C%20WI%2053168&travelmode=driving",
+    "https://www.google.com/maps/dir/?api=1&origin=18411%201st%20Street%2C%20Union%20Grove%2C%20WI%2053182&destination=24804%2075th%20Street%2C%20Salem%2C%20WI%2053168&travelmode=driving",
+    "https://www.google.com/maps/dir/?api=1&origin=21731%20Spring%20St%2C%20Union%20Grove%2C%20WI%2053182&destination=24804%2075th%20Street%2C%20Salem%2C%20WI%2053168&travelmode=driving",
+    "https://www.matrixmassage.net/last-minute-appointments-salem-wi",
+    "https://www.matrixmassage.net/book-appointments-salem-wi",
+    "https://www.matrixmassage.net/spa-and-beauty-services-salem-wi"
+  ],
+  "images": [
+    {
+      "src": "https://static.wixstatic.com/media/e4cc43_c35a32fb07bc4445bb822ed185350e25~mv2.jpg",
+      "alt": "Matrix Massage & Bodywork"
+    },
+    {
+      "src": "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@3410ffbe4854f403f588526a1c113f0610d757f8/pages/massage/regional-review-2026-11-06/assets/existing-therapeutic.webp",
+      "alt": "Hands-on massage treatment at Matrix Massage & Bodywork"
+    },
+    {
+      "src": "https://static.wixstatic.com/media/11062b_2413040bb0e142369d76f3878b966792~mv2.jpeg",
+      "alt": ""
+    },
+    {
+      "src": "https://static.wixstatic.com/media/e4cc43_55c1c09629e14262865d51278eb6d92f~mv2.webp",
+      "alt": "Graduation at Union Grove Union High School"
+    },
+    {
+      "src": "https://static.wixstatic.com/media/e4cc43_2ad7d194497446bbb422fd2cd5fb9d24~mv2.webp",
+      "alt": "Family in the staging lanes at Great Lakes Dragaway"
+    },
+    {
+      "src": "https://static.wixstatic.com/media/e4cc43_f06d2deb1e294e4d9309891199ffb029~mv2.webp",
+      "alt": "Young Guns front-engine dragster at Great Lakes Dragaway"
+    },
+    {
+      "src": "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@3410ffbe4854f403f588526a1c113f0610d757f8/pages/massage/regional-review-2026-11-06/assets/matrix-treatment-room.webp",
+      "alt": "A treatment room at the Matrix studio in Salem, Wisconsin"
+    },
+    {
+      "src": "https://static.wixstatic.com/media/11062b_2413040bb0e142369d76f3878b966792~mv2.jpeg",
+      "alt": ""
+    }
+  ],
+  "files": {
+    "body.html": "c7349f2645eae83fce7785fb70aa912cdbf9f5044e844a17845394eecda7cc4e",
+    "style.css": "4b2385d79794e8af106efde1fb74b94793a1fcf4f6745790969b03646f5f6e4d",
+    "renderer.js": "314ec511fc76c842d8efa2178fbede2ad9ebe4580d48c124197e387efc7898fb",
+    "WIX_SEO_SNIPPET_CANDIDATE.js": "c8bbcc84808548c2487b6aae02c02371d50d7b4cdcc1236fb3d204a50fbac021",
+    "preview.html": "16d78b5403ef805026dfe285dd52ecd95e95b70ced29ba0a87c1d923075c0ce6",
+    "faq-schema.json": "42cea5b34eb356205e9cbfbd812fa01bfed9819448d8c297e2eb0415c6fd78e1"
+  },
+  "rendererBytes": 26142
+}
