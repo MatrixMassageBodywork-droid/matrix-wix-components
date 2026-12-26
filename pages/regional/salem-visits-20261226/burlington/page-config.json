@@ -1,0 +1,90 @@
+{
+  "serviceName": "MATRIX | Massage near Burlington, WI",
+  "revision": "salem-visits-20261226-teal",
+  "tagName": "matrix-burlington-visit",
+  "elementId": "matrixBurlington",
+  "rootClass": "matrix-burlington-visit-body",
+  "pageUrl": "https://www.matrixmassage.net/massage-near-burlington-wi",
+  "seoTitle": "Massage Near Burlington, WI | Deep Tissue & Swedish | MATRIX",
+  "seoDescription": "Choose Swedish, deep tissue or both in one massage at MATRIX in Salem, about 25 minutes from Burlington, WI. See 30–120 minute rates and book your time.",
+  "seoSource": "Approved v2 Burlington on 2026-12-26, palette-only update",
+  "bodyFile": "body.html",
+  "cssFile": "style.css",
+  "expectedFaqCount": 4,
+  "assetBase": "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@30f47fdfffd4e50947d8d852dcd3f49867a47904/pages/regional/salem-visits-20261226/assets/",
+  "social": {
+    "og:title": "That spot. Right there. | Massage near Burlington, WI",
+    "og:type": "website",
+    "og:description": "Choose your session length and tell us where to focus. Visit MATRIX Massage & Bodywork in Salem, WI.",
+    "og:url": "https://www.matrixmassage.net/massage-near-burlington-wi",
+    "og:image": "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@30f47fdfffd4e50947d8d852dcd3f49867a47904/pages/regional/salem-visits-20261226/assets/Burlington-social.jpg",
+    "og:image:width": "1200",
+    "og:image:height": "630",
+    "og:image:alt": "A drop of oil over a folded towel with the words “That spot. Right there.”",
+    "twitter:card": "summary_large_image",
+    "twitter:title": "That spot. Right there. | Massage near Burlington, WI",
+    "twitter:description": "Choose your session length and tell us where to focus. Visit MATRIX Massage & Bodywork in Salem, WI.",
+    "twitter:image": "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@30f47fdfffd4e50947d8d852dcd3f49867a47904/pages/regional/salem-visits-20261226/assets/Burlington-social.jpg",
+    "twitter:image:alt": "A drop of oil over a folded towel with the words “That spot. Right there.”"
+  },
+  "structuredData": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Service",
+        "@id": "https://www.matrixmassage.net/massage-near-burlington-wi#service-1",
+        "name": "Custom Therapeutic Massage",
+        "serviceType": "Custom Therapeutic Massage",
+        "url": "https://www.matrixmassage.net/massage-near-burlington-wi",
+        "areaServed": {
+          "@type": "Place",
+          "name": "Burlington, Wisconsin"
+        },
+        "provider": {
+          "@type": "Organization",
+          "name": "MATRIX Massage & Bodywork",
+          "url": "https://www.matrixmassage.net/",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "24804 75th St",
+            "addressLocality": "Salem",
+            "addressRegion": "WI",
+            "postalCode": "53168",
+            "addressCountry": "US"
+          }
+        },
+        "description": "Swedish and deep tissue massage tailored to guest preferences at the MATRIX studio in Salem, Wisconsin.",
+        "offers": [
+          {
+            "@type": "Offer",
+            "name": "Custom Therapeutic Massage · 30 min",
+            "price": "65",
+            "priceCurrency": "USD",
+            "url": "https://www.matrixmassage.net/massage-near-burlington-wi"
+          },
+          {
+            "@type": "Offer",
+            "name": "Custom Therapeutic Massage · 60 min",
+            "price": "110",
+            "priceCurrency": "USD",
+            "url": "https://www.matrixmassage.net/massage-near-burlington-wi"
+          },
+          {
+            "@type": "Offer",
+            "name": "Custom Therapeutic Massage · 90 min",
+            "price": "160",
+            "priceCurrency": "USD",
+            "url": "https://www.matrixmassage.net/massage-near-burlington-wi"
+          },
+          {
+            "@type": "Offer",
+            "name": "Custom Therapeutic Massage · 120 min",
+            "price": "210",
+            "priceCurrency": "USD",
+            "url": "https://www.matrixmassage.net/massage-near-burlington-wi"
+          }
+        ]
+      }
+    ]
+  }
+}

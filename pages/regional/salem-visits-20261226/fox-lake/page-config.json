@@ -1,0 +1,186 @@
+{
+  "serviceName": "MATRIX | Facials, Japanese Head Spa & lash extensions near Fox Lake, IL",
+  "revision": "salem-visits-20261226-teal",
+  "tagName": "matrix-fox-lake-visit",
+  "elementId": "matrixFoxLake",
+  "rootClass": "matrix-fox-lake-visit-body",
+  "pageUrl": "https://www.matrixmassage.net/facials-head-spa-lashes-near-fox-lake-il",
+  "seoTitle": "Facials, Head Spa & Lash Extensions Near Fox Lake, IL | MATRIX",
+  "seoDescription": "About 35 minutes from Fox Lake, IL, visit MATRIX in Salem, WI for Japanese Head Spa, custom facials or lash extensions. Compare real lash sets and fill prices.",
+  "seoSource": "Approved v2 Fox-Lake on 2026-12-26, palette-only update",
+  "bodyFile": "body.html",
+  "cssFile": "style.css",
+  "expectedFaqCount": 5,
+  "assetBase": "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@30f47fdfffd4e50947d8d852dcd3f49867a47904/pages/regional/salem-visits-20261226/assets/",
+  "social": {
+    "og:title": "An hour for the good part. | Head Spa, facials & lashes near Fox Lake",
+    "og:type": "website",
+    "og:description": "Compare real lash styles, choose your facial or plan a Japanese Head Spa at our Salem, Wisconsin studio.",
+    "og:url": "https://www.matrixmassage.net/facials-head-spa-lashes-near-fox-lake-il",
+    "og:image": "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@30f47fdfffd4e50947d8d852dcd3f49867a47904/pages/regional/salem-visits-20261226/assets/Fox-Lake-social.jpg",
+    "og:image:width": "1200",
+    "og:image:height": "630",
+    "og:image:alt": "A brass waterfall over wet hair with the words “An hour for the good part.”",
+    "twitter:card": "summary_large_image",
+    "twitter:title": "An hour for the good part. | Head Spa, facials & lashes near Fox Lake",
+    "twitter:description": "Compare real lash styles, choose your facial or plan a Japanese Head Spa at our Salem, Wisconsin studio.",
+    "twitter:image": "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@30f47fdfffd4e50947d8d852dcd3f49867a47904/pages/regional/salem-visits-20261226/assets/Fox-Lake-social.jpg",
+    "twitter:image:alt": "A brass waterfall over wet hair with the words “An hour for the good part.”"
+  },
+  "structuredData": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Service",
+        "@id": "https://www.matrixmassage.net/facials-head-spa-lashes-near-fox-lake-il#service-1",
+        "name": "Custom Facial",
+        "serviceType": "Custom Facial",
+        "url": "https://www.matrixmassage.net/facials-head-spa-lashes-near-fox-lake-il#facials",
+        "areaServed": {
+          "@type": "Place",
+          "name": "Fox Lake, Illinois"
+        },
+        "provider": {
+          "@type": "Organization",
+          "name": "MATRIX Massage & Bodywork",
+          "url": "https://www.matrixmassage.net/",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "24804 75th St",
+            "addressLocality": "Salem",
+            "addressRegion": "WI",
+            "postalCode": "53168",
+            "addressCountry": "US"
+          }
+        },
+        "description": "Personalized Circadia skincare at the MATRIX studio in Salem, Wisconsin.",
+        "offers": [
+          {
+            "@type": "Offer",
+            "name": "Custom Facial · 60 min",
+            "price": "110",
+            "priceCurrency": "USD",
+            "url": "https://www.matrixmassage.net/facials-head-spa-lashes-near-fox-lake-il#facials"
+          },
+          {
+            "@type": "Offer",
+            "name": "Custom Facial · 90 min",
+            "price": "160",
+            "priceCurrency": "USD",
+            "url": "https://www.matrixmassage.net/facials-head-spa-lashes-near-fox-lake-il#facials"
+          }
+        ]
+      },
+      {
+        "@type": "Service",
+        "@id": "https://www.matrixmassage.net/facials-head-spa-lashes-near-fox-lake-il#service-2",
+        "name": "Japanese Head Spa",
+        "serviceType": "Japanese Head Spa",
+        "url": "https://www.matrixmassage.net/facials-head-spa-lashes-near-fox-lake-il#head-spa",
+        "areaServed": {
+          "@type": "Place",
+          "name": "Fox Lake, Illinois"
+        },
+        "provider": {
+          "@type": "Organization",
+          "name": "MATRIX Massage & Bodywork",
+          "url": "https://www.matrixmassage.net/",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "24804 75th St",
+            "addressLocality": "Salem",
+            "addressRegion": "WI",
+            "postalCode": "53168",
+            "addressCountry": "US"
+          }
+        },
+        "description": "Personalized scalp care and waterfall rinse at the MATRIX studio in Salem, Wisconsin.",
+        "offers": [
+          {
+            "@type": "Offer",
+            "name": "Signature Head Spa · 60 min",
+            "price": "135",
+            "priceCurrency": "USD",
+            "url": "https://www.matrixmassage.net/facials-head-spa-lashes-near-fox-lake-il#head-spa"
+          },
+          {
+            "@type": "Offer",
+            "name": "Deep Relaxation · 90 min",
+            "price": "195",
+            "priceCurrency": "USD",
+            "url": "https://www.matrixmassage.net/facials-head-spa-lashes-near-fox-lake-il#head-spa"
+          }
+        ]
+      },
+      {
+        "@type": "Service",
+        "@id": "https://www.matrixmassage.net/facials-head-spa-lashes-near-fox-lake-il#service-3",
+        "name": "Eyelash Extensions",
+        "serviceType": "Eyelash Extensions",
+        "url": "https://www.matrixmassage.net/facials-head-spa-lashes-near-fox-lake-il#lashes",
+        "areaServed": {
+          "@type": "Place",
+          "name": "Fox Lake, Illinois"
+        },
+        "provider": {
+          "@type": "Organization",
+          "name": "MATRIX Massage & Bodywork",
+          "url": "https://www.matrixmassage.net/",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "24804 75th St",
+            "addressLocality": "Salem",
+            "addressRegion": "WI",
+            "postalCode": "53168",
+            "addressCountry": "US"
+          }
+        },
+        "description": "Classic, Hybrid and Volume full sets and fills at the MATRIX studio in Salem, Wisconsin.",
+        "offers": [
+          {
+            "@type": "Offer",
+            "name": "Classic full set",
+            "price": "170",
+            "priceCurrency": "USD",
+            "url": "https://www.matrixmassage.net/facials-head-spa-lashes-near-fox-lake-il#lashes"
+          },
+          {
+            "@type": "Offer",
+            "name": "Hybrid full set",
+            "price": "200",
+            "priceCurrency": "USD",
+            "url": "https://www.matrixmassage.net/facials-head-spa-lashes-near-fox-lake-il#lashes"
+          },
+          {
+            "@type": "Offer",
+            "name": "Volume full set",
+            "price": "220",
+            "priceCurrency": "USD",
+            "url": "https://www.matrixmassage.net/facials-head-spa-lashes-near-fox-lake-il#lashes"
+          },
+          {
+            "@type": "Offer",
+            "name": "Classic two-week fill",
+            "price": "65",
+            "priceCurrency": "USD",
+            "url": "https://www.matrixmassage.net/facials-head-spa-lashes-near-fox-lake-il#lashes"
+          },
+          {
+            "@type": "Offer",
+            "name": "Hybrid two-week fill",
+            "price": "75",
+            "priceCurrency": "USD",
+            "url": "https://www.matrixmassage.net/facials-head-spa-lashes-near-fox-lake-il#lashes"
+          },
+          {
+            "@type": "Offer",
+            "name": "Volume two-week fill",
+            "price": "85",
+            "priceCurrency": "USD",
+            "url": "https://www.matrixmassage.net/facials-head-spa-lashes-near-fox-lake-il#lashes"
+          }
+        ]
+      }
+    ]
+  }
+}
