@@ -1,0 +1,95 @@
+{
+  "status": "Wix custom embed enabled. Native renderer and mirror installation pending. Post-activation browser unavailable.",
+  "schema": [
+    "route index",
+    "number of substitutions including CSS rules",
+    "img elements"
+  ],
+  "indexToSlug": {
+    "21": "/",
+    "28": "/massage-near-pleasant-prairie-wi",
+    "29": "/massage-near-union-grove-wi",
+    "34": "/health-wellness",
+    "41": "/spa-services-near-bristol-wi",
+    "42": "/spa-services-near-twin-lakes-genoa-city-wi",
+    "49": "/virtual-care"
+  },
+  "unitTests": {
+    "initial": [
+      [
+        21,
+        2,
+        12
+      ],
+      [
+        28,
+        1,
+        5
+      ],
+      [
+        29,
+        1,
+        8
+      ],
+      [
+        34,
+        2,
+        0
+      ],
+      [
+        41,
+        1,
+        7
+      ],
+      [
+        42,
+        1,
+        7
+      ],
+      [
+        49,
+        2,
+        0
+      ]
+    ],
+    "repeatNavigation": [
+      [
+        21,
+        2,
+        12
+      ],
+      [
+        28,
+        1,
+        5
+      ],
+      [
+        29,
+        1,
+        8
+      ],
+      [
+        34,
+        2,
+        0
+      ],
+      [
+        41,
+        1,
+        7
+      ],
+      [
+        42,
+        1,
+        7
+      ],
+      [
+        49,
+        2,
+        0
+      ]
+    ],
+    "unrelatedAndFutureImages": "preserved",
+    "deduplicated": true
+  }
+}

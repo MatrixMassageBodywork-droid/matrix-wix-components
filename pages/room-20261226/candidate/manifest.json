@@ -1,0 +1,87 @@
+{
+  "home": {
+    "page": "ghmgt",
+    "slug": "/",
+    "tag": "matrix-home-page",
+    "originalRenderer": "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@4f233e632b17a54c4f44258845c1b3d159d4704e/pages/blog-links/april-lash-introduction-2026-12-09/home/renderer.js",
+    "candidate": "pages/room-20261226/candidate/home.js",
+    "roomImgChanges": [
+      {
+        "before": "<img class=\"hm-hero-slide hm-studio-slide\" data-hero-slide src=\"https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@6707c3cadc068d9c4bd20d34fb83a23dfb1c288a/pages/home/performance-2026-11-09/room-1200.webp\" alt=\"\" width=\"1200\" height=\"1600\" loading=\"lazy\" decoding=\"async\">",
+        "after": "<img class=\"hm-hero-slide hm-studio-slide\" data-hero-slide src=\"https://static.wixstatic.com/media/e4cc43_b1f6971495b44c9d9f916e2b1ac484f3~mv2.webp\" alt=\"\" width=\"1536\" height=\"1024\" loading=\"lazy\" decoding=\"async\">"
+      },
+      {
+        "before": "<img src=\"https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@6707c3cadc068d9c4bd20d34fb83a23dfb1c288a/pages/home/performance-2026-11-09/room-1200.webp\" width=\"1200\" height=\"1600\" alt=\"Inside a Matrix treatment room in Salem, Wisconsin\" loading=\"lazy\" decoding=\"async\">",
+        "after": "<img src=\"https://static.wixstatic.com/media/e4cc43_b1f6971495b44c9d9f916e2b1ac484f3~mv2.webp\" width=\"1536\" height=\"1024\" alt=\"Inside a Matrix treatment room in Salem, Wisconsin\" loading=\"lazy\" decoding=\"async\">"
+      }
+    ]
+  },
+  "pleasant-prairie": {
+    "page": "cnpma",
+    "slug": "/massage-near-pleasant-prairie-wi",
+    "tag": "matrix-pleasant-prairie-page",
+    "originalRenderer": "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@36c352fd322c7347beec2c1845a1313dbfba45fc/pages/regional/pleasant-prairie/review-1/renderer.js",
+    "candidate": "pages/room-20261226/candidate/pleasant-prairie.js",
+    "roomImgChanges": [
+      {
+        "before": "<img src=\"https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@3410ffbe4854f403f588526a1c113f0610d757f8/pages/massage/regional-review-2026-11-06/assets/matrix-treatment-room.webp\" alt=\"A treatment room at the Matrix studio in Salem, Wisconsin\" loading=\"lazy\">",
+        "after": "<img src=\"https://static.wixstatic.com/media/e4cc43_b1f6971495b44c9d9f916e2b1ac484f3~mv2.webp\" alt=\"A treatment room at the Matrix studio in Salem, Wisconsin\" width=\"1536\" height=\"1024\" loading=\"lazy\">"
+      }
+    ]
+  },
+  "union-grove": {
+    "page": "lidzc",
+    "slug": "/massage-near-union-grove-wi",
+    "tag": "matrix-union-grove-page",
+    "originalRenderer": "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@1514d86164fc728c2486dc0febe4c050f9d1e4de/pages/regional/union-grove/UG06-2026-12-24/renderer.js",
+    "candidate": "pages/room-20261226/candidate/union-grove.js",
+    "roomImgChanges": [
+      {
+        "before": "<img src=\"https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@3410ffbe4854f403f588526a1c113f0610d757f8/pages/massage/regional-review-2026-11-06/assets/matrix-treatment-room.webp\" alt=\"A treatment room at the Matrix studio in Salem, Wisconsin\" loading=\"lazy\">",
+        "after": "<img src=\"https://static.wixstatic.com/media/e4cc43_b1f6971495b44c9d9f916e2b1ac484f3~mv2.webp\" alt=\"A treatment room at the Matrix studio in Salem, Wisconsin\" width=\"1536\" height=\"1024\" loading=\"lazy\">"
+      }
+    ]
+  },
+  "mywellness": {
+    "page": "apwgk",
+    "slug": "/health-wellness",
+    "tag": "matrix-mywellness-page",
+    "originalRenderer": "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@10f1f6535c5f6cd9dd5cf0cdee0c2df617bb1f31/pages/wellness/mobile-reference-2026-12-11/overview.js",
+    "candidate": "pages/room-20261226/candidate/mywellness.js",
+    "roomImgChanges": []
+  },
+  "bristol": {
+    "page": "q3smg",
+    "slug": "/spa-services-near-bristol-wi",
+    "tag": "matrix-bristol-spa",
+    "originalRenderer": "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@ae3dfc29a31c2b23518994d3559810b0038cae14/pages/navigation/service-url-cleanup-2026-12-08/bristol-renderer.js",
+    "candidate": "pages/room-20261226/candidate/bristol.js",
+    "roomImgChanges": [
+      {
+        "before": "<img class=\"room\" src=\"https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@3410ffbe4854f403f588526a1c113f0610d757f8/pages/massage/regional-review-2026-11-06/assets/matrix-treatment-room.webp\" alt=\"A treatment room at the Matrix Salem studio\" width=\"1200\" height=\"1000\" loading=\"lazy\">",
+        "after": "<img class=\"room\" src=\"https://static.wixstatic.com/media/e4cc43_b1f6971495b44c9d9f916e2b1ac484f3~mv2.webp\" alt=\"A treatment room at the Matrix Salem studio\" width=\"1536\" height=\"1024\" loading=\"lazy\">"
+      }
+    ]
+  },
+  "twin-lakes-genoa-city": {
+    "page": "dan8z",
+    "slug": "/spa-services-near-twin-lakes-genoa-city-wi",
+    "tag": "matrix-twin-lakes-spa",
+    "originalRenderer": "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@ae3dfc29a31c2b23518994d3559810b0038cae14/pages/navigation/service-url-cleanup-2026-12-08/twin-lakes-genoa-city-renderer.js",
+    "candidate": "pages/room-20261226/candidate/twin-lakes-genoa-city.js",
+    "roomImgChanges": [
+      {
+        "before": "<img class=\"room\" src=\"https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@3410ffbe4854f403f588526a1c113f0610d757f8/pages/massage/regional-review-2026-11-06/assets/matrix-treatment-room.webp\" alt=\"A treatment room at the Matrix Salem studio\" width=\"1200\" height=\"1000\" loading=\"lazy\">",
+        "after": "<img class=\"room\" src=\"https://static.wixstatic.com/media/e4cc43_b1f6971495b44c9d9f916e2b1ac484f3~mv2.webp\" alt=\"A treatment room at the Matrix Salem studio\" width=\"1536\" height=\"1024\" loading=\"lazy\">"
+      }
+    ]
+  },
+  "virtual-care": {
+    "page": "oxim2",
+    "slug": "/virtual-care",
+    "tag": "matrix-virtual-care-page",
+    "originalRenderer": "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@3a72d58cb6c8bd3470fea23e5e02120751b1fc01/pages/wellness/virtual-care/unified-test-2026-12-10/main.renderer.js",
+    "candidate": "pages/room-20261226/candidate/virtual-care.js",
+    "roomImgChanges": []
+  }
+}

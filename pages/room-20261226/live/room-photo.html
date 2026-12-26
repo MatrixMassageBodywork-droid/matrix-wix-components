@@ -1,0 +1,45 @@
+<style>
+.matrix-home .hm-hero-photos img.hm-hero-slide.hm-studio-slide[data-matrix-teal-room]{width:222%!important;max-width:none!important;object-position:left center!important}
+.matrix-home .hm-studio-photo>img[data-matrix-teal-room]{aspect-ratio:3/4;object-position:76% 50%!important}
+.matrix-pleasant-prairie .room img[data-matrix-teal-room],.matrix-union-grove .room img[data-matrix-teal-room],.matrix-bristol img.room[data-matrix-teal-room],.matrix-twin-lakes-genoa-city img.room[data-matrix-teal-room]{object-position:76% 50%!important}
+@container (min-width:800.01px) {
+ .matrix-pleasant-prairie .room img[data-matrix-teal-room],.matrix-union-grove .room img[data-matrix-teal-room]{box-sizing:border-box;padding-top:max(0px,570px - 156%)}
+}
+</style>
+<script>
+(function () {
+  'use strict';
+  const roots = 'matrix-home-page,matrix-pleasant-prairie-page,matrix-union-grove-page,matrix-mywellness-page,matrix-bristol-spa,matrix-twin-lakes-spa,matrix-virtual-care-page';
+  const primary = 'https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@6707c3cadc068d9c4bd20d34fb83a23dfb1c288a/pages/home/performance-2026-11-09/room-1200.webp';
+  const regional = 'https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@3410ffbe4854f403f588526a1c113f0610d757f8/pages/massage/regional-review-2026-11-06/assets/matrix-treatment-room.webp';
+  const replacement = 'https://static.wixstatic.com/media/e4cc43_b1f6971495b44c9d9f916e2b1ac484f3~mv2.webp';
+  const old = [primary, primary.replace('1200.webp','720.webp'), regional];
+  const refresh = (host) => {
+    if (!host || !host.matches || !host.matches(roots)) return;
+    for (const img of host.querySelectorAll('img[src]')) {
+      if (!old.includes(img.getAttribute('src'))) continue;
+      img.setAttribute('data-matrix-teal-room','');
+      img.width = 1536;
+      img.height = 1024;
+      img.src = replacement;
+    }
+    if (host.matches('matrix-mywellness-page,matrix-virtual-care-page')) {
+      for (const style of host.querySelectorAll('style')) {
+        const original = style.textContent;
+        if (!original.includes('.mw-shade')) continue;
+        let revised = original;
+        for (const url of old) revised = revised.split(url).join(replacement);
+        if (revised !== original) style.textContent = revised;
+      }
+    }
+  };
+  const apply = () => document.querySelectorAll(roots).forEach(refresh);
+  if (!document.__matrixTealRoom20261226) {
+    document.__matrixTealRoom20261226 = true;
+    document.addEventListener('matrix-ready', e => refresh(e.target), true);
+    document.addEventListener('DOMContentLoaded', apply, {once:true});
+    window.addEventListener('pageshow', apply);
+  }
+  apply();
+})();
+</script>
