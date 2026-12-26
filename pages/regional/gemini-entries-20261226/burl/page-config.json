@@ -1,0 +1,359 @@
+{
+  "pageUrl": "https://www.matrixmassage.net/facials-head-spa-lashes-near-burlington-wi",
+  "seoTitle": "Facials, Head Spa & Lashes Near Burlington, WI | MATRIX",
+  "seoDescription": "Just ~25 min from Burlington in Salem, WI: book Custom Circadia Facials, Japanese Head Spa rituals, or Eyelash Extensions individually at MATRIX. Book now.",
+  "social": {
+    "og:title": "Custom Facials, Japanese Head Spa & Lashes Near Burlington, WI | MATRIX",
+    "og:description": "A spa day with purpose—about 14 miles from Burlington at our Salem, WI studio. Book Circadia facials, Japanese Head Spa rituals, or lash extensions individually.",
+    "og:image": "matrix-facials-head-spa-lashes-near-burlington-wi-og.jpg"
+  },
+  "structuredData": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://www.matrixmassage.net/facials-head-spa-lashes-near-burlington-wi#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://www.matrixmassage.net/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Custom Facials, Japanese Head Spa & Lashes Near Burlington, WI",
+            "item": "https://www.matrixmassage.net/facials-head-spa-lashes-near-burlington-wi"
+          }
+        ]
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://www.matrixmassage.net/facials-head-spa-lashes-near-burlington-wi#webpage",
+        "url": "https://www.matrixmassage.net/facials-head-spa-lashes-near-burlington-wi",
+        "name": "Facials, Head Spa & Lashes Near Burlington, WI | MATRIX",
+        "description": "Just ~25 min from Burlington in Salem, WI: book Custom Circadia Facials, Japanese Head Spa rituals, or Eyelash Extensions individually at MATRIX. Book now.",
+        "inLanguage": "en-US",
+        "breadcrumb": {
+          "@id": "https://www.matrixmassage.net/facials-head-spa-lashes-near-burlington-wi#breadcrumb"
+        },
+        "about": {
+          "@id": "https://www.matrixmassage.net/#business"
+        },
+        "mainEntity": {
+          "@type": "ItemList",
+          "name": "Standalone Aesthetics & Scalp Rituals at MATRIX Salem Studio",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "item": {
+                "@id": "https://www.matrixmassage.net/facials-head-spa-lashes-near-burlington-wi#facials-service"
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "item": {
+                "@id": "https://www.matrixmassage.net/facials-head-spa-lashes-near-burlington-wi#headspa-service"
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "item": {
+                "@id": "https://www.matrixmassage.net/facials-head-spa-lashes-near-burlington-wi#lashes-service"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "@type": "DaySpa",
+        "@id": "https://www.matrixmassage.net/#business",
+        "name": "MATRIX Massage & Bodywork",
+        "slogan": "A spa day with purpose.",
+        "url": "https://www.matrixmassage.net/",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "24804 75th St",
+          "addressLocality": "Salem",
+          "addressRegion": "WI",
+          "postalCode": "53168",
+          "addressCountry": "US"
+        },
+        "areaServed": [
+          {
+            "@type": "City",
+            "name": "Burlington",
+            "containedInPlace": {
+              "@type": "AdministrativeArea",
+              "name": "Racine County, Wisconsin"
+            }
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "Southeastern Wisconsin"
+          }
+        ],
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "contactType": "customer support",
+          "url": "https://www.matrixmassage.net/book-appointments-salem-wi",
+          "availableLanguage": "en-US",
+          "description": "Dedicated SMS text messaging line at +1-833-316-5567 (text only, not a voice phone line)"
+        },
+        "potentialAction": {
+          "@type": "ReserveAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://www.matrixmassage.net/book-appointments-salem-wi",
+            "actionPlatform": [
+              "http://schema.org/DesktopWebPlatform",
+              "http://schema.org/MobileWebPlatform"
+            ]
+          },
+          "result": {
+            "@type": "Reservation",
+            "name": "Standalone Facial, Japanese Head Spa, or Eyelash Appointment at MATRIX"
+          }
+        }
+      },
+      {
+        "@type": "Service",
+        "@id": "https://www.matrixmassage.net/facials-head-spa-lashes-near-burlington-wi#facials-service",
+        "name": "Custom Facials With Circadia Professional Skincare",
+        "serviceType": "Facial Skincare Service",
+        "provider": {
+          "@id": "https://www.matrixmassage.net/#business"
+        },
+        "areaServed": {
+          "@type": "City",
+          "name": "Burlington, WI"
+        },
+        "url": "https://www.matrixmassage.net/custom-facials-salem-wi",
+        "availableChannel": {
+          "@type": "ServiceChannel",
+          "serviceUrl": "https://www.matrixmassage.net/book-appointments-salem-wi",
+          "serviceLocation": {
+            "@type": "Place",
+            "name": "MATRIX Massage & Bodywork — Salem Studio",
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "24804 75th St",
+              "addressLocality": "Salem",
+              "addressRegion": "WI",
+              "postalCode": "53168",
+              "addressCountry": "US"
+            }
+          }
+        },
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Signature 90-Minute Facial Examples",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "name": "Luxe Lift Facial (90 Minutes)",
+              "price": "150.00",
+              "priceCurrency": "USD",
+              "url": "https://www.matrixmassage.net/book-appointments-salem-wi"
+            },
+            {
+              "@type": "Offer",
+              "name": "Circadia Dream Facial (90 Minutes)",
+              "price": "175.00",
+              "priceCurrency": "USD",
+              "url": "https://www.matrixmassage.net/book-appointments-salem-wi"
+            }
+          ]
+        }
+      },
+      {
+        "@type": "Service",
+        "@id": "https://www.matrixmassage.net/facials-head-spa-lashes-near-burlington-wi#headspa-service",
+        "name": "Japanese Head Spa Rituals With MATRIX Precision Scalp Infusions",
+        "serviceType": "Japanese Head Spa",
+        "provider": {
+          "@id": "https://www.matrixmassage.net/#business"
+        },
+        "areaServed": {
+          "@type": "City",
+          "name": "Burlington, WI"
+        },
+        "url": "https://www.matrixmassage.net/japanese-head-spa-salem-wi",
+        "availableChannel": {
+          "@type": "ServiceChannel",
+          "serviceUrl": "https://www.matrixmassage.net/book-appointments-salem-wi",
+          "serviceLocation": {
+            "@type": "Place",
+            "name": "MATRIX Massage & Bodywork — Salem Studio",
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "24804 75th St",
+              "addressLocality": "Salem",
+              "addressRegion": "WI",
+              "postalCode": "53168",
+              "addressCountry": "US"
+            }
+          }
+        },
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Japanese Head Spa Rituals",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "name": "Scalp Cleanse & Refresh (45 Minutes)",
+              "price": "95.00",
+              "priceCurrency": "USD",
+              "url": "https://www.matrixmassage.net/book-appointments-salem-wi"
+            },
+            {
+              "@type": "Offer",
+              "name": "Signature Japanese Head Spa (60 Minutes)",
+              "price": "135.00",
+              "priceCurrency": "USD",
+              "url": "https://www.matrixmassage.net/book-appointments-salem-wi"
+            },
+            {
+              "@type": "Offer",
+              "name": "Deep Relaxation Japanese Head Spa (90 Minutes)",
+              "price": "195.00",
+              "priceCurrency": "USD",
+              "url": "https://www.matrixmassage.net/book-appointments-salem-wi"
+            },
+            {
+              "@type": "Offer",
+              "name": "Intensive Scalp Renewal (120 Minutes)",
+              "price": "265.00",
+              "priceCurrency": "USD",
+              "url": "https://www.matrixmassage.net/book-appointments-salem-wi"
+            },
+            {
+              "@type": "Offer",
+              "name": "Head Spa + Hydrating Glow Facial (120 Minutes)",
+              "price": "285.00",
+              "priceCurrency": "USD",
+              "url": "https://www.matrixmassage.net/book-appointments-salem-wi"
+            }
+          ]
+        }
+      },
+      {
+        "@type": "Service",
+        "@id": "https://www.matrixmassage.net/facials-head-spa-lashes-near-burlington-wi#lashes-service",
+        "name": "Classic, Hybrid, and Volume Eyelash Extensions",
+        "serviceType": "Eyelash Extensions",
+        "provider": {
+          "@id": "https://www.matrixmassage.net/#business"
+        },
+        "areaServed": {
+          "@type": "City",
+          "name": "Burlington, WI"
+        },
+        "url": "https://www.matrixmassage.net/eyelash-extensions-salem-wi",
+        "availableChannel": {
+          "@type": "ServiceChannel",
+          "serviceUrl": "https://www.matrixmassage.net/book-appointments-salem-wi",
+          "serviceLocation": {
+            "@type": "Place",
+            "name": "MATRIX Massage & Bodywork — Salem Studio",
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "24804 75th St",
+              "addressLocality": "Salem",
+              "addressRegion": "WI",
+              "postalCode": "53168",
+              "addressCountry": "US"
+            }
+          }
+        },
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Eyelash Extension Full Sets",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "name": "Classic Eyelash Extensions Full Set",
+              "price": "170.00",
+              "priceCurrency": "USD",
+              "url": "https://www.matrixmassage.net/book-appointments-salem-wi"
+            },
+            {
+              "@type": "Offer",
+              "name": "Hybrid Eyelash Extensions Full Set",
+              "price": "200.00",
+              "priceCurrency": "USD",
+              "url": "https://www.matrixmassage.net/book-appointments-salem-wi"
+            },
+            {
+              "@type": "Offer",
+              "name": "Volume Eyelash Extensions Full Set",
+              "price": "220.00",
+              "priceCurrency": "USD",
+              "url": "https://www.matrixmassage.net/book-appointments-salem-wi"
+            }
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://www.matrixmassage.net/facials-head-spa-lashes-near-burlington-wi#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Do you have a salon in Burlington, WI, or travel for lash or facial services?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. MATRIX Massage & Bodywork operates one physical studio at 24804 75th St, Salem, WI 53168 in the Paddock Lake area—typically about 14 miles (around 25 minutes) from Burlington. All services take place inside our Salem studio."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Are Custom Facials, Japanese Head Spa, and Eyelash Extensions sold as a bundle?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. They are three separate, standalone services. You can book just a lash fill, just a Japanese Head Spa ritual, or just a custom Circadia facial individually."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What if I don’t know which facial my skin needs before booking?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Choose a 60- or 90-minute Custom Facial. When you arrive, we discuss dryness, sensitivity, congestion, or uneven texture and customize Circadia professional skincare products to your skin that day."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is included in a Japanese Head Spa ritual at MATRIX?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Our Japanese Head Spa combines warm flowing water, attentive scalp cleansing and care using our in-house MATRIX Precision Scalp Infusions™, and relaxing massage. Options include 45 min ($95), Signature 60 min ($135), Deep Relaxation (90 min, $195), and Intensive 120 min ($265)."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What are your full-set eyelash extension prices, and how do fills work?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Full sets are listed at $170 for Classic, $200 for Hybrid, and $220 for Volume eyelash extensions. Maintenance fill options and pricing depend on lash style and timing since your previous visit."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I check for a same-day appointment or text a question?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Send a text to 833-316-5567 (our SMS text-only business line). For same-day openings, check our Last-Minute Appointments page and wait for text confirmation before driving over from Burlington."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "tag": "matrix-burl-beauty",
+  "elementId": "matrixBurlBeauty"
+}

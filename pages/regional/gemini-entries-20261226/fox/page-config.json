@@ -1,0 +1,226 @@
+{
+  "pageUrl": "https://www.matrixmassage.net/massage-near-fox-lake-il",
+  "seoTitle": "Massage Near Fox Lake, IL | MATRIX Massage in Salem, WI",
+  "seoDescription": "Looking for massage near Fox Lake, IL? Drive ~15 miles north to MATRIX in Salem, WI for custom Swedish & deep tissue sessions (30–120 min). Book online.",
+  "social": {
+    "og:title": "A Spa Day With Purpose: Massage Near Fox Lake, IL | MATRIX",
+    "og:description": "About 35 minutes north of Fox Lake at our Salem, WI studio. Tailored Swedish and Deep Tissue massage with transparent 30–120 minute pricing, plus MLD & prenatal options.",
+    "og:image": "matrix-massage-near-fox-lake-il-og.jpg"
+  },
+  "structuredData": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://www.matrixmassage.net/massage-near-fox-lake-il#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://www.matrixmassage.net/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Massage Therapy Services",
+            "item": "https://www.matrixmassage.net/massage-therapy-services-salem-wi"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Massage Near Fox Lake, IL",
+            "item": "https://www.matrixmassage.net/massage-near-fox-lake-il"
+          }
+        ]
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://www.matrixmassage.net/massage-near-fox-lake-il#webpage",
+        "url": "https://www.matrixmassage.net/massage-near-fox-lake-il",
+        "name": "Massage Near Fox Lake, IL | MATRIX Massage in Salem, WI",
+        "description": "Looking for massage near Fox Lake, IL? Drive ~15 miles north to MATRIX in Salem, WI for custom Swedish & deep tissue sessions (30–120 min). Book online.",
+        "inLanguage": "en-US",
+        "breadcrumb": {
+          "@id": "https://www.matrixmassage.net/massage-near-fox-lake-il#breadcrumb"
+        },
+        "about": {
+          "@id": "https://www.matrixmassage.net/#business"
+        },
+        "mainEntity": {
+          "@id": "https://www.matrixmassage.net/massage-near-fox-lake-il#service"
+        }
+      },
+      {
+        "@type": "DaySpa",
+        "@id": "https://www.matrixmassage.net/#business",
+        "name": "MATRIX Massage & Bodywork",
+        "slogan": "A spa day with purpose.",
+        "url": "https://www.matrixmassage.net/",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "24804 75th St",
+          "addressLocality": "Salem",
+          "addressRegion": "WI",
+          "postalCode": "53168",
+          "addressCountry": "US"
+        },
+        "areaServed": [
+          {
+            "@type": "City",
+            "name": "Fox Lake",
+            "containedInPlace": {
+              "@type": "State",
+              "name": "Illinois"
+            }
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "Southeastern Wisconsin"
+          }
+        ],
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "contactType": "customer support",
+          "url": "https://www.matrixmassage.net/book-appointments-salem-wi",
+          "availableLanguage": "en-US",
+          "description": "Dedicated SMS text messaging line at +1-833-316-5567 (text only, not a voice phone line)"
+        },
+        "potentialAction": {
+          "@type": "ReserveAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://www.matrixmassage.net/book-appointments-salem-wi",
+            "actionPlatform": [
+              "http://schema.org/DesktopWebPlatform",
+              "http://schema.org/MobileWebPlatform"
+            ]
+          },
+          "result": {
+            "@type": "Reservation",
+            "name": "Massage Appointment at MATRIX Salem Studio"
+          }
+        }
+      },
+      {
+        "@type": "Service",
+        "@id": "https://www.matrixmassage.net/massage-near-fox-lake-il#service",
+        "name": "Customized Swedish and Deep Tissue Massage Therapy",
+        "serviceType": "Massage Therapy",
+        "provider": {
+          "@id": "https://www.matrixmassage.net/#business"
+        },
+        "areaServed": {
+          "@type": "City",
+          "name": "Fox Lake, IL"
+        },
+        "availableChannel": {
+          "@type": "ServiceChannel",
+          "serviceUrl": "https://www.matrixmassage.net/book-appointments-salem-wi",
+          "serviceLocation": {
+            "@type": "Place",
+            "name": "MATRIX Massage & Bodywork — Salem Studio",
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "24804 75th St",
+              "addressLocality": "Salem",
+              "addressRegion": "WI",
+              "postalCode": "53168",
+              "addressCountry": "US"
+            }
+          }
+        },
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Swedish and Deep Tissue Session Durations",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "name": "30-Minute Swedish or Deep Tissue Massage",
+              "price": "65.00",
+              "priceCurrency": "USD",
+              "url": "https://www.matrixmassage.net/book-appointments-salem-wi"
+            },
+            {
+              "@type": "Offer",
+              "name": "60-Minute Swedish or Deep Tissue Massage",
+              "price": "110.00",
+              "priceCurrency": "USD",
+              "url": "https://www.matrixmassage.net/book-appointments-salem-wi"
+            },
+            {
+              "@type": "Offer",
+              "name": "90-Minute Swedish or Deep Tissue Massage",
+              "price": "160.00",
+              "priceCurrency": "USD",
+              "url": "https://www.matrixmassage.net/book-appointments-salem-wi"
+            },
+            {
+              "@type": "Offer",
+              "name": "120-Minute Swedish or Deep Tissue Massage",
+              "price": "210.00",
+              "priceCurrency": "USD",
+              "url": "https://www.matrixmassage.net/book-appointments-salem-wi"
+            }
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://www.matrixmassage.net/massage-near-fox-lake-il#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Is MATRIX located in Fox Lake, Illinois, or do you travel to homes?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. MATRIX Massage & Bodywork has one physical studio at 24804 75th St, Salem, WI 53168 in the Paddock Lake area—typically about 15 miles (around 35 minutes) north of Fox Lake. We do not have an Illinois satellite office and do not offer mobile massage."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is Deep Tissue massage more expensive than Swedish massage?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Swedish and Deep Tissue sessions share the exact same listed pricing on our public menu: 30 minutes for $65, 60 minutes for $110, 90 minutes for $160, and 120 minutes for $210."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What session length makes the ~35-minute drive from Fox Lake most worthwhile?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A 60-minute massage ($110) is great for focused relief, while many guests driving up from northern Illinois choose a 90-minute ($160) or 120-minute ($210) session so there is ample time for stubborn tension zones and unhurried full-body relaxation."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do you offer Manual Lymphatic Drainage or prenatal massage?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Both Manual Lymphatic Drainage and prenatal sessions are offered at our Salem studio, and each carries its own suitability considerations and individual menu pricing. Check our Massage Therapy Services page or text 833-316-5567 before scheduling."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I book a same-day massage online right before driving up?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No—same-day appointments cannot be booked via online self-checkout and always require confirmation. Visit our Last-Minute Appointments page and text 833-316-5567 to request a same-day opening before heading north."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I call 833-316-5567, or is it text-only?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "833-316-5567 is our dedicated business text messaging line (not a voice line). Texting allows our team to reply thoughtfully between client sessions."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "tag": "matrix-fox-massage",
+  "elementId": "matrixFoxMassage"
+}
