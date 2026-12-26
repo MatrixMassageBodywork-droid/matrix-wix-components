@@ -1,0 +1,1986 @@
+{
+  "results": {
+    "fox": {
+      "hashes": {
+        "renderer.js": "e13066b2b9cde4f809a4dcbfbcf6229580dbde09ff6e8d4180edca6901e322b9",
+        "page-config.json": "4ad7f8aa95cd1b98f1190422052dcf2ad883e9ac02f5d5f92d5701037a0a15ce",
+        "style.css": "f1451b2a4adac78ae5a0d09f46df415926351a12a5137cea1e6fc0e9b687c4f1",
+        "body.html": "865b38e1d58ff0619a0e00dbd577ad5847d03e90c478b8052b7ad075b2d06159",
+        "WIX_PAGE_CODE.js": "7d500d4edebda38fd12ffeb641b4d85dc91ce40c37f092173a1a2c9243db560f"
+      },
+      "widths": [
+        {
+          "flow": {
+            "height": 12787.515625,
+            "offset": 0,
+            "gap": 0,
+            "width": 320,
+            "excess": 0,
+            "viewport": 320,
+            "full": 320,
+            "overflow": [],
+            "boundary": [],
+            "undersize": [],
+            "sectionWidths": [
+              [
+                "welcome",
+                320
+              ],
+              [
+                "why",
+                320
+              ],
+              [
+                "rates",
+                320
+              ],
+              [
+                "compare",
+                320
+              ],
+              [
+                "visit",
+                320
+              ],
+              [
+                "booking",
+                320
+              ],
+              [
+                "directions",
+                320
+              ],
+              [
+                "questions",
+                282
+              ],
+              [
+                "appointments",
+                320
+              ]
+            ],
+            "hiddenHeadings": [],
+            "map": [
+              [
+                "600",
+                "450",
+                320,
+                300,
+                "lazy"
+              ]
+            ],
+            "sizes": [
+              [
+                320,
+                320
+              ],
+              [
+                282,
+                188
+              ]
+            ]
+          },
+          "photos": [
+            [
+              "mobile/matrix-massage-studio-table-salem-wi.webp",
+              800,
+              500
+            ],
+            [
+              "matrix-massage-warm-linens-botanical-oil-detail.webp",
+              1200,
+              800
+            ]
+          ],
+          "anchors": [],
+          "expanded": 14043.4375
+        },
+        {
+          "flow": {
+            "height": 11496.859375,
+            "offset": 0,
+            "gap": 0,
+            "width": 390,
+            "excess": 0,
+            "viewport": 390,
+            "full": 390,
+            "overflow": [],
+            "boundary": [],
+            "undersize": [],
+            "sectionWidths": [
+              [
+                "welcome",
+                390
+              ],
+              [
+                "why",
+                390
+              ],
+              [
+                "rates",
+                390
+              ],
+              [
+                "compare",
+                390
+              ],
+              [
+                "visit",
+                390
+              ],
+              [
+                "booking",
+                390
+              ],
+              [
+                "directions",
+                390
+              ],
+              [
+                "questions",
+                343
+              ],
+              [
+                "appointments",
+                390
+              ]
+            ],
+            "hiddenHeadings": [],
+            "map": [
+              [
+                "600",
+                "450",
+                390,
+                300,
+                "lazy"
+              ]
+            ],
+            "sizes": [
+              [
+                390,
+                320
+              ],
+              [
+                343,
+                229
+              ]
+            ]
+          },
+          "photos": [
+            [
+              "mobile/matrix-massage-studio-table-salem-wi.webp",
+              800,
+              500
+            ],
+            [
+              "matrix-massage-warm-linens-botanical-oil-detail.webp",
+              1200,
+              800
+            ]
+          ],
+          "anchors": [],
+          "expanded": 12577.015625
+        },
+        {
+          "flow": {
+            "height": 9576.90625,
+            "offset": 0,
+            "gap": 0,
+            "width": 768,
+            "excess": 0,
+            "viewport": 768,
+            "full": 768,
+            "overflow": [],
+            "boundary": [],
+            "undersize": [],
+            "sectionWidths": [
+              [
+                "welcome",
+                768
+              ],
+              [
+                "why",
+                768
+              ],
+              [
+                "rates",
+                768
+              ],
+              [
+                "compare",
+                768
+              ],
+              [
+                "visit",
+                768
+              ],
+              [
+                "booking",
+                768
+              ],
+              [
+                "directions",
+                768
+              ],
+              [
+                "questions",
+                615
+              ],
+              [
+                "appointments",
+                768
+              ]
+            ],
+            "hiddenHeadings": [],
+            "map": [
+              [
+                "600",
+                "450",
+                768,
+                425,
+                "lazy"
+              ]
+            ],
+            "sizes": [
+              [
+                768,
+                505
+              ],
+              [
+                615,
+                410
+              ]
+            ]
+          },
+          "photos": [
+            [
+              "matrix-massage-studio-table-salem-wi.webp",
+              960,
+              1200
+            ],
+            [
+              "matrix-massage-warm-linens-botanical-oil-detail.webp",
+              1200,
+              800
+            ]
+          ],
+          "anchors": [],
+          "expanded": 10230.203125
+        },
+        {
+          "flow": {
+            "height": 9581.59375,
+            "offset": 0,
+            "gap": 0,
+            "width": 820,
+            "excess": 0,
+            "viewport": 820,
+            "full": 820,
+            "overflow": [],
+            "boundary": [],
+            "undersize": [],
+            "sectionWidths": [
+              [
+                "welcome",
+                820
+              ],
+              [
+                "why",
+                820
+              ],
+              [
+                "rates",
+                820
+              ],
+              [
+                "compare",
+                820
+              ],
+              [
+                "visit",
+                820
+              ],
+              [
+                "booking",
+                820
+              ],
+              [
+                "directions",
+                820
+              ],
+              [
+                "questions",
+                615
+              ],
+              [
+                "appointments",
+                820
+              ]
+            ],
+            "hiddenHeadings": [],
+            "map": [
+              [
+                "600",
+                "450",
+                820,
+                425,
+                "lazy"
+              ]
+            ],
+            "sizes": [
+              [
+                820,
+                505
+              ],
+              [
+                615,
+                410
+              ]
+            ]
+          },
+          "photos": [
+            [
+              "matrix-massage-studio-table-salem-wi.webp",
+              960,
+              1200
+            ],
+            [
+              "matrix-massage-warm-linens-botanical-oil-detail.webp",
+              1200,
+              800
+            ]
+          ],
+          "anchors": [],
+          "expanded": 10234.890625
+        },
+        {
+          "flow": {
+            "height": 8067.59375,
+            "offset": 0,
+            "gap": 0,
+            "width": 821,
+            "excess": 0,
+            "viewport": 821,
+            "full": 821,
+            "overflow": [],
+            "boundary": [],
+            "undersize": [],
+            "sectionWidths": [
+              [
+                "welcome",
+                821
+              ],
+              [
+                "why",
+                821
+              ],
+              [
+                "rates",
+                821
+              ],
+              [
+                "compare",
+                821
+              ],
+              [
+                "visit",
+                821
+              ],
+              [
+                "booking",
+                821
+              ],
+              [
+                "directions",
+                821
+              ],
+              [
+                "questions",
+                731
+              ],
+              [
+                "appointments",
+                821
+              ]
+            ],
+            "hiddenHeadings": [],
+            "map": [
+              [
+                "600",
+                "450",
+                411,
+                872,
+                "lazy"
+              ]
+            ],
+            "sizes": [
+              [
+                575,
+                1076
+              ],
+              [
+                347,
+                231
+              ]
+            ]
+          },
+          "photos": [
+            [
+              "matrix-massage-studio-table-salem-wi.webp",
+              960,
+              1200
+            ],
+            [
+              "matrix-massage-warm-linens-botanical-oil-detail.webp",
+              1200,
+              800
+            ]
+          ],
+          "anchors": [],
+          "expanded": 9261.09375
+        },
+        {
+          "flow": {
+            "height": 7438.34375,
+            "offset": 0,
+            "gap": 0,
+            "width": 1024,
+            "excess": 0,
+            "viewport": 1024,
+            "full": 1024,
+            "overflow": [],
+            "boundary": [],
+            "undersize": [],
+            "sectionWidths": [
+              [
+                "welcome",
+                1024
+              ],
+              [
+                "why",
+                1024
+              ],
+              [
+                "rates",
+                1024
+              ],
+              [
+                "compare",
+                1024
+              ],
+              [
+                "visit",
+                1024
+              ],
+              [
+                "booking",
+                1024
+              ],
+              [
+                "directions",
+                1024
+              ],
+              [
+                "questions",
+                911
+              ],
+              [
+                "appointments",
+                1024
+              ]
+            ],
+            "hiddenHeadings": [],
+            "map": [
+              [
+                "600",
+                "450",
+                512,
+                767,
+                "lazy"
+              ]
+            ],
+            "sizes": [
+              [
+                717,
+                936
+              ],
+              [
+                433,
+                289
+              ]
+            ]
+          },
+          "photos": [
+            [
+              "matrix-massage-studio-table-salem-wi.webp",
+              960,
+              1200
+            ],
+            [
+              "matrix-massage-warm-linens-botanical-oil-detail.webp",
+              1200,
+              800
+            ]
+          ],
+          "anchors": [],
+          "expanded": 8445.03125
+        },
+        {
+          "flow": {
+            "height": 7866.875,
+            "offset": 0,
+            "gap": 0,
+            "width": 1280,
+            "excess": 0,
+            "viewport": 1280,
+            "full": 1280,
+            "overflow": [],
+            "boundary": [],
+            "undersize": [],
+            "sectionWidths": [
+              [
+                "welcome",
+                1280
+              ],
+              [
+                "why",
+                1280
+              ],
+              [
+                "rates",
+                1280
+              ],
+              [
+                "compare",
+                1280
+              ],
+              [
+                "visit",
+                1280
+              ],
+              [
+                "booking",
+                1280
+              ],
+              [
+                "directions",
+                1280
+              ],
+              [
+                "questions",
+                1101
+              ],
+              [
+                "appointments",
+                1280
+              ]
+            ],
+            "hiddenHeadings": [],
+            "map": [
+              [
+                "600",
+                "450",
+                640,
+                788,
+                "lazy"
+              ]
+            ],
+            "sizes": [
+              [
+                896,
+                1006
+              ],
+              [
+                506,
+                338
+              ]
+            ]
+          },
+          "photos": [
+            [
+              "matrix-massage-studio-table-salem-wi.webp",
+              960,
+              1200
+            ],
+            [
+              "matrix-massage-warm-linens-botanical-oil-detail.webp",
+              1200,
+              800
+            ]
+          ],
+          "anchors": [],
+          "expanded": 8766.8125
+        },
+        {
+          "flow": {
+            "height": 8346.328125,
+            "offset": 0,
+            "gap": 0,
+            "width": 1440,
+            "excess": 0,
+            "viewport": 1440,
+            "full": 1440,
+            "overflow": [],
+            "boundary": [],
+            "undersize": [],
+            "sectionWidths": [
+              [
+                "welcome",
+                1440
+              ],
+              [
+                "why",
+                1440
+              ],
+              [
+                "rates",
+                1440
+              ],
+              [
+                "compare",
+                1440
+              ],
+              [
+                "visit",
+                1440
+              ],
+              [
+                "booking",
+                1440
+              ],
+              [
+                "directions",
+                1440
+              ],
+              [
+                "questions",
+                1216
+              ],
+              [
+                "appointments",
+                1440
+              ]
+            ],
+            "hiddenHeadings": [],
+            "map": [
+              [
+                "600",
+                "450",
+                720,
+                832,
+                "lazy"
+              ]
+            ],
+            "sizes": [
+              [
+                1008,
+                1139
+              ],
+              [
+                559,
+                373
+              ]
+            ]
+          },
+          "photos": [
+            [
+              "matrix-massage-studio-table-salem-wi.webp",
+              960,
+              1200
+            ],
+            [
+              "matrix-massage-warm-linens-botanical-oil-detail.webp",
+              1200,
+              800
+            ]
+          ],
+          "anchors": [],
+          "expanded": 9139.515625
+        },
+        {
+          "flow": {
+            "height": 8678.59375,
+            "offset": 0,
+            "gap": 0,
+            "width": 1920,
+            "excess": 0,
+            "viewport": 1920,
+            "full": 1920,
+            "overflow": [],
+            "boundary": [],
+            "undersize": [],
+            "sectionWidths": [
+              [
+                "welcome",
+                1920
+              ],
+              [
+                "why",
+                1920
+              ],
+              [
+                "rates",
+                1920
+              ],
+              [
+                "compare",
+                1920
+              ],
+              [
+                "visit",
+                1920
+              ],
+              [
+                "booking",
+                1920
+              ],
+              [
+                "directions",
+                1920
+              ],
+              [
+                "questions",
+                1216
+              ],
+              [
+                "appointments",
+                1920
+              ]
+            ],
+            "hiddenHeadings": [],
+            "map": [
+              [
+                "600",
+                "450",
+                960,
+                828,
+                "lazy"
+              ]
+            ],
+            "sizes": [
+              [
+                1229,
+                1174
+              ],
+              [
+                559,
+                373
+              ]
+            ]
+          },
+          "photos": [
+            [
+              "matrix-massage-studio-table-salem-wi.webp",
+              960,
+              1200
+            ],
+            [
+              "matrix-massage-warm-linens-botanical-oil-detail.webp",
+              1200,
+              800
+            ]
+          ],
+          "anchors": [],
+          "expanded": 9471.78125
+        }
+      ],
+      "velo": "#matrixFoxMassage",
+      "mirrorLength": 17003,
+      "a": 22,
+      "headings": 27,
+      "sms": 5,
+      "assets": [
+        "CormorantGaramond_400Regular.woff",
+        "DMSans_400Regular.woff",
+        "DMSans_700Bold.woff",
+        "matrix-massage-studio-table-salem-wi.webp",
+        "matrix-massage-warm-linens-botanical-oil-detail.webp",
+        "mobile/matrix-massage-studio-table-salem-wi.webp",
+        "spa-blue-mist.jpg",
+        "spa-pearl.jpg"
+      ],
+      "blocked": [
+        "https://www.google.com/maps?q=MATRIX+Massage+%26+Bodywork%2C+24804+75th+St%2C+Salem%2C+WI+53168&z=15&output=embed"
+      ],
+      "unexpected": [],
+      "errors": []
+    },
+    "burl": {
+      "hashes": {
+        "renderer.js": "15234e71959ebdce795d4ca894b2606403bd1aba2632fac8193ca8896fa3f697",
+        "page-config.json": "beded50dfb62f1604b88bb7fb34a108a1893bb262e3b5184e28e855e6e22b0c4",
+        "style.css": "96bed840d6c6029fe8cf327952affb1d08a19f1f4c760a1dbaecf74c36815aab",
+        "body.html": "39c7907d42d3c3f274b106edaf225071cdf7395c6ed86f4dac6f2fc21d8b9cd4",
+        "WIX_PAGE_CODE.js": "ce56e69410a06ac691a0322d309a7809522afb80f21d55e70b8646639fabb3c4"
+      },
+      "widths": [
+        {
+          "flow": {
+            "height": 13475.875,
+            "offset": 0,
+            "gap": 0,
+            "width": 320,
+            "excess": 0,
+            "viewport": 320,
+            "full": 320,
+            "overflow": [],
+            "boundary": [],
+            "undersize": [],
+            "sectionWidths": [
+              [
+                "welcome",
+                320
+              ],
+              [
+                "guide",
+                320
+              ],
+              [
+                "custom-facials",
+                320
+              ],
+              [
+                "japanese-head-spa",
+                320
+              ],
+              [
+                "eyelash-extensions",
+                320
+              ],
+              [
+                "compare",
+                320
+              ],
+              [
+                "booking",
+                320
+              ],
+              [
+                "directions",
+                320
+              ],
+              [
+                "questions",
+                282
+              ],
+              [
+                "appointments",
+                320
+              ]
+            ],
+            "hiddenHeadings": [],
+            "map": [
+              [
+                "600",
+                "450",
+                320,
+                300,
+                "lazy"
+              ]
+            ],
+            "sizes": [
+              [
+                320,
+                320
+              ],
+              [
+                282,
+                211
+              ],
+              [
+                282,
+                211
+              ],
+              [
+                282,
+                211
+              ]
+            ]
+          },
+          "photos": [
+            [
+              "mobile/matrix-head-spa-facials-lashes-salem-wi-hero.webp",
+              800,
+              500
+            ],
+            [
+              "matrix-custom-facials-skincare-detail-salem-wi.webp",
+              1000,
+              750
+            ],
+            [
+              "matrix-japanese-head-spa-warm-water-infusion-detail.webp",
+              1000,
+              750
+            ],
+            [
+              "matrix-classic-hybrid-volume-lash-extensions-detail.webp",
+              1000,
+              750
+            ]
+          ],
+          "anchors": [
+            [
+              "#custom-facials",
+              93.53125,
+              143.53125,
+              72
+            ],
+            [
+              "#japanese-head-spa",
+              93.65625,
+              143.65625,
+              72
+            ],
+            [
+              "#eyelash-extensions",
+              94.0625,
+              144.0625,
+              72
+            ]
+          ],
+          "expanded": 15008
+        },
+        {
+          "flow": {
+            "height": 12189,
+            "offset": 0,
+            "gap": 0,
+            "width": 390,
+            "excess": 0,
+            "viewport": 390,
+            "full": 390,
+            "overflow": [],
+            "boundary": [],
+            "undersize": [],
+            "sectionWidths": [
+              [
+                "welcome",
+                390
+              ],
+              [
+                "guide",
+                390
+              ],
+              [
+                "custom-facials",
+                390
+              ],
+              [
+                "japanese-head-spa",
+                390
+              ],
+              [
+                "eyelash-extensions",
+                390
+              ],
+              [
+                "compare",
+                390
+              ],
+              [
+                "booking",
+                390
+              ],
+              [
+                "directions",
+                390
+              ],
+              [
+                "questions",
+                343
+              ],
+              [
+                "appointments",
+                390
+              ]
+            ],
+            "hiddenHeadings": [],
+            "map": [
+              [
+                "600",
+                "450",
+                390,
+                300,
+                "lazy"
+              ]
+            ],
+            "sizes": [
+              [
+                390,
+                320
+              ],
+              [
+                343,
+                257
+              ],
+              [
+                343,
+                257
+              ],
+              [
+                343,
+                257
+              ]
+            ]
+          },
+          "photos": [
+            [
+              "mobile/matrix-head-spa-facials-lashes-salem-wi-hero.webp",
+              800,
+              500
+            ],
+            [
+              "matrix-custom-facials-skincare-detail-salem-wi.webp",
+              1000,
+              750
+            ],
+            [
+              "matrix-japanese-head-spa-warm-water-infusion-detail.webp",
+              1000,
+              750
+            ],
+            [
+              "matrix-classic-hybrid-volume-lash-extensions-detail.webp",
+              1000,
+              750
+            ]
+          ],
+          "anchors": [
+            [
+              "#custom-facials",
+              93.546875,
+              143.546875,
+              72
+            ],
+            [
+              "#japanese-head-spa",
+              93.765625,
+              143.765625,
+              72
+            ],
+            [
+              "#eyelash-extensions",
+              94.21875,
+              144.21875,
+              72
+            ]
+          ],
+          "expanded": 13495.140625
+        },
+        {
+          "flow": {
+            "height": 10632.609375,
+            "offset": 0,
+            "gap": 0,
+            "width": 768,
+            "excess": 0,
+            "viewport": 768,
+            "full": 768,
+            "overflow": [],
+            "boundary": [],
+            "undersize": [],
+            "sectionWidths": [
+              [
+                "welcome",
+                768
+              ],
+              [
+                "guide",
+                768
+              ],
+              [
+                "custom-facials",
+                768
+              ],
+              [
+                "japanese-head-spa",
+                768
+              ],
+              [
+                "eyelash-extensions",
+                768
+              ],
+              [
+                "compare",
+                768
+              ],
+              [
+                "booking",
+                768
+              ],
+              [
+                "directions",
+                768
+              ],
+              [
+                "questions",
+                615
+              ],
+              [
+                "appointments",
+                768
+              ]
+            ],
+            "hiddenHeadings": [],
+            "map": [
+              [
+                "600",
+                "450",
+                768,
+                425,
+                "lazy"
+              ]
+            ],
+            "sizes": [
+              [
+                768,
+                505
+              ],
+              [
+                615,
+                461
+              ],
+              [
+                615,
+                461
+              ],
+              [
+                615,
+                461
+              ]
+            ]
+          },
+          "photos": [
+            [
+              "matrix-head-spa-facials-lashes-salem-wi-hero.webp",
+              960,
+              1200
+            ],
+            [
+              "matrix-custom-facials-skincare-detail-salem-wi.webp",
+              1000,
+              750
+            ],
+            [
+              "matrix-japanese-head-spa-warm-water-infusion-detail.webp",
+              1000,
+              750
+            ],
+            [
+              "matrix-classic-hybrid-volume-lash-extensions-detail.webp",
+              1000,
+              750
+            ]
+          ],
+          "anchors": [
+            [
+              "#custom-facials",
+              94.21875,
+              144.21875,
+              72
+            ],
+            [
+              "#japanese-head-spa",
+              93.9375,
+              143.9375,
+              72
+            ],
+            [
+              "#eyelash-extensions",
+              93.59375,
+              143.59375,
+              72
+            ]
+          ],
+          "expanded": 11411.453125
+        },
+        {
+          "flow": {
+            "height": 10632.609375,
+            "offset": 0,
+            "gap": 0,
+            "width": 820,
+            "excess": 0,
+            "viewport": 820,
+            "full": 820,
+            "overflow": [],
+            "boundary": [],
+            "undersize": [],
+            "sectionWidths": [
+              [
+                "welcome",
+                820
+              ],
+              [
+                "guide",
+                820
+              ],
+              [
+                "custom-facials",
+                820
+              ],
+              [
+                "japanese-head-spa",
+                820
+              ],
+              [
+                "eyelash-extensions",
+                820
+              ],
+              [
+                "compare",
+                820
+              ],
+              [
+                "booking",
+                820
+              ],
+              [
+                "directions",
+                820
+              ],
+              [
+                "questions",
+                615
+              ],
+              [
+                "appointments",
+                820
+              ]
+            ],
+            "hiddenHeadings": [],
+            "map": [
+              [
+                "600",
+                "450",
+                820,
+                425,
+                "lazy"
+              ]
+            ],
+            "sizes": [
+              [
+                820,
+                505
+              ],
+              [
+                615,
+                461
+              ],
+              [
+                615,
+                461
+              ],
+              [
+                615,
+                461
+              ]
+            ]
+          },
+          "photos": [
+            [
+              "matrix-head-spa-facials-lashes-salem-wi-hero.webp",
+              960,
+              1200
+            ],
+            [
+              "matrix-custom-facials-skincare-detail-salem-wi.webp",
+              1000,
+              750
+            ],
+            [
+              "matrix-japanese-head-spa-warm-water-infusion-detail.webp",
+              1000,
+              750
+            ],
+            [
+              "matrix-classic-hybrid-volume-lash-extensions-detail.webp",
+              1000,
+              750
+            ]
+          ],
+          "anchors": [
+            [
+              "#custom-facials",
+              94.21875,
+              144.21875,
+              92
+            ],
+            [
+              "#japanese-head-spa",
+              93.9375,
+              143.9375,
+              92
+            ],
+            [
+              "#eyelash-extensions",
+              93.59375,
+              143.59375,
+              92
+            ]
+          ],
+          "expanded": 11411.453125
+        },
+        {
+          "flow": {
+            "height": 10071.375,
+            "offset": 0,
+            "gap": 0,
+            "width": 821,
+            "excess": 0,
+            "viewport": 821,
+            "full": 821,
+            "overflow": [],
+            "boundary": [],
+            "undersize": [],
+            "sectionWidths": [
+              [
+                "welcome",
+                821
+              ],
+              [
+                "guide",
+                821
+              ],
+              [
+                "custom-facials",
+                821
+              ],
+              [
+                "japanese-head-spa",
+                821
+              ],
+              [
+                "eyelash-extensions",
+                821
+              ],
+              [
+                "compare",
+                821
+              ],
+              [
+                "booking",
+                821
+              ],
+              [
+                "directions",
+                821
+              ],
+              [
+                "questions",
+                731
+              ],
+              [
+                "appointments",
+                821
+              ]
+            ],
+            "hiddenHeadings": [],
+            "map": [
+              [
+                "600",
+                "450",
+                411,
+                846,
+                "lazy"
+              ]
+            ],
+            "sizes": [
+              [
+                575,
+                1027
+              ],
+              [
+                340,
+                255
+              ],
+              [
+                340,
+                255
+              ],
+              [
+                340,
+                255
+              ]
+            ]
+          },
+          "photos": [
+            [
+              "matrix-head-spa-facials-lashes-salem-wi-hero.webp",
+              960,
+              1200
+            ],
+            [
+              "matrix-custom-facials-skincare-detail-salem-wi.webp",
+              1000,
+              750
+            ],
+            [
+              "matrix-japanese-head-spa-warm-water-infusion-detail.webp",
+              1000,
+              750
+            ],
+            [
+              "matrix-classic-hybrid-volume-lash-extensions-detail.webp",
+              1000,
+              750
+            ]
+          ],
+          "anchors": [
+            [
+              "#custom-facials",
+              107.921875,
+              165.390625,
+              92
+            ],
+            [
+              "#japanese-head-spa",
+              108.03125,
+              165.5,
+              92
+            ],
+            [
+              "#eyelash-extensions",
+              108.421875,
+              165.890625,
+              92
+            ]
+          ],
+          "expanded": 11505.0625
+        },
+        {
+          "flow": {
+            "height": 9218.8125,
+            "offset": 0,
+            "gap": 0,
+            "width": 1024,
+            "excess": 0,
+            "viewport": 1024,
+            "full": 1024,
+            "overflow": [],
+            "boundary": [],
+            "undersize": [],
+            "sectionWidths": [
+              [
+                "welcome",
+                1024
+              ],
+              [
+                "guide",
+                1024
+              ],
+              [
+                "custom-facials",
+                1024
+              ],
+              [
+                "japanese-head-spa",
+                1024
+              ],
+              [
+                "eyelash-extensions",
+                1024
+              ],
+              [
+                "compare",
+                1024
+              ],
+              [
+                "booking",
+                1024
+              ],
+              [
+                "directions",
+                1024
+              ],
+              [
+                "questions",
+                911
+              ],
+              [
+                "appointments",
+                1024
+              ]
+            ],
+            "hiddenHeadings": [],
+            "map": [
+              [
+                "600",
+                "450",
+                512,
+                719,
+                "lazy"
+              ]
+            ],
+            "sizes": [
+              [
+                717,
+                988
+              ],
+              [
+                424,
+                318
+              ],
+              [
+                424,
+                318
+              ],
+              [
+                424,
+                318
+              ]
+            ]
+          },
+          "photos": [
+            [
+              "matrix-head-spa-facials-lashes-salem-wi-hero.webp",
+              960,
+              1200
+            ],
+            [
+              "matrix-custom-facials-skincare-detail-salem-wi.webp",
+              1000,
+              750
+            ],
+            [
+              "matrix-japanese-head-spa-warm-water-infusion-detail.webp",
+              1000,
+              750
+            ],
+            [
+              "matrix-classic-hybrid-volume-lash-extensions-detail.webp",
+              1000,
+              750
+            ]
+          ],
+          "anchors": [
+            [
+              "#custom-facials",
+              108.109375,
+              179.78125,
+              92
+            ],
+            [
+              "#japanese-head-spa",
+              108.453125,
+              180.125,
+              92
+            ],
+            [
+              "#eyelash-extensions",
+              107.765625,
+              179.4375,
+              92
+            ]
+          ],
+          "expanded": 10412.3125
+        },
+        {
+          "flow": {
+            "height": 9324.140625,
+            "offset": 0,
+            "gap": 0,
+            "width": 1280,
+            "excess": 0,
+            "viewport": 1280,
+            "full": 1280,
+            "overflow": [],
+            "boundary": [],
+            "undersize": [],
+            "sectionWidths": [
+              [
+                "welcome",
+                1280
+              ],
+              [
+                "guide",
+                1280
+              ],
+              [
+                "custom-facials",
+                1280
+              ],
+              [
+                "japanese-head-spa",
+                1280
+              ],
+              [
+                "eyelash-extensions",
+                1280
+              ],
+              [
+                "compare",
+                1280
+              ],
+              [
+                "booking",
+                1280
+              ],
+              [
+                "directions",
+                1280
+              ],
+              [
+                "questions",
+                1101
+              ],
+              [
+                "appointments",
+                1280
+              ]
+            ],
+            "hiddenHeadings": [],
+            "map": [
+              [
+                "600",
+                "450",
+                640,
+                728,
+                "lazy"
+              ]
+            ],
+            "sizes": [
+              [
+                896,
+                1072
+              ],
+              [
+                512,
+                384
+              ],
+              [
+                512,
+                384
+              ],
+              [
+                512,
+                384
+              ]
+            ]
+          },
+          "photos": [
+            [
+              "matrix-head-spa-facials-lashes-salem-wi-hero.webp",
+              960,
+              1200
+            ],
+            [
+              "matrix-custom-facials-skincare-detail-salem-wi.webp",
+              1000,
+              750
+            ],
+            [
+              "matrix-japanese-head-spa-warm-water-infusion-detail.webp",
+              1000,
+              750
+            ],
+            [
+              "matrix-classic-hybrid-volume-lash-extensions-detail.webp",
+              1000,
+              750
+            ]
+          ],
+          "anchors": [
+            [
+              "#custom-facials",
+              107.796875,
+              197.390625,
+              92
+            ],
+            [
+              "#japanese-head-spa",
+              108.28125,
+              197.875,
+              92
+            ],
+            [
+              "#eyelash-extensions",
+              107.6875,
+              197.28125,
+              92
+            ]
+          ],
+          "expanded": 10330.828125
+        },
+        {
+          "flow": {
+            "height": 9532.25,
+            "offset": 0,
+            "gap": 0,
+            "width": 1440,
+            "excess": 0,
+            "viewport": 1440,
+            "full": 1440,
+            "overflow": [],
+            "boundary": [],
+            "undersize": [],
+            "sectionWidths": [
+              [
+                "welcome",
+                1440
+              ],
+              [
+                "guide",
+                1440
+              ],
+              [
+                "custom-facials",
+                1440
+              ],
+              [
+                "japanese-head-spa",
+                1440
+              ],
+              [
+                "eyelash-extensions",
+                1440
+              ],
+              [
+                "compare",
+                1440
+              ],
+              [
+                "booking",
+                1440
+              ],
+              [
+                "directions",
+                1440
+              ],
+              [
+                "questions",
+                1216
+              ],
+              [
+                "appointments",
+                1440
+              ]
+            ],
+            "hiddenHeadings": [],
+            "map": [
+              [
+                "600",
+                "450",
+                720,
+                739,
+                "lazy"
+              ]
+            ],
+            "sizes": [
+              [
+                1008,
+                1134
+              ],
+              [
+                565,
+                424
+              ],
+              [
+                565,
+                424
+              ],
+              [
+                565,
+                424
+              ]
+            ]
+          },
+          "photos": [
+            [
+              "matrix-head-spa-facials-lashes-salem-wi-hero.webp",
+              960,
+              1200
+            ],
+            [
+              "matrix-custom-facials-skincare-detail-salem-wi.webp",
+              1000,
+              750
+            ],
+            [
+              "matrix-japanese-head-spa-warm-water-infusion-detail.webp",
+              1000,
+              750
+            ],
+            [
+              "matrix-classic-hybrid-volume-lash-extensions-detail.webp",
+              1000,
+              750
+            ]
+          ],
+          "anchors": [
+            [
+              "#custom-facials",
+              107.5,
+              208.296875,
+              92
+            ],
+            [
+              "#japanese-head-spa",
+              107.71875,
+              208.515625,
+              92
+            ],
+            [
+              "#eyelash-extensions",
+              107.953125,
+              208.75,
+              92
+            ]
+          ],
+          "expanded": 10485.5625
+        },
+        {
+          "flow": {
+            "height": 9931.875,
+            "offset": 0,
+            "gap": 0,
+            "width": 1920,
+            "excess": 0,
+            "viewport": 1920,
+            "full": 1920,
+            "overflow": [],
+            "boundary": [],
+            "undersize": [],
+            "sectionWidths": [
+              [
+                "welcome",
+                1920
+              ],
+              [
+                "guide",
+                1920
+              ],
+              [
+                "custom-facials",
+                1920
+              ],
+              [
+                "japanese-head-spa",
+                1920
+              ],
+              [
+                "eyelash-extensions",
+                1920
+              ],
+              [
+                "compare",
+                1920
+              ],
+              [
+                "booking",
+                1920
+              ],
+              [
+                "directions",
+                1920
+              ],
+              [
+                "questions",
+                1216
+              ],
+              [
+                "appointments",
+                1920
+              ]
+            ],
+            "hiddenHeadings": [],
+            "map": [
+              [
+                "600",
+                "450",
+                960,
+                781,
+                "lazy"
+              ]
+            ],
+            "sizes": [
+              [
+                1229,
+                1167
+              ],
+              [
+                565,
+                424
+              ],
+              [
+                565,
+                424
+              ],
+              [
+                565,
+                424
+              ]
+            ]
+          },
+          "photos": [
+            [
+              "matrix-head-spa-facials-lashes-salem-wi-hero.webp",
+              960,
+              1200
+            ],
+            [
+              "matrix-custom-facials-skincare-detail-salem-wi.webp",
+              1000,
+              750
+            ],
+            [
+              "matrix-japanese-head-spa-warm-water-infusion-detail.webp",
+              1000,
+              750
+            ],
+            [
+              "matrix-classic-hybrid-volume-lash-extensions-detail.webp",
+              1000,
+              750
+            ]
+          ],
+          "anchors": [
+            [
+              "#custom-facials",
+              108.109375,
+              218.109375,
+              92
+            ],
+            [
+              "#japanese-head-spa",
+              108.390625,
+              218.390625,
+              92
+            ],
+            [
+              "#eyelash-extensions",
+              107.953125,
+              217.953125,
+              92
+            ]
+          ],
+          "expanded": 10885.1875
+        }
+      ],
+      "velo": "#matrixBurlBeauty",
+      "mirrorLength": 19746,
+      "a": 29,
+      "headings": 23,
+      "sms": 4,
+      "assets": [
+        "CormorantGaramond_400Regular.woff",
+        "DMSans_400Regular.woff",
+        "DMSans_700Bold.woff",
+        "matrix-classic-hybrid-volume-lash-extensions-detail.webp",
+        "matrix-custom-facials-skincare-detail-salem-wi.webp",
+        "matrix-head-spa-facials-lashes-salem-wi-hero.webp",
+        "matrix-japanese-head-spa-warm-water-infusion-detail.webp",
+        "mobile/matrix-head-spa-facials-lashes-salem-wi-hero.webp",
+        "spa-blue-mist.jpg",
+        "spa-pearl.jpg"
+      ],
+      "blocked": [
+        "https://www.google.com/maps?q=MATRIX+Massage+%26+Bodywork%2C+24804+75th+St%2C+Salem%2C+WI+53168&z=15&output=embed"
+      ],
+      "unexpected": [],
+      "errors": []
+    }
+  },
+  "errors": []
+}

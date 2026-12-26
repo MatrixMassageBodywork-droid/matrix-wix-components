@@ -1,0 +1,374 @@
+{
+  "status": "PUBLISHED, VERIFIED, TESTED",
+  "publishedCentral": "2026-12-26T16:37-06:00",
+  "timePrecision": "minute",
+  "entries": [
+    {
+      "page": "ovlbl",
+      "section": "comp-my4ktxfo",
+      "component": "comp-my4zs5qm",
+      "elementId": "matrixFoxMassage",
+      "tag": "matrix-fox-massage",
+      "codeFile": "pages/regional/gemini-entries-20261226/fox/WIX_PAGE_CODE.js",
+      "savedCodeLength": 17401,
+      "source": "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@19c1c514b1c45e4e920e5f2742d3358216a1829d/pages/regional/gemini-entries-20261226/fox/renderer.js",
+      "fullWidth": true,
+      "sideMargins": 0,
+      "designY": 92,
+      "storedDesignHeight": 7416,
+      "snapshotBeforeJointRelease": {
+        "url": "https://www.matrixmassage.net/draft-fox-lake-massage",
+        "title": "Draft • Fox Lake Massage | Matrix Massage & Bodywork",
+        "robots": "noindex",
+        "schema": [],
+        "ogTitle": "Draft • Fox Lake Massage | Matrix Massage & Bodywork",
+        "image": "https://static.wixstatic.com/media/e4cc43_1f95ca8ef19e4c3bac37ea7c46af4134%7Emv2.jpg/v1/fit/w_2500,h_1330,al_c/e4cc43_1f95ca8ef19e4c3bac37ea7c46af4134%7Emv2.jpg",
+        "ogURL": "https://www.matrixmassage.net/draft-fox-lake-massage"
+      },
+      "final": {
+        "url": "https://www.matrixmassage.net/massage-near-fox-lake-il",
+        "title": "Massage Near Fox Lake, IL | MATRIX Massage in Salem, WI",
+        "description": "Looking for massage near Fox Lake, IL? Drive ~15 miles north to MATRIX in Salem, WI for custom Swedish & deep tissue sessions (30–120 min). Book online.",
+        "robots": "no page-level override",
+        "schema": [
+          [
+            "BreadcrumbList",
+            "https://www.matrixmassage.net/massage-near-fox-lake-il#breadcrumb"
+          ],
+          [
+            "WebPage",
+            "https://www.matrixmassage.net/massage-near-fox-lake-il#webpage"
+          ],
+          [
+            "DaySpa",
+            "https://www.matrixmassage.net/#business"
+          ],
+          [
+            "Service",
+            "https://www.matrixmassage.net/massage-near-fox-lake-il#service"
+          ],
+          [
+            "FAQPage",
+            "https://www.matrixmassage.net/massage-near-fox-lake-il#faq"
+          ]
+        ],
+        "ogTitle": "A Spa Day With Purpose: Massage Near Fox Lake, IL | MATRIX",
+        "ogDescription": "About 35 minutes north of Fox Lake at our Salem, WI studio. Tailored Swedish and Deep Tissue massage with transparent 30–120 minute pricing, plus MLD & prenatal options.",
+        "image": "https://static.wixstatic.com/media/e4cc43_bbcd3f68039e430b838f507ef7ccce5e~mv2.jpg/v1/fill/w_1200,h_630,al_c/e4cc43_bbcd3f68039e430b838f507ef7ccce5e~mv2.jpg",
+        "ogURL": "https://www.matrixmassage.net/massage-near-fox-lake-il"
+      },
+      "previewMobileWidth": 320,
+      "expandedMobileHeight": 14043,
+      "publicBrowser": {
+        "scriptPinMatches": true,
+        "oneH1": true,
+        "teal": "#1D444E",
+        "siteMapEntries": 1,
+        "imagesLoaded": 2,
+        "linkTargetsMatched": 22,
+        "sms": 5,
+        "expandedFAQs": 6,
+        "gapAboveFooterPx": 0,
+        "horizontalOverflowPx": 0
+      }
+    },
+    {
+      "page": "m7b9f",
+      "section": "comp-my4kv75m",
+      "component": "comp-my4zm5yj",
+      "elementId": "matrixBurlBeauty",
+      "tag": "matrix-burl-beauty",
+      "codeFile": "pages/regional/gemini-entries-20261226/burl/WIX_PAGE_CODE.js",
+      "savedCodeLength": 20197,
+      "source": "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@19c1c514b1c45e4e920e5f2742d3358216a1829d/pages/regional/gemini-entries-20261226/burl/renderer.js",
+      "fullWidth": true,
+      "sideMargins": 0,
+      "designY": 92,
+      "storedDesignHeight": 9226,
+      "snapshotBeforeJointRelease": {
+        "url": "https://www.matrixmassage.net/draft-burlington-beauty",
+        "title": "Draft • Burlington Beauty | Matrix Massage & Bodywork",
+        "robots": "noindex",
+        "schema": [],
+        "ogTitle": "Draft • Burlington Beauty | Matrix Massage & Bodywork",
+        "image": "https://static.wixstatic.com/media/e4cc43_1f95ca8ef19e4c3bac37ea7c46af4134%7Emv2.jpg/v1/fit/w_2500,h_1330,al_c/e4cc43_1f95ca8ef19e4c3bac37ea7c46af4134%7Emv2.jpg",
+        "ogURL": "https://www.matrixmassage.net/draft-burlington-beauty"
+      },
+      "final": {
+        "url": "https://www.matrixmassage.net/facials-head-spa-lashes-near-burlington-wi",
+        "title": "Facials, Head Spa & Lashes Near Burlington, WI | MATRIX",
+        "description": "Just ~25 min from Burlington in Salem, WI: book Custom Circadia Facials, Japanese Head Spa rituals, or Eyelash Extensions individually at MATRIX. Book now.",
+        "robots": "no page-level override",
+        "schema": [
+          [
+            "BreadcrumbList",
+            "https://www.matrixmassage.net/facials-head-spa-lashes-near-burlington-wi#breadcrumb"
+          ],
+          [
+            "WebPage",
+            "https://www.matrixmassage.net/facials-head-spa-lashes-near-burlington-wi#webpage"
+          ],
+          [
+            "DaySpa",
+            "https://www.matrixmassage.net/#business"
+          ],
+          [
+            "Service",
+            "https://www.matrixmassage.net/facials-head-spa-lashes-near-burlington-wi#facials-service"
+          ],
+          [
+            "Service",
+            "https://www.matrixmassage.net/facials-head-spa-lashes-near-burlington-wi#headspa-service"
+          ],
+          [
+            "Service",
+            "https://www.matrixmassage.net/facials-head-spa-lashes-near-burlington-wi#lashes-service"
+          ],
+          [
+            "FAQPage",
+            "https://www.matrixmassage.net/facials-head-spa-lashes-near-burlington-wi#faq"
+          ]
+        ],
+        "ogTitle": "Custom Facials, Japanese Head Spa & Lashes Near Burlington, WI | MATRIX",
+        "ogDescription": "A spa day with purpose—about 14 miles from Burlington at our Salem, WI studio. Book Circadia facials, Japanese Head Spa rituals, or lash extensions individually.",
+        "image": "https://static.wixstatic.com/media/e4cc43_68ef0749649d428a96da192606942be2~mv2.jpg/v1/fill/w_1200,h_630,al_c/e4cc43_68ef0749649d428a96da192606942be2~mv2.jpg",
+        "ogURL": "https://www.matrixmassage.net/facials-head-spa-lashes-near-burlington-wi"
+      },
+      "previewMobileWidth": 320,
+      "expandedMobileHeight": 15007,
+      "publicBrowser": {
+        "scriptPinMatches": true,
+        "oneH1": true,
+        "teal": "#1D444E",
+        "siteMapEntries": 1,
+        "imagesLoaded": 4,
+        "linkTargetsMatched": 29,
+        "sms": 4,
+        "expandedFAQs": 6,
+        "gapAboveFooterPx": 0,
+        "horizontalOverflowPx": 0
+      }
+    },
+    {
+      "page": "zdm89",
+      "section": "comp-my4knzo4",
+      "component": "comp-my4pcw04",
+      "elementId": "matrixBurlington",
+      "tag": "matrix-burlington-visit",
+      "codeFile": "pages/regional/salem-visits-20261226/burlington/WIX_PAGE_CODE.js",
+      "savedCodeLength": 12505,
+      "source": "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@6ba7105d1c19f752b0e115318eee1600d450615b/pages/regional/salem-visits-20261226/burlington/renderer.js",
+      "fullWidth": true,
+      "sideMargins": 0,
+      "designY": 92,
+      "storedDesignHeight": 5134,
+      "snapshotBeforeJointRelease": {
+        "url": "https://www.matrixmassage.net/massage-near-burlington-wi",
+        "title": "Massage Near Burlington, WI | Deep Tissue & Swedish | MATRIX",
+        "description": "Choose Swedish, deep tissue or both in one massage at MATRIX in Salem, about 25 minutes from Burlington, WI. See 30–120 minute rates and book your time.",
+        "robots": "no page-level override",
+        "schema": [
+          [
+            "Service",
+            "https://www.matrixmassage.net/massage-near-burlington-wi#service-1"
+          ]
+        ],
+        "ogTitle": "That spot. Right there. | Massage near Burlington, WI",
+        "ogDescription": "Choose your session length and tell us where to focus. Visit MATRIX Massage & Bodywork in Salem, WI.",
+        "image": "https://static.wixstatic.com/media/e4cc43_ec89d5d56dfa4dc19a10e646154fde22~mv2.jpg/v1/fill/w_1200,h_630,al_c/e4cc43_ec89d5d56dfa4dc19a10e646154fde22~mv2.jpg",
+        "ogURL": "https://www.matrixmassage.net/massage-near-burlington-wi"
+      },
+      "final": {
+        "url": "https://www.matrixmassage.net/massage-near-burlington-wi",
+        "title": "Massage Near Burlington, WI | Deep Tissue & Swedish | MATRIX",
+        "description": "Choose Swedish, deep tissue or both in one massage at MATRIX in Salem, about 25 minutes from Burlington, WI. See 30–120 minute rates and book your time.",
+        "robots": "no page-level override",
+        "schema": [
+          [
+            "Service",
+            "https://www.matrixmassage.net/massage-near-burlington-wi#service-1"
+          ]
+        ],
+        "ogTitle": "That spot. Right there. | Massage near Burlington, WI",
+        "ogDescription": "Choose your session length and tell us where to focus. Visit MATRIX Massage & Bodywork in Salem, WI.",
+        "image": "https://static.wixstatic.com/media/e4cc43_ec89d5d56dfa4dc19a10e646154fde22~mv2.jpg/v1/fill/w_1200,h_630,al_c/e4cc43_ec89d5d56dfa4dc19a10e646154fde22~mv2.jpg",
+        "ogURL": "https://www.matrixmassage.net/massage-near-burlington-wi"
+      },
+      "previewMobileWidth": 320,
+      "expandedMobileHeight": 7494,
+      "publicBrowser": {
+        "scriptPinMatches": true,
+        "oneH1": true,
+        "teal": "#1D444E",
+        "siteMapEntries": 1,
+        "imagesLoaded": 4,
+        "linkTargetsMatched": 21,
+        "sms": 2,
+        "expandedFAQs": 4,
+        "gapAboveFooterPx": 0,
+        "horizontalOverflowPx": 0
+      }
+    },
+    {
+      "page": "plu49",
+      "section": "comp-my4kybvq",
+      "component": "comp-my4pm592",
+      "elementId": "matrixFoxLake",
+      "tag": "matrix-fox-lake-visit",
+      "codeFile": "pages/regional/salem-visits-20261226/fox-lake/WIX_PAGE_CODE.js",
+      "savedCodeLength": 16251,
+      "source": "https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@6ba7105d1c19f752b0e115318eee1600d450615b/pages/regional/salem-visits-20261226/fox-lake/renderer.js",
+      "fullWidth": true,
+      "sideMargins": 0,
+      "designY": 92,
+      "storedDesignHeight": 6177,
+      "snapshotBeforeJointRelease": {
+        "url": "https://www.matrixmassage.net/facials-head-spa-lashes-near-fox-lake-il",
+        "title": "Facials, Head Spa & Lash Extensions Near Fox Lake, IL | MATRIX",
+        "description": "About 35 minutes from Fox Lake, IL, visit MATRIX in Salem, WI for Japanese Head Spa, custom facials or lash extensions. Compare real lash sets and fill prices.",
+        "robots": "no page-level override",
+        "schema": [
+          [
+            "Service",
+            "https://www.matrixmassage.net/facials-head-spa-lashes-near-fox-lake-il#service-1"
+          ],
+          [
+            "Service",
+            "https://www.matrixmassage.net/facials-head-spa-lashes-near-fox-lake-il#service-2"
+          ],
+          [
+            "Service",
+            "https://www.matrixmassage.net/facials-head-spa-lashes-near-fox-lake-il#service-3"
+          ]
+        ],
+        "ogTitle": "An hour for the good part. | Head Spa, facials & lashes near Fox Lake",
+        "ogDescription": "Compare real lash styles, choose your facial or plan a Japanese Head Spa at our Salem, Wisconsin studio.",
+        "image": "https://static.wixstatic.com/media/e4cc43_9e4b47d06b9843589324b671682224cf~mv2.jpg/v1/fill/w_1200,h_630,al_c/e4cc43_9e4b47d06b9843589324b671682224cf~mv2.jpg",
+        "ogURL": "https://www.matrixmassage.net/facials-head-spa-lashes-near-fox-lake-il"
+      },
+      "final": {
+        "url": "https://www.matrixmassage.net/facials-head-spa-lashes-near-fox-lake-il",
+        "title": "Facials, Head Spa & Lash Extensions Near Fox Lake, IL | MATRIX",
+        "description": "About 35 minutes from Fox Lake, IL, visit MATRIX in Salem, WI for Japanese Head Spa, custom facials or lash extensions. Compare real lash sets and fill prices.",
+        "robots": "no page-level override",
+        "schema": [
+          [
+            "Service",
+            "https://www.matrixmassage.net/facials-head-spa-lashes-near-fox-lake-il#service-1"
+          ],
+          [
+            "Service",
+            "https://www.matrixmassage.net/facials-head-spa-lashes-near-fox-lake-il#service-2"
+          ],
+          [
+            "Service",
+            "https://www.matrixmassage.net/facials-head-spa-lashes-near-fox-lake-il#service-3"
+          ]
+        ],
+        "ogTitle": "An hour for the good part. | Head Spa, facials & lashes near Fox Lake",
+        "ogDescription": "Compare real lash styles, choose your facial or plan a Japanese Head Spa at our Salem, Wisconsin studio.",
+        "image": "https://static.wixstatic.com/media/e4cc43_9e4b47d06b9843589324b671682224cf~mv2.jpg/v1/fill/w_1200,h_630,al_c/e4cc43_9e4b47d06b9843589324b671682224cf~mv2.jpg",
+        "ogURL": "https://www.matrixmassage.net/facials-head-spa-lashes-near-fox-lake-il"
+      },
+      "previewMobileWidth": 320,
+      "expandedMobileHeight": 9265,
+      "publicBrowser": {
+        "scriptPinMatches": true,
+        "oneH1": true,
+        "teal": "#1D444E",
+        "siteMapEntries": 1,
+        "imagesLoaded": 9,
+        "linkTargetsMatched": 24,
+        "sms": 5,
+        "expandedFAQs": 5,
+        "gapAboveFooterPx": 0,
+        "horizontalOverflowPx": 0
+      }
+    }
+  ],
+  "heroEvidence": "preview.jpg is a local component test, not a screen capture from Wix.",
+  "assets": [
+    {
+      "file": "matrix-classic-hybrid-volume-lash-extensions-detail.webp",
+      "blob": "8c14696311438ffcfbdb969321f37ca5fdf81e50",
+      "source": "Supplied detail image"
+    },
+    {
+      "file": "matrix-custom-facials-skincare-detail-salem-wi.webp",
+      "blob": "ab0da109dc2c3f365373af226eb3be776c8faba2",
+      "source": "Supplied detail image"
+    },
+    {
+      "file": "matrix-facials-head-spa-lashes-near-burlington-wi-og.jpg",
+      "blob": "8b7b20d72ab15f44ebd8294c5fc42a3472aaafd4",
+      "source": "Authorized crop of submitted detail"
+    },
+    {
+      "file": "matrix-head-spa-facials-lashes-salem-wi-hero.webp",
+      "blob": "69a51380317d9c51feb4f7d707c9fe63b2ad4296",
+      "source": "MATRIX studio photography"
+    },
+    {
+      "file": "matrix-japanese-head-spa-warm-water-infusion-detail.webp",
+      "blob": "d9e509de872de7a7130e0e25fe452d6b37a32fa3",
+      "source": "Supplied detail image"
+    },
+    {
+      "file": "matrix-massage-near-fox-lake-il-og.jpg",
+      "blob": "fe343ec1de1d581fdecd147c091378a499ab7559",
+      "source": "Authorized crop of submitted detail"
+    },
+    {
+      "file": "matrix-massage-studio-table-salem-wi.webp",
+      "blob": "df71d5611e12516df30649d165ec5aec9732a685",
+      "source": "MATRIX studio photography"
+    },
+    {
+      "file": "matrix-massage-warm-linens-botanical-oil-detail.webp",
+      "blob": "90c947262babdc1dbf530890e49c7c4196ad8118",
+      "source": "Supplied detail image"
+    },
+    {
+      "file": "mobile/matrix-head-spa-facials-lashes-salem-wi-hero.webp",
+      "blob": "be5b47a397ee9172622a08d1ab440079ca9e149e",
+      "source": "MATRIX studio photography"
+    },
+    {
+      "file": "mobile/matrix-massage-studio-table-salem-wi.webp",
+      "blob": "f9c4c01d2d93ec02dd3d34afd1a36d7d62d6c125",
+      "source": "MATRIX studio photography"
+    }
+  ],
+  "publicChecks": {
+    "faqCounts": [
+      6,
+      6,
+      4,
+      5
+    ],
+    "menuItemsAdded": 0,
+    "serviceTargetsY": [
+      107.5,
+      107.89,
+      108.25
+    ],
+    "fixedHeaderBottom": 92.5,
+    "lashTotals": [
+      225,
+      235,
+      245,
+      265,
+      275,
+      285,
+      295,
+      305,
+      315
+    ],
+    "locations": 4,
+    "routeLinks": 7,
+    "googleMapsPinCount": 2,
+    "bookingServicesChecked": 5,
+    "introFacialMinutes": 45,
+    "introFacialUSD": 79
+  }
+}
