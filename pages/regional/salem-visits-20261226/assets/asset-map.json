@@ -1,0 +1,140 @@
+{
+  "Burlington-social.jpg": {
+    "source": "Teal layout of MATRIX editorial art and official wordmark for sharing",
+    "sha256": "5b9528b6f6642cb49d2a3ca057da8da13575f9eba11a2052faf3e49f7df6cc6a",
+    "bytes": 110962,
+    "blob": "dfae317653703291901bc4f79e3f1bb7fb544aeb"
+  },
+  "Cormorant-Garamond-OFL.txt": {
+    "source": "Approved MATRIX brand kit, official logo or bundled font and license",
+    "sha256": "60700d351cac4650c51f3f9db318d2a420f8b45052dba2715eb5fec41f0f6956",
+    "bytes": 4387,
+    "blob": "507d70f4565352dbfcf2dfc9b42eb092b57c0be8"
+  },
+  "CormorantGaramond_400Regular.woff": {
+    "source": "Approved MATRIX brand kit, official logo or bundled font and license",
+    "sha256": "34ad515fa87b322274c3d69f8f739a27b3eb2dd6fc7efe6c1d55909c23b35992",
+    "bytes": 69856,
+    "blob": "d3820b0fb165af1d2ec10b23f8615e6d3781abcd"
+  },
+  "DM-Sans-OFL.txt": {
+    "source": "Approved MATRIX brand kit, official logo or bundled font and license",
+    "sha256": "9af36190332437f5ecd09974de43c1f7c77a310a996cdd8ceb25628b458840e1",
+    "bytes": 4482,
+    "blob": "4430b85ac62998e2edb914360f9ebdfe43f4deaa"
+  },
+  "DMSans_400Regular.woff": {
+    "source": "Approved MATRIX brand kit, official logo or bundled font and license",
+    "sha256": "31cb372d2f8d371764539882cbd9f2e1dabcd68973a6d775434015213b98d085",
+    "bytes": 23768,
+    "blob": "2b17b44f08c71b113766eae70a05d26c7509d336"
+  },
+  "DMSans_700Bold.woff": {
+    "source": "Approved MATRIX brand kit, official logo or bundled font and license",
+    "sha256": "8e214a3952f58fd982a9f1a69df65cd1a80af56401f95b825d2a4263725e3ef3",
+    "bytes": 23892,
+    "blob": "092d7081607e6ee804c205218646d690c195096d"
+  },
+  "Fox-Lake-social.jpg": {
+    "source": "Teal layout of MATRIX editorial art and official wordmark for sharing",
+    "sha256": "4ee821353030a4aef44da5ac50166d0ec57748ec0c180597cea8e152d3264b00",
+    "bytes": 160810,
+    "blob": "13de32775522a09798867e6aa954f1c8d55f5709"
+  },
+  "amber.webp": {
+    "source": "MATRIX v2 commissioned editorial artwork, AI-generated",
+    "sha256": "6f6e72805ebcd2c6d6c1f315e10092eacfbf23b8a0d8afa61e13a14afe835656",
+    "bytes": 146110,
+    "blob": "3e1c3c1e0d423e9405ee093ee858dfc0326ffbe9"
+  },
+  "brand.png": {
+    "source": "Approved MATRIX brand kit, official logo or bundled font and license",
+    "sha256": "41f8674f34117abf5c262fc8717ffe91ff1cc367bc882f0244a7cae0ebae0cac",
+    "bytes": 386847,
+    "blob": "b9662aa28c0b4dc2144cf008ac4499dede8db5be"
+  },
+  "classic.webp": {
+    "source": "Existing MATRIX studio or service menu photo",
+    "sha256": "f8027903050f8eb5a0fa34e48b80b0ef5702525e8d4d3aa255aaa9eba8edf15c",
+    "bytes": 90208,
+    "blob": "ba6e06093125a5315802a27e48572a6af61f7125"
+  },
+  "head.webp": {
+    "source": "Existing MATRIX studio or service menu photo",
+    "sha256": "8bc54256a639165993849099ef6ad0374ed78ef7220ac3961cefd45756a4389a",
+    "bytes": 72098,
+    "blob": "1425d84e254a9842107b7c2df34519ebe3baedb4"
+  },
+  "hybrid.webp": {
+    "source": "Existing MATRIX studio or service menu photo",
+    "sha256": "b736e4485ea095a996e59b5cd2fa04ab55d48ee336ebf73d5ee6fc948405bc27",
+    "bytes": 81658,
+    "blob": "342604477cdc5a814c8937e53f4a45d34a4d6d3f"
+  },
+  "infusions.webp": {
+    "source": "Existing MATRIX studio or service menu photo",
+    "sha256": "fb489031711db1b6c9b7b0a1ecfed6e7fe8cae660dd6b9a094e9131007d7f711",
+    "bytes": 112312,
+    "blob": "170dad7e4bc2185d21da0b3a4bd546ac6dbefc32"
+  },
+  "mask.webp": {
+    "source": "Existing MATRIX studio or service menu photo",
+    "sha256": "8cd7c5097ad636980ac08bbefe76091cbc5dde67f4b22475bb361c146d5e5e21",
+    "bytes": 114900,
+    "blob": "f5450c99911383b93b837cd25f7de5292dd4daf3"
+  },
+  "massage.webp": {
+    "source": "Existing MATRIX studio or service menu photo",
+    "sha256": "11511799ea1e8349a78588ec34980d7acb9a4a22e63f2b4d752770bcea990426",
+    "bytes": 30946,
+    "blob": "2e7ca6fba87294a700269329ea6cd9f27b860434"
+  },
+  "room.webp": {
+    "source": "Existing MATRIX studio or service menu photo",
+    "sha256": "f748d1d14831d0904849b50410eea29743263e88500cc55501c781ed196156ff",
+    "bytes": 114068,
+    "blob": "80da095c337caac02f6949f5346b2807711f9862"
+  },
+  "serums.webp": {
+    "source": "Existing MATRIX studio or service menu photo",
+    "sha256": "49616cae89bdf42c450e425679a089888a61ed2ef5ad9856372dd61722af1250",
+    "bytes": 31590,
+    "blob": "1aacdffdfe3c01e9b02e38fc44c7da9b3d628f46"
+  },
+  "spa-blue-mist.jpg": {
+    "source": "Approved MATRIX brand kit, official logo or bundled font and license",
+    "sha256": "833f86f1dc4636e7dd8c6fc468609d238e6cbe544b5680cda30ae44f72746781",
+    "bytes": 47292,
+    "blob": "8dcd3ffb5c0968b11c4e26eab9bb09e2582126e1"
+  },
+  "spa-midnight.jpg": {
+    "source": "Approved MATRIX brand kit, official logo or bundled font and license",
+    "sha256": "3f2c82a08e6085af73134504e4c8e53eca7d946882b0a3dce84434549ba72212",
+    "bytes": 64180,
+    "blob": "4e1f3d27ede13cbe654cdeddcadb8cc45a2403f7"
+  },
+  "spa-pearl.jpg": {
+    "source": "Approved MATRIX brand kit, official logo or bundled font and license",
+    "sha256": "ae2df3b300568c5f265f272068cce264b3dfdeab54f2650059ca3631c87f8058",
+    "bytes": 47041,
+    "blob": "a338da614b077e9118d6df70012e05c3aadddc32"
+  },
+  "touch.webp": {
+    "source": "MATRIX v2 commissioned editorial artwork, AI-generated",
+    "sha256": "bab3c55cb818ffe7f229bffb664e2bc0e5c620c26496ff71e456f92ea38dcc7c",
+    "bytes": 131428,
+    "blob": "ef4d425dee741bc10341fa92f57389383039af2d"
+  },
+  "volume.webp": {
+    "source": "Existing MATRIX studio or service menu photo",
+    "sha256": "4a87b7bd482158832563ab5e43148c76cd7f216678800bfe14fd18971179eee9",
+    "bytes": 80526,
+    "blob": "93cecf3008ea97d7fc157147e84ff9b545eb7bf9"
+  },
+  "waterfall.webp": {
+    "source": "MATRIX v2 commissioned editorial artwork, AI-generated",
+    "sha256": "8d08be7435ddeaf61a67d26d066207b7f8735ee350b3c7d45274939476a874a5",
+    "bytes": 248282,
+    "blob": "41d40b9dc6a47f405f5f57ed07c7d6493d066c86"
+  }
+}
