@@ -1,0 +1,808 @@
+{
+  "method": "Offline Chromium with original uploaded WebP and existing site assets. Geometry checks apply to loaded custom elements and a simulated footer.",
+  "photoSHA256": "ff97aeb5b2e47f44f8da262dc2668ed11f2e334e2ffbdb533e3139e47a1961ec",
+  "pages": {
+    "fox": {
+      "widths": {
+        "320": {
+          "img": [
+            1536,
+            1024
+          ],
+          "fit": "cover",
+          "position": "72% 50%",
+          "logoEdges": [
+            129,
+            38,
+            110,
+            108
+          ],
+          "scene": [
+            320,
+            320
+          ],
+          "gap": 0,
+          "overflow": 0,
+          "wordmarkToKicker": 31,
+          "textColumn": -172,
+          "expandedGap": 0
+        },
+        "390": {
+          "img": [
+            1536,
+            1024
+          ],
+          "fit": "cover",
+          "position": "72% 50%",
+          "logoEdges": [
+            157,
+            47,
+            134,
+            131
+          ],
+          "scene": [
+            390,
+            320
+          ],
+          "gap": 0,
+          "overflow": 0,
+          "wordmarkToKicker": 22,
+          "textColumn": -210,
+          "expandedGap": 0
+        },
+        "430": {
+          "img": [
+            1536,
+            1024
+          ],
+          "fit": "cover",
+          "position": "72% 50%",
+          "logoEdges": [
+            173,
+            52,
+            148,
+            145
+          ],
+          "scene": [
+            430,
+            353
+          ],
+          "gap": 0,
+          "overflow": 0,
+          "wordmarkToKicker": 24,
+          "textColumn": -231,
+          "expandedGap": 0
+        },
+        "768": {
+          "img": [
+            1536,
+            1024
+          ],
+          "fit": "cover",
+          "position": "72% 50%",
+          "logoEdges": [
+            355,
+            115,
+            212,
+            206
+          ],
+          "scene": [
+            768,
+            505
+          ],
+          "gap": 0,
+          "overflow": 0,
+          "wordmarkToKicker": 56,
+          "textColumn": -337,
+          "expandedGap": 0
+        },
+        "820": {
+          "img": [
+            1536,
+            1024
+          ],
+          "fit": "cover",
+          "position": "72% 50%",
+          "logoEdges": [
+            379,
+            123,
+            209,
+            203
+          ],
+          "scene": [
+            820,
+            505
+          ],
+          "gap": 0,
+          "overflow": 0,
+          "wordmarkToKicker": 53,
+          "textColumn": -339,
+          "expandedGap": 0
+        },
+        "821": {
+          "img": [
+            1536,
+            1024
+          ],
+          "fit": "cover",
+          "position": "47% 50%",
+          "logoEdges": [
+            265,
+            61,
+            179,
+            175
+          ],
+          "scene": [
+            575,
+            1076
+          ],
+          "gap": 0,
+          "overflow": 0,
+          "wordmarkToKicker": -531,
+          "textColumn": 50,
+          "expandedGap": 0
+        },
+        "960": {
+          "img": [
+            1536,
+            1024
+          ],
+          "fit": "cover",
+          "position": "47% 50%",
+          "logoEdges": [
+            310,
+            72,
+            210,
+            205
+          ],
+          "scene": [
+            672,
+            944
+          ],
+          "gap": 0,
+          "overflow": 0,
+          "wordmarkToKicker": -464,
+          "textColumn": 58,
+          "expandedGap": 0
+        },
+        "1024": {
+          "img": [
+            1536,
+            1024
+          ],
+          "fit": "cover",
+          "position": "47% 50%",
+          "logoEdges": [
+            331,
+            76,
+            224,
+            218
+          ],
+          "scene": [
+            717,
+            936
+          ],
+          "gap": 0,
+          "overflow": 0,
+          "wordmarkToKicker": -459,
+          "textColumn": 62,
+          "expandedGap": 0
+        },
+        "1280": {
+          "img": [
+            1536,
+            1024
+          ],
+          "fit": "cover",
+          "position": "47% 50%",
+          "logoEdges": [
+            413,
+            95,
+            280,
+            273
+          ],
+          "scene": [
+            896,
+            1006
+          ],
+          "gap": 0,
+          "overflow": 0,
+          "wordmarkToKicker": -492,
+          "textColumn": 135,
+          "expandedGap": 0
+        },
+        "1440": {
+          "img": [
+            1536,
+            1024
+          ],
+          "fit": "cover",
+          "position": "47% 50%",
+          "logoEdges": [
+            465,
+            107,
+            314,
+            307
+          ],
+          "scene": [
+            1008,
+            1139
+          ],
+          "gap": 0,
+          "overflow": 0,
+          "wordmarkToKicker": -557,
+          "textColumn": 152,
+          "expandedGap": 0
+        },
+        "1920": {
+          "img": [
+            1536,
+            1024
+          ],
+          "fit": "cover",
+          "position": "47% 50%",
+          "logoEdges": [
+            566,
+            82,
+            419,
+            409
+          ],
+          "scene": [
+            1229,
+            1174
+          ],
+          "gap": 0,
+          "overflow": 0,
+          "wordmarkToKicker": -597,
+          "textColumn": 272,
+          "expandedGap": 0
+        }
+      },
+      "hashes": {
+        "WIX_PAGE_CODE.js": "849c6cfdd77831e1c5c39a1fcda9a98b89798fcf86259accd2d5fb5c181d5244",
+        "renderer.js": "377f7bb889d376861f692310398326ae3acc15ae0322456644004897a91ae4d1"
+      },
+      "errors": [],
+      "unchanged": {
+        "text": true,
+        "links": true,
+        "otherImages": true
+      }
+    },
+    "burlington": {
+      "widths": {
+        "320": {
+          "img": [
+            1536,
+            1024
+          ],
+          "fit": "cover",
+          "position": "76% 50%",
+          "logoEdges": [
+            143,
+            47,
+            94,
+            92
+          ],
+          "scene": [
+            320,
+            224
+          ],
+          "gap": 0,
+          "overflow": 0,
+          "wordmarkToKicker": -5553,
+          "textColumn": -158,
+          "expandedGap": 0
+        },
+        "390": {
+          "img": [
+            1536,
+            1024
+          ],
+          "fit": "cover",
+          "position": "76% 50%",
+          "logoEdges": [
+            174,
+            57,
+            115,
+            112
+          ],
+          "scene": [
+            390,
+            273
+          ],
+          "gap": 0,
+          "overflow": 0,
+          "wordmarkToKicker": -5405,
+          "textColumn": -192,
+          "expandedGap": 0
+        },
+        "430": {
+          "img": [
+            1536,
+            1024
+          ],
+          "fit": "cover",
+          "position": "76% 50%",
+          "logoEdges": [
+            192,
+            63,
+            126,
+            123
+          ],
+          "scene": [
+            430,
+            301
+          ],
+          "gap": 0,
+          "overflow": 0,
+          "wordmarkToKicker": -5302,
+          "textColumn": -212,
+          "expandedGap": 0
+        },
+        "768": {
+          "img": [
+            1536,
+            1024
+          ],
+          "fit": "cover",
+          "position": "76% 50%",
+          "logoEdges": [
+            355,
+            115,
+            162,
+            156
+          ],
+          "scene": [
+            768,
+            405
+          ],
+          "gap": 0,
+          "overflow": 0,
+          "wordmarkToKicker": -5144,
+          "textColumn": -371,
+          "expandedGap": 0
+        },
+        "820": {
+          "img": [
+            1536,
+            1024
+          ],
+          "fit": "cover",
+          "position": "76% 50%",
+          "logoEdges": [
+            379,
+            123,
+            159,
+            153
+          ],
+          "scene": [
+            820,
+            405
+          ],
+          "gap": 0,
+          "overflow": 0,
+          "wordmarkToKicker": -5148,
+          "textColumn": -396,
+          "expandedGap": 0
+        },
+        "821": {
+          "img": [
+            1536,
+            1024
+          ],
+          "fit": "cover",
+          "position": "76% 50%",
+          "logoEdges": [
+            26,
+            12,
+            269,
+            262
+          ],
+          "scene": [
+            411,
+            640
+          ],
+          "gap": 0,
+          "overflow": 0,
+          "wordmarkToKicker": -4579,
+          "textColumn": -436,
+          "expandedGap": 0
+        },
+        "960": {
+          "img": [
+            1536,
+            1024
+          ],
+          "fit": "cover",
+          "position": "76% 50%",
+          "logoEdges": [
+            105,
+            37,
+            244,
+            239
+          ],
+          "scene": [
+            480,
+            582
+          ],
+          "gap": 0,
+          "overflow": 0,
+          "wordmarkToKicker": -4463,
+          "textColumn": -435,
+          "expandedGap": 0
+        },
+        "1024": {
+          "img": [
+            1536,
+            1024
+          ],
+          "fit": "cover",
+          "position": "76% 50%",
+          "logoEdges": [
+            126,
+            43,
+            247,
+            242
+          ],
+          "scene": [
+            512,
+            589
+          ],
+          "gap": 0,
+          "overflow": 0,
+          "wordmarkToKicker": -4436,
+          "textColumn": -450,
+          "expandedGap": 0
+        },
+        "1280": {
+          "img": [
+            1536,
+            1024
+          ],
+          "fit": "cover",
+          "position": "76% 50%",
+          "logoEdges": [
+            195,
+            66,
+            273,
+            267
+          ],
+          "scene": [
+            640,
+            651
+          ],
+          "gap": 0,
+          "overflow": 0,
+          "wordmarkToKicker": -4821,
+          "textColumn": -467,
+          "expandedGap": 0
+        },
+        "1440": {
+          "img": [
+            1536,
+            1024
+          ],
+          "fit": "cover",
+          "position": "76% 50%",
+          "logoEdges": [
+            252,
+            84,
+            278,
+            271
+          ],
+          "scene": [
+            720,
+            661
+          ],
+          "gap": 0,
+          "overflow": 0,
+          "wordmarkToKicker": -5068,
+          "textColumn": -493,
+          "expandedGap": 0
+        },
+        "1920": {
+          "img": [
+            1536,
+            1024
+          ],
+          "fit": "cover",
+          "position": "76% 50%",
+          "logoEdges": [
+            415,
+            135,
+            295,
+            288
+          ],
+          "scene": [
+            960,
+            704
+          ],
+          "gap": 0,
+          "overflow": 0,
+          "wordmarkToKicker": -5326,
+          "textColumn": -569,
+          "expandedGap": 0
+        }
+      },
+      "hashes": {
+        "WIX_PAGE_CODE.js": "a994c3219b0ec16515d49a66b51cc3bf2629132c806e0f3ccf9be188e126a31a",
+        "renderer.js": "f83b0ba5245c8b204a2cbe65d007d30db5f2968a6a1a2a8acd24d7fec1ad3c00"
+      },
+      "errors": [],
+      "unchanged": {
+        "text": true,
+        "links": true,
+        "otherImages": true
+      }
+    },
+    "fox-lake": {
+      "widths": {
+        "320": {
+          "img": [
+            1536,
+            1024
+          ],
+          "fit": "cover",
+          "position": "76% 50%",
+          "logoEdges": [
+            143,
+            47,
+            94,
+            92
+          ],
+          "scene": [
+            320,
+            224
+          ],
+          "gap": 0,
+          "overflow": 0,
+          "wordmarkToKicker": -7110,
+          "textColumn": -158,
+          "expandedGap": 0
+        },
+        "390": {
+          "img": [
+            1536,
+            1024
+          ],
+          "fit": "cover",
+          "position": "76% 50%",
+          "logoEdges": [
+            174,
+            57,
+            115,
+            112
+          ],
+          "scene": [
+            390,
+            273
+          ],
+          "gap": 0,
+          "overflow": 0,
+          "wordmarkToKicker": -6909,
+          "textColumn": -192,
+          "expandedGap": 0
+        },
+        "430": {
+          "img": [
+            1536,
+            1024
+          ],
+          "fit": "cover",
+          "position": "76% 50%",
+          "logoEdges": [
+            192,
+            63,
+            126,
+            123
+          ],
+          "scene": [
+            430,
+            301
+          ],
+          "gap": 0,
+          "overflow": 0,
+          "wordmarkToKicker": -6807,
+          "textColumn": -212,
+          "expandedGap": 0
+        },
+        "768": {
+          "img": [
+            1536,
+            1024
+          ],
+          "fit": "cover",
+          "position": "76% 50%",
+          "logoEdges": [
+            355,
+            115,
+            162,
+            156
+          ],
+          "scene": [
+            768,
+            405
+          ],
+          "gap": 0,
+          "overflow": 0,
+          "wordmarkToKicker": -6795,
+          "textColumn": -371,
+          "expandedGap": 0
+        },
+        "820": {
+          "img": [
+            1536,
+            1024
+          ],
+          "fit": "cover",
+          "position": "76% 50%",
+          "logoEdges": [
+            379,
+            123,
+            159,
+            153
+          ],
+          "scene": [
+            820,
+            405
+          ],
+          "gap": 0,
+          "overflow": 0,
+          "wordmarkToKicker": -6798,
+          "textColumn": -396,
+          "expandedGap": 0
+        },
+        "821": {
+          "img": [
+            1536,
+            1024
+          ],
+          "fit": "cover",
+          "position": "76% 50%",
+          "logoEdges": [
+            41,
+            17,
+            255,
+            249
+          ],
+          "scene": [
+            411,
+            606
+          ],
+          "gap": 0,
+          "overflow": 0,
+          "wordmarkToKicker": -5661,
+          "textColumn": -421,
+          "expandedGap": 0
+        },
+        "960": {
+          "img": [
+            1536,
+            1024
+          ],
+          "fit": "cover",
+          "position": "76% 50%",
+          "logoEdges": [
+            105,
+            37,
+            244,
+            239
+          ],
+          "scene": [
+            480,
+            582
+          ],
+          "gap": 0,
+          "overflow": 0,
+          "wordmarkToKicker": -5538,
+          "textColumn": -435,
+          "expandedGap": 0
+        },
+        "1024": {
+          "img": [
+            1536,
+            1024
+          ],
+          "fit": "cover",
+          "position": "76% 50%",
+          "logoEdges": [
+            126,
+            43,
+            247,
+            242
+          ],
+          "scene": [
+            512,
+            589
+          ],
+          "gap": 0,
+          "overflow": 0,
+          "wordmarkToKicker": -5597,
+          "textColumn": -450,
+          "expandedGap": 0
+        },
+        "1280": {
+          "img": [
+            1536,
+            1024
+          ],
+          "fit": "cover",
+          "position": "76% 50%",
+          "logoEdges": [
+            195,
+            66,
+            273,
+            267
+          ],
+          "scene": [
+            640,
+            651
+          ],
+          "gap": 0,
+          "overflow": 0,
+          "wordmarkToKicker": -6026,
+          "textColumn": -467,
+          "expandedGap": 0
+        },
+        "1440": {
+          "img": [
+            1536,
+            1024
+          ],
+          "fit": "cover",
+          "position": "76% 50%",
+          "logoEdges": [
+            252,
+            84,
+            278,
+            271
+          ],
+          "scene": [
+            720,
+            661
+          ],
+          "gap": 0,
+          "overflow": 0,
+          "wordmarkToKicker": -6388,
+          "textColumn": -493,
+          "expandedGap": 0
+        },
+        "1920": {
+          "img": [
+            1536,
+            1024
+          ],
+          "fit": "cover",
+          "position": "76% 50%",
+          "logoEdges": [
+            415,
+            135,
+            295,
+            288
+          ],
+          "scene": [
+            960,
+            704
+          ],
+          "gap": 0,
+          "overflow": 0,
+          "wordmarkToKicker": -6696,
+          "textColumn": -569,
+          "expandedGap": 0
+        }
+      },
+      "hashes": {
+        "WIX_PAGE_CODE.js": "01f856d34059d1b1cf56c9843486635088ee6bc68739c550bc1a49956e3819ab",
+        "renderer.js": "b27384c22496c254470c5d8dd5d318482c64f184acf3a7c73c7b16fb845736ec"
+      },
+      "errors": [],
+      "unchanged": {
+        "text": true,
+        "links": true,
+        "otherImages": true
+      }
+    }
+  },
+  "issues": []
+}
