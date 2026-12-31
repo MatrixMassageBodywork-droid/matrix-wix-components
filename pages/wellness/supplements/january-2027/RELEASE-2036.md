@@ -1,0 +1,9 @@
+MATRIX Supplements | Published December 30, 2026 | Chicago
+Release 2036 supersedes the pending status in STATUS.md. Owner authorized this complete saved version. Wix Original-Branch 2036 was the latest save, December 30 4:42 PM. Publish Site returned HTTP 200 once. Wix Site History then displayed 2036 as published. No test deployment or restore.
+Live URL https://www.matrixmassage.net/supplements
+Confirmed live renderer before and after removing the bridge
+https://cdn.jsdelivr.net/gh/MatrixMassageBodywork-droid/matrix-wix-components@3a9c45b3a519dbc7b2b5bd3233ae92c17fa75065/pages/wellness/supplements/january-2027/renderer.js
+Verified four FAQ entries, expanded savings answer, one H1, no expired offers, Pure Encapsulations Magnesium Glycinate 120 mg 90 capsules link and listing, 15% standard and 20% MATRIX member display. Checkout and discount configuration unchanged and not tested.
+January 2027 magnesium feature rule matched archived live-bridge.html exactly. Disabled, reloaded and checked site independently. Deleted only that rule and verified absence after dashboard reload. Original public tab refreshed. No need to reinstall.
+Desktop 1536 and narrow 320/390 content checks passed. 41 px to native reviews. Wix shared desktop frame still uses 980 px at narrow desktop widths. Emulated Moto G Power shows mobile menu and logo. Lighthouse mobile lab run at 6:39 PM CST showed zero layout shift, SEO 100, accessibility 97 and performance 50 with 20.8 s LCP on slow 4G. No physical device test.
+https://pagespeed.web.dev/analysis/https-www-matrixmassage-net-supplements/nuf9nbonr3befprs0tiygi?form_factor=mobile
