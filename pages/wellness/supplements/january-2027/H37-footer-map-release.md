@@ -1,0 +1,11 @@
+MATRIX Supplements | December 30, 2026 | 8:33 PM Chicago
+Published via the existing Wix Dashboard Custom Code H37 rule. No Editor publish. Active source verified after reload. https://www.matrixmassage.net/supplements
+https://github.com/MatrixMassageBodywork-droid/matrix-wix-components/blob/411d0b2941880436150c898f798c0d345573885c/pages/wellness/supplements/january-2027/H37-footer-map-deferred.html
+Rollback by replacing H37 with H37-responsive-reviews-and-early-load.html from the same directory. Keep the renderer URL synchronized with future Wix custom element updates.
+Direct Supplements loads wait until the footer map is within 1,200 px, focused or printed. The existing mobile renderer has high fetch priority. TWIPLA, analytics, consent and Wix platform code unchanged. Discarded native map lazy hint and duplicate logo variant. No change to other page routes.
+Preview scores 83 and 85. Eight desktop browser widths from 320 to 1440 fit with no horizontal overflow. Verified desktop and narrow map rendering after scrolling. Mobile layout also checked by emulated Android screenshot. No physical phone tested. Live desktop, 768 and 390 widths fit. One January feature, both Fullscript destinations, 15% standard and 20% members, 24 footer anchors, no private selector.
+Public slow 4G Lighthouse performance 80 and 83, below 90. Prior 73 and 78. Total blocking time 360 and 220 ms versus 460 and 550 ms. LCP 3.6 and 3.8 seconds, CLS 0. Second report 2762 KiB versus previous 3327 KiB, no Google Maps utility on initial load. Remaining work included Wix React, site tags, fonts, visitor analytics and a Wix-hosted script. Results are lab samples.
+https://pagespeed.web.dev/analysis/https-www-matrixmassage-net-supplements/o0u205df9ivibvo12tyf7b?form_factor=mobile
+https://pagespeed.web.dev/analysis/https-www-matrixmassage-net-supplements/5h5ntzw0fhruerzb6qr9d3?form_factor=mobile
+https://pagespeed.web.dev/analysis/https-www-matrixmassage-net-supplements/zpd92422mu0z0oru2aptl0?form_factor=mobile
+https://pagespeed.web.dev/analysis/https-www-matrixmassage-net-supplements/q20aenojxrgiurbjkar1ca?form_factor=mobile
